@@ -17,7 +17,7 @@ const LESSONS = [{
   subject: "matematica",
   slug: "fracoes-introducao",
   title: "Frações: partes de um todo"
-}, ...HGP_LESSONS];
+}, ...HGP_LESSONS, ...HGP6_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -119,7 +119,7 @@ function renderCatalog() {
         ${year === "5" && id === "hgp"
           ? lessonMenu("hgp", HGP_TOPIC, "Escolher uma aula")
           : year === "6" && id === "hgp"
-          ? '<a class="action" href="./hgp6/?v=aulas">Escolher tema e aula</a>'
+          ? '<a class="action" href="./hgp6/">Escolher tema e aula</a>'
           : lessons.length ? lessons.map(entry =>
           `<a class="action" href="${lessonLink(entry)}">${safe(entry.title)}</a>`
         ).join("") : '<p class="muted">Em preparação</p>'}
@@ -259,10 +259,10 @@ function renderRoute(focus = true) {
     year = entry.year;
     save("pt-year", year);
     const subjectName = SUBJECTS.find(([id]) => id === entry.subject)[1];
-    page.innerHTML = `<a href="${entry.subject === "hgp" ? hgpLink : catalogLink(year)}">
+    page.innerHTML = `<a href="${entry.subject === "hgp" && year === "5" ? hgpLink : entry.subject === "hgp" ? "./hgp6/?v=aulas#tema-01" : catalogLink(year)}">
       ${entry.subject === "hgp" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
       <article class="panel">
-        <p class="tag">${safe(subjectName)} · ${yearLabel(year)} · demonstração</p>
+        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" ? " · demonstração" : ""}</p>
         ${heading(entry.title)}
         <div id="lesson"><p role="status">A carregar…</p></div>
       </article>`;
