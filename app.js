@@ -17,7 +17,7 @@ const LESSONS = [{
   subject: "matematica",
   slug: "fracoes-introducao",
   title: "Frações: partes de um todo"
-}, ...HGP_LESSONS];
+}, ...HGP_LESSONS, ...HGP6_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -118,8 +118,6 @@ function renderCatalog() {
         <h2>${safe(name)}</h2>
         ${year === "5" && id === "hgp"
           ? lessonMenu("hgp", HGP_TOPIC, "Escolher uma aula")
-          : year === "6" && id === "hgp"
-          ? '<a class="action" href="./hgp6/?v=aulas">Escolher tema e aula</a>'
           : lessons.length ? lessons.map(entry =>
           `<a class="action" href="${lessonLink(entry)}">${safe(entry.title)}</a>`
         ).join("") : '<p class="muted">Em preparação</p>'}
@@ -211,7 +209,10 @@ async function openLesson(entry, currentRender) {
       isHgp ? getJson("dictionary") : null
     ]);
     if (currentRender !== renderId) return;
-    if (isHgp) renderHgpLesson(lesson, dictionary, area);
+    if (isHgp) {
+      if (entry.year === "6") validateHgp6Lesson(entry, lesson, dictionary);
+      renderHgpLesson(lesson, dictionary, area);
+    }
     else renderLesson(lesson, area);
   } catch {
     if (currentRender !== renderId) return;
@@ -259,8 +260,8 @@ function renderRoute(focus = true) {
     year = entry.year;
     save("pt-year", year);
     const subjectName = SUBJECTS.find(([id]) => id === entry.subject)[1];
-    page.innerHTML = `<a href="${entry.subject === "hgp" ? hgpLink : catalogLink(year)}">
-      ${entry.subject === "hgp" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
+    page.innerHTML = `<a href="${entry.subject === "hgp" && year === "5" ? hgpLink : catalogLink(year)}">
+      ${entry.subject === "hgp" && year === "5" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
       <article class="panel">
         <p class="tag">${safe(subjectName)} · ${yearLabel(year)} · demonstração</p>
         ${heading(entry.title)}

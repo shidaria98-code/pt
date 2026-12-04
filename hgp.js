@@ -31,6 +31,61 @@ const HGP_LESSONS = [
   }
 ].map(entry => ({ ...entry, year: "5", subject: "hgp" }));
 
+// Register a lesson here after checking its source and all interactive components.
+const HGP6_LESSONS = [];
+
+const HGP6_TEXT_SECTIONS = {
+  objectives: "O que vais aprender",
+  priorKnowledge: "O que já sabes",
+  understanding: "Compreender",
+  languageSupport: "Apoio linguístico",
+  examples: "Exemplos",
+  summary: "Resumo"
+};
+
+const HGP_ACTIVITY_STAGES = {
+  practice: "Praticar",
+  application: "Aplicar",
+  check: "Verificar"
+};
+
+function validateHgp6Lesson(entry, lesson, dictionary) {
+  const hasText = value => typeof value === "string" && value.trim().length > 0;
+  const hasBlocks = values => Array.isArray(values) && values.length > 0 && values.every(hasText);
+  const validTerm = id => ["pt", "ru", "explanation_pt", "explanation_ru"]
+    .every(field => hasText(dictionary[id]?.[field]));
+  const sections = lesson.sections ?? {};
+  const termIds = Array.isArray(lesson.terms) ? lesson.terms : [];
+  const activities = Array.isArray(lesson.activities) ? lesson.activities : [];
+  const optionalBlocks = values => values === undefined ||
+    (Array.isArray(values) && values.every(hasText));
+  const validSections = Object.keys(HGP6_TEXT_SECTIONS).every(key => {
+    const section = sections[key];
+    return hasBlocks(section?.pt) && optionalBlocks(section.ru) && optionalBlocks(section.complementary);
+  });
+  const validStages = Object.keys(HGP_ACTIVITY_STAGES).every(stage => activities.some(item => item.stage === stage));
+  const uniqueActivityIds = new Set(activities.map(item => item.id));
+  const validActivities = activities.every(activity =>
+    typeof activity.id === "string" && activity.id.startsWith(`${entry.id}.`) &&
+    Object.hasOwn(HGP_ACTIVITY_STAGES, activity.stage) &&
+    hasText(activity.prompt) && hasText(activity.prompt_ru) &&
+    Array.isArray(activity.parts) && activity.parts.length > 0 &&
+    new Set(activity.parts.map(part => part.id)).size === activity.parts.length &&
+    activity.parts.every(part =>
+      hasText(part.id) && hasText(part.prompt) && hasBlocks(part.answers) &&
+      hasText(part.explanation) && Number.isFinite(part.points) && part.points > 0 &&
+      (!part.term || validTerm(part.term)) &&
+      (part.options === undefined || (hasBlocks(part.options) &&
+        part.answers.every(answer => part.options.includes(answer))))
+    )
+  );
+  if (lesson.id !== entry.id || !validSections || !hasBlocks(sections.languageSupport?.ru) ||
+    !termIds.length || new Set(termIds).size !== termIds.length || !termIds.every(validTerm) ||
+    !validStages || !validActivities || uniqueActivityIds.size !== activities.length) {
+    throw new Error("A aula de HGP está incompleta");
+  }
+}
+
 const HGP_TOPIC = "A Península Ibérica — Passagem e fixação de povos";
 
 function renderHgpTopic() {
@@ -154,25 +209,42 @@ function renderHgpLesson(lesson, dictionary, area) {
   const progress = load("pt-hgp-progress", {})[lesson.id] ?? {};
   const practice = lesson.activities.filter(activity => activity.id.split(".").at(-1).startsWith("E"));
   const checks = lesson.activities.filter(activity => activity.id.split(".").at(-1).startsWith("V"));
-  const section = (title, activities) => activities.length
+  const activitySection = (title, activities) => activities.length
     ? `<section><h2>${title}</h2>${activities.map(activity =>
         renderHgpActivity(activity, draft[activity.id] ?? progress[activity.id]?.answers ?? {})
       ).join("")}</section>`
     : "";
+  const glossary = `<dl>${terms.map(term => `<div class="term"><dt><strong>${safe(term.pt)}</strong> ${russian(term.ru, "span")}</dt>
+    <dd><p>${safe(term.explanation_pt)}</p>${russian(term.explanation_ru)}</dd></div>`).join("")}</dl>`;
+  const dictionaryButton = `<button class="primary" type="button" id="add-words">Guardar palavras no dicionário</button>
+    <p id="word-status" role="status"></p>`;
 
-  area.innerHTML = `<section aria-label="Teoria">${lesson.theory.map(item =>
-    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}</section>
-    <section>
-      <h2>O meu vocabulário</h2>
-      <dl>${terms.map(term => `<div class="term"><dt><strong>${safe(term.pt)}</strong> ${russian(term.ru, "span")}</dt>
-        <dd><p>${safe(term.explanation_pt)}</p>${russian(term.explanation_ru)}</dd></div>`).join("")}</dl>
-      <button class="primary" type="button" id="add-words">Guardar palavras no dicionário</button>
-      <p id="word-status" role="status"></p>
-    </section>
-    ${section("Praticar", practice)}
-    ${section("Verificar", checks)}`;
+  if (lesson.sections) {
+    const textSection = key => {
+      const { pt, ru = [], complementary = [] } = lesson.sections[key];
+      const extra = complementary.length
+        ? `<details><summary>Complementar</summary>${complementary.map(formatTheory).join("")}</details>`
+        : "";
+      return `<section><h2>${HGP6_TEXT_SECTIONS[key]}</h2>
+        ${extra ? "<h3>Essencial</h3>" : ""}
+        ${pt.map(formatTheory).join("")}${ru.map(block => russian(block)).join("")}${extra}</section>`;
+    };
+    const stage = key => activitySection(HGP_ACTIVITY_STAGES[key], lesson.activities.filter(item => item.stage === key));
+    area.innerHTML = `${textSection("objectives")}${textSection("priorKnowledge")}${textSection("understanding")}
+      <section><h2>Conceitos-chave</h2>${glossary}</section>
+      ${textSection("languageSupport")}${textSection("examples")}
+      ${stage("practice")}${stage("application")}${stage("check")}${textSection("summary")}
+      <section><h2>O meu dicionário</h2>${dictionaryButton}</section>`;
+  } else {
+    area.innerHTML = `<section aria-label="Teoria">${lesson.theory.map(item =>
+      `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}</section>
+      <section><h2>O meu vocabulário</h2>${glossary}${dictionaryButton}</section>
+      ${activitySection("Praticar", practice)}${activitySection("Verificar", checks)}`;
+  }
   area.querySelector("#add-words").addEventListener("click", () => saveWords(terms));
-  const forms = area.querySelectorAll("[data-activity]");
-  [...practice, ...checks].forEach((activity, index) =>
-    connectHgpActivity(forms[index], lesson.id, activity, progress[activity.id], dictionary));
+  const activities = new Map(lesson.activities.map(activity => [activity.id, activity]));
+  area.querySelectorAll("[data-activity]").forEach(form => {
+    const activity = activities.get(form.dataset.activity);
+    connectHgpActivity(form, lesson.id, activity, progress[activity.id], dictionary);
+  });
 }
