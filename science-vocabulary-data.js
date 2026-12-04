@@ -557,3 +557,166 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.02.04",
+    "slug": "ventilacao-pulmonar-10",
+    "title": "Como entra e sai o ar dos pulmões?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Órgãos respiratórios e mecanismo de ventilação pulmonar"
+    }
+  },
+  {
+    "id": "CN6.02.05",
+    "slug": "trocas-gasosas-alveolos-tecidos-11",
+    "title": "Trocas gasosas nos pulmões e nos tecidos",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Comparar as trocas nos alvéolos e nos tecidos"
+    }
+  },
+  {
+    "id": "CN6.02.06",
+    "slug": "constituintes-do-sangue-12",
+    "title": "De que é feito o sangue?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Relacionar os constituintes do sangue com as respetivas funções"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.traqueia": {
+    "pt": "Traqueia",
+    "ru": "Трахея",
+    "explanation_pt": "Tubo que conduz o ar da laringe aos brônquios.",
+    "explanation_ru": "Трубка, по которой воздух идёт от гортани к бронхам."
+  },
+  "science.bronquios": {
+    "pt": "Brônquios",
+    "ru": "Бронхи",
+    "explanation_pt": "Ramos da traqueia que conduzem o ar para os pulmões.",
+    "explanation_ru": "Две ветви трахеи, по которым воздух поступает в лёгкие."
+  },
+  "science.bronquiolos": {
+    "pt": "Bronquíolos",
+    "ru": "Бронхиолы",
+    "explanation_pt": "Pequenas ramificações das vias respiratórias dentro dos pulmões.",
+    "explanation_ru": "Мелкие ветви дыхательных путей внутри лёгких."
+  },
+  "science.diafragma": {
+    "pt": "Diafragma",
+    "ru": "Диафрагма",
+    "explanation_pt": "Músculo que separa a cavidade torácica da abdominal e participa na ventilação.",
+    "explanation_ru": "Мышца между грудной и брюшной полостями. Она двигается при вдохе и выдохе."
+  },
+  "science.inspiracao": {
+    "pt": "Inspiração",
+    "ru": "Вдох",
+    "explanation_pt": "Entrada de ar nos pulmões.",
+    "explanation_ru": "Поступление воздуха в лёгкие."
+  },
+  "science.expiracao": {
+    "pt": "Expiração",
+    "ru": "Выдох",
+    "explanation_pt": "Saída de ar dos pulmões.",
+    "explanation_ru": "Выход воздуха из лёгких."
+  },
+  "science.hematose-pulmonar": {
+    "pt": "Hematose pulmonar",
+    "ru": "Газообмен в лёгких",
+    "explanation_pt": "Trocas de oxigénio e dióxido de carbono entre o ar alveolar e o sangue.",
+    "explanation_ru": "Переход кислорода из альвеол в кровь и углекислого газа из крови в альвеолы."
+  },
+  "science.tecidos": {
+    "pt": "Tecidos",
+    "ru": "Ткани",
+    "explanation_pt": "Conjuntos organizados de células que desempenham funções no organismo.",
+    "explanation_ru": "Группы клеток, которые вместе выполняют определённую работу. Например, мышечная ткань сокращается."
+  },
+  "science.plasma": {
+    "pt": "Plasma sanguíneo",
+    "ru": "Плазма крови",
+    "explanation_pt": "Parte líquida do sangue, que transporta substâncias dissolvidas.",
+    "explanation_ru": "Жидкая часть крови, в которой переносятся растворённые вещества."
+  },
+  "science.globulos-vermelhos": {
+    "pt": "Glóbulos vermelhos",
+    "ru": "Эритроциты",
+    "explanation_pt": "Células sanguíneas com hemoglobina que transportam oxigénio.",
+    "explanation_ru": "Клетки крови, которые переносят кислород с помощью гемоглобина."
+  },
+  "science.globulos-brancos": {
+    "pt": "Glóbulos brancos",
+    "ru": "Лейкоциты",
+    "explanation_pt": "Células sanguíneas que participam na defesa do organismo.",
+    "explanation_ru": "Клетки крови, которые участвуют в защите организма."
+  },
+  "science.plaquetas": {
+    "pt": "Plaquetas",
+    "ru": "Тромбоциты",
+    "explanation_pt": "Fragmentos celulares que ajudam a travar hemorragias.",
+    "explanation_ru": "Мелкие фрагменты клеток, которые помогают остановить кровотечение."
+  },
+  "science.hemoglobina": {
+    "pt": "Hemoglobina",
+    "ru": "Гемоглобин",
+    "explanation_pt": "Proteína dos glóbulos vermelhos que se liga ao oxigénio.",
+    "explanation_ru": "Белок эритроцитов, который связывает кислород."
+  },
+  "science.coagulo": {
+    "pt": "Coágulo",
+    "ru": "Кровяной сгусток",
+    "explanation_pt": "Massa que se forma quando o sangue coagula, ajudando a estancar a perda de sangue.",
+    "explanation_ru": "Сгусток, который образуется при свёртывании крови и помогает остановить кровотечение."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.02.04": {
+    "title": "Como entra e sai o ar dos pulmões?",
+    "url": "#aula/6/ciencias/ventilacao-pulmonar-10",
+    "terms": [
+      "science.traqueia",
+      "science.bronquios",
+      "science.bronquiolos",
+      "science.diafragma",
+      "science.inspiracao",
+      "science.expiracao",
+      "science.ventilacao",
+      "science.alveolos"
+    ]
+  },
+  "CN6.02.05": {
+    "title": "Trocas gasosas nos pulmões e nos tecidos",
+    "url": "#aula/6/ciencias/trocas-gasosas-alveolos-tecidos-11",
+    "terms": [
+      "science.hematose-pulmonar",
+      "science.tecidos",
+      "science.alveolos",
+      "science.capilares",
+      "science.trocas-gasosas",
+      "science.oxigenio",
+      "science.dioxido-carbono"
+    ]
+  },
+  "CN6.02.06": {
+    "title": "De que é feito o sangue?",
+    "url": "#aula/6/ciencias/constituintes-do-sangue-12",
+    "terms": [
+      "science.plasma",
+      "science.globulos-vermelhos",
+      "science.globulos-brancos",
+      "science.plaquetas",
+      "science.hemoglobina",
+      "science.coagulo"
+    ]
+  }
+});

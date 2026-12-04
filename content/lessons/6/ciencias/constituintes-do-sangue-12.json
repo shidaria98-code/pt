@@ -1,0 +1,128 @@
+{
+  "id": "CN6.02.06",
+  "title": "De que é feito o sangue?",
+  "theory": [
+    {
+      "title": "Uma parte líquida e vários elementos",
+      "blocks": [
+        "O plasma é a parte líquida do sangue. É constituído sobretudo por água e transporta substâncias dissolvidas, como nutrientes e resíduos. Nele circulam glóbulos vermelhos, glóbulos brancos e plaquetas."
+      ]
+    },
+    {
+      "title": "Cada componente tem uma função",
+      "blocks": [
+        "- Os glóbulos vermelhos (hemácias) contêm hemoglobina, que permite transportar a maior parte do oxigénio do sangue.\n- Os glóbulos brancos (leucócitos) participam na defesa do organismo.\n- As plaquetas são fragmentos celulares que, juntamente com proteínas do plasma, ajudam a formar um coágulo e a travar a perda de sangue."
+      ]
+    },
+    {
+      "title": "Interpreta uma descrição de microscopia",
+      "blocks": [
+        "Numa lâmina de sangue humano corada, observam-se muitos discos sem núcleo, algumas células maiores com núcleo visível e pequenos fragmentos. Os discos são glóbulos vermelhos, as células com núcleo são glóbulos brancos e os pequenos fragmentos são plaquetas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.plasma",
+    "science.globulos-vermelhos",
+    "science.globulos-brancos",
+    "science.plaquetas",
+    "science.hemoglobina",
+    "science.coagulo"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a parte líquida do sangue?",
+          "options": [
+            "Hemoglobina",
+            "Plasma sanguíneo",
+            "Coágulo"
+          ],
+          "answers": [
+            "Plasma sanguíneo"
+          ],
+          "explanation": "O plasma é principalmente água com substâncias dissolvidas.",
+          "term": "science.plasma"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que células transportam a maior parte do oxigénio?",
+          "options": [
+            "Glóbulos brancos",
+            "Plaquetas",
+            "Glóbulos vermelhos"
+          ],
+          "answers": [
+            "Glóbulos vermelhos"
+          ],
+          "explanation": "Os glóbulos vermelhos têm hemoglobina, que se liga ao oxigénio.",
+          "term": "science.globulos-vermelhos"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da proteína que se liga ao oxigénio nos glóbulos vermelhos.",
+          "options": null,
+          "answers": [
+            "hemoglobina"
+          ],
+          "explanation": "A hemoglobina liga-se ao oxigénio nos glóbulos vermelhos.",
+          "term": "science.hemoglobina"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que componentes correspondem aos pequenos fragmentos na descrição da lâmina?",
+          "options": [
+            "Plaquetas",
+            "Glóbulos vermelhos",
+            "Glóbulos brancos"
+          ],
+          "answers": [
+            "Plaquetas"
+          ],
+          "explanation": "As plaquetas são fragmentos celulares menores do que os glóbulos.",
+          "term": "science.plaquetas"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que células participam mais diretamente na defesa do organismo?",
+          "options": [
+            "Glóbulos vermelhos",
+            "Glóbulos brancos",
+            "Plaquetas"
+          ],
+          "answers": [
+            "Glóbulos brancos"
+          ],
+          "explanation": "Os leucócitos fazem parte dos mecanismos de defesa.",
+          "term": "science.globulos-brancos"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que combinação ajuda a formar um coágulo?",
+          "options": [
+            "Plaquetas e proteínas do plasma",
+            "Glóbulos vermelhos e oxigénio",
+            "Glóbulos brancos e glicose"
+          ],
+          "answers": [
+            "Plaquetas e proteínas do plasma"
+          ],
+          "explanation": "As plaquetas e proteínas do plasma contribuem para travar a perda de sangue."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Plasma — жидкая часть крови. Эритроциты переносят кислород, лейкоциты участвуют в защите организма, тромбоциты помогают остановить кровотечение."
+}

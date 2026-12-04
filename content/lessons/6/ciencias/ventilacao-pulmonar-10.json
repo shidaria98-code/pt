@@ -1,0 +1,128 @@
+{
+  "id": "CN6.02.04",
+  "title": "Como entra e sai o ar dos pulmões?",
+  "theory": [
+    {
+      "title": "O caminho do ar",
+      "blocks": [
+        "Ao respirar pelo nariz, o ar é filtrado, aquecido e humidificado nas cavidades nasais. Depois passa pela faringe, pela laringe e pela traqueia. A traqueia divide-se em dois brônquios, um para cada pulmão. Dentro dos pulmões, os brônquios ramificam-se em bronquíolos que conduzem o ar até aos alvéolos."
+      ]
+    },
+    {
+      "title": "Inspiração e expiração",
+      "blocks": [
+        "Na inspiração, o diafragma contrai-se e desce. As costelas elevam-se e o volume da caixa torácica aumenta. Os pulmões expandem-se, a pressão do ar no seu interior diminui e o ar entra.",
+        "Na expiração tranquila, o diafragma relaxa e sobe. As costelas baixam e o volume diminui. Os pulmões retraem-se, a pressão aumenta e o ar sai."
+      ]
+    },
+    {
+      "title": "Observa a respiração tranquila",
+      "blocks": [
+        "Senta-te e pousa as mãos sobre as costelas inferiores. Sem alterar o ritmo da respiração, observa em que fase as costelas se afastam e em que fase regressam à posição inicial. Regista o que observaste. Este exercício mostra movimentos da caixa torácica, mas não permite ver diretamente o diafragma."
+      ]
+    }
+  ],
+  "terms": [
+    "science.traqueia",
+    "science.bronquios",
+    "science.bronquiolos",
+    "science.diafragma",
+    "science.inspiracao",
+    "science.expiracao",
+    "science.ventilacao",
+    "science.alveolos"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que tubo entram os gases depois de passarem pela laringe?",
+          "options": [
+            "Traqueia",
+            "Esófago",
+            "Estômago"
+          ],
+          "answers": [
+            "Traqueia"
+          ],
+          "explanation": "A traqueia conduz o ar da laringe até aos brônquios.",
+          "term": "science.traqueia"
+        },
+        {
+          "id": "p2",
+          "prompt": "O que faz o diafragma durante a inspiração?",
+          "options": [
+            "Contrai-se e desce.",
+            "Relaxa e sobe.",
+            "Permanece imóvel."
+          ],
+          "answers": [
+            "Contrai-se e desce."
+          ],
+          "explanation": "A descida do diafragma ajuda a aumentar o volume da caixa torácica."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do músculo que separa a cavidade torácica da abdominal.",
+          "options": null,
+          "answers": [
+            "diafragma"
+          ],
+          "explanation": "O diafragma separa as duas cavidades e participa na ventilação pulmonar.",
+          "term": "science.diafragma"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual destas sequências segue o caminho do ar?",
+          "options": [
+            "Traqueia → brônquios → bronquíolos → alvéolos",
+            "Brônquios → alvéolos → traqueia → bronquíolos",
+            "Alvéolos → bronquíolos → traqueia → brônquios"
+          ],
+          "answers": [
+            "Traqueia → brônquios → bronquíolos → alvéolos"
+          ],
+          "explanation": "A traqueia divide-se em brônquios, que se ramificam dentro dos pulmões."
+        },
+        {
+          "id": "p2",
+          "prompt": "Na expiração tranquila, o que acontece ao volume da caixa torácica?",
+          "options": [
+            "Aumenta.",
+            "Diminui.",
+            "Não muda."
+          ],
+          "answers": [
+            "Diminui."
+          ],
+          "explanation": "O diafragma sobe e as costelas baixam."
+        },
+        {
+          "id": "p3",
+          "prompt": "O que faz o ar entrar nos pulmões?",
+          "options": [
+            "A pressão dentro dos pulmões fica inferior à pressão exterior.",
+            "A pressão dentro dos pulmões fica superior à pressão exterior.",
+            "A pressão fica igual dentro e fora."
+          ],
+          "answers": [
+            "A pressão dentro dos pulmões fica inferior à pressão exterior."
+          ],
+          "explanation": "O ar desloca-se para o interior quando a expansão dos pulmões reduz a pressão."
+        }
+      ]
+    }
+  ],
+  "supportRu": "При вдохе диафрагма сокращается и опускается. Грудная клетка расширяется, и воздух входит в лёгкие. При спокойном выдохе диафрагма расслабляется и поднимается."
+}
