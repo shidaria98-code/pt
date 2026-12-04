@@ -17,7 +17,7 @@ const LESSONS = [{
   subject: "matematica",
   slug: "fracoes-introducao",
   title: "Frações: partes de um todo"
-}, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS];
+}, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -196,7 +196,7 @@ async function openLesson(entry, currentRender) {
       return response.json();
     };
     const isHgp = entry.subject === "hgp";
-    const structured = isHgp || entry.subject === "ciencias";
+    const structured = isHgp || ["ciencias", "portugues"].includes(entry.subject);
     const [lesson, dictionary] = await Promise.all([
       getJson(entry.slug),
       isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null

@@ -1,0 +1,101 @@
+{
+  "id": "PT6.01.02",
+  "title": "Inferir a partir de pistas",
+  "theory": [
+    {
+      "title": "O que é inferir?",
+      "blocks": [
+        "Uma informação explícita está escrita no texto. Uma inferência é uma conclusão que o leitor constrói a partir de pistas. Para a justificar, procura uma passagem do texto e explica a ligação entre essa passagem e a conclusão."
+      ]
+    },
+    {
+      "title": "Lê: O postal",
+      "blocks": [
+        "Quando chegou à escola, o Rui tinha na mochila um pequeno postal. No intervalo, escreveu «Obrigado pela ajuda de ontem» e dobrou o cartão com cuidado. Ao passar pela sala da bibliotecária, abrandou e espreitou para dentro. A porta estava entreaberta, mas a secretária estava vazia. O Rui deixou o postal no canto da mesa, ao lado da chávena que costumava ver ali. Depois saiu sem chamar ninguém. No fim do dia, passou de novo pela sala. Desta vez, a bibliotecária levantou o cartão e sorriu. O Rui acenou e seguiu pelo corredor."
+      ]
+    },
+    {
+      "title": "Modelo de justificação",
+      "blocks": [
+        "O Rui provavelmente deixou o postal para a bibliotecária. A frase «deixou o postal no canto da mesa» indica o local, e o sorriso da bibliotecária quando o mostra reforça esse sentido. O texto não revela em que consistiu a ajuda de ontem."
+      ]
+    }
+  ],
+  "terms": [
+    "portugues.inferencia",
+    "portugues.pista-textual",
+    "portugues.informacao-explicita"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que informação está escrita diretamente no texto?",
+          "options": [
+            "O Rui escreveu uma frase de agradecimento.",
+            "A ajuda consistiu em escolher um livro.",
+            "A bibliotecária conhecia o postal antes do intervalo."
+          ],
+          "answers": [
+            "O Rui escreveu uma frase de agradecimento."
+          ],
+          "explanation": "O narrador reproduz as palavras que o Rui escreveu.",
+          "term": "portugues.informacao-explicita"
+        },
+        {
+          "id": "p2",
+          "prompt": "O que é razoável inferir sobre o destinatário do postal?",
+          "options": [
+            "Era um aluno da turma.",
+            "Era provavelmente a bibliotecária.",
+            "Era o diretor, com certeza."
+          ],
+          "answers": [
+            "Era provavelmente a bibliotecária."
+          ],
+          "explanation": "O Rui deixa o postal na sala da bibliotecária e volta a passar por lá.",
+          "term": "portugues.inferencia"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a melhor pista para a ideia de que a bibliotecária encontrou o postal?",
+          "options": [
+            "O Rui tinha uma mochila.",
+            "A porta estava entreaberta no intervalo.",
+            "A bibliotecária levantou o cartão e sorriu."
+          ],
+          "answers": [
+            "A bibliotecária levantou o cartão e sorriu."
+          ],
+          "explanation": "A ação da bibliotecária mostra que ficou com o cartão.",
+          "term": "portugues.pista-textual"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que conclusão fica sem apoio no texto?",
+          "options": [
+            "A secretária estava vazia no intervalo.",
+            "A ajuda de ontem foi encontrar um livro perdido.",
+            "O Rui agradeceu a alguém."
+          ],
+          "answers": [
+            "A ajuda de ontem foi encontrar um livro perdido."
+          ],
+          "explanation": "A mensagem agradece a ajuda, mas o texto não descreve o que aconteceu no dia anterior."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Вывод — это то, что текст прямо не говорит, но позволяет понять по подсказкам. Сначала найди деталь, затем объясни, как она подтверждает твой вывод."
+}
