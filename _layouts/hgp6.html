@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · A Minha Escola</title>
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/hgp6/reading.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#page-heading">Saltar para o conteúdo</a>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}#inicio"><span class="school-mark" aria-hidden="true"><span></span></span><span>A Minha Escola <small>5.º e 6.º anos</small></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="{{ '/' | relative_url }}#inicio">Início</a>
+      <a href="{{ '/' | relative_url }}#anos">Escolher ano</a>
+      <a href="{{ '/' | relative_url }}#disciplinas/6">Disciplinas · 6.º ano</a>
+      <a href="{{ '/' | relative_url }}#dicionario">O meu dicionário</a>
+    </nav>
+  </header>
+  <main>
+    {% if page.topic %}
+    <a href="{{ '/hgp6/' | relative_url }}#{{ page.topic }}">← Temas e aulas</a>
+    {% else %}
+    <a href="{{ '/' | relative_url }}#disciplinas/6">← Disciplinas · 6.º ano</a>
+    {% endif %}
+    <article class="panel hgp-reading">
+      {% if page.lesson_id %}<p class="tag">{{ page.lesson_id | escape }}</p>{% endif %}
+      <h1 id="page-heading">{{ page.title | escape }}</h1>
+      {% if page.notice %}<p class="muted">{{ page.notice | escape }}</p>{% endif %}
+      {{ content }}
+    </article>
+  </main>
+  <footer>Projeto educativo em desenvolvimento · 2026</footer>
+</body>
+</html>

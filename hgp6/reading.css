@@ -1,0 +1,7 @@
+
+.hgp-reading { max-width: 90ch; overflow-wrap: anywhere; }
+.hgp-reading table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.hgp-reading th, .hgp-reading td { padding: .45rem; border: 1px solid #b9b3a4; vertical-align: top; }
+.hgp-reading th { text-align: start; }
+.hgp-reading svg, .hgp-reading img { max-width: 100%; height: auto; }
+.hgp-reading pre { overflow-x: auto; }
