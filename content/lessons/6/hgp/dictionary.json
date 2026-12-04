@@ -1,0 +1,38 @@
+{
+  "geo.territorio-ultramarino": {
+    "pt": "Território ultramarino",
+    "ru": "Заморская территория",
+    "explanation_pt": "Território situado além-mar relativamente ao território de referência.",
+    "explanation_ru": "Территория, которая находится за морем по отношению к основной территории страны."
+  },
+  "economy.circulacao-produtos": {
+    "pt": "Circulação de produtos",
+    "ru": "Перемещение товаров",
+    "explanation_pt": "Movimento de produtos entre diferentes lugares.",
+    "explanation_ru": "Перемещение товаров из одного места в другое."
+  },
+  "material.metal-precioso": {
+    "pt": "Metal precioso",
+    "ru": "Драгоценный металл",
+    "explanation_pt": "Metal de elevado valor económico, como o ouro ou a prata.",
+    "explanation_ru": "Ценный металл, например золото или серебро."
+  },
+  "economy.produto-manufaturado": {
+    "pt": "Produto manufaturado",
+    "ru": "Изделие",
+    "explanation_pt": "Produto obtido através da transformação de matérias-primas.",
+    "explanation_ru": "Готовое изделие, которое сделали из исходного материала."
+  },
+  "economy.exploracao-mineira": {
+    "pt": "Exploração mineira",
+    "ru": "Добыча полезных ископаемых",
+    "explanation_pt": "Atividade de extração de recursos minerais.",
+    "explanation_ru": "Добыча из земли полезных ископаемых, например золота."
+  },
+  "politics.coroa-instituicao": {
+    "pt": "Coroa",
+    "ru": "Королевская власть",
+    "explanation_pt": "Instituição que representa a autoridade da monarquia.",
+    "explanation_ru": "Королевская власть и связанные с ней государственные учреждения."
+  }
+}
