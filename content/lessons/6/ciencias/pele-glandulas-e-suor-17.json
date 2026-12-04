@@ -1,0 +1,127 @@
+{
+  "id": "CN6.04.02",
+  "title": "A pele e o suor",
+  "theory": [
+    {
+      "title": "Da superfície para o interior",
+      "blocks": [
+        "A epiderme é a camada exterior da pele e funciona como barreira. A derme fica por baixo da epiderme e contém vasos, terminações nervosas e glândulas sudoríparas. Mais abaixo, o tecido subcutâneo contém gordura e ajuda a proteger e isolar o corpo."
+      ]
+    },
+    {
+      "title": "Como chega o suor à superfície?",
+      "blocks": [
+        "As glândulas sudoríparas formam suor a partir de água e outras substâncias provenientes do sangue. O suor percorre um canal fino e chega à superfície por uma pequena abertura. É constituído sobretudo por água, com alguns sais e pequenas quantidades de ureia."
+      ]
+    },
+    {
+      "title": "Porque suamos mais com calor?",
+      "blocks": [
+        "Quando o suor evapora, a pele perde calor. Se o ar estiver muito húmido, a evaporação é mais lenta e o arrefecimento é menor. Pelo suor também saem algumas substâncias, embora a maior parte da ureia seja eliminada na urina."
+      ]
+    }
+  ],
+  "terms": [
+    "science.epiderme",
+    "science.derme",
+    "science.glandulas-sudoriparas",
+    "science.suor",
+    "science.evaporacao",
+    "science.ureia"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a camada mais externa da pele?",
+          "options": [
+            "Derme",
+            "Epiderme",
+            "Tecido subcutâneo"
+          ],
+          "answers": [
+            "Epiderme"
+          ],
+          "explanation": "A epiderme constitui a barreira exterior da pele.",
+          "term": "science.epiderme"
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que camada se encontram as glândulas sudoríparas?",
+          "options": [
+            "Na epiderme",
+            "Na derme",
+            "Na superfície da pele"
+          ],
+          "answers": [
+            "Na derme"
+          ],
+          "explanation": "As glândulas localizam-se na derme e comunicam com a superfície por canais.",
+          "term": "science.derme"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do líquido produzido pelas glândulas sudoríparas.",
+          "options": null,
+          "answers": [
+            "suor"
+          ],
+          "explanation": "O suor sai para a superfície através de um canal.",
+          "term": "science.suor"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que explica melhor o arrefecimento da pele?",
+          "options": [
+            "A evaporação do suor.",
+            "A formação de urina.",
+            "A acumulação de sais na pele."
+          ],
+          "answers": [
+            "A evaporação do suor."
+          ],
+          "explanation": "A passagem da água ao estado gasoso retira calor da superfície.",
+          "term": "science.evaporacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Em qual situação o suor tende a evaporar mais depressa, se a temperatura for a mesma?",
+          "options": [
+            "Com ar mais seco.",
+            "Com ar mais húmido.",
+            "A humidade nunca interfere."
+          ],
+          "answers": [
+            "Com ar mais seco."
+          ],
+          "explanation": "Quando o ar é mais húmido, a evaporação é mais lenta."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é o principal componente do suor?",
+          "options": [
+            "Ureia",
+            "Água",
+            "Sal"
+          ],
+          "answers": [
+            "Água"
+          ],
+          "explanation": "O suor é sobretudo água e contém também sais dissolvidos."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Потовые железы (glândulas sudoríparas) находятся в дерме. Пот выходит через отверстия на поверхности кожи. Когда пот испаряется, кожа охлаждается."
+}
