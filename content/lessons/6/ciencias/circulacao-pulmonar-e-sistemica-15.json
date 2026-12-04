@@ -1,0 +1,129 @@
+{
+  "id": "CN6.03.03",
+  "title": "Circulação pulmonar e sistémica",
+  "theory": [
+    {
+      "title": "O circuito entre o coração e os pulmões",
+      "blocks": [
+        "Na circulação pulmonar, o sangue sai do ventrículo direito pelas artérias pulmonares. Nos capilares dos pulmões, recebe oxigénio e liberta dióxido de carbono. Regressa à aurícula esquerda pelas veias pulmonares."
+      ]
+    },
+    {
+      "title": "O circuito entre o coração e o corpo",
+      "blocks": [
+        "Na circulação sistémica, o sangue sai do ventrículo esquerdo pela aorta. As suas ramificações levam o sangue aos tecidos. Nos capilares, parte do oxigénio passa do sangue para as células. O sangue regressa à aurícula direita pelas veias cavas."
+      ]
+    },
+    {
+      "title": "Compara o sangue antes e depois das trocas",
+      "blocks": [
+        "Usamos sangue arterial para designar sangue relativamente rico em oxigénio e sangue venoso para designar sangue relativamente pobre em oxigénio. Na circulação pulmonar, as artérias pulmonares levam sangue venoso e as veias pulmonares trazem sangue arterial. Na circulação sistémica, o padrão é o habitual: sai sangue arterial e regressa sangue venoso.",
+        "- Circuito pulmonar: ventrículo direito → pulmões → aurícula esquerda.\n- Circuito sistémico: ventrículo esquerdo → tecidos do corpo → aurícula direita."
+      ]
+    }
+  ],
+  "terms": [
+    "science.circulacao-pulmonar",
+    "science.circulacao-sistemica",
+    "science.aorta",
+    "science.veias-cavas",
+    "science.sangue-arterial",
+    "science.sangue-venoso",
+    "science.arteria",
+    "science.veia",
+    "science.capilares"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que cavidade envia sangue para os pulmões?",
+          "options": [
+            "Ventrículo esquerdo",
+            "Aurícula direita",
+            "Ventrículo direito"
+          ],
+          "answers": [
+            "Ventrículo direito"
+          ],
+          "explanation": "O ventrículo direito impulsiona o sangue para as artérias pulmonares."
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde termina a circulação pulmonar?",
+          "options": [
+            "Aurícula esquerda",
+            "Aurícula direita",
+            "Ventrículo direito"
+          ],
+          "answers": [
+            "Aurícula esquerda"
+          ],
+          "explanation": "As veias pulmonares trazem o sangue de volta à aurícula esquerda."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da artéria que sai do ventrículo esquerdo.",
+          "options": null,
+          "answers": [
+            "aorta"
+          ],
+          "explanation": "A aorta distribui sangue pela circulação sistémica.",
+          "term": "science.aorta"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o circuito que passa pelos tecidos do corpo e termina na aurícula direita?",
+          "options": [
+            "Circulação pulmonar",
+            "Circulação sistémica"
+          ],
+          "answers": [
+            "Circulação sistémica"
+          ],
+          "explanation": "Começa no ventrículo esquerdo, passa pelos tecidos e regressa à aurícula direita.",
+          "term": "science.circulacao-sistemica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que tipo de sangue transportam as veias pulmonares?",
+          "options": [
+            "Sangue arterial",
+            "Sangue venoso"
+          ],
+          "answers": [
+            "Sangue arterial"
+          ],
+          "explanation": "O sangue recebeu oxigénio nos pulmões e regressa ao coração pelas veias pulmonares.",
+          "term": "science.sangue-arterial"
+        },
+        {
+          "id": "p3",
+          "prompt": "De onde vem o sangue que chega pelas veias cavas?",
+          "options": [
+            "Dos tecidos do corpo.",
+            "Dos pulmões diretamente.",
+            "Do ventrículo esquerdo diretamente."
+          ],
+          "answers": [
+            "Dos tecidos do corpo."
+          ],
+          "explanation": "As veias cavas recolhem o sangue que regressa dos tecidos à aurícula direita.",
+          "term": "science.veias-cavas"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Малый круг: правый желудочек → лёгкие → левое предсердие. Большой круг: левый желудочек → ткани тела → правое предсердие."
+}

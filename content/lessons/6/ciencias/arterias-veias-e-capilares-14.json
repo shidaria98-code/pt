@@ -1,0 +1,128 @@
+{
+  "id": "CN6.03.02",
+  "title": "Artérias, veias e capilares",
+  "theory": [
+    {
+      "title": "Segue o sentido do sangue",
+      "blocks": [
+        "As artérias conduzem sangue para fora do coração. Em geral, têm paredes relativamente espessas e elásticas, adequadas à pressão com que o sangue sai a cada batimento. As artérias ramificam-se em vasos mais pequenos, que dão origem às redes de capilares."
+      ]
+    },
+    {
+      "title": "Onde acontecem as trocas?",
+      "blocks": [
+        "Os capilares são vasos microscópicos de parede muito fina. Nos tecidos, permitem a passagem de substâncias entre o sangue e as células. Nos pulmões, a rede de capilares junto aos alvéolos facilita as trocas de oxigénio e dióxido de carbono."
+      ]
+    },
+    {
+      "title": "O caminho de regresso",
+      "blocks": [
+        "Depois dos capilares, o sangue passa para vasos que se vão juntando até formarem veias maiores. As veias conduzem o sangue de volta ao coração. Em muitas veias dos membros, válvulas ajudam a impedir que o sangue volte para trás.",
+        "Identifica um vaso pela direção do fluxo em relação ao coração. Por exemplo, a artéria pulmonar é uma artéria porque sai do coração, mesmo transportando sangue relativamente pobre em oxigénio."
+      ]
+    }
+  ],
+  "terms": [
+    "science.arteria",
+    "science.veia",
+    "science.vaso-sanguineo",
+    "science.capilares",
+    "science.trocas-gasosas"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que tipo de vaso conduz sangue para fora do coração?",
+          "options": [
+            "Veia",
+            "Artéria",
+            "Capilar"
+          ],
+          "answers": [
+            "Artéria"
+          ],
+          "explanation": "A direção para fora do coração identifica uma artéria.",
+          "term": "science.arteria"
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que vasos são mais finas as paredes e ocorrem as trocas com os tecidos?",
+          "options": [
+            "Artérias",
+            "Veias",
+            "Capilares"
+          ],
+          "answers": [
+            "Capilares"
+          ],
+          "explanation": "A parede fina facilita a passagem de substâncias.",
+          "term": "science.capilares"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do tipo de vaso que conduz sangue de volta ao coração.",
+          "options": null,
+          "answers": [
+            "veia",
+            "veias"
+          ],
+          "explanation": "As veias trazem sangue até ao coração.",
+          "term": "science.veia"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que estrutura ajuda a evitar o refluxo em muitas veias dos membros?",
+          "options": [
+            "Alvéolos",
+            "Válvulas",
+            "Aurículas"
+          ],
+          "answers": [
+            "Válvulas"
+          ],
+          "explanation": "As válvulas venosas favorecem o regresso do sangue ao coração."
+        },
+        {
+          "id": "p2",
+          "prompt": "Um vaso leva sangue pobre em oxigénio do coração aos pulmões. Que tipo de vaso é?",
+          "options": [
+            "Artéria",
+            "Veia",
+            "Capilar"
+          ],
+          "answers": [
+            "Artéria"
+          ],
+          "explanation": "O sangue sai do coração pelo vaso. A identificação depende da direção, não da quantidade de oxigénio.",
+          "term": "science.arteria"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que percurso liga a saída do coração ao seu regresso através dos tecidos?",
+          "options": [
+            "Veia → capilares → artéria",
+            "Capilares → artéria → veia",
+            "Artéria → capilares → veia"
+          ],
+          "answers": [
+            "Artéria → capilares → veia"
+          ],
+          "explanation": "O sangue sai pelas artérias, passa pelas redes de capilares e regressa pelas veias."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Артерии несут кровь от сердца, вены — к сердцу. Капилляры соединяют мельчайшие ветви артерий и вен. Через их тонкие стенки происходит обмен веществ."
+}
