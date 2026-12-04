@@ -1,0 +1,125 @@
+{
+  "id": "CN6.08.01",
+  "title": "O microscópio e o mundo invisível",
+  "theory": [
+    {
+      "title": "O que mudou com o microscópio?",
+      "blocks": [
+        "As lentes dos primeiros microscópios permitiram observar estruturas demasiado pequenas para serem vistas a olho nu. No século XVII, Antonie van Leeuwenhoek observou seres microscópicos com instrumentos de lente simples. A melhoria das lentes e da iluminação tornou as imagens mais nítidas e permitiu comparar observações."
+      ]
+    },
+    {
+      "title": "Ampliação e resolução",
+      "blocks": [
+        "A ampliação indica quanto maior aparece a imagem. A resolução indica a capacidade de distinguir dois pormenores próximos como separados. Uma imagem ampliada pode continuar desfocada ou mostrar os mesmos pormenores. Um microscópio ótico usa luz e lentes. Um microscópio eletrónico utiliza eletrões e pode distinguir pormenores mais pequenos."
+      ]
+    },
+    {
+      "title": "Lê o registo de observação",
+      "blocks": [
+        "Num microscópio ótico escolar, uma ocular de 10× e uma objetiva de 4× dão uma ampliação total de 40×. Com a mesma ocular e uma objetiva de 10×, a ampliação total é 100×. Para comparar registos, anota o objeto observado, a ampliação e o que distingues na imagem."
+      ]
+    }
+  ],
+  "terms": [
+    "science.microscopio-otico",
+    "science.microscopio-eletronico",
+    "science.ampliacao",
+    "science.resolucao-microscopio"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que elemento é utilizado pelo microscópio ótico para formar a imagem?",
+          "options": [
+            "Luz",
+            "Som",
+            "Vento"
+          ],
+          "answers": [
+            "Luz"
+          ],
+          "explanation": "O microscópio ótico usa luz e lentes.",
+          "term": "science.microscopio-otico"
+        },
+        {
+          "id": "p2",
+          "prompt": "Como se chama a capacidade de distinguir dois pontos muito próximos?",
+          "options": [
+            "Ampliação",
+            "Resolução",
+            "Iluminação"
+          ],
+          "answers": [
+            "Resolução"
+          ],
+          "explanation": "Dois pontos podem parecer unidos quando a resolução não é suficiente.",
+          "term": "science.resolucao-microscopio"
+        },
+        {
+          "id": "p3",
+          "prompt": "Uma ocular de 10× combina-se com uma objetiva de 4×. Escreve só a ampliação total em número.",
+          "options": null,
+          "answers": [
+            "40"
+          ],
+          "explanation": "Multiplica-se 10 por 4 para obter 40×."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma imagem ficou maior, mas os dois pontos continuam a parecer unidos. O que aumentou?",
+          "options": [
+            "A ampliação",
+            "A resolução comprovadamente",
+            "O número de pontos"
+          ],
+          "answers": [
+            "A ampliação"
+          ],
+          "explanation": "O aumento da imagem não permitiu distinguir os pontos.",
+          "term": "science.ampliacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que instrumento pode distinguir pormenores mais pequenos do que um microscópio ótico?",
+          "options": [
+            "Um microscópio eletrónico",
+            "Uma lupa comum",
+            "Uma régua"
+          ],
+          "answers": [
+            "Um microscópio eletrónico"
+          ],
+          "explanation": "O uso de eletrões permite obter imagens com resolução superior.",
+          "term": "science.microscopio-eletronico"
+        },
+        {
+          "id": "p3",
+          "prompt": "O que permite comparar melhor dois registos?",
+          "options": [
+            "Anotar o objeto, a ampliação e os pormenores visíveis.",
+            "Anotar só a cor da mesa.",
+            "Anotar apenas a ordem das imagens."
+          ],
+          "answers": [
+            "Anotar o objeto, a ampliação e os pormenores visíveis."
+          ],
+          "explanation": "Esses dados mostram o que foi observado e em que condições."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Микроскоп увеличивает изображение. Разрешение показывает, можно ли различить две близкие детали. Большее увеличение само по себе не гарантирует новых деталей."
+}

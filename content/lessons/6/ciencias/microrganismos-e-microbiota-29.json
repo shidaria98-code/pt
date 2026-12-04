@@ -1,0 +1,128 @@
+{
+  "id": "CN6.08.02",
+  "title": "Microrganismos: diversidade e microbiota",
+  "theory": [
+    {
+      "title": "Grupos diferentes",
+      "blocks": [
+        "As bactérias são seres unicelulares. As leveduras são fungos unicelulares, enquanto muitos bolores formam filamentos. Os protozoários são variados e geralmente unicelulares. Os vírus estudam-se frequentemente ao lado dos microrganismos: não são formados por células e dependem de uma célula hospedeira para se multiplicarem."
+      ]
+    },
+    {
+      "title": "Lê três descrições",
+      "blocks": [
+        "Num esquema, A representa uma bactéria, uma única célula sem núcleo delimitado. B representa uma levedura, com uma célula e núcleo delimitado. C representa um bolor, com filamentos. Estas são descrições didáticas: uma forma isolada não basta para identificar com segurança uma espécie."
+      ]
+    },
+    {
+      "title": "Quem vive connosco?",
+      "blocks": [
+        "A microbiota é a comunidade de microrganismos de um local, como a pele ou o intestino. Um comensal tem benefício da relação sem causar prejuízo ao hospedeiro naquela situação. Outros membros da microbiota podem trazer benefícios. Um agente patogénico pode causar doença. O efeito depende também do local e das circunstâncias em que um microrganismo se encontra."
+      ]
+    }
+  ],
+  "terms": [
+    "science.microrganismo",
+    "science.bacteria",
+    "science.levedura",
+    "science.bolor",
+    "science.microbiota",
+    "science.comensal",
+    "science.patogenico"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A que grupo pertencem as leveduras?",
+          "options": [
+            "Fungos",
+            "Bactérias",
+            "Protozoários"
+          ],
+          "answers": [
+            "Fungos"
+          ],
+          "explanation": "As leveduras são fungos unicelulares.",
+          "term": "science.levedura"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual das descrições didáticas corresponde a um bolor?",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "A descrição C indica a presença de filamentos.",
+          "term": "science.bolor"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da comunidade de microrganismos que vive num local.",
+          "options": null,
+          "answers": [
+            "microbiota"
+          ],
+          "explanation": "A microbiota inclui os microrganismos de um ambiente, como o intestino.",
+          "term": "science.microbiota"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Um microrganismo beneficia da relação sem prejudicar o hospedeiro nesta situação. Como se classifica a relação?",
+          "options": [
+            "Comensalismo",
+            "Doença obrigatória",
+            "Filtração"
+          ],
+          "answers": [
+            "Comensalismo"
+          ],
+          "explanation": "O comensal beneficia e, nessa situação, não causa prejuízo."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a conclusão adequada a partir de um desenho que mostra apenas uma forma arredondada?",
+          "options": [
+            "A forma, por si só, não identifica a espécie.",
+            "A forma identifica sempre uma espécie.",
+            "Qualquer forma redonda identifica um bolor."
+          ],
+          "answers": [
+            "A forma, por si só, não identifica a espécie."
+          ],
+          "explanation": "A identificação exige mais informação que um único traço do desenho."
+        },
+        {
+          "id": "p3",
+          "prompt": "O que caracteriza um agente patogénico?",
+          "options": [
+            "Pode causar doença.",
+            "É sempre um fungo.",
+            "Faz sempre parte da microbiota da pele."
+          ],
+          "answers": [
+            "Pode causar doença."
+          ],
+          "explanation": "Patogénico significa capaz de causar doença.",
+          "term": "science.patogenico"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Микроорганизмы разнообразны. Многие живут на коже или в кишечнике, не причиняя вреда. Патогеном называют возбудителя, способного вызвать заболевание."
+}
