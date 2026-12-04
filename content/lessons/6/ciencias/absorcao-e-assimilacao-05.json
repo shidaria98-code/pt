@@ -1,0 +1,135 @@
+{
+  "id": "CN6.01.05",
+  "title": "Absorção e assimilação dos nutrientes",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Distinguir digestão, absorção e assimilação e indicar o que acontece aos resíduos que não são absorvidos."
+      ]
+    },
+    {
+      "title": "Da digestão à absorção",
+      "blocks": [
+        "Na digestão, muitas substâncias dos alimentos são transformadas em substâncias mais simples. Por exemplo, a digestão do amido origina glicose. No intestino delgado, a glicose atravessa a parede intestinal e entra no sangue. A esta passagem chama-se absorção. Muitos produtos da digestão das gorduras entram primeiro na linfa."
+      ]
+    },
+    {
+      "title": "Do sangue às células",
+      "blocks": [
+        "O sangue transporta nutrientes até às células. A assimilação acontece quando as células os utilizam. Uma célula muscular, por exemplo, pode aproveitar a glicose para obter energia. As células também usam aminoácidos para produzir proteínas de que o organismo necessita."
+      ]
+    },
+    {
+      "title": "O que segue para o intestino grosso?",
+      "blocks": [
+        "O conteúdo que não foi absorvido no intestino delgado segue para o intestino grosso, onde se absorve parte da água restante. Os resíduos, juntamente com água e outros componentes, formam as fezes, que são eliminadas pelo ânus."
+      ]
+    }
+  ],
+  "terms": [
+    "science.digestao",
+    "science.absorcao",
+    "science.delgado",
+    "science.assimilacao",
+    "science.glicose",
+    "science.aminoacidos",
+    "science.linfa",
+    "science.intestino-grosso"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A glicose atravessa a parede intestinal. Que processo ocorreu?",
+          "options": [
+            "Digestão",
+            "Assimilação",
+            "Absorção intestinal"
+          ],
+          "answers": [
+            "Absorção intestinal"
+          ],
+          "explanation": "A absorção é a passagem de substâncias através da parede intestinal.",
+          "term": "science.absorcao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma célula usa aminoácidos para produzir proteínas. Que processo ocorreu?",
+          "options": [
+            "Assimilação",
+            "Absorção intestinal",
+            "Mastigação"
+          ],
+          "answers": [
+            "Assimilação"
+          ],
+          "explanation": "A célula está a utilizar os nutrientes que recebeu.",
+          "term": "science.assimilacao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do açúcar simples que resulta da digestão do amido.",
+          "options": null,
+          "answers": [
+            "glicose"
+          ],
+          "explanation": "A digestão do amido origina glicose.",
+          "term": "science.glicose"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a ordem correta dos processos?",
+          "options": [
+            "Absorção → digestão → assimilação",
+            "Digestão → absorção → assimilação",
+            "Assimilação → absorção → digestão"
+          ],
+          "answers": [
+            "Digestão → absorção → assimilação"
+          ],
+          "explanation": "O alimento é transformado, os nutrientes são absorvidos e as células utilizam-nos."
+        },
+        {
+          "id": "p2",
+          "prompt": "O que acontece a parte da água restante no intestino grosso?",
+          "options": [
+            "É absorvida.",
+            "É transformada em glicose.",
+            "Entra no estômago."
+          ],
+          "answers": [
+            "É absorvida."
+          ],
+          "explanation": "Parte da água é recuperada antes da eliminação das fezes."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que líquido recebe primeiro muitos produtos da digestão das gorduras?",
+          "options": [
+            "Saliva",
+            "Suco gástrico",
+            "Linfa"
+          ],
+          "answers": [
+            "Linfa"
+          ],
+          "explanation": "Muitos produtos da digestão das gorduras passam primeiro para os vasos linfáticos.",
+          "term": "science.linfa"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Absorção — вещества проходят через стенку кишечника. Assimilação — клетки используют поступившие вещества, например для получения энергии или построения тканей."
+}

@@ -1,0 +1,135 @@
+{
+  "id": "CN6.01.04",
+  "title": "Os dentes e a prevenção da cárie",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Relacionar a forma de cada tipo de dente com a sua função e explicar por que razão alguns hábitos ajudam a prevenir a cárie."
+      ]
+    },
+    {
+      "title": "Porque temos dentes com formas diferentes?",
+      "blocks": [
+        "Quando mordes uma maçã, os incisivos, na parte da frente da boca, cortam um pedaço. Ao lado ficam os caninos, mais pontiagudos, que ajudam a rasgar alimentos. Mais atrás, as superfícies largas dos pré-molares e molares ajudam a esmagar e a triturar. Assim, a mastigação reduz os alimentos a pedaços menores."
+      ]
+    },
+    {
+      "title": "Como se forma uma cárie?",
+      "blocks": [
+        "A placa bacteriana é uma película que se forma sobre os dentes. Algumas bactérias da placa usam açúcares dos alimentos e produzem ácidos. Quando estes ataques ácidos se repetem, o esmalte vai perdendo minerais e pode formar-se uma cavidade."
+      ]
+    },
+    {
+      "title": "Prevenir a cárie",
+      "blocks": [
+        "Escovar os dentes duas vezes por dia com dentífrico fluoretado ajuda a remover placa e a proteger o esmalte. Reduzir a frequência com que se consomem alimentos e bebidas açucarados diminui a repetição dos ataques ácidos. As consultas de saúde oral ajudam a detetar problemas cedo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.incisivos",
+    "science.caninos",
+    "science.pre-molares",
+    "science.molares",
+    "science.esmalte",
+    "science.placa-bacteriana",
+    "science.carie"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que dentes cortam um pedaço de maçã?",
+          "options": [
+            "Caninos",
+            "Incisivos",
+            "Molares"
+          ],
+          "answers": [
+            "Incisivos"
+          ],
+          "explanation": "Os incisivos têm uma extremidade adequada ao corte.",
+          "term": "science.incisivos"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que dentes pontiagudos ajudam a rasgar?",
+          "options": [
+            "Caninos",
+            "Incisivos",
+            "Pré-molares"
+          ],
+          "answers": [
+            "Caninos"
+          ],
+          "explanation": "Os caninos têm uma ponta que ajuda a rasgar.",
+          "term": "science.caninos"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da camada externa e dura da coroa do dente.",
+          "options": null,
+          "answers": [
+            "esmalte",
+            "esmalte dentário"
+          ],
+          "explanation": "O esmalte protege a parte visível do dente.",
+          "term": "science.esmalte"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a sequência que ajuda a explicar a cárie?",
+          "options": [
+            "Os ácidos produzem açúcares e reparam o esmalte.",
+            "As bactérias usam açúcares, produzem ácidos e o esmalte perde minerais.",
+            "O esmalte produz bactérias quando mastigamos."
+          ],
+          "answers": [
+            "As bactérias usam açúcares, produzem ácidos e o esmalte perde minerais."
+          ],
+          "explanation": "Ataques ácidos repetidos favorecem a perda de minerais."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destes hábitos ajuda a prevenir a cárie?",
+          "options": [
+            "Beber bebidas açucaradas aos poucos durante todo o dia.",
+            "Escovar duas vezes por dia com dentífrico fluoretado.",
+            "Escovar apenas quando um dente dói."
+          ],
+          "answers": [
+            "Escovar duas vezes por dia com dentífrico fluoretado."
+          ],
+          "explanation": "A escovagem remove placa e o dentífrico fluoretado ajuda a proteger o esmalte."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que dentes mais atrás têm superfícies largas para triturar?",
+          "options": [
+            "Incisivos",
+            "Caninos",
+            "Molares"
+          ],
+          "answers": [
+            "Molares"
+          ],
+          "explanation": "Os molares ficam na parte posterior e trituram a comida.",
+          "term": "science.molares"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Incisivos откусывают, caninos помогают разрывать пищу, а pré-molares и molares её измельчают. При кариесе кислоты, которые образуют бактерии зубного налёта, постепенно повреждают зуб."
+}

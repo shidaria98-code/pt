@@ -1,0 +1,140 @@
+{
+  "id": "CN6.01.06",
+  "title": "Como digerem os alimentos diferentes animais?",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Comparar a digestão de uma galinha, de uma vaca e de um porco e relacionar estruturas com a alimentação."
+      ]
+    },
+    {
+      "title": "Na galinha",
+      "blocks": [
+        "A galinha apanha sementes com o bico e engole-as sem as mastigar com dentes. O papo pode guardar temporariamente o alimento. O alimento passa pelo estômago glandular, onde recebe sucos digestivos, e chega à moela, um órgão musculoso que ajuda a triturá-lo."
+      ]
+    },
+    {
+      "title": "Na vaca",
+      "blocks": [
+        "A vaca é um mamífero ruminante. O seu estômago tem quatro compartimentos. No rúmen, microrganismos ajudam a transformar componentes das plantas. Durante a ruminação, uma parte do alimento volta à boca para ser mastigada de novo antes de ser engolida outra vez."
+      ]
+    },
+    {
+      "title": "No porco",
+      "blocks": [
+        "O porco é omnívoro e pode comer alimentos de origem vegetal e animal. Tem dentes que permitem cortar e triturar, e um estômago com um só compartimento. Nele, uma parte da digestão ocorre graças à ação do suco gástrico."
+      ]
+    },
+    {
+      "title": "Compara pela função",
+      "blocks": [
+        "A galinha tritura sementes na moela, enquanto o porco tritura muitos alimentos com os dentes. Na vaca, a ruminação reduz os pedaços vegetais e facilita a ação dos microrganismos. Nos três animais, as estruturas digestivas ajudam a aproveitar nutrientes dos alimentos."
+      ]
+    }
+  ],
+  "terms": [
+    "science.papo",
+    "science.moela",
+    "science.ruminante",
+    "science.rumen",
+    "science.ruminacao",
+    "science.omnivoro"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Onde pode a galinha guardar alimento temporariamente?",
+          "options": [
+            "Moela",
+            "Papo",
+            "Rúmen"
+          ],
+          "answers": [
+            "Papo"
+          ],
+          "explanation": "O papo é uma zona de armazenamento temporário.",
+          "term": "science.papo"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que estrutura tritura sementes na galinha?",
+          "options": [
+            "Rúmen",
+            "Papo",
+            "Moela"
+          ],
+          "answers": [
+            "Moela"
+          ],
+          "explanation": "A moela, com as suas paredes musculosas, ajuda a triturar as sementes.",
+          "term": "science.moela"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do compartimento onde microrganismos ajudam a vaca a transformar alimento vegetal.",
+          "options": null,
+          "answers": [
+            "rúmen"
+          ],
+          "explanation": "O rúmen abriga microrganismos que ajudam a transformar componentes vegetais.",
+          "term": "science.rumen"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma vaca traz alimento de volta à boca e mastiga de novo. Que processo observas?",
+          "options": [
+            "Absorção",
+            "Ruminação",
+            "Assimilação"
+          ],
+          "answers": [
+            "Ruminação"
+          ],
+          "explanation": "Na ruminação, o alimento volta à boca para nova mastigação.",
+          "term": "science.ruminacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que par associa cada animal à estrutura de trituração estudada?",
+          "options": [
+            "Galinha — dentes; porco — papo",
+            "Galinha — rúmen; porco — moela",
+            "Galinha — moela; porco — dentes"
+          ],
+          "answers": [
+            "Galinha — moela; porco — dentes"
+          ],
+          "explanation": "A galinha tritura com a moela e o porco pode triturar com os dentes."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que observação ajuda a classificar o porco como omnívoro?",
+          "options": [
+            "Pode comer alimentos de origem vegetal e animal.",
+            "Tem um estômago com quatro compartimentos.",
+            "Tritura os alimentos com a moela."
+          ],
+          "answers": [
+            "Pode comer alimentos de origem vegetal e animal."
+          ],
+          "explanation": "Omnívoro é um animal que ingere alimentos de origem vegetal e animal.",
+          "term": "science.omnivoro"
+        }
+      ]
+    }
+  ],
+  "supportRu": "У курицы moela перетирает корм. Корова regurgita — возвращает часть проглоченной пищи в рот и снова жуёт. У свиньи пища не возвращается для повторного пережёвывания, как у жвачных."
+}
