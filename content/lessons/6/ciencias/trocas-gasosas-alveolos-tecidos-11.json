@@ -1,0 +1,127 @@
+{
+  "id": "CN6.02.05",
+  "title": "Trocas gasosas nos pulmões e nos tecidos",
+  "theory": [
+    {
+      "title": "Do ar para o sangue",
+      "blocks": [
+        "Nos alvéolos pulmonares, o oxigénio passa do ar alveolar para o sangue nos capilares. Ao mesmo tempo, o dióxido de carbono passa do sangue para o ar alveolar. Estas trocas chamam-se hematose pulmonar."
+      ]
+    },
+    {
+      "title": "Do sangue para as células",
+      "blocks": [
+        "Nos tecidos, como o músculo, o sangue fornece oxigénio às células e recebe parte do dióxido de carbono que elas produzem. O sangue transporta esse gás de volta aos pulmões."
+      ]
+    },
+    {
+      "title": "Compara os dois locais",
+      "blocks": [
+        "- Nos pulmões, o sangue recebe oxigénio e perde dióxido de carbono.\n- Nos tecidos, o sangue fornece oxigénio e recebe dióxido de carbono.",
+        "As paredes finas dos alvéolos e dos capilares facilitam a passagem dos gases. Estas trocas permitem que o oxigénio chegue às células, onde pode ser utilizado na respiração celular."
+      ]
+    }
+  ],
+  "terms": [
+    "science.hematose-pulmonar",
+    "science.tecidos",
+    "science.alveolos",
+    "science.capilares",
+    "science.trocas-gasosas",
+    "science.oxigenio",
+    "science.dioxido-carbono"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Nos alvéolos, para onde passa o oxigénio do ar?",
+          "options": [
+            "Para o sangue.",
+            "Para o estômago.",
+            "Para o exterior."
+          ],
+          "answers": [
+            "Para o sangue."
+          ],
+          "explanation": "O oxigénio atravessa a superfície alveolar até aos capilares."
+        },
+        {
+          "id": "p2",
+          "prompt": "Nos músculos, de onde vem o dióxido de carbono que entra no sangue?",
+          "options": [
+            "Das células musculares.",
+            "Do ar exterior.",
+            "Dos ossos."
+          ],
+          "answers": [
+            "Das células musculares."
+          ],
+          "explanation": "As células produzem dióxido de carbono durante a respiração celular aeróbia."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome das trocas gasosas entre o ar alveolar e o sangue.",
+          "options": null,
+          "answers": [
+            "hematose pulmonar",
+            "hematose alveolar"
+          ],
+          "explanation": "A hematose pulmonar ocorre na superfície dos alvéolos.",
+          "term": "science.hematose-pulmonar"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que local o sangue fornece oxigénio às células musculares?",
+          "options": [
+            "Nos capilares dos músculos.",
+            "Nos alvéolos.",
+            "Na traqueia."
+          ],
+          "answers": [
+            "Nos capilares dos músculos."
+          ],
+          "explanation": "Nos tecidos, o oxigénio segue do sangue para as células."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual comparação está correta?",
+          "options": [
+            "O sangue recebe oxigénio nos pulmões e fornece-o aos tecidos.",
+            "O sangue recebe oxigénio nos tecidos e fornece-o ao ar dos pulmões.",
+            "O oxigénio passa sempre do sangue para o ar."
+          ],
+          "answers": [
+            "O sangue recebe oxigénio nos pulmões e fornece-o aos tecidos."
+          ],
+          "explanation": "O sentido da passagem do oxigénio em relação ao sangue depende do local."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que percurso pode seguir o dióxido de carbono produzido num músculo?",
+          "options": [
+            "Músculo → sangue → alvéolos → exterior",
+            "Músculo → alvéolos → sangue → exterior",
+            "Músculo → traqueia → sangue → exterior"
+          ],
+          "answers": [
+            "Músculo → sangue → alvéolos → exterior"
+          ],
+          "explanation": "O sangue leva o gás até aos pulmões e a expiração liberta-o."
+        }
+      ]
+    }
+  ],
+  "supportRu": "В лёгких кислород переходит из альвеол в кровь, а углекислый газ — из крови в альвеолы. В тканях кислород идёт из крови к клеткам, а углекислый газ — от клеток к крови."
+}
