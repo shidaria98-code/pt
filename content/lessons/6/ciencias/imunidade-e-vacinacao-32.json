@@ -1,0 +1,125 @@
+{
+  "id": "CN6.08.05",
+  "title": "Imunidade e vacinação",
+  "theory": [
+    {
+      "title": "Como o organismo aprende a reconhecer",
+      "blocks": [
+        "Quando o sistema imunitário reconhece um agente, pode ativar células de defesa. Alguns anticorpos ligam-se a estruturas específicas desse agente. Parte das células de defesa pode permanecer como células de memória. Assim, perante um novo contacto com o mesmo agente, a resposta pode ser mais rápida."
+      ]
+    },
+    {
+      "title": "O papel das vacinas",
+      "blocks": [
+        "As vacinas apresentam ao sistema imunitário um sinal relacionado com um agente. Esse contacto permite desenvolver uma resposta e memória imunitária sem ter de passar pela doença que a vacina procura prevenir. A proteção varia conforme a vacina e o agente e pode reduzir o risco de doença ou de formas graves."
+      ]
+    },
+    {
+      "title": "Compara dois caminhos",
+      "blocks": [
+        "Também pode formar-se memória após uma infeção. Nesse caso, a pessoa fica exposta à doença e às suas complicações. A vacinação permite preparar a resposta imunitária de forma preventiva."
+      ]
+    }
+  ],
+  "terms": [
+    "science.sistema-imunitario",
+    "science.anticorpos",
+    "science.memoria-imunitaria",
+    "science.vacina",
+    "science.imunizacao",
+    "science.barreira-natural"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que proteínas se podem ligar a estruturas específicas de um agente?",
+          "options": [
+            "Anticorpos",
+            "Glúcidos",
+            "Sais minerais"
+          ],
+          "answers": [
+            "Anticorpos"
+          ],
+          "explanation": "Os anticorpos reconhecem e ligam-se a estruturas específicas.",
+          "term": "science.anticorpos"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a finalidade da vacinação?",
+          "options": [
+            "Preparar a resposta imunitária de forma preventiva.",
+            "Substituir a pele como barreira física.",
+            "Impedir para sempre qualquer infeção."
+          ],
+          "answers": [
+            "Preparar a resposta imunitária de forma preventiva."
+          ],
+          "explanation": "Uma vacina ajuda o organismo a reconhecer um agente específico."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da capacidade de responder mais rapidamente a um agente já reconhecido.",
+          "options": null,
+          "answers": [
+            "memória imunitária"
+          ],
+          "explanation": "As células de memória contribuem para uma resposta mais rápida.",
+          "term": "science.memoria-imunitaria"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que risco existe ao adquirir memória através de uma infeção?",
+          "options": [
+            "Passar pela doença e pelas suas complicações.",
+            "Perder a capacidade de reconhecer qualquer agente.",
+            "A vacina deixar de ter qualquer função preventiva."
+          ],
+          "answers": [
+            "Passar pela doença e pelas suas complicações."
+          ],
+          "explanation": "A infeção expõe a pessoa à doença antes de a proteção se desenvolver."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destas frases descreve a proteção conferida por uma vacina?",
+          "options": [
+            "Pode reduzir o risco de doença ou de formas graves.",
+            "É sempre igual para todas as doenças.",
+            "Substitui todos os hábitos de higiene."
+          ],
+          "answers": [
+            "Pode reduzir o risco de doença ou de formas graves."
+          ],
+          "explanation": "A proteção depende da vacina e do agente em causa."
+        },
+        {
+          "id": "p3",
+          "prompt": "Uma célula de memória reconhece um agente já encontrado. Qual é o efeito esperado?",
+          "options": [
+            "A resposta pode começar mais depressa.",
+            "O agente transforma-se num anticorpo.",
+            "O sistema imunitário deixa de atuar."
+          ],
+          "answers": [
+            "A resposta pode começar mais depressa."
+          ],
+          "explanation": "Uma resposta posterior pode ser mais rápida graças à memória imunitária."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Иммунная система распознаёт определённые угрозы и запоминает их. Вакцина знакомит иммунную систему с безопасным сигналом, чтобы при встрече с возбудителем организм мог ответить быстрее."
+}

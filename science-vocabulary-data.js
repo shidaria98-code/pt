@@ -1737,3 +1737,163 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.08.04",
+    "slug": "conservacao-dos-alimentos-31",
+    "title": "Como se conservam os alimentos?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=17",
+      "target": "Relacionar métodos de conservação com a segurança alimentar"
+    }
+  },
+  {
+    "id": "CN6.08.05",
+    "slug": "imunidade-e-vacinacao-32",
+    "title": "Imunidade e vacinação",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=17",
+      "target": "Explicar a memória imunitária e a finalidade da vacinação"
+    }
+  },
+  {
+    "id": "CN6.08.06",
+    "slug": "medicamentos-e-antibioticos-33",
+    "title": "Medicamentos e antibióticos: usar com responsabilidade",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=17",
+      "target": "Distinguir antibióticos e medicamentos sem receita e interpretar o seu uso responsável"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.refrigeracao": {
+    "pt": "Refrigeração",
+    "ru": "Охлаждение",
+    "explanation_pt": "Conservação a baixa temperatura sem congelar o alimento.",
+    "explanation_ru": "Хранение при низкой температуре без замораживания."
+  },
+  "science.congelacao": {
+    "pt": "Congelação",
+    "ru": "Замораживание",
+    "explanation_pt": "Conservação a uma temperatura que congela parte da água do alimento.",
+    "explanation_ru": "Хранение при температуре, при которой часть воды в продукте превращается в лёд."
+  },
+  "science.secagem": {
+    "pt": "Secagem",
+    "ru": "Сушка",
+    "explanation_pt": "Método que reduz a quantidade de água disponível no alimento.",
+    "explanation_ru": "Способ хранения, при котором в продукте становится меньше доступной воды."
+  },
+  "science.pasteurizacao": {
+    "pt": "Pasteurização",
+    "ru": "Пастеризация",
+    "explanation_pt": "Tratamento térmico controlado que reduz microrganismos nocivos em alimentos.",
+    "explanation_ru": "Контролируемый нагрев продукта, который уменьшает количество вредных микроорганизмов."
+  },
+  "science.sistema-imunitario": {
+    "pt": "Sistema imunitário",
+    "ru": "Иммунная система",
+    "explanation_pt": "Conjunto de células, estruturas e processos que contribuem para a defesa do organismo.",
+    "explanation_ru": "Клетки, органы и процессы, которые вместе защищают организм."
+  },
+  "science.anticorpos": {
+    "pt": "Anticorpos",
+    "ru": "Антитела",
+    "explanation_pt": "Proteínas de defesa que se ligam a estruturas específicas reconhecidas pelo sistema imunitário.",
+    "explanation_ru": "Защитные белки, которые связываются с определёнными структурами, распознанными иммунной системой."
+  },
+  "science.memoria-imunitaria": {
+    "pt": "Memória imunitária",
+    "ru": "Иммунная память",
+    "explanation_pt": "Capacidade de responder mais rapidamente a um agente já reconhecido.",
+    "explanation_ru": "Способность иммунной системы быстрее отвечать на уже знакомого возбудителя."
+  },
+  "science.vacina": {
+    "pt": "Vacina",
+    "ru": "Вакцина",
+    "explanation_pt": "Preparação que ajuda o sistema imunitário a reconhecer um agente e a preparar uma resposta.",
+    "explanation_ru": "Препарат, который помогает иммунной системе распознавать возбудителя и готовиться к встрече с ним."
+  },
+  "science.imunizacao": {
+    "pt": "Imunização",
+    "ru": "Иммунизация",
+    "explanation_pt": "Processo pelo qual se adquire proteção imunitária contra uma doença.",
+    "explanation_ru": "Процесс формирования иммунной защиты от заболевания."
+  },
+  "science.antimicrobiano": {
+    "pt": "Antimicrobiano",
+    "ru": "Противомикробное средство",
+    "explanation_pt": "Medicamento que atua contra um tipo de agente microbiano.",
+    "explanation_ru": "Лекарство, действующее против определённого вида микроорганизмов."
+  },
+  "science.antibiotico": {
+    "pt": "Antibiótico",
+    "ru": "Антибиотик",
+    "explanation_pt": "Medicamento usado contra bactérias sensíveis à sua ação.",
+    "explanation_ru": "Лекарство, которое действует на чувствительные к нему бактерии."
+  },
+  "science.resistencia-antibioticos": {
+    "pt": "Resistência aos antibióticos",
+    "ru": "Устойчивость к антибиотикам",
+    "explanation_pt": "Capacidade de bactérias sobreviverem à ação de um antibiótico.",
+    "explanation_ru": "Способность бактерий выживать под действием антибиотика."
+  },
+  "science.folheto-informativo": {
+    "pt": "Folheto informativo",
+    "ru": "Инструкция к лекарству",
+    "explanation_pt": "Documento que apresenta indicações, precauções e outras informações sobre um medicamento.",
+    "explanation_ru": "Документ, в котором описаны применение лекарства, ограничения и возможные нежелательные эффекты."
+  },
+  "science.medicamento-sem-receita": {
+    "pt": "Medicamento não sujeito a receita médica",
+    "ru": "Безрецептурное лекарство",
+    "explanation_pt": "Medicamento que pode ser dispensado sem receita médica.",
+    "explanation_ru": "Лекарство, которое можно получить без рецепта."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.08.04": {
+    "title": "Como se conservam os alimentos?",
+    "url": "#aula/6/ciencias/conservacao-dos-alimentos-31",
+    "terms": [
+      "science.refrigeracao",
+      "science.congelacao",
+      "science.secagem",
+      "science.pasteurizacao",
+      "science.rotulo",
+      "science.microrganismo"
+    ]
+  },
+  "CN6.08.05": {
+    "title": "Imunidade e vacinação",
+    "url": "#aula/6/ciencias/imunidade-e-vacinacao-32",
+    "terms": [
+      "science.sistema-imunitario",
+      "science.anticorpos",
+      "science.memoria-imunitaria",
+      "science.vacina",
+      "science.imunizacao",
+      "science.barreira-natural"
+    ]
+  },
+  "CN6.08.06": {
+    "title": "Medicamentos e antibióticos: usar com responsabilidade",
+    "url": "#aula/6/ciencias/medicamentos-e-antibioticos-33",
+    "terms": [
+      "science.antimicrobiano",
+      "science.antibiotico",
+      "science.resistencia-antibioticos",
+      "science.folheto-informativo",
+      "science.medicamento-sem-receita",
+      "science.bacteria"
+    ]
+  }
+});
