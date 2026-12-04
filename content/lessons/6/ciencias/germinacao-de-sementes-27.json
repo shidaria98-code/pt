@@ -1,0 +1,133 @@
+{
+  "id": "CN6.07.03",
+  "title": "O que precisa uma semente para germinar?",
+  "theory": [
+    {
+      "title": "O começo de uma planta",
+      "blocks": [
+        "A germinação é o início do crescimento do embrião da semente. A semente absorve água. Em muitos casos, a primeira estrutura que se vê sair é a radícula, que origina a raiz. Antes de as primeiras folhas funcionarem, a plântula utiliza reservas nutritivas da semente."
+      ]
+    },
+    {
+      "title": "Condições para germinar",
+      "blocks": [
+        "As sementes precisam, em geral, de água, oxigénio e uma temperatura adequada à espécie. O excesso de água pode dificultar o acesso ao oxigénio. A influência da luz varia de espécie para espécie."
+      ]
+    },
+    {
+      "title": "Compara papel seco e húmido",
+      "blocks": [
+        "Coloca o mesmo número de sementes de feijão semelhantes em dois recipientes. Põe papel seco num e papel húmido, sem o encharcar, no outro. Mantém a temperatura, a luz e o tempo de observação iguais. Regista diariamente quantas sementes têm uma radícula visível."
+      ]
+    },
+    {
+      "title": "Interpreta os resultados",
+      "blocks": [
+        "Num exemplo ilustrativo, ao quarto dia, 0 de 6 sementes no papel seco e 5 de 6 no papel húmido tinham radícula visível. A diferença é compatível com a necessidade de água para estas sementes nas condições ensaiadas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.germinacao",
+    "science.radicula",
+    "science.plantula",
+    "science.reservas-semente",
+    "science.semente",
+    "science.oxigenio"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que estrutura costuma aparecer primeiro na germinação do feijão?",
+          "options": [
+            "Flor",
+            "Radícula",
+            "Fruto"
+          ],
+          "answers": [
+            "Radícula"
+          ],
+          "explanation": "A radícula origina a primeira raiz.",
+          "term": "science.radicula"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que fator muda entre os dois recipientes?",
+          "options": [
+            "Humidade do papel",
+            "Temperatura",
+            "Número inicial de sementes"
+          ],
+          "answers": [
+            "Humidade do papel"
+          ],
+          "explanation": "Um papel está seco e o outro húmido."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do início do crescimento do embrião da semente.",
+          "options": null,
+          "answers": [
+            "germinação"
+          ],
+          "explanation": "Germinação é o processo em que começa o crescimento do embrião.",
+          "term": "science.germinacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que alimenta inicialmente a plântula antes de as folhas funcionarem?",
+          "options": [
+            "As reservas da semente",
+            "O pólen de outras flores",
+            "Os sais do papel seco"
+          ],
+          "answers": [
+            "As reservas da semente"
+          ],
+          "explanation": "A plântula utiliza substâncias armazenadas na semente.",
+          "term": "science.reservas-semente"
+        },
+        {
+          "id": "p2",
+          "prompt": "Quantas sementes tinham germinado no papel húmido no exemplo?",
+          "options": [
+            "0",
+            "5",
+            "6"
+          ],
+          "answers": [
+            "5"
+          ],
+          "explanation": "Cinco das seis sementes tinham radícula visível."
+        },
+        {
+          "id": "p3",
+          "prompt": "Porque não convém encharcar o papel?",
+          "options": [
+            "O excesso de água pode dificultar a chegada de oxigénio.",
+            "A água transforma a semente em pólen.",
+            "A semente não precisa de água."
+          ],
+          "answers": [
+            "O excesso de água pode dificultar a chegada de oxigénio."
+          ],
+          "explanation": "As sementes usam oxigénio na respiração celular durante a germinação.",
+          "term": "science.oxigenio"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Для прорастания семени нужны вода, кислород и подходящая температура. Чтобы проверить роль воды, сравни одинаковые семена на сухой и влажной бумаге."
+}

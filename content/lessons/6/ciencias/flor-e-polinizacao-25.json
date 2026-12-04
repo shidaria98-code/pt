@@ -1,0 +1,132 @@
+{
+  "id": "CN6.07.01",
+  "title": "Da flor à polinização",
+  "theory": [
+    {
+      "title": "Observa a flor por partes",
+      "blocks": [
+        "As sépalas protegem geralmente o botão floral antes de abrir. As pétalas podem ajudar a atrair animais polinizadores. Os estames têm anteras, onde se forma o pólen. No pistilo, o estigma recebe o pólen, o estilete liga o estigma ao ovário, e o ovário contém os óvulos."
+      ]
+    },
+    {
+      "title": "Como se desloca o pólen?",
+      "blocks": [
+        "A polinização é a transferência de pólen de uma antera para um estigma. Ao visitar flores em busca de néctar, uma abelha pode transportar pólen no corpo. Em outras plantas, como muitas gramíneas, o transporte é feito pelo vento."
+      ]
+    },
+    {
+      "title": "O que acontece depois?",
+      "blocks": [
+        "Se o pólen for compatível, pode formar um tubo que cresce em direção a um óvulo. Se ocorrer fecundação, o óvulo pode originar uma semente e o ovário geralmente desenvolve-se num fruto."
+      ]
+    },
+    {
+      "title": "Regista uma observação",
+      "blocks": [
+        "Observa uma flor ou uma fotografia aproximada. Desenha-a e tenta localizar as pétalas, as anteras e o estigma. Se uma parte não estiver visível, regista «não observada»."
+      ]
+    }
+  ],
+  "terms": [
+    "science.sepalas",
+    "science.petalas",
+    "science.estames",
+    "science.pistilo",
+    "science.estigma",
+    "science.polen",
+    "science.polinizacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que parte do estame produz pólen?",
+          "options": [
+            "Antera",
+            "Pétala",
+            "Estigma"
+          ],
+          "answers": [
+            "Antera"
+          ],
+          "explanation": "A antera é a parte do estame onde se forma o pólen."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que parte da flor recebe o pólen?",
+          "options": [
+            "Estigma",
+            "Sépala",
+            "Pétala"
+          ],
+          "answers": [
+            "Estigma"
+          ],
+          "explanation": "O estigma é a superfície recetora do pólen.",
+          "term": "science.estigma"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da transferência de pólen para o estigma.",
+          "options": null,
+          "answers": [
+            "polinização"
+          ],
+          "explanation": "A polinização transporta o pólen até ao estigma.",
+          "term": "science.polinizacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma abelha leva pólen no corpo de uma flor para outra. Qual é o agente de polinização?",
+          "options": [
+            "O vento",
+            "A abelha",
+            "A semente"
+          ],
+          "answers": [
+            "A abelha"
+          ],
+          "explanation": "A abelha transporta os grãos de pólen entre flores."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que sequência pode levar à formação de uma semente?",
+          "options": [
+            "Dispersão → polinização → fecundação",
+            "Polinização → fecundação → desenvolvimento do óvulo",
+            "Germinação → fecundação → polinização"
+          ],
+          "answers": [
+            "Polinização → fecundação → desenvolvimento do óvulo"
+          ],
+          "explanation": "O pólen chega primeiro ao estigma. Após a fecundação, o óvulo pode desenvolver-se numa semente."
+        },
+        {
+          "id": "p3",
+          "prompt": "Numa fotografia não consegues ver o estigma. O que deves registar?",
+          "options": [
+            "Que o estigma não foi observado.",
+            "Que a flor não tem estigma.",
+            "Que a fotografia mostra duas anteras a mais."
+          ],
+          "answers": [
+            "Que o estigma não foi observado."
+          ],
+          "explanation": "Não ver uma estrutura numa imagem não demonstra que esteja ausente."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Тычинки образуют пыльцу. При опылении пыльца попадает на рыльце пестика. Опыление переносит пыльцу, а оплодотворение происходит позже."
+}
