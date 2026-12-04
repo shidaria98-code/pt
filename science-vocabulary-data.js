@@ -895,3 +895,164 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.04.01",
+    "slug": "funcao-excretora-16",
+    "title": "Porque precisamos de eliminar resíduos?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Explicar a função excretora"
+    }
+  },
+  {
+    "id": "CN6.04.02",
+    "slug": "pele-glandulas-e-suor-17",
+    "title": "A pele e o suor",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Estrutura da pele, formação do suor e função excretora"
+    }
+  },
+  {
+    "id": "CN6.04.03",
+    "slug": "sistema-urinario-18",
+    "title": "Dos rins à bexiga: o sistema urinário",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Órgãos urinários e formação e composição da urina"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.excrecao": {
+    "pt": "Excreção",
+    "ru": "Выделение",
+    "explanation_pt": "Eliminação de resíduos produzidos pela atividade das células e de substâncias em excesso.",
+    "explanation_ru": "Организм выводит продукты работы клеток и лишние вещества, например избыток воды и солей."
+  },
+  "science.ureia": {
+    "pt": "Ureia",
+    "ru": "Мочевина",
+    "explanation_pt": "Substância formada no fígado durante o processamento de resíduos relacionados com os aminoácidos e eliminada sobretudo na urina.",
+    "explanation_ru": "Вещество образуется в печени, а выводится в основном с мочой."
+  },
+  "science.residuos-metabolicos": {
+    "pt": "Resíduos metabólicos",
+    "ru": "Продукты обмена веществ",
+    "explanation_pt": "Substâncias produzidas pela atividade das células que o organismo precisa de eliminar.",
+    "explanation_ru": "Вещества, которые образуются при работе клеток и должны выводиться из организма."
+  },
+  "science.epiderme": {
+    "pt": "Epiderme",
+    "ru": "Эпидермис",
+    "explanation_pt": "Camada mais externa da pele, com função de barreira.",
+    "explanation_ru": "Наружный слой кожи, который служит защитным барьером."
+  },
+  "science.derme": {
+    "pt": "Derme",
+    "ru": "Дерма",
+    "explanation_pt": "Camada da pele sob a epiderme, onde existem vasos e glândulas.",
+    "explanation_ru": "Слой кожи под эпидермисом. В нём находятся сосуды и железы."
+  },
+  "science.glandulas-sudoriparas": {
+    "pt": "Glândulas sudoríparas",
+    "ru": "Потовые железы",
+    "explanation_pt": "Glândulas da pele que produzem suor.",
+    "explanation_ru": "Железы в коже, которые образуют пот."
+  },
+  "science.suor": {
+    "pt": "Suor",
+    "ru": "Пот",
+    "explanation_pt": "Líquido produzido pelas glândulas sudoríparas, constituído sobretudo por água e com sais dissolvidos.",
+    "explanation_ru": "Жидкость, которую образуют потовые железы. В ней в основном вода и немного солей."
+  },
+  "science.evaporacao": {
+    "pt": "Evaporação",
+    "ru": "Испарение",
+    "explanation_pt": "Passagem de um líquido ao estado gasoso pela sua superfície.",
+    "explanation_ru": "Переход жидкости в газ с её поверхности. Например, вода в составе пота становится паром."
+  },
+  "science.rins": {
+    "pt": "Rins",
+    "ru": "Почки",
+    "explanation_pt": "Órgãos que formam a urina e ajudam a regular a água e os sais no organismo.",
+    "explanation_ru": "Органы, которые образуют мочу и регулируют количество воды и солей в организме."
+  },
+  "science.ureteres": {
+    "pt": "Ureteres",
+    "ru": "Мочеточники",
+    "explanation_pt": "Tubos que conduzem a urina dos rins até à bexiga.",
+    "explanation_ru": "Трубки, по которым моча идёт от почек к мочевому пузырю."
+  },
+  "science.bexiga": {
+    "pt": "Bexiga",
+    "ru": "Мочевой пузырь",
+    "explanation_pt": "Órgão que armazena temporariamente a urina.",
+    "explanation_ru": "Орган, в котором моча временно накапливается."
+  },
+  "science.uretra": {
+    "pt": "Uretra",
+    "ru": "Мочеиспускательный канал",
+    "explanation_pt": "Canal que conduz a urina da bexiga até ao exterior.",
+    "explanation_ru": "Канал, по которому моча выходит из мочевого пузыря наружу."
+  },
+  "science.urina": {
+    "pt": "Urina",
+    "ru": "Моча",
+    "explanation_pt": "Líquido formado nos rins que contém água, ureia, sais e outras substâncias.",
+    "explanation_ru": "Жидкость, которая образуется в почках. Содержит воду, мочевину, соли и другие вещества."
+  },
+  "science.filtracao-renal": {
+    "pt": "Filtração renal",
+    "ru": "Почечная фильтрация",
+    "explanation_pt": "Passagem de parte da água e de substâncias pequenas do sangue para o líquido que será processado nos rins.",
+    "explanation_ru": "Часть воды и мелких растворённых веществ переходит из крови в жидкость, из которой затем образуется моча."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.04.01": {
+    "title": "Porque precisamos de eliminar resíduos?",
+    "url": "#aula/6/ciencias/funcao-excretora-16",
+    "terms": [
+      "science.excrecao",
+      "science.ureia",
+      "science.residuos-metabolicos",
+      "science.dioxido-carbono",
+      "science.pulmoes"
+    ]
+  },
+  "CN6.04.02": {
+    "title": "A pele e o suor",
+    "url": "#aula/6/ciencias/pele-glandulas-e-suor-17",
+    "terms": [
+      "science.epiderme",
+      "science.derme",
+      "science.glandulas-sudoriparas",
+      "science.suor",
+      "science.evaporacao",
+      "science.ureia"
+    ]
+  },
+  "CN6.04.03": {
+    "title": "Dos rins à bexiga: o sistema urinário",
+    "url": "#aula/6/ciencias/sistema-urinario-18",
+    "terms": [
+      "science.rins",
+      "science.ureteres",
+      "science.bexiga",
+      "science.uretra",
+      "science.urina",
+      "science.filtracao-renal",
+      "science.ureia",
+      "science.excrecao"
+    ]
+  }
+});

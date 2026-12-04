@@ -1,0 +1,125 @@
+{
+  "id": "CN6.04.01",
+  "title": "Porque precisamos de eliminar resíduos?",
+  "theory": [
+    {
+      "title": "De onde vêm os resíduos?",
+      "blocks": [
+        "Quando as células utilizam nutrientes, produzem substâncias que precisam de ser eliminadas. A respiração celular aeróbia, por exemplo, produz dióxido de carbono. Ao transformar substâncias resultantes da utilização de aminoácidos, o fígado forma ureia, que passa para o sangue."
+      ]
+    },
+    {
+      "title": "Três vias de eliminação",
+      "blocks": [
+        "- Pulmões: o dióxido de carbono passa do sangue para os alvéolos e sai na expiração.\n- Rins: retiram do sangue ureia e outras substâncias e regulam a quantidade de água e sais que saem na urina.\n- Pele: as glândulas sudoríparas libertam suor, que contém sobretudo água, alguns sais e pequenas quantidades de outras substâncias."
+      ]
+    },
+    {
+      "title": "Excreção e eliminação de fezes",
+      "blocks": [
+        "As fezes contêm, entre outros componentes, restos que não foram digeridos ou absorvidos. A eliminação desses restos é diferente da excreção de resíduos produzidos pela atividade das células. Os processos têm origens distintas, mesmo que ambos removam materiais do organismo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.excrecao",
+    "science.ureia",
+    "science.residuos-metabolicos",
+    "science.dioxido-carbono",
+    "science.pulmoes"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que gás produzido na respiração celular sai pela expiração?",
+          "options": [
+            "Oxigénio",
+            "Dióxido de carbono",
+            "Azoto"
+          ],
+          "answers": [
+            "Dióxido de carbono"
+          ],
+          "explanation": "O sangue leva o dióxido de carbono até aos pulmões.",
+          "term": "science.dioxido-carbono"
+        },
+        {
+          "id": "p2",
+          "prompt": "Por que via é eliminada a maior parte da ureia?",
+          "options": [
+            "Urina",
+            "Ar expirado",
+            "Suor"
+          ],
+          "answers": [
+            "Urina"
+          ],
+          "explanation": "Os rins retiram ureia do sangue e eliminam-na sobretudo na urina.",
+          "term": "science.ureia"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do processo de eliminação de resíduos produzidos pelas células.",
+          "options": null,
+          "answers": [
+            "excreção"
+          ],
+          "explanation": "A excreção remove resíduos da atividade celular e substâncias em excesso.",
+          "term": "science.excrecao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é um exemplo de excreção?",
+          "options": [
+            "A saída de dióxido de carbono na expiração.",
+            "A mastigação de um alimento.",
+            "A passagem de restos não digeridos para as fezes."
+          ],
+          "answers": [
+            "A saída de dióxido de carbono na expiração."
+          ],
+          "explanation": "O dióxido de carbono é produzido pelas células e eliminado nos pulmões."
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde se forma a ureia antes de ser eliminada?",
+          "options": [
+            "Na bexiga",
+            "No fígado",
+            "Nos alvéolos"
+          ],
+          "answers": [
+            "No fígado"
+          ],
+          "explanation": "O fígado forma ureia. O sangue leva-a aos rins."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual comparação está correta?",
+          "options": [
+            "Urina e fezes formam-se ambas na bexiga.",
+            "A urina pode conter ureia; as fezes podem conter restos não digeridos.",
+            "As fezes são a única via para eliminar resíduos das células."
+          ],
+          "answers": [
+            "A urina pode conter ureia; as fezes podem conter restos não digeridos."
+          ],
+          "explanation": "A ureia vem da atividade do organismo. Os restos não digeridos permanecem no tubo digestivo."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Excreção — выведение веществ, которые образуются при работе клеток. Например, лёгкие выводят углекислый газ, а почки — мочевину с мочой."
+}

@@ -1,0 +1,130 @@
+{
+  "id": "CN6.04.03",
+  "title": "Dos rins à bexiga: o sistema urinário",
+  "theory": [
+    {
+      "title": "Os rins formam urina",
+      "blocks": [
+        "O sangue chega aos rins. Uma parte da água e das substâncias pequenas dissolvidas no sangue passa por uma filtração. Ao longo do percurso desse líquido no rim, grande parte da água e substâncias úteis regressam ao sangue. O líquido que segue para as vias urinárias é a urina."
+      ]
+    },
+    {
+      "title": "O percurso até ao exterior",
+      "blocks": [
+        "- Rins: formam a urina.\n- Ureteres: conduzem a urina dos rins até à bexiga.\n- Bexiga: armazena a urina temporariamente.\n- Uretra: conduz a urina da bexiga até ao exterior."
+      ]
+    },
+    {
+      "title": "O que contém a urina?",
+      "blocks": [
+        "A urina contém sobretudo água. Contém também ureia, sais e outras substâncias dissolvidas. Ao variar a quantidade de água e sais eliminados, os rins ajudam a manter o equilíbrio interno do organismo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.rins",
+    "science.ureteres",
+    "science.bexiga",
+    "science.uretra",
+    "science.urina",
+    "science.filtracao-renal",
+    "science.ureia",
+    "science.excrecao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que órgãos se forma a urina?",
+          "options": [
+            "Na bexiga",
+            "Nos rins",
+            "Nos ureteres"
+          ],
+          "answers": [
+            "Nos rins"
+          ],
+          "explanation": "Os rins processam o líquido filtrado e formam a urina.",
+          "term": "science.rins"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que tubos ligam os rins à bexiga?",
+          "options": [
+            "Uretra",
+            "Ureteres",
+            "Veias cavas"
+          ],
+          "answers": [
+            "Ureteres"
+          ],
+          "explanation": "Cada ureter conduz urina de um rim até à bexiga.",
+          "term": "science.ureteres"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do órgão que armazena a urina temporariamente.",
+          "options": null,
+          "answers": [
+            "bexiga",
+            "bexiga urinária"
+          ],
+          "explanation": "A urina fica armazenada na bexiga antes de ser eliminada.",
+          "term": "science.bexiga"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o percurso da urina?",
+          "options": [
+            "Rins → uretra → bexiga → ureteres",
+            "Bexiga → rins → ureteres → uretra",
+            "Rins → ureteres → bexiga → uretra"
+          ],
+          "answers": [
+            "Rins → ureteres → bexiga → uretra"
+          ],
+          "explanation": "Os ureteres levam a urina até à bexiga. A uretra leva-a da bexiga ao exterior."
+        },
+        {
+          "id": "p2",
+          "prompt": "O que acontece a grande parte da água que passou do sangue para o líquido filtrado?",
+          "options": [
+            "Regressa ao sangue.",
+            "Transforma-se em ureia.",
+            "Fica toda na bexiga."
+          ],
+          "answers": [
+            "Regressa ao sangue."
+          ],
+          "explanation": "Ao processar esse líquido, os rins recuperam grande parte da água."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é uma descrição da composição da urina?",
+          "options": [
+            "Apenas água.",
+            "Sobretudo água, com ureia, sais e outras substâncias dissolvidas.",
+            "Apenas ureia e sais, sem água."
+          ],
+          "answers": [
+            "Sobretudo água, com ureia, sais e outras substâncias dissolvidas."
+          ],
+          "explanation": "A água é o componente principal e transporta substâncias dissolvidas.",
+          "term": "science.urina"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Почки образуют мочу. Мочеточники несут её в мочевой пузырь, где она накапливается. Из пузыря моча выходит через мочеиспускательный канал."
+}
