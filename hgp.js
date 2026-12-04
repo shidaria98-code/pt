@@ -184,7 +184,7 @@ function renderHgpLesson(lesson, dictionary, area) {
     : "";
 
   area.innerHTML = `<section aria-label="Teoria">${lesson.theory.map(item =>
-    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}</section>
+    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}${russian(lesson.supportRu)}</section>
     <section>
       <h2>O meu vocabulário</h2>
       <dl>${terms.map(term => `<div class="term"><dt><a href="${wordHash(term.id)}"><strong>${safe(term.pt)}</strong></a> ${russian(term.ru, "span")}</dt>

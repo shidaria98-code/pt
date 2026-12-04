@@ -1,0 +1,134 @@
+{
+  "id": "CN6.01.03",
+  "title": "Da boca ao intestino: a digestão",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Seguir o percurso do alimento e distinguir a transformação mecânica da transformação química."
+      ]
+    },
+    {
+      "title": "Na boca",
+      "blocks": [
+        "Ao mastigar pão, os dentes partem-no em pedaços menores. Esta transformação é mecânica. Ao mesmo tempo, a saliva humedece o pão e uma enzima presente na saliva começa a transformar o amido. Essa transformação é química."
+      ]
+    },
+    {
+      "title": "A caminho do intestino",
+      "blocks": [
+        "Depois de engolirmos, o bolo alimentar passa pela faringe e segue pelo esófago. As contrações musculares do esófago empurram-no até ao estômago. No estômago, o alimento é misturado com o suco gástrico e começa a digestão química das proteínas.",
+        "No intestino delgado, a digestão continua com a ajuda da bílis, do suco pancreático e do suco intestinal. A bílis ajuda a dividir a gordura em gotículas, o que facilita a ação das enzimas. A maioria dos nutrientes é absorvida através da parede do intestino delgado."
+      ]
+    },
+    {
+      "title": "Uma diferença importante",
+      "blocks": [
+        "A digestão transforma os alimentos. Na absorção intestinal, as substâncias atravessam a parede do intestino e chegam ao sangue ou à linfa. O que não foi absorvido segue para o intestino grosso, onde ainda se absorve água. Os resíduos são eliminados nas fezes."
+      ]
+    }
+  ],
+  "terms": [
+    "science.digestao",
+    "science.mecanica",
+    "science.quimica",
+    "science.saliva",
+    "science.esofago",
+    "science.estomago",
+    "science.delgado",
+    "science.absorcao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Os dentes cortam um pedaço de maçã. Que transformação ocorreu?",
+          "options": [
+            "Transformação química",
+            "Transformação mecânica"
+          ],
+          "answers": [
+            "Transformação mecânica"
+          ],
+          "explanation": "O pedaço mudou de tamanho. O corte não alterou quimicamente as substâncias da maçã.",
+          "term": "science.mecanica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma enzima da saliva começa a transformar o amido. Que transformação ocorreu?",
+          "options": [
+            "Transformação química",
+            "Transformação mecânica"
+          ],
+          "answers": [
+            "Transformação química"
+          ],
+          "explanation": "A enzima atua sobre o amido e origina substâncias diferentes.",
+          "term": "science.quimica"
+        },
+        {
+          "id": "p3",
+          "prompt": "Por que órgão passa o bolo alimentar imediatamente antes de entrar no estômago?",
+          "options": null,
+          "answers": [
+            "esófago"
+          ],
+          "explanation": "O esófago conduz o bolo alimentar até ao estômago.",
+          "term": "science.esofago"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a sequência correta destes quatro órgãos?",
+          "options": [
+            "Boca → estômago → esófago → intestino delgado",
+            "Boca → esófago → intestino delgado → estômago",
+            "Boca → esófago → estômago → intestino delgado"
+          ],
+          "answers": [
+            "Boca → esófago → estômago → intestino delgado"
+          ],
+          "explanation": "O bolo alimentar segue da boca pela faringe e pelo esófago até ao estômago. Depois passa ao intestino delgado."
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que órgão começa a digestão química das proteínas?",
+          "options": [
+            "Esófago",
+            "Intestino grosso",
+            "Estômago"
+          ],
+          "answers": [
+            "Estômago"
+          ],
+          "explanation": "O suco gástrico contém uma enzima que atua sobre as proteínas.",
+          "term": "science.estomago"
+        },
+        {
+          "id": "p3",
+          "prompt": "O que acontece durante a absorção intestinal?",
+          "options": [
+            "Substâncias atravessam a parede do intestino.",
+            "Os dentes partem o alimento.",
+            "O esófago empurra o alimento."
+          ],
+          "answers": [
+            "Substâncias atravessam a parede do intestino."
+          ],
+          "explanation": "Na absorção, nutrientes passam para o sangue ou para a linfa."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Механическое изменение: пища делится на кусочки, как при жевании. Химическое превращение: одни вещества превращаются в другие под действием ферментов."
+}

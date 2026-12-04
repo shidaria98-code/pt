@@ -19,7 +19,7 @@ function renderDictionary() {
       <label>Pesquisar <input id="dictionary-search" type="search"></label>
       <label>Ano <select id="dictionary-year"><option value="">Todos</option><option value="5">5.º</option><option value="6">6.º</option></select></label>
       <label><input id="dictionary-saved" type="checkbox"> Só palavras guardadas</label>
-      <p><a href="#dicionario/treinar">Treinar palavras guardadas</a> · <a href="#dicionario/treinar/todas">Treinar vocabulário HGP</a></p>
+      <p><a href="#dicionario/treinar">Treinar palavras guardadas</a> · <a href="#dicionario/treinar/todas">Treinar todo o vocabulário</a></p>
       <p id="dictionary-count" role="status"></p>
       <ul class="word-grid" id="dictionary-results"></ul>
     </div>`;
@@ -28,7 +28,7 @@ function renderDictionary() {
   for (const word of hgpDictionaryWords()) words.set(word.id, word);
   const savedIds = new Set(saved.map(word => word.id));
   const lessonYears = new Map(["5", "6"].map(value => [value, new Set(Object.entries(HGP_WORD_LESSONS)
-    .filter(([id]) => id.startsWith("HGP" + value)).flatMap(([, lesson]) => lesson.terms))]));
+    .filter(([id]) => id.split(".")[0].endsWith(value)).flatMap(([, lesson]) => lesson.terms))]));
   const sorted = [...words.values()].sort((a, b) => a.pt.localeCompare(b.pt, "pt-PT"));
   function update() {
     const query = dictionaryText($("#dictionary-search").value);

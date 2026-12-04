@@ -17,7 +17,7 @@ const LESSONS = [{
   subject: "matematica",
   slug: "fracoes-introducao",
   title: "Frações: partes de um todo"
-}, ...HGP_LESSONS, ...HGP6_LESSONS];
+}, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -196,12 +196,13 @@ async function openLesson(entry, currentRender) {
       return response.json();
     };
     const isHgp = entry.subject === "hgp";
+    const structured = isHgp || entry.subject === "ciencias";
     const [lesson, dictionary] = await Promise.all([
       getJson(entry.slug),
-      isHgp ? getJson("dictionary") : null
+      isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null
     ]);
     if (currentRender !== renderId) return;
-    if (isHgp) renderHgpLesson(lesson, dictionary, area);
+    if (structured) renderHgpLesson(lesson, dictionary, area);
     else renderLesson(lesson, area);
   } catch {
     if (currentRender !== renderId) return;
@@ -226,9 +227,10 @@ function renderRoute(focus = true) {
       <p>Materiais de apoio escolar para o 2.º ciclo. Escolhe o teu ano e a forma como preferes aprender.</p>
       <a class="action" href="#anos">Escolher ano</a>
     </section>
-    <section class="home-lessons" aria-label="Aulas do 5.º ano">
+    <section class="home-lessons" aria-label="Aulas disponíveis">
       ${lessonMenu("hgp", "História e Geografia · 5.º ano")}
       ${lessonMenu("matematica", "Matemática · 5.º ano")}
+      <a class="action" href="#disciplinas/6">Ciências Naturais · 6.º ano</a>
     </section>`;
   } else if (hash === "anos") {
     page.innerHTML = `${heading("Escolhe o teu ano")}
@@ -256,6 +258,7 @@ function renderRoute(focus = true) {
       <article class="panel">
         <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" ? " · demonstração" : ""}</p>
         ${heading(entry.title)}
+        ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">Aprendizagens Essenciais, DGE</a></p>` : ""}
         <div id="lesson"><p role="status">A carregar…</p></div>
       </article>`;
     openLesson(entry, currentRender);

@@ -1,0 +1,138 @@
+{
+  "id": "CN6.01.01",
+  "title": "Alimentos e nutrientes",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Distinguir um alimento de um nutriente e relacionar nutrientes com as funções que desempenham no organismo."
+      ]
+    },
+    {
+      "title": "O que há num lanche?",
+      "blocks": [
+        "A Leonor comeu pão com queijo e bebeu água. O pão e o queijo são alimentos. Cada um contém várias substâncias que o corpo pode aproveitar. O pão, por exemplo, contém amido, um glúcido. O queijo pode fornecer proteínas, lípidos e cálcio. A água que bebemos também é um nutriente."
+      ]
+    },
+    {
+      "title": "Energia, crescimento e funcionamento",
+      "blocks": [
+        "- Os glúcidos e os lípidos podem fornecer energia. Os lípidos também servem de reserva energética.\n- As proteínas fornecem materiais para o crescimento e a reparação de tecidos.\n- As vitaminas e os sais minerais desempenham funções variadas. O cálcio, por exemplo, ajuda a manter a estrutura dos ossos e dos dentes.\n- A água ajuda a transportar substâncias e a regular a temperatura corporal.",
+        "Um nutriente pode desempenhar mais de uma função. Um alimento também pode conter vários nutrientes."
+      ]
+    },
+    {
+      "title": "Compara dois alimentos",
+      "blocks": [
+        "Observa duas tabelas nutricionais reais de alimentos que tens em casa. Procura os valores em gramas por 100 g. Compara a mesma coluna nos dois rótulos e regista qual apresenta mais proteínas. Se um rótulo usar 100 ml, escolhe outro produto com valores por 100 g para poderes comparar na mesma base."
+      ]
+    }
+  ],
+  "terms": [
+    "science.alimento",
+    "science.nutriente",
+    "science.glucidos",
+    "science.proteinas",
+    "science.lipidos",
+    "science.vitaminas",
+    "science.minerais",
+    "science.agua"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em «o pão contém amido», qual é o alimento?",
+          "options": [
+            "Amido",
+            "Pão",
+            "Cálcio"
+          ],
+          "answers": [
+            "Pão"
+          ],
+          "explanation": "O pão é o alimento. O amido é uma substância que o pão contém.",
+          "term": "science.alimento"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destes nutrientes ajuda a construir e a reparar tecidos?",
+          "options": [
+            "Água",
+            "Vitaminas",
+            "Proteínas"
+          ],
+          "answers": [
+            "Proteínas"
+          ],
+          "explanation": "As proteínas fornecem materiais usados na formação e na reparação de tecidos.",
+          "term": "science.proteinas"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do grupo de nutrientes a que pertence o amido.",
+          "options": null,
+          "answers": [
+            "glúcidos",
+            "glúcido",
+            "hidratos de carbono"
+          ],
+          "explanation": "O amido pertence aos glúcidos, também conhecidos como hidratos de carbono.",
+          "term": "science.glucidos"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O queijo contém proteínas e cálcio. O que mostra este exemplo?",
+          "options": [
+            "Cada alimento tem um só nutriente.",
+            "Um alimento pode conter vários nutrientes.",
+            "O cálcio é um alimento."
+          ],
+          "answers": [
+            "Um alimento pode conter vários nutrientes."
+          ],
+          "explanation": "O queijo é o alimento. As proteínas e o cálcio são dois componentes que podemos encontrar nele."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a melhor unidade para comparar diretamente proteínas em dois alimentos sólidos?",
+          "options": [
+            "Gramas por 100 g",
+            "Gramas por embalagens de tamanhos diferentes",
+            "Número de embalagens"
+          ],
+          "answers": [
+            "Gramas por 100 g"
+          ],
+          "explanation": "A comparação usa a mesma quantidade de cada alimento."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que nutriente ajuda a regular a temperatura e a transportar substâncias?",
+          "options": [
+            "Água",
+            "Amido",
+            "Cálcio"
+          ],
+          "answers": [
+            "Água"
+          ],
+          "explanation": "A água participa nas duas funções.",
+          "term": "science.agua"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Alimento — то, что мы едим или пьём. Nutriente — отдельное вещество в продукте. Например, pão — продукт, а amido — одно из веществ в нём."
+}
