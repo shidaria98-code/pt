@@ -1,0 +1,102 @@
+{
+  "id": "PT6.01.03",
+  "title": "Pontos de vista e citações",
+  "theory": [
+    {
+      "title": "Duas pessoas, duas posições",
+      "blocks": [
+        "O ponto de vista é a posição a partir da qual alguém apresenta um assunto. Para comparar posições, identifica a pessoa que fala, a sua proposta e a razão que apresenta."
+      ]
+    },
+    {
+      "title": "Lê: O mural da escola",
+      "blocks": [
+        "A turma tem uma parede livre no átrio. A Leonor propõe fazer um mural que mude todos os meses: «Assim, mais turmas poderão mostrar os seus trabalhos ao longo do ano.» O Tiago prefere uma obra que dure até ao fim das aulas: «Se a pintura ficar vários meses, podemos melhorá-la em conjunto.» A professora escreve as duas propostas no quadro e pede à turma que pense no tempo, nos materiais e na participação dos alunos antes de votar."
+      ]
+    },
+    {
+      "title": "Justifica com palavras do texto",
+      "blocks": [
+        "Podes responder assim: O Tiago defende uma obra duradoura porque quer que os alunos a melhorem juntos. A passagem «podemos melhorá-la em conjunto» sustenta esta leitura. Se escreveres entre aspas as palavras do texto, faz uma citação. Se reformulares a ideia, usa as tuas próprias palavras fora das aspas."
+      ]
+    }
+  ],
+  "terms": [
+    "portugues.ponto-de-vista",
+    "portugues.citacao",
+    "portugues.justificar",
+    "portugues.pista-textual"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que proposta defende a Leonor?",
+          "options": [
+            "Um mural que mude todos os meses.",
+            "Uma pintura que dure até ao fim das aulas.",
+            "Uma parede sem trabalhos."
+          ],
+          "answers": [
+            "Um mural que mude todos os meses."
+          ],
+          "explanation": "A Leonor propõe mudar o mural para dar espaço a mais turmas.",
+          "term": "portugues.ponto-de-vista"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que citação sustenta mais diretamente a posição do Tiago?",
+          "options": [
+            "«mais turmas poderão mostrar os seus trabalhos»",
+            "«podemos melhorá-la em conjunto»",
+            "«uma parede livre no átrio»"
+          ],
+          "answers": [
+            "«podemos melhorá-la em conjunto»"
+          ],
+          "explanation": "A passagem explica a vantagem que o Tiago vê em manter a mesma obra.",
+          "term": "portugues.citacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como se distingue uma citação de uma reformulação?",
+          "options": [
+            "A citação mantém as palavras da fonte.",
+            "A citação troca todas as palavras.",
+            "Uma reformulação é sempre escrita entre aspas."
+          ],
+          "answers": [
+            "A citação mantém as palavras da fonte."
+          ],
+          "explanation": "Uma citação reproduz o texto. Uma reformulação apresenta a ideia por outras palavras.",
+          "term": "portugues.citacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que concordam as duas propostas?",
+          "options": [
+            "Ambas defendem mudar o mural todos os meses.",
+            "Ambas rejeitam a participação dos alunos.",
+            "Ambas querem usar a parede para um trabalho dos alunos."
+          ],
+          "answers": [
+            "Ambas querem usar a parede para um trabalho dos alunos."
+          ],
+          "explanation": "A diferença está no tempo de duração e no modo de participação, não no uso da parede."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Точка зрения — позиция автора или героя по вопросу. Цитата воспроизводит слова текста точно. Для ответа выбирай ту фразу, которая прямо подтверждает твоё объяснение."
+}

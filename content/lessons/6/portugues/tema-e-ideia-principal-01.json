@@ -1,0 +1,101 @@
+{
+  "id": "PT6.01.01",
+  "title": "Tema e ideia principal",
+  "theory": [
+    {
+      "title": "Como distinguir?",
+      "blocks": [
+        "O tema é o assunto do texto e pode ser formulado em poucas palavras. A ideia principal diz o que o texto comunica de mais importante sobre o tema. Um pormenor acrescenta informação ou dá um exemplo."
+      ]
+    },
+    {
+      "title": "Lê: Uma biblioteca no recreio",
+      "blocks": [
+        "No início do período, a escola colocou junto ao recreio um armário com livros que os alunos podem ler durante o intervalo. Antes, a biblioteca do primeiro andar fechava à hora do almoço e muitos alunos ficavam sem livros para ler nesse momento. Agora podem escolher um livro no recreio, sentar-se num banco e devolvê-lo antes do toque. Alguns preferem ler sozinhos. Outros alternam a leitura em voz alta com um colega. Uma turma ajuda a manter os livros arrumados e troca parte da seleção todas as sextas-feiras."
+      ]
+    },
+    {
+      "title": "Exemplo de leitura",
+      "blocks": [
+        "O tema é a leitura no recreio. A ideia principal é que o novo armário permite aos alunos ter acesso a livros durante o intervalo. O local da antiga biblioteca e o dia da troca dos livros são pormenores que ajudam a perceber a situação."
+      ]
+    }
+  ],
+  "terms": [
+    "portugues.tema",
+    "portugues.ideia-principal",
+    "portugues.pormenor"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o tema do texto?",
+          "options": [
+            "A leitura no recreio",
+            "A decoração do primeiro andar",
+            "As regras de todos os jogos"
+          ],
+          "answers": [
+            "A leitura no recreio"
+          ],
+          "explanation": "O texto descreve como os alunos acedem aos livros no recreio.",
+          "term": "portugues.tema"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destas informações é um pormenor?",
+          "options": [
+            "A seleção é renovada em parte todas as sextas-feiras.",
+            "O armário facilita o acesso aos livros no intervalo.",
+            "O texto trata da leitura no recreio."
+          ],
+          "answers": [
+            "A seleção é renovada em parte todas as sextas-feiras."
+          ],
+          "explanation": "A sexta-feira é uma informação específica sobre o funcionamento do armário.",
+          "term": "portugues.pormenor"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual frase apresenta melhor a ideia principal?",
+          "options": [
+            "Os bancos do recreio são usados para descansar.",
+            "O armário aproxima os livros dos alunos durante o intervalo.",
+            "A biblioteca fica no primeiro andar."
+          ],
+          "answers": [
+            "O armário aproxima os livros dos alunos durante o intervalo."
+          ],
+          "explanation": "A frase reúne o essencial: o armário resolve uma dificuldade de acesso.",
+          "term": "portugues.ideia-principal"
+        },
+        {
+          "id": "p2",
+          "prompt": "Se pudesses guardar apenas duas informações num resumo curto, que par escolherias?",
+          "options": [
+            "O primeiro andar e o dia da semana.",
+            "A cor dos livros e o toque.",
+            "O acesso aos livros no intervalo e o funcionamento do armário."
+          ],
+          "answers": [
+            "O acesso aos livros no intervalo e o funcionamento do armário."
+          ],
+          "explanation": "Um resumo conserva a ideia central e a informação necessária para a perceber."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Тема отвечает на вопрос «о чём текст?». Главная мысль отвечает на вопрос «что самое важное автор говорит об этой теме?». Примеры и подробности помогают понять эту мысль."
+}
