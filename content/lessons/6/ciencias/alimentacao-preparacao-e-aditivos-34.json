@@ -1,0 +1,109 @@
+{
+  "id": "CN6.09.01",
+  "title": "Alimentação equilibrada, preparação e aditivos",
+  "theory": [
+    {
+      "title": "Ler a Roda dos Alimentos",
+      "blocks": [
+        "A Roda dos Alimentos da DGS orienta escolhas completas, equilibradas e variadas. Completa significa incluir alimentos dos diferentes grupos e água. Equilibrada significa respeitar as proporções dos grupos. Variada significa alternar os alimentos dentro de cada grupo."
+      ]
+    },
+    {
+      "title": "Preparar e confecionar",
+      "blocks": [
+        "Preparar pode incluir lavar e cortar; confecionar envolve transformar o alimento, por exemplo, com calor. Cozer bem os alimentos que precisam de confeção reduz o risco microbiológico. Separar os utensílios que tocaram em carne crua dos usados para salada evita transferir microrganismos. Cozer legumes em água pode fazer passar algumas substâncias solúveis para a água; cozer a vapor reduz o contacto direto com a água. Fritar pode acrescentar gordura ao alimento."
+      ]
+    },
+    {
+      "title": "O que fazem os aditivos?",
+      "blocks": [
+        "Os conservantes podem prolongar a conservação e os antioxidantes ajudam a atrasar alterações causadas pela oxidação. Uma lista de ingredientes pode identificar um aditivo pela função seguida do nome ou número E. O número E identifica um aditivo autorizado na União Europeia em determinadas condições. A avaliação considera a substância, os usos e a quantidade. Para comparar dois produtos, lê também a tabela nutricional e as condições de conservação."
+      ]
+    },
+    {
+      "title": "A tecnologia no quotidiano",
+      "blocks": [
+        "A pasteurização controlada e as embalagens que ajudam a proteger o produto são exemplos de como a ciência e a tecnologia mudaram a produção de alimentos. A conservação continua a depender das instruções do rótulo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.aditivo-alimentar",
+    "science.conservante",
+    "science.antioxidante-alimentar",
+    "science.contaminacao-cruzada",
+    "science.rotulo",
+    "science.pasteurizacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que medida separa alimentos crus dos prontos a comer?",
+          "options": [
+            "Usar tábuas distintas ou lavá-las adequadamente entre usos.",
+            "Cortar tudo na mesma tábua sem a lavar.",
+            "Usar a mesma faca sem a lavar."
+          ],
+          "answers": [
+            "Usar tábuas distintas ou lavá-las adequadamente entre usos."
+          ],
+          "explanation": "A separação ou lavagem dos utensílios ajuda a evitar a contaminação cruzada.",
+          "term": "science.contaminacao-cruzada"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que técnica reduz o contacto direto dos legumes com água líquida?",
+          "options": [
+            "Cozer a vapor.",
+            "Deixar de molho.",
+            "Cozer mergulhado em água."
+          ],
+          "answers": [
+            "Cozer a vapor."
+          ],
+          "explanation": "Na cozedura a vapor, os legumes não ficam mergulhados na água."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é uma função de um conservante?",
+          "options": [
+            "Substituir todos os nutrientes.",
+            "Indicar a massa da embalagem.",
+            "Prolongar a conservação."
+          ],
+          "answers": [
+            "Prolongar a conservação."
+          ],
+          "explanation": "Um conservante ajuda a conservar o produto.",
+          "term": "science.conservante"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é uma conclusão adequada quando há um número E no rótulo?",
+          "options": [
+            "Não é preciso consultar a tabela nutricional.",
+            "O produto é necessariamente perigoso.",
+            "A informação permite identificar um aditivo autorizado para determinados usos."
+          ],
+          "answers": [
+            "A informação permite identificar um aditivo autorizado para determinados usos."
+          ],
+          "explanation": "O número identifica o aditivo. Para avaliar o alimento, consulta a restante informação."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Пищевые добавки выполняют конкретную задачу. Смотри на весь состав продукта. При приготовлении важно разделять сырые и готовые продукты."
+}

@@ -1,0 +1,106 @@
+{
+  "id": "CN6.09.06",
+  "title": "Da raiz à folha: as seivas das plantas",
+  "theory": [
+    {
+      "title": "Água e sais minerais",
+      "blocks": [
+        "A raiz absorve água e sais minerais. A mistura que circula no xilema chama-se seiva bruta. O xilema conduz essa seiva principalmente das raízes em direção às folhas, onde a água pode ser usada na fotossíntese."
+      ]
+    },
+    {
+      "title": "Açúcares e distribuição",
+      "blocks": [
+        "Os açúcares produzidos nas folhas podem ser transportados na seiva elaborada, pelo floema. O floema distribui substâncias de regiões que as fornecem para regiões que as utilizam ou armazenam, como raízes, frutos e órgãos jovens."
+      ]
+    },
+    {
+      "title": "Perda de água nas folhas",
+      "blocks": [
+        "Na transpiração, a planta perde água sob a forma de vapor, sobretudo através dos estomas. Esta perda contribui para o movimento de água pelo xilema. Imagina um fruto em crescimento: pode receber pelo floema açúcares produzidos em folhas próximas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.xilema",
+    "science.floema",
+    "science.seiva-bruta",
+    "science.seiva-elaborada",
+    "science.transpiracao-vegetal",
+    "science.estomas",
+    "science.fotossintese"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que tecido conduz água e sais minerais a partir das raízes?",
+          "options": [
+            "Pétala",
+            "Xilema",
+            "Floema"
+          ],
+          "answers": [
+            "Xilema"
+          ],
+          "explanation": "A seiva bruta circula principalmente desde as raízes no xilema.",
+          "term": "science.xilema"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que tecido pode transportar açúcares de uma folha para um fruto?",
+          "options": [
+            "Xilema",
+            "Floema",
+            "Sépala"
+          ],
+          "answers": [
+            "Floema"
+          ],
+          "explanation": "O floema distribui açúcares entre partes da planta.",
+          "term": "science.floema"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que predomina na seiva bruta?",
+          "options": [
+            "Água com sais minerais",
+            "Pólen",
+            "Açúcares produzidos na folha"
+          ],
+          "answers": [
+            "Água com sais minerais"
+          ],
+          "explanation": "A seiva bruta leva água e sais absorvidos pela raiz.",
+          "term": "science.seiva-bruta"
+        },
+        {
+          "id": "p2",
+          "prompt": "Como se chama a perda de água em vapor pelas folhas?",
+          "options": [
+            "Transpiração",
+            "Germinação",
+            "Fecundação"
+          ],
+          "answers": [
+            "Transpiração"
+          ],
+          "explanation": "A água evapora principalmente através dos estomas.",
+          "term": "science.transpiracao-vegetal"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Ксилема переносит воду и минеральные вещества от корней. Флоэма распределяет сахара от листьев и других участков, отдающих сахара, туда, где они нужны или запасаются."
+}

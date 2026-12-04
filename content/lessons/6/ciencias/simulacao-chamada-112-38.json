@@ -1,0 +1,97 @@
+{
+  "id": "CN6.09.05",
+  "title": "Emergência: simular uma chamada para o 112",
+  "theory": [
+    {
+      "title": "Reconhecer uma emergência",
+      "blocks": [
+        "Num cenário com uma pessoa adulta, confirma primeiro que o local é seguro. Se a pessoa não responde e não respira normalmente, pede ajuda e liga imediatamente 112. Suspiros isolados e irregulares não são respiração normal. Segue as instruções do operador."
+      ]
+    },
+    {
+      "title": "Que informação comunicar?",
+      "blocks": [
+        "Diz onde estás, o que aconteceu e quantas pessoas precisam de ajuda. Comunica o que observaste: por exemplo, «não responde e não respira normalmente». Responde às perguntas e mantém a chamada até o operador indicar que podes desligar."
+      ]
+    },
+    {
+      "title": "Simulação na aula",
+      "blocks": [
+        "Em pares e sem fazer uma chamada real, uma pessoa representa quem pede ajuda e outra representa o operador. Usa um local fictício e verifica se comunicaste o local, o número de pessoas e os sinais observados. Em caso de treino prático de suporte básico de vida, segue as orientações do formador e usa um manequim."
+      ]
+    }
+  ],
+  "terms": [
+    "science.emergencia-medica",
+    "science.respiracao-agonal"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Numa simulação, um adulto não responde e não respira normalmente. Que número acionas na emergência real?",
+          "options": [
+            "O número de um colega",
+            "Nenhum",
+            "112"
+          ],
+          "answers": [
+            "112"
+          ],
+          "explanation": "Em Portugal, liga imediatamente 112 nesta situação."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que informação ajuda a equipa a chegar ao local?",
+          "options": [
+            "O título do manual.",
+            "A localização exata e um ponto de referência.",
+            "A cor da mochila."
+          ],
+          "answers": [
+            "A localização exata e um ponto de referência."
+          ],
+          "explanation": "Indica a morada ou um ponto de referência claro."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Suspiros isolados e irregulares devem ser considerados respiração normal?",
+          "options": [
+            "Não",
+            "Sim"
+          ],
+          "answers": [
+            "Não"
+          ],
+          "explanation": "Suspiros irregulares podem indicar uma emergência e não equivalem a respiração normal.",
+          "term": "science.respiracao-agonal"
+        },
+        {
+          "id": "p2",
+          "prompt": "Durante o ensaio na sala, como se pratica a chamada?",
+          "options": [
+            "Ligando realmente para o 112.",
+            "Representando a conversa sem ligar.",
+            "Enviando uma mensagem a um número aleatório."
+          ],
+          "answers": [
+            "Representando a conversa sem ligar."
+          ],
+          "explanation": "A chamada de treino é representada. O 112 é usado em emergências reais."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Если взрослый не отвечает и не дышит нормально, это экстренная ситуация. В Португалии звони 112, назови точное место и что наблюдаешь. На уроке разыграй разговор без настоящего звонка."
+}

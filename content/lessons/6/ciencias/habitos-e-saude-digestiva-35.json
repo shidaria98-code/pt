@@ -1,0 +1,103 @@
+{
+  "id": "CN6.09.02",
+  "title": "Hábitos que ajudam o sistema digestivo",
+  "theory": [
+    {
+      "title": "Da refeição ao intestino",
+      "blocks": [
+        "Mastigar reduz o tamanho dos pedaços de alimento. Depois da digestão e da absorção, o conteúdo restante segue para o intestino grosso. A água e as fibras alimentares influenciam as características das fezes."
+      ]
+    },
+    {
+      "title": "Hábitos úteis",
+      "blocks": [
+        "Fruta, hortícolas, leguminosas e cereais integrais fornecem fibras. Beber água ao longo do dia ajuda as fibras a desempenhar a sua função. Ter oportunidade de ir à casa de banho quando surge vontade também ajuda a manter uma rotina intestinal."
+      ]
+    },
+    {
+      "title": "Compara duas escolhas",
+      "blocks": [
+        "Uma turma organiza um lanche. Fruta inteira, pão integral e água fornecem fibra e água. As escolhas não precisam de ser iguais todos os dias: o objetivo é combinar e variar os alimentos ao longo do tempo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.fibra-alimentar",
+    "science.hidratacao",
+    "science.digestao",
+    "science.intestino-grosso",
+    "science.agua"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que alimento é uma fonte de fibra?",
+          "options": [
+            "Água",
+            "Azeite",
+            "Lentilhas"
+          ],
+          "answers": [
+            "Lentilhas"
+          ],
+          "explanation": "As lentilhas são leguminosas e fornecem fibras.",
+          "term": "science.fibra-alimentar"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que hábito acompanha a ingestão de fibras?",
+          "options": [
+            "Substituir a água por sal.",
+            "Evitar beber durante todo o dia.",
+            "Beber água regularmente."
+          ],
+          "answers": [
+            "Beber água regularmente."
+          ],
+          "explanation": "A água ajuda as fibras a desempenhar a sua função no intestino.",
+          "term": "science.hidratacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que órgão se absorve parte da água que ainda resta e se formam as fezes?",
+          "options": [
+            "Boca",
+            "Esófago",
+            "Intestino grosso"
+          ],
+          "answers": [
+            "Intestino grosso"
+          ],
+          "explanation": "O intestino grosso absorve água restante e participa na formação das fezes.",
+          "term": "science.intestino-grosso"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que escolha reúne água e alimentos ricos em fibra?",
+          "options": [
+            "Água, fruta inteira e pão integral.",
+            "Água e azeite.",
+            "Azeite e sal."
+          ],
+          "answers": [
+            "Água, fruta inteira e pão integral."
+          ],
+          "explanation": "A fruta inteira e o pão integral fornecem fibras."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Клетчатка из овощей, фруктов, бобовых и цельнозерновых продуктов вместе с водой помогает работе кишечника. Полезно не откладывать посещение туалета."
+}

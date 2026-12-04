@@ -1,0 +1,103 @@
+{
+  "id": "CN6.09.03",
+  "title": "Cuidar dos pulmões e do coração",
+  "theory": [
+    {
+      "title": "Risco e prevenção",
+      "blocks": [
+        "Um fator de risco aumenta a probabilidade de um problema. O fumo do tabaco aumenta riscos para os pulmões e para o coração. A poluição pode agravar problemas respiratórios. Uma turma pode propor espaços livres de fumo, renovar o ar interior quando as condições exteriores o permitem e consultar avisos de qualidade do ar antes de atividades no exterior."
+      ]
+    },
+    {
+      "title": "Ciência e tecnologia",
+      "blocks": [
+        "Estações de monitorização medem poluentes. Um índice resume esses dados e ajuda escolas e famílias a escolher o local ou horário de atividade física. Uma medição ambiental avalia o ar de uma zona. Para estudar a função pulmonar em contexto clínico, um profissional pode usar um espirómetro, que mede características do ar expirado."
+      ]
+    },
+    {
+      "title": "Coração em atividade",
+      "blocks": [
+        "Durante o exercício, os músculos necessitam de mais oxigénio e o coração bate mais rapidamente. A atividade física regular, adaptada às condições da pessoa e do local, ajuda a proteger a saúde cardiovascular. Evitar o tabaco também reduz riscos."
+      ]
+    }
+  ],
+  "terms": [
+    "science.fator-de-risco",
+    "science.indice-qualidade-ar",
+    "science.espirometro",
+    "science.ventilacao",
+    "science.ciclo-cardiaco"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que exposição pode prejudicar pulmões e coração?",
+          "options": [
+            "Beber água",
+            "Fumo do tabaco",
+            "Consultar um índice ambiental"
+          ],
+          "answers": [
+            "Fumo do tabaco"
+          ],
+          "explanation": "O fumo é um fator de risco respiratório e cardiovascular.",
+          "term": "science.fator-de-risco"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que fonte consultar para saber como está o ar exterior numa zona?",
+          "options": [
+            "Um índice de qualidade do ar.",
+            "Um rótulo alimentar.",
+            "A cor do uniforme."
+          ],
+          "answers": [
+            "Um índice de qualidade do ar."
+          ],
+          "explanation": "O índice sintetiza medições de poluentes.",
+          "term": "science.indice-qualidade-ar"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a finalidade de um espirómetro?",
+          "options": [
+            "Medir características do ar mobilizado na respiração.",
+            "Contar os poluentes de uma cidade.",
+            "Medir a temperatura da comida."
+          ],
+          "answers": [
+            "Medir características do ar mobilizado na respiração."
+          ],
+          "explanation": "O aparelho é usado para estudar a função respiratória de uma pessoa.",
+          "term": "science.espirometro"
+        },
+        {
+          "id": "p2",
+          "prompt": "Durante uma corrida, porque pode aumentar a frequência dos batimentos?",
+          "options": [
+            "O oxigénio deixa de circular.",
+            "A pele deixa de funcionar como barreira.",
+            "Os músculos precisam de receber mais oxigénio."
+          ],
+          "answers": [
+            "Os músculos precisam de receber mais oxigénio."
+          ],
+          "explanation": "O coração pode bater mais depressa para aumentar o transporte de sangue aos músculos."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Дым и загрязнение воздуха могут вредить дыхательной системе. Физическая активность помогает сердцу. Чтобы принять решение о занятиях на улице, можно проверить данные о качестве воздуха."
+}
