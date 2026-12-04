@@ -1,0 +1,128 @@
+{
+  "id": "CN6.08.06",
+  "title": "Medicamentos e antibióticos: usar com responsabilidade",
+  "theory": [
+    {
+      "title": "O que fazem os antibióticos?",
+      "blocks": [
+        "Os antibióticos são um tipo de antimicrobiano usado contra bactérias. Uma constipação comum é provocada por vírus, sobre os quais os antibióticos não atuam. Quando um profissional prescreve um antibiótico, a pessoa deve seguir as indicações recebidas e esclarecer dúvidas com esse profissional."
+      ]
+    },
+    {
+      "title": "O que significa resistência?",
+      "blocks": [
+        "Uma bactéria resistente consegue sobreviver à ação de um antibiótico que antes seria eficaz contra ela. O uso desnecessário ou inadequado de antibióticos favorece a seleção de bactérias resistentes. Usar sobras de outra pessoa ou partilhar uma receita são exemplos de decisões inadequadas."
+      ]
+    },
+    {
+      "title": "E os medicamentos sem receita?",
+      "blocks": [
+        "Um medicamento não sujeito a receita médica pode ser dispensado sem prescrição. Pode ter contraindicações, efeitos indesejáveis e interações com outros medicamentos. O folheto informativo ajuda a verificar essas informações. Em caso de dúvida, uma criança deve falar com um adulto responsável e pedir orientação a um profissional de saúde."
+      ]
+    }
+  ],
+  "terms": [
+    "science.antimicrobiano",
+    "science.antibiotico",
+    "science.resistencia-antibioticos",
+    "science.folheto-informativo",
+    "science.medicamento-sem-receita",
+    "science.bacteria"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Contra que agentes atuam os antibióticos?",
+          "options": [
+            "Bactérias sensíveis ao antibiótico",
+            "Todos os vírus",
+            "Qualquer agente infeccioso"
+          ],
+          "answers": [
+            "Bactérias sensíveis ao antibiótico"
+          ],
+          "explanation": "Cada antibiótico atua contra determinadas bactérias.",
+          "term": "science.antibiotico"
+        },
+        {
+          "id": "p2",
+          "prompt": "Quem pode tornar-se resistente a um antibiótico?",
+          "options": [
+            "As bactérias",
+            "O folheto informativo",
+            "A receita médica"
+          ],
+          "answers": [
+            "As bactérias"
+          ],
+          "explanation": "A resistência é uma característica das bactérias, não da pessoa.",
+          "term": "science.resistencia-antibioticos"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do documento da embalagem que explica as precauções de um medicamento.",
+          "options": null,
+          "answers": [
+            "folheto informativo"
+          ],
+          "explanation": "O folheto informativo apresenta precauções e outras informações.",
+          "term": "science.folheto-informativo"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Alguém oferece o antibiótico que sobrou de outra pessoa. Qual é a reação responsável?",
+          "options": [
+            "Recusar a partilha e pedir orientação a um profissional de saúde.",
+            "Experimentar um comprimido para ver se funciona.",
+            "Dividir o antibiótico com um colega."
+          ],
+          "answers": [
+            "Recusar a partilha e pedir orientação a um profissional de saúde."
+          ],
+          "explanation": "A escolha e as indicações dependem da situação de cada pessoa."
+        },
+        {
+          "id": "p2",
+          "prompt": "Um medicamento é vendido sem receita. O que isto significa?",
+          "options": [
+            "Pode ser dispensado sem prescrição.",
+            "Pode ser tomado por qualquer pessoa.",
+            "Nunca interage com outros medicamentos."
+          ],
+          "answers": [
+            "Pode ser dispensado sem prescrição."
+          ],
+          "explanation": "A dispensa sem receita não elimina precauções e riscos.",
+          "term": "science.medicamento-sem-receita"
+        },
+        {
+          "id": "p3",
+          "prompt": "Porque é inadequado pedir um antibiótico para tratar diretamente um vírus?",
+          "options": [
+            "Os antibióticos não atuam contra vírus.",
+            "Todos os vírus são bactérias.",
+            "Os antibióticos não têm nenhum alvo."
+          ],
+          "answers": [
+            "Os antibióticos não atuam contra vírus."
+          ],
+          "explanation": "Os antibióticos destinam-se a combater bactérias sensíveis à sua ação.",
+          "term": "science.antibiotico"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Антибиотики действуют против бактерий, а не вирусов. Устойчивость развивается у бактерий. Безрецептурные лекарства тоже имеют ограничения: важно читать инструкцию и обращаться за помощью к взрослому или медицинскому специалисту."
+}

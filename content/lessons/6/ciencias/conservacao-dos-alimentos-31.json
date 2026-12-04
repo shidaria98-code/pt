@@ -1,0 +1,128 @@
+{
+  "id": "CN6.08.04",
+  "title": "Como se conservam os alimentos?",
+  "theory": [
+    {
+      "title": "Conservar significa limitar alterações",
+      "blocks": [
+        "Muitos microrganismos precisam de condições adequadas de temperatura e humidade para se multiplicarem. Os métodos de conservação alteram essas condições ou reduzem a quantidade de microrganismos presentes."
+      ]
+    },
+    {
+      "title": "Compara quatro métodos",
+      "blocks": [
+        "- Refrigeração: o frio do frigorífico abranda a multiplicação de muitos microrganismos.\n- Congelação: permite conservar durante mais tempo, mas parte dos microrganismos pode sobreviver.\n- Secagem: reduz a quantidade de água disponível para os microrganismos.\n- Pasteurização: aplica um tratamento térmico controlado para reduzir microrganismos nocivos, como acontece com o leite pasteurizado."
+      ]
+    },
+    {
+      "title": "Aplica ao quotidiano",
+      "blocks": [
+        "Uma embalagem de leite pasteurizado pode indicar que deve ser conservada no frigorífico. A pasteurização e a refrigeração desempenham funções diferentes que se complementam. O rótulo também pode indicar condições específicas após a abertura. O aspeto e o cheiro, por si só, não confirmam a segurança de um alimento."
+      ]
+    }
+  ],
+  "terms": [
+    "science.refrigeracao",
+    "science.congelacao",
+    "science.secagem",
+    "science.pasteurizacao",
+    "science.rotulo",
+    "science.microrganismo"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que método se conserva o alimento no frigorífico sem o congelar?",
+          "options": [
+            "Secagem",
+            "Refrigeração",
+            "Pasteurização"
+          ],
+          "answers": [
+            "Refrigeração"
+          ],
+          "explanation": "O frio do frigorífico abranda a multiplicação de muitos microrganismos.",
+          "term": "science.refrigeracao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que método reduz a quantidade de água disponível num alimento?",
+          "options": [
+            "Secagem",
+            "Refrigeração",
+            "Rotulagem"
+          ],
+          "answers": [
+            "Secagem"
+          ],
+          "explanation": "A secagem retira água do alimento.",
+          "term": "science.secagem"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do tratamento térmico controlado usado, por exemplo, no leite.",
+          "options": null,
+          "answers": [
+            "pasteurização"
+          ],
+          "explanation": "A pasteurização reduz microrganismos nocivos.",
+          "term": "science.pasteurizacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O rótulo indica que o leite pasteurizado deve ficar no frigorífico. Que opção faz sentido?",
+          "options": [
+            "Seguir a indicação de refrigeração.",
+            "Guardar sempre à temperatura ambiente.",
+            "Ignorar as instruções após abrir."
+          ],
+          "answers": [
+            "Seguir a indicação de refrigeração."
+          ],
+          "explanation": "O tratamento térmico e a refrigeração complementam-se."
+        },
+        {
+          "id": "p2",
+          "prompt": "Um alimento foi congelado. Qual é a conclusão correta?",
+          "options": [
+            "Pode haver microrganismos que sobreviveram.",
+            "Todos os microrganismos foram eliminados.",
+            "A conservação deixa de depender das instruções do rótulo."
+          ],
+          "answers": [
+            "Pode haver microrganismos que sobreviveram."
+          ],
+          "explanation": "A congelação conserva, mas não elimina todos os microrganismos.",
+          "term": "science.congelacao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Onde procurar as instruções específicas para guardar um alimento embalado após a abertura?",
+          "options": [
+            "No rótulo",
+            "Na cor do alimento",
+            "Na marca do frigorífico"
+          ],
+          "answers": [
+            "No rótulo"
+          ],
+          "explanation": "O rótulo pode indicar condições particulares após a abertura.",
+          "term": "science.rotulo"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Холод замедляет рост многих микроорганизмов. Замораживание помогает хранить продукты дольше, но часть микроорганизмов выживает. Инструкции на упаковке подсказывают, как хранить конкретный продукт."
+}
