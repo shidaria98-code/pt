@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.06/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86306"}
-# O êxodo rural e a emigração
 
 ## O que vais aprender?
 
@@ -103,7 +100,6 @@ As migrações devem ser compreendidas através do seu contexto histórico e das
 O êxodo rural e a emigração foram importantes movimentos populacionais do século XIX português.
 
 As dificuldades económicas nas zonas rurais e as oportunidades existentes nas cidades e no estrangeiro contribuíram para estes movimentos.
-:::
 
 ## E01 — Compreender os movimentos migratórios
 

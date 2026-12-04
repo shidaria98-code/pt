@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.03/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86303"}
-# A industrialização e a máquina a vapor
 
 ## O que vais aprender?
 

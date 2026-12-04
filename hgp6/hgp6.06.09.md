@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.09/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86609"}
-# Os direitos e os deveres dos cidadãos
 
 ## O que vais aprender?
 
@@ -159,7 +156,6 @@ A democracia protege os direitos e as liberdades fundamentais.
 Os cidadãos também possuem deveres e responsabilidades.
 
 A participação cívica permite contribuir para uma sociedade mais justa, democrática e solidária.
-:::
 
 Правовая основа урока — часть I Конституции Португалии. Объяснения адаптированы для шестого класса и не являются дословными цитатами законодательного текста. [Ссылка в исходном чате.]
 

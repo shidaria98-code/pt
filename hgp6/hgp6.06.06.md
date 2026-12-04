@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.06/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86606"}
-# A Constituição de 1976 e a revisão de 1982
 
 ## O que vais aprender?
 
@@ -117,7 +114,6 @@ A Constituição de 1976 estabeleceu as bases da democracia portuguesa.
 A primeira revisão constitucional, realizada em 1982, modificou a organização política do Estado.
 
 A Constituição protege direitos fundamentais e define as regras que devem ser respeitadas pelas instituições públicas.
-:::
 
 Основные изменения 1982 года подтверждены историческими материалами Assembleia da República. [Ссылка в исходном чате.]
 

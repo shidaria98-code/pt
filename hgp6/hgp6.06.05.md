@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86605"}
-# As eleições de 1975 e a Assembleia Constituinte
 
 ## O que vais aprender?
 
@@ -114,7 +111,6 @@ As eleições de 25 de abril de 1975 permitiram eleger democraticamente a Assemb
 A Assembleia Constituinte elaborou e aprovou a Constituição de 1976.
 
 O direito de voto é um instrumento fundamental da participação democrática.
-:::
 
 Исторические даты и назначение Assembleia Constituinte сверены с материалами португальского парламента. [Ссылка в исходном чате.]
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.07/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86207"}
-# O conflito entre liberais e absolutistas
 
 ## O que vais aprender?
 
@@ -122,7 +119,6 @@ Uma guerra civil é um conflito armado entre grupos pertencentes ao mesmo país.
 A implantação do liberalismo em Portugal encontrou forte oposição. Após a morte de D. João VI, D. Pedro IV concedeu a Carta Constitucional de 1826 e abdicou a favor de D. Maria II.
 
 Em 1828, D. Miguel tornou-se rei e restabeleceu o absolutismo. A divisão entre liberais e absolutistas conduziu à Guerra Civil.
-:::
 
 ## Atlas histórico — A família real
 

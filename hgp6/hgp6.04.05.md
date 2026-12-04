@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86405"}
-# A Revolução de 5 de Outubro de 1910
 
 ## O que vais aprender?
 
@@ -106,7 +103,6 @@ Teófilo Braga presidiu ao Governo Provisório.
 Manuel de Arriaga foi eleito primeiro Presidente da República em 1911.
 
 A implantação da República representou uma transformação profunda do sistema político português.
-:::
 
 ## E01 — Interpretar uma fonte histórica
 *Imagem indisponível neste material.*

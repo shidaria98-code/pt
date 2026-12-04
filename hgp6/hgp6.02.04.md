@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.04/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86204"}
-# A Revolução Liberal de 1820
 
 ## O que vais aprender?
 
@@ -128,7 +125,6 @@ A transformação consistia, portanto, na passagem de uma monarquia absoluta par
 A Revolução Liberal de 1820 resultou de vários fatores: as consequências das invasões francesas, as dificuldades económicas, a ausência da corte, a influência britânica e a divulgação das ideias liberais.
 
 Iniciou-se no Porto, a 24 de agosto de 1820. Conduziu à reunião das Cortes Constituintes, ao regresso de D. João VI e à elaboração da Constituição de 1822.
-:::
 
 ## Atlas histórico
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86302"}
-# A modernização da agricultura
 
 ## O que vais aprender?
 
@@ -106,7 +103,6 @@ A agricultura portuguesa continuou a ter grande importância durante o século X
 A introdução de máquinas, adubos e novas técnicas permitiu melhorar a produção em algumas regiões.
 
 A modernização agrícola foi gradual e desigual e esteve relacionada com as transformações económicas e sociais do país.
-:::
 
 ## Atlas visual — Instrumentos agrícolas
 

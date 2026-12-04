@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86305"}
-# O crescimento da população
 
 ## O que vais aprender?
 
@@ -108,7 +105,6 @@ Durante a segunda metade do século XIX, a população portuguesa aumentou.
 O crescimento demográfico esteve relacionado com a evolução da natalidade, da mortalidade e dos movimentos migratórios.
 
 O aumento da população também contribuiu para importantes transformações económicas e sociais.
-:::
 
 ## E01 — Interpretar dados históricos
 

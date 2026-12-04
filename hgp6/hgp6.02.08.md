@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.08/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86208"}
-# A Guerra Civil e o triunfo do liberalismo
 
 ## O que vais aprender?
 
@@ -128,7 +125,6 @@ A Guerra Civil portuguesa resultou da oposição entre liberais e absolutistas. 
 A resistência liberal nos Açores, os acontecimentos do Porto e a vitória liberal conduziram à Convenção de Évora Monte, em 1834.
 
 O fim da Guerra Civil permitiu consolidar a monarquia constitucional em Portugal e desenvolver importantes reformas liberais.
-:::
 
 ## Atlas histórico
 

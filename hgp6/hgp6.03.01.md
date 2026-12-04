@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86301"}
-# Portugal na segunda metade do século XIX
 
 ## O que vais aprender?
 
@@ -110,7 +107,6 @@ Estas mudanças não eliminaram a pobreza nem as desigualdades sociais.
 Na segunda metade do século XIX, Portugal procurou modernizar a sua economia. Durante a Regeneração, foram realizados investimentos na agricultura, na indústria, nos transportes e nas comunicações.
 
 Fontes Pereira de Melo desempenhou um papel importante neste processo. A modernização foi desigual e provocou importantes transformações económicas e sociais.
-:::
 
 ## Atlas visual
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86505"}
-# A polícia política e a repressão
 
 ## O que vais aprender?
 
@@ -116,7 +113,6 @@ A PVDE, a PIDE e a DGS corresponderam a diferentes etapas da sua organização.
 A repressão limitava a oposição política e as liberdades individuais.
 
 As antigas prisões políticas e os testemunhos dos perseguidos constituem importantes fontes históricas.
-:::
 
 ## E01 — PVDE, PIDE e DGS
 

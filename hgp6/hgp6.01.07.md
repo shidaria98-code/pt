@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.07/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86107"}
-# A corte, a arte barroca e as construções monumentais
 
 ## O que vais aprender?
 
@@ -125,7 +122,6 @@ Contudo, a riqueza destes monumentos não significa que toda a população portu
 ## Resumo
 
 D. João V utilizou o fausto da corte, as cerimónias públicas e as construções monumentais para representar o poder e o prestígio da monarquia. A arte barroca destacou-se pela grandiosidade e pela riqueza decorativa. O conjunto monumental de Mafra, a Biblioteca Joanina e o Aqueduto das Águas Livres são importantes testemunhos do período joanino, embora tenham desempenhado funções diferentes.
-:::
 
 ## Atlas visual — O património joanino
 

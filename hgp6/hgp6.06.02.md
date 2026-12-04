@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86602"}
-# A Revolução dos Cravos
 
 ## O que vais aprender?
 
@@ -96,7 +93,6 @@ A Revolução dos Cravos ocorreu a 25 de abril de 1974.
 Foi organizada pelo MFA e contou com um importante apoio popular.
 
 A revolução derrubou o Estado Novo e iniciou um processo de democratização, descolonização e transformação económica e social.
-:::
 
 ## E01 — Interpretar fontes visuais
 

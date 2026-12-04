@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.09/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86309"}
-# A abolição da escravatura
 
 ## O que vais aprender?
 
@@ -90,7 +87,6 @@ A abolição da escravatura foi um processo gradual.
 Em Portugal, destacam-se as medidas de 1761, 1836, 1869 e 1875–1876.
 
 A abolição legal representou uma transformação importante, embora não tenha eliminado imediatamente todas as formas de exploração humana.
-:::
 
 ## E01 — Uma mudança ao longo do tempo
 

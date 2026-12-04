@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86101"}
-# Portugal e o mundo no século XVIII
 
 ## O que vais aprender?
 
@@ -91,7 +88,6 @@ O Brasil passou a desempenhar um papel cada vez mais importante na economia port
 ## Resumo
 
 No século XVIII, Portugal mantinha ligações políticas e económicas com territórios de vários continentes. O oceano Atlântico desempenhava um papel fundamental na circulação de pessoas e produtos. O Brasil assumiu uma importância crescente na economia portuguesa, especialmente devido à produção agrícola e à exploração mineira.
-:::
 
 ## Atlas visual
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.04/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86504"}
-# A censura e a propaganda
 
 ## O que vais aprender?
 
@@ -126,7 +123,6 @@ Durante o Estado Novo, a censura limitava a divulgação de informações e opin
 A propaganda procurava divulgar uma imagem favorável do regime.
 
 A análise crítica das fontes históricas permite compreender os objetivos das mensagens e o contexto em que foram produzidas.
-:::
 
 ## E01 — O lápis azul
 

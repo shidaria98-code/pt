@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86102"}
-# O Brasil e a economia portuguesa
 
 ## O que vais aprender?
 
@@ -91,7 +88,6 @@ Compreender a economia colonial implica, por isso, conhecer tanto a produção d
 ## Resumo
 
 No século XVIII, o Brasil desempenhava um papel fundamental na economia portuguesa. Fornecia açúcar, ouro e outros recursos naturais e recebia produtos manufaturados. A Coroa portuguesa obtinha receitas através da cobrança de impostos. Uma parte importante desta economia dependia do trabalho de pessoas escravizadas.
-:::
 
 ## Da matéria-prima ao produto
 

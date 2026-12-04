@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.03/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86603"}
-# O fim da ditadura e a conquista das liberdades
 
 ## O que vais aprender?
 
@@ -108,7 +105,6 @@ O 25 de Abril permitiu restabelecer importantes liberdades políticas.
 A construção da democracia foi um processo gradual, durante o qual foram criadas novas instituições e formas de participação dos cidadãos.
 
 A democracia exige liberdade, pluralismo político, respeito pelos direitos fundamentais e instituições que funcionem de acordo com a lei.
-:::
 
 ## E01 — Antes e depois do 25 de Abril
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.03/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86403"}
-# O crescimento do republicanismo
 
 ## O que vais aprender?
 
@@ -88,7 +85,6 @@ O republicanismo defendia a substituição da monarquia pela república.
 As ideias republicanas ganharam força no contexto das dificuldades económicas, sociais e políticas do final do século XIX.
 
 A revolta de 31 de janeiro de 1891 foi uma tentativa fracassada de implantar a República em Portugal.
-:::
 
 ## E01 — Monarquia ou república?
 

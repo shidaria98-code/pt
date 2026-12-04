@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.07/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86307"}
-# A burguesia, a nobreza e o operariado
 
 ## O que vais aprender?
 
@@ -119,7 +116,6 @@ Durante o século XIX, a sociedade portuguesa sofreu importantes transformaçõe
 A nobreza perdeu muitos dos seus antigos privilégios, a burguesia ganhou importância e desenvolveu-se o operariado.
 
 A industrialização influenciou a organização da sociedade e as condições de vida dos trabalhadores.
-:::
 
 ## E01 — Da sociedade de ordens à sociedade de classes
 

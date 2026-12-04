@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86201"}
-# Portugal e a Europa no início do século XIX
 
 ## O que vais aprender?
 
@@ -107,7 +104,6 @@ Resultou de um contexto internacional marcado por:
 ## Resumo
 
 No início do século XIX, a Europa encontrava-se em transformação política. A França napoleónica procurava enfraquecer a Grã-Bretanha através do Bloqueio Continental. Portugal, devido à sua antiga aliança e às suas relações comerciais com os britânicos, encontrava-se numa posição difícil. A pressão francesa conduziu à primeira invasão de Portugal, em 1807.
-:::
 
 ## Atlas visual
 

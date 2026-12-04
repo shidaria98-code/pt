@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86502"}
-# António de Oliveira Salazar e a Constituição de 1933
 
 ## O que vais aprender?
 
@@ -117,7 +114,6 @@ A Constituição de 1933 estabeleceu a organização do Estado Novo.
 O regime caracterizava-se pela concentração do poder e pela limitação das liberdades individuais e políticas.
 
 A existência de uma Constituição não garante, por si só, a existência de democracia.
-:::
 
 ## E01 — Comparar as Constituições
 

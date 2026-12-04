@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86601"}
-# As causas da Revolução de 25 de Abril
 
 ## O que vais aprender?
 
@@ -100,7 +97,6 @@ A Revolução de 25 de Abril de 1974 resultou da crise do Estado Novo.
 Entre as suas principais causas encontravam-se a ausência de liberdades, a Guerra Colonial, o descontentamento social e militar e as limitações da abertura política durante o Marcelismo.
 
 O MFA desempenhou um papel fundamental na organização da revolução.
-:::
 
 ## E01 — Compreender as causas da revolução
 

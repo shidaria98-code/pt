@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86202"}
-# As invasões francesas
 
 ## O que vais aprender?
 
@@ -126,7 +123,6 @@ As três invasões devem ser compreendidas como parte de um conflito europeu mai
 ## Resumo
 
 Portugal sofreu três invasões francesas entre 1807 e 1811. A resistência portuguesa e a participação britânica contribuíram para a retirada das tropas francesas. A guerra provocou graves consequências económicas e sociais e aumentou a influência britânica em Portugal. Esta situação contribuiu para o descontentamento que antecedeu a Revolução Liberal de 1820.
-:::
 
 ## Atlas histórico — As três invasões
 

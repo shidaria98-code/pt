@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86105"}
-# A sociedade de ordens
 
 ## O que vais aprender?
 
@@ -125,7 +122,6 @@ As pessoas podem possuir diferentes rendimentos e exercer diferentes profissões
 ## Resumo
 
 A sociedade portuguesa do século XVIII estava organizada em três ordens: clero, nobreza e povo. O clero e a nobreza eram ordens privilegiadas. O povo constituía a maioria da população e incluía grupos com condições económicas muito diferentes, entre os quais a burguesia. A riqueza económica e a posição social não eram necessariamente equivalentes.
-:::
 
 ## Atlas visual — Os grupos sociais
 

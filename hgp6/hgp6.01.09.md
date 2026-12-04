@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.09/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86109"}
-# O terramoto de 1755 e a reconstrução de Lisboa
 
 ## O que vais aprender?
 

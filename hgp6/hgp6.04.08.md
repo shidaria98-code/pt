@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.08/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86408"}
-# Portugal na Primeira Guerra Mundial
 
 ## O que vais aprender?
 
@@ -103,7 +100,6 @@ Portugal entrou formalmente na guerra em 1916, ao lado dos Aliados.
 A participação portuguesa ocorreu em África e na Europa.
 
 A guerra agravou as dificuldades económicas, sociais e políticas da Primeira República.
-:::
 
 ## E01 — Portugal num conflito internacional
 *Imagem indisponível neste material.*

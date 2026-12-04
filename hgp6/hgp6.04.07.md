@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.07/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86407"}
-# A Constituição de 1911 e as reformas republicanas
 
 ## O que vais aprender?
 
@@ -159,7 +156,6 @@ A Primeira República promoveu reformas educativas e medidas relacionadas com os
 A alfabetização, a educação e a melhoria das condições de trabalho constituíram objetivos importantes.
 
 Contudo, permaneceram desigualdades sociais e limitações à participação política.
-:::
 
 ## E01 — A organização do poder em 1911
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.03.10/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86310"}
-# A abolição da pena de morte
 
 ## O que vais aprender?
 
@@ -84,7 +81,6 @@ Portugal aboliu a pena de morte para os crimes políticos em 1852 e para os crim
 A Constituição de 1976 estabelece a sua proibição completa.
 
 Estas mudanças fazem parte da evolução das leis e da proteção dos direitos fundamentais.
-:::
 
 ## E01 — Analisar a evolução da lei
 

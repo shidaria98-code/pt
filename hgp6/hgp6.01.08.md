@@ -7,12 +7,9 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.08/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
 Здесь важно не сводить историю африканских народов исключительно к рабству. Ученик должен понимать самостоятельную культурную роль этих народов и различать принудительное перемещение людей и распространение культурных практик.
 
-:::writing{variant="document" id="86108"}
-# O legado africano em Portugal e no Brasil
 
 ## O que vais aprender?
 
@@ -111,7 +108,6 @@ Todas as pessoas têm direito à liberdade, à dignidade e ao respeito pela sua 
 ## Resumo
 
 As migrações livres e forçadas contribuíram para a presença de populações africanas e afrodescendentes em diferentes territórios. Estas populações preservaram e transformaram práticas culturais, contribuindo para a diversidade das sociedades portuguesa e brasileira. O legado africano manifesta-se na língua, na alimentação, na música, na religião e noutras dimensões da vida cultural.
-:::
 
 ## Atlas visual — Manifestações culturais
 

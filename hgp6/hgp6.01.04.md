@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.01.04/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86104"}
-# A alimentação e o crescimento da população
 
 ## O que vais aprender?
 
@@ -96,7 +93,6 @@ O crescimento populacional resultou da combinação de vários fatores.
 ## Resumo
 
 A circulação de produtos entre continentes contribuiu para transformar a alimentação dos portugueses. A difusão de culturas como o milho e a batata permitiu diversificar a produção agrícola. A disponibilidade de alimentos foi um dos fatores relacionados com o crescimento da população. Para compreender a evolução demográfica, é necessário considerar os nascimentos, os óbitos e as migrações.
-:::
 
 ## Atlas visual — Os produtos alimentares
 

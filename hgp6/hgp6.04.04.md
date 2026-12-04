@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.04/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86404"}
-# A crise da monarquia e o regicídio de 1908
 
 ## O que vais aprender?
 
@@ -92,7 +89,6 @@ O governo de João Franco contribuiu para o agravamento da crise política.
 Após o regicídio de 1908, D. Manuel II tornou-se rei.
 
 A monarquia portuguesa manteve-se até outubro de 1910.
-:::
 
 ## E01 — Os protagonistas da crise
 

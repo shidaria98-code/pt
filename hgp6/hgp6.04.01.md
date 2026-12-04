@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86401"}
-# Portugal no final do século XIX
 
 ## O que vais aprender?
 
@@ -105,7 +102,6 @@ Estes fatores contribuíram para a perda de apoio à monarquia.
 Portugal modernizou-se durante a segunda metade do século XIX, mas continuava a enfrentar graves problemas económicos e sociais.
 
 O descontentamento com a situação do país contribuiu para o desgaste da monarquia constitucional e para o crescimento do republicanismo.
-:::
 
 ## E01 — Compreender os problemas do país
 

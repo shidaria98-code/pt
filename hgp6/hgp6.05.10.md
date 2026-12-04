@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.10/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86510"}
-# A Guerra Colonial
 
 ## O que vais aprender?
 
@@ -137,7 +134,6 @@ Os conflitos ocorreram em Angola, na Guiné Portuguesa e em Moçambique.
 A guerra esteve relacionada com a manutenção do domínio colonial e com as reivindicações de independência.
 
 As suas consequências humanas, económicas e políticas contribuíram para a crise do Estado Novo.
-:::
 
 ## E01 — Localizar e situar no tempo
 

@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.08/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86508"}
-# A oposição ao Estado Novo
 
 ## O que vais aprender?
 
@@ -129,7 +126,6 @@ A oposição manifestou-se através de campanhas eleitorais, greves, movimentos 
 A censura e a repressão dificultavam a participação política.
 
 O descontentamento com o regime aumentou nas últimas décadas da ditadura.
-:::
 
 ## E01 — Personalidades e movimentos
 

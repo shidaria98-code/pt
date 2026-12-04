@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.01/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86501"}
-# Da Ditadura Militar ao Estado Novo
 
 ## O que vais aprender?
 
@@ -112,7 +109,6 @@ Em 1928, Salazar tornou-se ministro das Finanças.
 Em 1932, foi nomeado presidente do Conselho de Ministros.
 
 Em 1933, uma nova Constituição estabeleceu o Estado Novo.
-:::
 
 ## E01 — Os protagonistas da mudança política
 

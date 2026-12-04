@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.07/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86507"}
-# O trabalho, os sindicatos e a economia
 
 ## O que vais aprender?
 
@@ -153,7 +150,6 @@ A liberdade sindical era limitada e as greves eram proibidas.
 A partir da década de 1950, Portugal conheceu importantes transformações económicas.
 
 A industrialização, a urbanização e a emigração modificaram a sociedade portuguesa, embora permanecessem desigualdades sociais e limitações políticas.
-:::
 
 ## E01 — A organização corporativa
 

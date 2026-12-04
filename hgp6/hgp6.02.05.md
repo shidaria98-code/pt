@@ -7,12 +7,9 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.02.05/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
 Это центральный урок раздела. Здесь формируем понятийную основу, необходимую для дальнейшего изучения политической истории.
 
-:::writing{variant="document" id="86205"}
-# A Constituição de 1822
 
 ## O que vais aprender?
 
@@ -131,7 +128,6 @@ A transformação liberal foi um processo histórico que encontrou oposição e 
 A Constituição de 1822 foi a primeira Constituição portuguesa. Estabeleceu uma monarquia liberal, reconheceu a soberania nacional, distinguiu os poderes legislativo, executivo e judicial e afirmou direitos individuais.
 
 Representou uma rutura com o absolutismo, embora Portugal continuasse a ser uma monarquia e a participação política permanecesse limitada.
-:::
 
 ## E01 — Como se organiza o poder?
 

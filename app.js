@@ -119,7 +119,7 @@ function renderCatalog() {
         ${year === "5" && id === "hgp"
           ? lessonMenu("hgp", HGP_TOPIC, "Escolher uma aula")
           : year === "6" && id === "hgp"
-          ? '<a class="action" href="./hgp6/">Escolher tema e aula</a>'
+          ? '<a class="action" href="./hgp6/?v=aulas">Escolher tema e aula</a>'
           : lessons.length ? lessons.map(entry =>
           `<a class="action" href="${lessonLink(entry)}">${safe(entry.title)}</a>`
         ).join("") : '<p class="muted">Em preparação</p>'}

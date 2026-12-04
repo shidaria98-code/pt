@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.05.11/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86511"}
-# Marcelismo e crise do regime
 
 ## O que vais aprender?
 
@@ -133,7 +130,6 @@ A Primavera Marcelista criou expectativas de abertura política, mas as caracter
 A continuação da Guerra Colonial e o crescente descontentamento contribuíram para a crise do regime.
 
 O Movimento das Forças Armadas desempenhou um papel decisivo na mudança política de 1974.
-:::
 
 ## E01 — Salazar e Marcelo Caetano
 

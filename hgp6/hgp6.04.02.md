@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.02/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86402"}
-# O Ultimato Britânico de 1890
 
 ## O que vais aprender?
 
@@ -94,7 +91,6 @@ O Mapa Cor-de-Rosa representava um projeto de ligação territorial entre Angola
 Os interesses portugueses entraram em conflito com os interesses britânicos.
 
 O Ultimato Britânico de 1890 contribuiu para o aumento do descontentamento com a monarquia portuguesa.
-:::
 
 ## E01 — Interpretar o Mapa Cor-de-Rosa
 *Imagem indisponível neste material.*

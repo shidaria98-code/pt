@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.06.10/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86610"}
-# Portugal e a integração europeia
 
 ## O que vais aprender?
 
@@ -160,7 +157,6 @@ Portugal aderiu à CEE em 1 de janeiro de 1986.
 A União Europeia desenvolveu-se a partir do processo de integração iniciado pelas comunidades europeias.
 
 A participação portuguesa na União Europeia trouxe oportunidades de cooperação, desenvolvimento e mobilidade, bem como novas responsabilidades e desafios.
-:::
 
 Даты вступления Португалии, присоединения к Шенгенской зоне и зоне евро подтверждаются официальной карточкой страны на сайте ЕС. [Ссылка в исходном чате.]
 

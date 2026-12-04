@@ -7,10 +7,7 @@ notice: "Este material está disponível para leitura. Alguns exercícios refere
 permalink: "/hgp6/hgp6.04.06/"
 ---
 {% raw %}
-Versão 0.1 · Por rever · 6.º ano
 
-:::writing{variant="document" id="86406"}
-# Os símbolos da República
 
 ## O que vais aprender?
 
@@ -99,7 +96,6 @@ A bandeira e o hino nacionais representam Portugal.
 A atual bandeira e o hino A Portuguesa foram oficialmente adotados em 1911.
 
 A bandeira portuguesa apresenta as cores verde e vermelha, a esfera armilar e o escudo português.
-:::
 
 ## E01 — Comparar as bandeiras
 
