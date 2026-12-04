@@ -1,0 +1,127 @@
+{
+  "id": "CN6.02.01",
+  "title": "Respiração externa e respiração celular",
+  "theory": [
+    {
+      "title": "Da inspiração à célula",
+      "blocks": [
+        "Quando inspiras, o ar entra nos pulmões. Nos alvéolos, o oxigénio passa do ar para o sangue e o dióxido de carbono passa do sangue para o ar. A respiração externa envolve trocas gasosas entre o organismo e o meio. A ventilação, isto é, a entrada e a saída de ar, ajuda a renovar o ar nos pulmões."
+      ]
+    },
+    {
+      "title": "O que acontece nas células?",
+      "blocks": [
+        "O sangue leva oxigénio e nutrientes, como a glicose, às células. Na respiração celular aeróbia, as células utilizam oxigénio para obter energia utilizável a partir da glicose. Formam-se água e dióxido de carbono. O sangue transporta dióxido de carbono até aos pulmões, onde é libertado para o ar expirado."
+      ]
+    },
+    {
+      "title": "Segue o percurso",
+      "blocks": [
+        "- Oxigénio: ar dos alvéolos → sangue → células.\n- Dióxido de carbono produzido pelas células: células → sangue → ar dos alvéolos → exterior."
+      ]
+    }
+  ],
+  "terms": [
+    "science.respiracao-externa",
+    "science.respiracao-celular",
+    "science.ventilacao",
+    "science.alveolos",
+    "science.trocas-gasosas",
+    "science.glicose"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A passagem de oxigénio do ar para o sangue nos alvéolos faz parte de que processo?",
+          "options": [
+            "Respiração externa",
+            "Respiração celular",
+            "Digestão"
+          ],
+          "answers": [
+            "Respiração externa"
+          ],
+          "explanation": "A troca nos alvéolos permite ao organismo receber oxigénio do meio.",
+          "term": "science.respiracao-externa"
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde é utilizada glicose na respiração celular?",
+          "options": [
+            "Nos dentes",
+            "Nas células",
+            "No ar exterior"
+          ],
+          "answers": [
+            "Nas células"
+          ],
+          "explanation": "É nas células que a glicose é utilizada para obter energia."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome dos pequenos sacos de ar onde o oxigénio passa para o sangue.",
+          "options": null,
+          "answers": [
+            "alvéolos",
+            "alvéolos pulmonares"
+          ],
+          "explanation": "As trocas gasosas ocorrem através das paredes dos alvéolos.",
+          "term": "science.alveolos"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que percurso segue o oxigénio depois de chegar aos alvéolos?",
+          "options": [
+            "Alvéolos → células → sangue",
+            "Alvéolos → sangue → células",
+            "Alvéolos → exterior → células"
+          ],
+          "answers": [
+            "Alvéolos → sangue → células"
+          ],
+          "explanation": "O sangue recebe oxigénio nos pulmões e transporta-o até às células."
+        },
+        {
+          "id": "p2",
+          "prompt": "De onde vem parte do dióxido de carbono que expiramos?",
+          "options": [
+            "Da atividade das células",
+            "Da transformação do azoto nos pulmões",
+            "Da mastigação dos alimentos"
+          ],
+          "answers": [
+            "Da atividade das células"
+          ],
+          "explanation": "A respiração celular aeróbia produz dióxido de carbono."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é um exemplo de ventilação pulmonar?",
+          "options": [
+            "O ar entra nos pulmões.",
+            "A glicose é usada numa célula.",
+            "O oxigénio atravessa a parede de um alvéolo."
+          ],
+          "answers": [
+            "O ar entra nos pulmões."
+          ],
+          "explanation": "A inspiração é uma etapa da ventilação.",
+          "term": "science.ventilacao"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Respiração externa — обмен газами между организмом и средой. Respiração celular — процесс в клетке, который позволяет получать полезную энергию из питательных веществ."
+}

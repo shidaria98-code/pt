@@ -1,0 +1,133 @@
+{
+  "id": "CN6.02.03",
+  "title": "Brânquias e pulmões",
+  "theory": [
+    {
+      "title": "Num peixe ósseo",
+      "blocks": [
+        "A água entra pela boca e passa sobre as brânquias. O oxigénio dissolvido na água atravessa a superfície branquial e passa para o sangue. O dióxido de carbono faz o caminho inverso e sai com a água."
+      ]
+    },
+    {
+      "title": "Num mamífero",
+      "blocks": [
+        "O ar percorre as vias respiratórias até aos pulmões. Nos alvéolos, o oxigénio atravessa a parede fina e chega ao sangue. O dióxido de carbono passa do sangue para o ar. Um golfinho vive na água, mas é um mamífero com pulmões e sobe à superfície para respirar ar."
+      ]
+    },
+    {
+      "title": "O que têm em comum?",
+      "blocks": [
+        "Brânquias e alvéolos oferecem uma grande superfície de contacto, paredes finas e muitos vasos sanguíneos. Estas características facilitam as trocas gasosas. Num peixe, a superfície está em contacto com água. Num mamífero, os alvéolos estão em contacto com ar."
+      ]
+    },
+    {
+      "title": "Regista a comparação",
+      "blocks": [
+        "Faz um quadro com duas colunas, peixe e mamífero. Em cada coluna, regista o órgão respiratório, o meio em contacto com a superfície e o sentido da passagem do oxigénio."
+      ]
+    }
+  ],
+  "terms": [
+    "science.branquias",
+    "science.pulmoes",
+    "science.oxigenio-dissolvido",
+    "science.capilares",
+    "science.alveolos",
+    "science.trocas-gasosas"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que órgão retira oxigénio dissolvido da água num peixe ósseo?",
+          "options": [
+            "Pulmões",
+            "Brânquias",
+            "Estômago"
+          ],
+          "answers": [
+            "Brânquias"
+          ],
+          "explanation": "A água passa sobre as brânquias, onde o oxigénio entra no sangue.",
+          "term": "science.branquias"
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde se dão as trocas com o ar nos pulmões de um mamífero?",
+          "options": [
+            "Na traqueia",
+            "Na boca",
+            "Nos alvéolos"
+          ],
+          "answers": [
+            "Nos alvéolos"
+          ],
+          "explanation": "A parede fina dos alvéolos facilita as trocas com o sangue."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome dos vasos muito finos junto dos alvéolos.",
+          "options": null,
+          "answers": [
+            "capilares",
+            "capilares sanguíneos"
+          ],
+          "explanation": "Os capilares transportam sangue junto à superfície onde ocorrem as trocas.",
+          "term": "science.capilares"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Por que razão um golfinho sobe à superfície para respirar?",
+          "options": [
+            "Para captar oxigénio da água com brânquias.",
+            "Para inspirar ar para os pulmões.",
+            "Para levar ar à moela."
+          ],
+          "answers": [
+            "Para inspirar ar para os pulmões."
+          ],
+          "explanation": "O golfinho é um mamífero e possui pulmões.",
+          "term": "science.pulmoes"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que característica facilita as trocas tanto nas brânquias como nos alvéolos?",
+          "options": [
+            "Superfície extensa e fina",
+            "Ausência de sangue",
+            "Parede espessa"
+          ],
+          "answers": [
+            "Superfície extensa e fina"
+          ],
+          "explanation": "Mais área e menor distância facilitam a passagem dos gases."
+        },
+        {
+          "id": "p3",
+          "prompt": "Para onde passa o dióxido de carbono quando sai do sangue de um peixe pelas brânquias?",
+          "options": [
+            "Para a água",
+            "Para o alimento",
+            "Para os alvéolos"
+          ],
+          "answers": [
+            "Para a água"
+          ],
+          "explanation": "O dióxido de carbono passa do sangue para a água que circula nas brânquias."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Brânquias — жабры: через них кислород из воды поступает в кровь. Pulmões — лёгкие: в них кислород поступает в кровь из воздуха."
+}

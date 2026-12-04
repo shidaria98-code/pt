@@ -397,3 +397,163 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.02.01",
+    "slug": "respiracao-externa-e-celular-07",
+    "title": "Respiração externa e respiração celular",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Distinguir a respiração externa da respiração celular"
+    }
+  },
+  {
+    "id": "CN6.02.02",
+    "slug": "ar-inspirado-e-expirado-08",
+    "title": "O que muda no ar que respiramos?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Interpretar a composição do ar inspirado e expirado e a função dos gases"
+    }
+  },
+  {
+    "id": "CN6.02.03",
+    "slug": "branquias-e-pulmoes-09",
+    "title": "Brânquias e pulmões",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Relacionar os órgãos respiratórios com a sua função"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.respiracao-externa": {
+    "pt": "Respiração externa",
+    "ru": "Внешнее дыхание",
+    "explanation_pt": "Trocas gasosas entre um organismo e o meio que o rodeia.",
+    "explanation_ru": "Организм получает кислород из окружающей среды и отдаёт углекислый газ."
+  },
+  "science.respiracao-celular": {
+    "pt": "Respiração celular",
+    "ru": "Клеточное дыхание",
+    "explanation_pt": "Processo que permite às células obter energia utilizável a partir de nutrientes.",
+    "explanation_ru": "Клетки получают доступную для работы энергию из питательных веществ."
+  },
+  "science.ventilacao": {
+    "pt": "Ventilação pulmonar",
+    "ru": "Вентиляция лёгких",
+    "explanation_pt": "Entrada e saída de ar dos pulmões.",
+    "explanation_ru": "Движение воздуха в лёгкие и обратно при вдохе и выдохе."
+  },
+  "science.alveolos": {
+    "pt": "Alvéolos pulmonares",
+    "ru": "Лёгочные альвеолы",
+    "explanation_pt": "Pequenos sacos de ar nos pulmões onde ocorrem trocas gasosas com o sangue.",
+    "explanation_ru": "Мелкие пузырьки в лёгких. Здесь газы переходят между воздухом и кровью."
+  },
+  "science.trocas-gasosas": {
+    "pt": "Trocas gasosas",
+    "ru": "Газообмен",
+    "explanation_pt": "Passagem de gases entre dois meios, como entre o ar e o sangue.",
+    "explanation_ru": "Переход газов из одной среды в другую, например из воздуха в кровь."
+  },
+  "science.ar-inspirado": {
+    "pt": "Ar inspirado",
+    "ru": "Вдыхаемый воздух",
+    "explanation_pt": "Ar que entra nas vias respiratórias durante a inspiração.",
+    "explanation_ru": "Воздух, который поступает в дыхательные пути при вдохе."
+  },
+  "science.ar-expirado": {
+    "pt": "Ar expirado",
+    "ru": "Выдыхаемый воздух",
+    "explanation_pt": "Ar que sai das vias respiratórias durante a expiração.",
+    "explanation_ru": "Воздух, который выходит из дыхательных путей при выдохе."
+  },
+  "science.oxigenio": {
+    "pt": "Oxigénio",
+    "ru": "Кислород",
+    "explanation_pt": "Gás do ar utilizado pelas células na respiração celular aeróbia.",
+    "explanation_ru": "Газ из воздуха, который клетки используют, чтобы получать энергию из питательных веществ."
+  },
+  "science.dioxido-carbono": {
+    "pt": "Dióxido de carbono",
+    "ru": "Углекислый газ",
+    "explanation_pt": "Gás produzido na respiração celular aeróbia e libertado para o exterior na expiração.",
+    "explanation_ru": "Газ, который образуется при клеточном дыхании и выходит из организма при выдохе."
+  },
+  "science.azoto": {
+    "pt": "Azoto",
+    "ru": "Азот",
+    "explanation_pt": "Gás mais abundante no ar atmosférico, cuja proporção muda pouco durante a respiração.",
+    "explanation_ru": "Газ, которого в воздухе больше всего. Его доля при вдохе и выдохе почти не меняется."
+  },
+  "science.branquias": {
+    "pt": "Brânquias",
+    "ru": "Жабры",
+    "explanation_pt": "Órgãos que permitem trocas gasosas com a água em muitos animais aquáticos.",
+    "explanation_ru": "Органы, через которые водные животные получают растворённый в воде кислород."
+  },
+  "science.pulmoes": {
+    "pt": "Pulmões",
+    "ru": "Лёгкие",
+    "explanation_pt": "Órgãos respiratórios onde ocorrem trocas gasosas entre o ar e o sangue nos mamíferos.",
+    "explanation_ru": "Органы, где кислород переходит из воздуха в кровь, а углекислый газ выходит из крови в воздух."
+  },
+  "science.oxigenio-dissolvido": {
+    "pt": "Oxigénio dissolvido",
+    "ru": "Растворённый кислород",
+    "explanation_pt": "Oxigénio presente na água em forma dissolvida.",
+    "explanation_ru": "Кислород, который растворён в воде и который рыбы могут получать через жабры."
+  },
+  "science.capilares": {
+    "pt": "Capilares sanguíneos",
+    "ru": "Кровеносные капилляры",
+    "explanation_pt": "Vasos sanguíneos muito finos onde se fazem trocas de substâncias.",
+    "explanation_ru": "Очень тонкие сосуды, через стенки которых могут переходить газы и другие вещества."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.02.01": {
+    "title": "Respiração externa e respiração celular",
+    "url": "#aula/6/ciencias/respiracao-externa-e-celular-07",
+    "terms": [
+      "science.respiracao-externa",
+      "science.respiracao-celular",
+      "science.ventilacao",
+      "science.alveolos",
+      "science.trocas-gasosas",
+      "science.glicose"
+    ]
+  },
+  "CN6.02.02": {
+    "title": "O que muda no ar que respiramos?",
+    "url": "#aula/6/ciencias/ar-inspirado-e-expirado-08",
+    "terms": [
+      "science.ar-inspirado",
+      "science.ar-expirado",
+      "science.oxigenio",
+      "science.dioxido-carbono",
+      "science.azoto",
+      "science.respiracao-celular"
+    ]
+  },
+  "CN6.02.03": {
+    "title": "Brânquias e pulmões",
+    "url": "#aula/6/ciencias/branquias-e-pulmoes-09",
+    "terms": [
+      "science.branquias",
+      "science.pulmoes",
+      "science.oxigenio-dissolvido",
+      "science.capilares",
+      "science.alveolos",
+      "science.trocas-gasosas"
+    ]
+  }
+});
