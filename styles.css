@@ -227,3 +227,13 @@ footer { text-align: center; padding: 2rem 1rem; color: #5f5e50; }
 @media (max-width: 600px) {
   .home-lessons { grid-template-columns: 1fr; }
 }
+
+.hgp-atlas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+.hgp-atlas figure { margin: 0; min-width: 0; }
+.hgp-atlas img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #f6eee1; }
+.hgp-atlas figcaption { padding-block: .5rem; }
+.hgp-atlas figcaption p { margin-block: .35rem; }

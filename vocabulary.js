@@ -111,8 +111,9 @@ function vocabularyTask(word, type, alternatives, pendingDefinitions) {
   };
 }
 
-function renderVocabularyTrainer(seen = new Set()) {
-  const words = load("pt-words", []).filter(word => word.pt && word.explanation_pt);
+function renderVocabularyTrainer(seen = new Set(), scope = "") {
+  const source = scope ? hgpDictionaryWords(scope === "todas" ? undefined : scope) : load("pt-words", []);
+  const words = source.filter(word => word.pt && word.explanation_pt);
   const round = vocabularyRound(words, load(VOCABULARY_REVIEW_KEY, {}), seen);
   let position = 0;
   let correct = 0;
@@ -129,7 +130,7 @@ function renderVocabularyTrainer(seen = new Set()) {
            <button class="primary" type="button">Próxima ronda</button>`
         : "<p>Guarda palavras de uma aula para começares a treinar.</p>";
       card.querySelector("button")?.addEventListener("click", () => {
-        renderVocabularyTrainer(seen);
+        renderVocabularyTrainer(seen, scope);
         $("#page-heading").focus();
       });
       if (focus) card.querySelector("h2")?.focus();

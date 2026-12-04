@@ -31,6 +31,29 @@ const HGP_LESSONS = [
   }
 ].map(entry => ({ ...entry, year: "5", subject: "hgp" }));
 
+const HGP6_LESSONS = [{
+  id: "HGP6.01.01",
+  slug: "hgp6-01-01",
+  title: "Portugal e o mundo no século XVIII",
+  year: "6",
+  subject: "hgp"
+}];
+
+function renderHgpAtlas(atlas) {
+  if (!atlas?.length) return "";
+  return `<section aria-label="Atlas visual">
+    <h2>Atlas visual</h2>
+    <div class="hgp-atlas">${atlas.map(item => `<figure>
+      <a href="${safe(item.source)}"><img src="${safe(item.image)}" alt="${safe(item.title)}" loading="lazy"></a>
+      <figcaption>
+        <strong>${safe(item.title)}</strong>
+        <p>${safe(item.caption)}</p>
+        <small><a href="${safe(item.license)}">${safe(item.credit)}</a> · <a href="${safe(item.source)}">Fonte</a></small>
+      </figcaption>
+    </figure>`).join("")}</div>
+  </section>`;
+}
+
 const HGP_TOPIC = "A Península Ibérica — Passagem e fixação de povos";
 
 function renderHgpTopic() {
@@ -164,11 +187,13 @@ function renderHgpLesson(lesson, dictionary, area) {
     `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}</section>
     <section>
       <h2>O meu vocabulário</h2>
-      <dl>${terms.map(term => `<div class="term"><dt><strong>${safe(term.pt)}</strong> ${russian(term.ru, "span")}</dt>
+      <dl>${terms.map(term => `<div class="term"><dt><a href="${wordHash(term.id)}"><strong>${safe(term.pt)}</strong></a> ${russian(term.ru, "span")}</dt>
         <dd><p>${safe(term.explanation_pt)}</p>${russian(term.explanation_ru)}</dd></div>`).join("")}</dl>
       <button class="primary" type="button" id="add-words">Guardar palavras no dicionário</button>
       <p id="word-status" role="status"></p>
+      <p><a href="#dicionario/treinar/${safe(lesson.id)}">Treinar as palavras da aula</a></p>
     </section>
+    ${renderHgpAtlas(lesson.atlas)}
     ${section("Praticar", practice)}
     ${section("Verificar", checks)}`;
   area.querySelector("#add-words").addEventListener("click", () => saveWords(terms));

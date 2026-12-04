@@ -1,0 +1,481 @@
+{
+  "id": "HGP6.01.01",
+  "title": "Portugal e o mundo no século XVIII",
+  "terms": [
+    "geo.territorio-ultramarino",
+    "economy.circulacao-produtos",
+    "material.metal-precioso",
+    "economy.produto-manufaturado",
+    "economy.exploracao-mineira",
+    "politics.coroa-instituicao"
+  ],
+  "theory": [
+    {
+      "title": "O que vais aprender?",
+      "blocks": [
+        "- Situar o século XVIII no tempo histórico.\n- Identificar os principais espaços do império português.\n- Compreender a importância das ligações entre Portugal e outros continentes.\n- Relacionar a circulação de pessoas, produtos e riquezas com a economia portuguesa."
+      ]
+    },
+    {
+      "title": "O que já sabes?",
+      "blocks": [
+        "Em 1640, Portugal recuperou a sua independência política e iniciou a dinastia de Bragança.",
+        "Em 1668, a monarquia espanhola reconheceu a independência portuguesa.",
+        "Portugal manteve ligações com diferentes territórios de África, da Ásia e da América."
+      ]
+    },
+    {
+      "title": "1. Um novo século",
+      "blocks": [
+        "O século XVIII começou em 1701 e terminou em 1800.",
+        "Durante este período, Portugal continuou a ser uma monarquia.",
+        "Entre os principais monarcas portugueses deste século destacam-se:",
+        "- D. Pedro II.\n- D. João V.\n- D. José I.\n- D. Maria I.",
+        "O século XVIII foi marcado por importantes transformações económicas, políticas, sociais e culturais."
+      ]
+    },
+    {
+      "title": "2. Portugal e os territórios ultramarinos",
+      "blocks": [
+        "Portugal mantinha territórios e estabelecimentos comerciais em diferentes continentes.",
+        "Na América, destacava-se o Brasil.",
+        "Em África, existiam territórios e estabelecimentos portugueses em regiões como Angola, Moçambique e Cabo Verde.",
+        "Na Ásia, destacavam-se Goa, Macau e Timor.",
+        "A presença portuguesa não era igual em todos estes territórios. Existiam diferentes formas de administração, ocupação e controlo."
+      ]
+    },
+    {
+      "title": "3. A importância do oceano Atlântico",
+      "blocks": [
+        "O oceano Atlântico ligava Portugal a África e à América.",
+        "Através das rotas marítimas circulavam:",
+        "- Produtos agrícolas.\n- Metais preciosos.\n- Produtos manufaturados.\n- Pessoas.\n- Informações e conhecimentos.",
+        "Estas ligações contribuíam para o funcionamento da economia portuguesa.",
+        "Contudo, nem todas as pessoas participavam voluntariamente nestas deslocações. Muitas pessoas africanas eram capturadas, escravizadas e transportadas à força para outros territórios."
+      ]
+    },
+    {
+      "title": "4. O Brasil ganha importância",
+      "blocks": [
+        "Durante o século XVIII, o Brasil tornou-se particularmente importante para a economia portuguesa.",
+        "A produção de açúcar e a exploração de ouro contribuíram para o desenvolvimento das relações comerciais entre Portugal e o Brasil.",
+        "Parte das riquezas provenientes do Brasil era utilizada pela Coroa portuguesa.",
+        "Estas riquezas contribuíram também para financiar construções, atividades comerciais e despesas da monarquia."
+      ]
+    },
+    {
+      "title": "5. Permanências e mudanças",
+      "blocks": [
+        "Portugal continuava a ser uma monarquia com ligações a vários continentes.",
+        "Contudo, a importância económica dos diferentes territórios modificou-se ao longo do tempo.",
+        "O Brasil passou a desempenhar um papel cada vez mais importante na economia portuguesa."
+      ]
+    },
+    {
+      "title": "Resumo",
+      "blocks": [
+        "No século XVIII, Portugal mantinha ligações políticas e económicas com territórios de vários continentes. O oceano Atlântico desempenhava um papel fundamental na circulação de pessoas e produtos. O Brasil assumiu uma importância crescente na economia portuguesa, especialmente devido à produção agrícola e à exploração mineira.\n:::"
+      ]
+    }
+  ],
+  "atlas": [
+    {
+      "title": "Lisboa antes do terramoto de 1755",
+      "caption": "Gravura de J. Couse, c. 1755–1760. Biblioteca Nacional de Portugal.",
+      "credit": "J. Couse · Domínio público",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Lisbon_before_the_Earthquake.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Lisbon_before_the_Earthquake.jpg/500px-Lisbon_before_the_Earthquake.jpg"
+    },
+    {
+      "title": "Ouro Preto, Minas Gerais",
+      "caption": "Fotografia de 2009 da Igreja de São Francisco de Assis. A cidade cresceu na região mineira.",
+      "credit": "Iviemesquita · CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Igreja_em_Ouro_Preto.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Igreja_em_Ouro_Preto.jpg/500px-Igreja_em_Ouro_Preto.jpg"
+    },
+    {
+      "title": "Ilha de Moçambique",
+      "caption": "Fotografia de 2026 da Fortaleza de São Sebastião, na costa oriental de África.",
+      "credit": "IsabelCurunuja · CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fortaleza_de_S%C3%A3o_Sebasti%C3%A3o-_Ilha_de_Mo%C3%A7ambique.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Fortaleza_de_S%C3%A3o_Sebasti%C3%A3o-_Ilha_de_Mo%C3%A7ambique.jpg/500px-Fortaleza_de_S%C3%A3o_Sebasti%C3%A3o-_Ilha_de_Mo%C3%A7ambique.jpg"
+    },
+    {
+      "title": "Goa",
+      "caption": "Fotografia de 2019 da Basílica do Bom Jesus, em Goa, na Índia.",
+      "credit": "Rupeshsarkar · CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_Bom_Jesus_1%2C_Old_Goa.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Basilica_of_Bom_Jesus_1%2C_Old_Goa.jpg/500px-Basilica_of_Bom_Jesus_1%2C_Old_Goa.jpg"
+    }
+  ],
+  "activities": [
+    {
+      "id": "HGP6.01.01.E01",
+      "prompt": "Localizar os territórios",
+      "prompt_ru": "Соотнеси территории с частями света.",
+      "parts": [
+        {
+          "id": "E01.P01",
+          "prompt": "Brasil",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "América"
+          ],
+          "explanation": "O Brasil situa-se na América do Sul.",
+          "points": 1
+        },
+        {
+          "id": "E01.P02",
+          "prompt": "Angola",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Angola situa-se na costa ocidental de África.",
+          "points": 1
+        },
+        {
+          "id": "E01.P03",
+          "prompt": "Moçambique",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Moçambique situa-se na costa oriental de África.",
+          "points": 1
+        },
+        {
+          "id": "E01.P04",
+          "prompt": "Cabo Verde",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Cabo Verde é um arquipélago ao largo da costa ocidental de África.",
+          "points": 1
+        },
+        {
+          "id": "E01.P05",
+          "prompt": "Goa",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "Ásia"
+          ],
+          "explanation": "Goa situa-se na Índia, no sul da Ásia.",
+          "points": 1
+        },
+        {
+          "id": "E01.P06",
+          "prompt": "Macau",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "Ásia"
+          ],
+          "explanation": "Macau situa-se na costa sul da China, na Ásia.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.E02",
+      "prompt": "Permanência ou mudança?",
+      "prompt_ru": "Определи, что сохранилось, а что изменилось.",
+      "parts": [
+        {
+          "id": "E02.P01",
+          "prompt": "Portugal continuou a ser uma monarquia.",
+          "options": [
+            "Permanência",
+            "Mudança"
+          ],
+          "answers": [
+            "Permanência"
+          ],
+          "explanation": "A forma de governo manteve-se.",
+          "points": 1
+        },
+        {
+          "id": "E02.P02",
+          "prompt": "O Brasil ganhou importância na economia portuguesa.",
+          "options": [
+            "Permanência",
+            "Mudança"
+          ],
+          "answers": [
+            "Mudança"
+          ],
+          "explanation": "O peso económico do Brasil aumentou.",
+          "points": 1
+        },
+        {
+          "id": "E02.P03",
+          "prompt": "O Atlântico continuou a ligar Portugal a África e à América.",
+          "options": [
+            "Permanência",
+            "Mudança"
+          ],
+          "answers": [
+            "Permanência"
+          ],
+          "explanation": "As redes marítimas continuaram a funcionar.",
+          "points": 1
+        },
+        {
+          "id": "E02.P04",
+          "prompt": "A exploração do ouro cresceu na região de Minas Gerais.",
+          "options": [
+            "Permanência",
+            "Mudança"
+          ],
+          "answers": [
+            "Mudança"
+          ],
+          "explanation": "A mineração ganhou peso na economia colonial.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V01",
+      "prompt": "Os limites do século XVIII",
+      "prompt_ru": "Выбери годы начала и конца XVIII века.",
+      "parts": [
+        {
+          "id": "V01.P01",
+          "prompt": "Que datas delimitam o século XVIII?",
+          "options": [
+            "1700–1799",
+            "1701–1800",
+            "1801–1900"
+          ],
+          "answers": [
+            "1701–1800"
+          ],
+          "explanation": "Os séculos começam no ano terminado em 01; o século XVIII termina em 1800.",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V02",
+      "prompt": "Territórios e continentes",
+      "prompt_ru": "Укажи части света.",
+      "parts": [
+        {
+          "id": "V02.P01",
+          "prompt": "Angola",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Angola situa-se na costa ocidental de África.",
+          "points": 1
+        },
+        {
+          "id": "V02.P02",
+          "prompt": "Moçambique",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Moçambique situa-se na costa oriental de África.",
+          "points": 1
+        },
+        {
+          "id": "V02.P03",
+          "prompt": "Cabo Verde",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "África"
+          ],
+          "explanation": "Cabo Verde é um arquipélago ao largo da costa ocidental de África.",
+          "points": 1
+        },
+        {
+          "id": "V02.P04",
+          "prompt": "Goa",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "Ásia"
+          ],
+          "explanation": "Goa situa-se na Índia, no sul da Ásia.",
+          "points": 1
+        },
+        {
+          "id": "V02.P05",
+          "prompt": "Macau",
+          "options": [
+            "África",
+            "América",
+            "Ásia"
+          ],
+          "answers": [
+            "Ásia"
+          ],
+          "explanation": "Macau situa-se na costa sul da China, na Ásia.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V03",
+      "prompt": "A importância do Atlântico",
+      "prompt_ru": "Почему Атлантический океан был важен?",
+      "parts": [
+        {
+          "id": "V03.P01",
+          "prompt": "Qual era uma função das rotas atlânticas?",
+          "options": [
+            "Ligavam Portugal a África e à América",
+            "Eram usadas apenas na pesca costeira",
+            "Impediam a circulação de produtos"
+          ],
+          "answers": [
+            "Ligavam Portugal a África e à América"
+          ],
+          "explanation": "As rotas atlânticas transportavam pessoas, mercadorias e informações entre continentes.",
+          "points": 3,
+          "term": "economy.circulacao-produtos"
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V04",
+      "prompt": "Classificar os produtos",
+      "prompt_ru": "К какому виду относится каждый товар?",
+      "parts": [
+        {
+          "id": "V04.P01",
+          "prompt": "Ouro",
+          "options": [
+            "Metal precioso",
+            "Produto manufaturado",
+            "Produto agrícola"
+          ],
+          "answers": [
+            "Metal precioso"
+          ],
+          "explanation": "O ouro é um metal precioso.",
+          "points": 1,
+          "term": "material.metal-precioso"
+        },
+        {
+          "id": "V04.P02",
+          "prompt": "Tecido de algodão",
+          "options": [
+            "Metal precioso",
+            "Produto manufaturado",
+            "Produto agrícola"
+          ],
+          "answers": [
+            "Produto manufaturado"
+          ],
+          "explanation": "O tecido é produzido pela transformação de uma matéria-prima.",
+          "points": 1,
+          "term": "economy.produto-manufaturado"
+        },
+        {
+          "id": "V04.P03",
+          "prompt": "Cana-de-açúcar",
+          "options": [
+            "Metal precioso",
+            "Produto manufaturado",
+            "Produto agrícola"
+          ],
+          "answers": [
+            "Produto agrícola"
+          ],
+          "explanation": "A cana-de-açúcar é uma planta cultivada.",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V05",
+      "prompt": "A importância económica do Brasil",
+      "prompt_ru": "Какие виды деятельности усилили значение Бразилии?",
+      "parts": [
+        {
+          "id": "V05.P01",
+          "prompt": "Quais foram duas atividades importantes no Brasil colonial?",
+          "options": [
+            "Produção de açúcar e exploração de ouro",
+            "Produção de automóveis e extração de petróleo",
+            "Produção de seda e exploração de carvão"
+          ],
+          "answers": [
+            "Produção de açúcar e exploração de ouro"
+          ],
+          "explanation": "O açúcar e o ouro tiveram um papel central nas relações económicas com Portugal.",
+          "points": 3,
+          "term": "economy.exploracao-mineira"
+        }
+      ]
+    },
+    {
+      "id": "HGP6.01.01.V06",
+      "prompt": "Reconhecer uma mudança",
+      "prompt_ru": "Выбери пример перемены.",
+      "parts": [
+        {
+          "id": "V06.P01",
+          "prompt": "Qual destas situações representa uma mudança no século XVIII?",
+          "options": [
+            "Portugal continuou a ser uma monarquia",
+            "O Atlântico continuou a servir de ligação marítima",
+            "O Brasil ganhou peso na economia portuguesa"
+          ],
+          "answers": [
+            "O Brasil ganhou peso na economia portuguesa"
+          ],
+          "explanation": "O peso económico do Brasil aumentou; as outras frases descrevem continuidades.",
+          "points": 3
+        }
+      ]
+    }
+  ]
+}

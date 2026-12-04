@@ -6,6 +6,8 @@
   <title>{{ page.title | escape }} · A Minha Escola</title>
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/hgp6/reading.css' | relative_url }}">
+  <script src="{{ '/hgp-vocabulary-data.js' | relative_url }}?v=hgp-dictionary-1" defer></script>
+  <script src="{{ '/hgp-reading-vocabulary.js' | relative_url }}?v=hgp-dictionary-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#page-heading">Saltar para o conteúdo</a>
@@ -29,6 +31,10 @@
       <h1 id="page-heading">{{ page.title | escape }}</h1>
       {% if page.notice %}<p class="muted">{{ page.notice | escape }}</p>{% endif %}
       {{ content }}
+      {% if page.lesson_id %}
+      <aside id="reading-vocabulary" data-lesson="{{ page.lesson_id | escape }}" data-root="{{ '/' | relative_url }}"></aside>
+      {% endif %}
+
     </article>
   </main>
   <footer>Projeto educativo em desenvolvimento · 2026</footer>

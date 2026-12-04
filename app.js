@@ -17,7 +17,7 @@ const LESSONS = [{
   subject: "matematica",
   slug: "fracoes-introducao",
   title: "Frações: partes de um todo"
-}, ...HGP_LESSONS];
+}, ...HGP_LESSONS, ...HGP6_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -46,6 +46,7 @@ if (!YEARS.includes(year)) year = "5";
 let mode = load("pt-mode", null);
 if (mode !== "pt" && mode !== "ru") mode = null;
 let renderId = 0;
+let dictionaryView = new AbortController();
 
 const page = $("#page");
 const dialog = $("#mode-dialog");
@@ -60,6 +61,7 @@ const russian = (value, tag = "p") => value
 
 function applyMode() {
   page.dataset.mode = mode || "pt";
+  page.dispatchEvent(new Event("dictionarymodechange"));
   modeButton.textContent = mode ? `Apoio linguístico · ${MODE_LABELS[mode]}` : "Apoio linguístico";
   dialog.querySelectorAll("[data-mode]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
@@ -119,24 +121,12 @@ function renderCatalog() {
         ${year === "5" && id === "hgp"
           ? lessonMenu("hgp", HGP_TOPIC, "Escolher uma aula")
           : year === "6" && id === "hgp"
-          ? '<a class="action" href="./hgp6/?v=aulas">Escolher tema e aula</a>'
+          ? '<a class="action" href="./hgp6/">Escolher tema e aula</a>'
           : lessons.length ? lessons.map(entry =>
           `<a class="action" href="${lessonLink(entry)}">${safe(entry.title)}</a>`
         ).join("") : '<p class="muted">Em preparação</p>'}
       </article>`;
     }).join("")}</div>`;
-}
-
-function renderWords() {
-  const words = load("pt-words", []);
-  return `${heading("O meu dicionário")}
-    <p class="muted">Guarda palavras das aulas neste dispositivo.</p>
-    ${words.some(word => word.explanation_pt) ? `<a class="action" href="#dicionario/treinar">Treinar vocabulário</a>` : ""}
-    ${words.length ? `<ul class="word-grid">${words.map(word =>
-      `<li class="word"><strong>${safe(word.pt)}</strong>
-        ${word.explanation_pt ? `<p>${safe(word.explanation_pt)}</p>` : ""}
-        ${russian(word.ru, "span")}${russian(word.explanation_ru)}</li>`
-    ).join("")}</ul>` : '<p class="muted">Ainda não guardaste palavras.</p>'}`;
 }
 
 function saveWords(vocabulary, announce = true) {
@@ -222,6 +212,8 @@ async function openLesson(entry, currentRender) {
 
 function renderRoute(focus = true) {
   const currentRender = ++renderId;
+  dictionaryView.abort();
+  dictionaryView = new AbortController();
   const hash = location.hash.slice(1) || "inicio";
   const [route, selectedYear, subject, slug, ...extra] = hash.split("/");
   const entry = route === "aula" && !extra.length && LESSONS.find(lesson =>
@@ -259,19 +251,21 @@ function renderRoute(focus = true) {
     year = entry.year;
     save("pt-year", year);
     const subjectName = SUBJECTS.find(([id]) => id === entry.subject)[1];
-    page.innerHTML = `<a href="${entry.subject === "hgp" ? hgpLink : catalogLink(year)}">
+    page.innerHTML = `<a href="${entry.subject === "hgp" && year === "5" ? hgpLink : entry.subject === "hgp" ? "./hgp6/?v=aulas#tema-01" : catalogLink(year)}">
       ${entry.subject === "hgp" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
       <article class="panel">
-        <p class="tag">${safe(subjectName)} · ${yearLabel(year)} · demonstração</p>
+        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" ? " · demonstração" : ""}</p>
         ${heading(entry.title)}
         <div id="lesson"><p role="status">A carregar…</p></div>
       </article>`;
     openLesson(entry, currentRender);
   } else if (hash === "dicionario") {
-    page.innerHTML = renderWords();
-  } else if (hash === "dicionario/treinar") {
-    active = "dicionario";
-    renderVocabularyTrainer();
+    renderDictionary();
+  } else if (route === "dicionario" && selectedYear === "palavra" && subject && !slug) {
+    renderDictionaryWord(subject);
+  } else if (route === "dicionario" && selectedYear === "treinar" && !slug) {
+    const scope = subject === "todas" || Object.hasOwn(HGP_WORD_LESSONS, subject) ? subject : "";
+    renderVocabularyTrainer(new Set(), scope);
   } else if (hash === "sobre") {
     page.innerHTML = `<section class="panel">${heading("Sobre o projeto")}
       <p>Plataforma educativa independente em desenvolvimento. Os materiais são originais e sujeitos a revisão pedagógica. As Aprendizagens Essenciais são a referência curricular; a sequência dos temas será organizada com apoio de outras fontes educativas, sem reprodução dos seus conteúdos.</p>
