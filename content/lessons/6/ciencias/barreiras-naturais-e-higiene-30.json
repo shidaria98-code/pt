@@ -1,0 +1,123 @@
+{
+  "id": "CN6.08.03",
+  "title": "Como se protege o organismo?",
+  "theory": [
+    {
+      "title": "Barreiras naturais",
+      "blocks": [
+        "A pele intacta dificulta a entrada de microrganismos. Nas vias respiratórias, o muco retém partículas e os cílios ajudam a deslocar o muco. No estômago, a acidez dificulta a sobrevivência de muitos microrganismos."
+      ]
+    },
+    {
+      "title": "Quando a barreira é ultrapassada",
+      "blocks": [
+        "O organismo tem outras formas de defesa. Alguns glóbulos brancos reconhecem e ajudam a combater agentes que ultrapassam as barreiras. A exposição a um agente não significa, por si só, que se desenvolva uma doença."
+      ]
+    },
+    {
+      "title": "Onde entra a higiene?",
+      "blocks": [
+        "Lavar as mãos com água e sabão antes de comer ou depois de usar a casa de banho ajuda a remover sujidade e microrganismos e a reduzir a sua transferência. A higiene complementa as barreiras do corpo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.barreira-natural",
+    "science.muco",
+    "science.cilios-respiratorios",
+    "science.higiene"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é uma barreira natural exterior do corpo?",
+          "options": [
+            "Pele intacta",
+            "Fecho da mochila",
+            "Sabão"
+          ],
+          "answers": [
+            "Pele intacta"
+          ],
+          "explanation": "A pele intacta dificulta a entrada de microrganismos."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que estruturas ajudam a deslocar o muco nas vias respiratórias?",
+          "options": [
+            "Cílios respiratórios",
+            "Dentes",
+            "Alvéolos"
+          ],
+          "answers": [
+            "Cílios respiratórios"
+          ],
+          "explanation": "Os cílios movem-se e ajudam a transportar o muco.",
+          "term": "science.cilios-respiratorios"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da secreção que retém partículas nas vias respiratórias.",
+          "options": null,
+          "answers": [
+            "muco"
+          ],
+          "explanation": "O muco retém partículas.",
+          "term": "science.muco"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Antes de comer com as mãos, o que ajuda a reduzir a transferência de microrganismos?",
+          "options": [
+            "Lavar as mãos com água e sabão.",
+            "Limpar só a embalagem.",
+            "Esperar que as mãos sequem sem as lavar."
+          ],
+          "answers": [
+            "Lavar as mãos com água e sabão."
+          ],
+          "explanation": "A lavagem ajuda a remover microrganismos das mãos."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é uma barreira química natural do corpo?",
+          "options": [
+            "Acidez do estômago",
+            "Movimento das costelas",
+            "Cor da pele"
+          ],
+          "answers": [
+            "Acidez do estômago"
+          ],
+          "explanation": "A acidez dificulta a sobrevivência de muitos microrganismos."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual das frases distingue uma barreira natural de um hábito de higiene?",
+          "options": [
+            "A pele intacta é uma barreira; lavar as mãos é um hábito de higiene.",
+            "A pele intacta é um hábito; lavar as mãos é um órgão.",
+            "As duas são estruturas do estômago."
+          ],
+          "answers": [
+            "A pele intacta é uma barreira; lavar as mãos é um hábito de higiene."
+          ],
+          "explanation": "As estruturas do corpo e os hábitos de higiene complementam-se."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Кожа защищает организм снаружи. В дыхательных путях слизь задерживает частицы, а реснички помогают продвигать её. Мытьё рук с мылом помогает уменьшить перенос микробов."
+}

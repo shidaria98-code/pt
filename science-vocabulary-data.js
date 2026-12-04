@@ -1574,3 +1574,166 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.08.01",
+    "slug": "microscopio-e-mundo-invisivel-28",
+    "title": "O microscópio e o mundo invisível",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Explicar como a evolução do microscópio permitiu novas observações"
+    }
+  },
+  {
+    "id": "CN6.08.02",
+    "slug": "microrganismos-e-microbiota-29",
+    "title": "Microrganismos: diversidade e microbiota",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Distinguir grupos de microrganismos e comparar comensais e patogénicos"
+    }
+  },
+  {
+    "id": "CN6.08.03",
+    "slug": "barreiras-naturais-e-higiene-30",
+    "title": "Como se protege o organismo?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=17",
+      "target": "Relacionar as barreiras naturais e os hábitos de higiene com a prevenção de infeções"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.microscopio-otico": {
+    "pt": "Microscópio ótico",
+    "ru": "Световой микроскоп",
+    "explanation_pt": "Instrumento que usa luz e lentes para observar objetos muito pequenos.",
+    "explanation_ru": "Прибор, который использует свет и линзы, чтобы рассмотреть очень мелкие объекты."
+  },
+  "science.microscopio-eletronico": {
+    "pt": "Microscópio eletrónico",
+    "ru": "Электронный микроскоп",
+    "explanation_pt": "Instrumento que usa eletrões para produzir imagens com elevada resolução.",
+    "explanation_ru": "Прибор, который использует электроны, чтобы получить изображение с очень мелкими деталями."
+  },
+  "science.ampliacao": {
+    "pt": "Ampliação",
+    "ru": "Увеличение",
+    "explanation_pt": "Relação entre o tamanho aparente da imagem e o tamanho do objeto.",
+    "explanation_ru": "Показывает, во сколько раз изображение кажется больше объекта."
+  },
+  "science.resolucao-microscopio": {
+    "pt": "Resolução",
+    "ru": "Разрешение микроскопа",
+    "explanation_pt": "Capacidade de distinguir dois pormenores próximos como separados.",
+    "explanation_ru": "Способность прибора показать две близкие детали как отдельные."
+  },
+  "science.microrganismo": {
+    "pt": "Microrganismo",
+    "ru": "Микроорганизм",
+    "explanation_pt": "Organismo geralmente demasiado pequeno para ser observado a olho nu.",
+    "explanation_ru": "Организм, который обычно слишком мал, чтобы увидеть его без микроскопа."
+  },
+  "science.bacteria": {
+    "pt": "Bactéria",
+    "ru": "Бактерия",
+    "explanation_pt": "Microrganismo unicelular sem núcleo delimitado por membrana.",
+    "explanation_ru": "Одноклеточный микроорганизм, у которого нет ядра, отделённого мембраной."
+  },
+  "science.levedura": {
+    "pt": "Levedura",
+    "ru": "Дрожжи",
+    "explanation_pt": "Fungo constituído por uma única célula.",
+    "explanation_ru": "Одноклеточный гриб."
+  },
+  "science.bolor": {
+    "pt": "Bolor",
+    "ru": "Плесень",
+    "explanation_pt": "Fungo que geralmente forma estruturas filamentosas.",
+    "explanation_ru": "Гриб, который обычно растёт в виде тонких нитей."
+  },
+  "science.microbiota": {
+    "pt": "Microbiota",
+    "ru": "Микробиота",
+    "explanation_pt": "Comunidade de microrganismos que vivem num determinado ambiente.",
+    "explanation_ru": "Сообщество микроорганизмов в определённом месте, например на коже или в кишечнике."
+  },
+  "science.comensal": {
+    "pt": "Comensal",
+    "ru": "Комменсал",
+    "explanation_pt": "Organismo que beneficia da relação sem causar prejuízo ao hospedeiro nessa situação.",
+    "explanation_ru": "Организм, который получает пользу и в этих условиях не причиняет вреда хозяину."
+  },
+  "science.patogenico": {
+    "pt": "Patogénico",
+    "ru": "Патогенный",
+    "explanation_pt": "Capaz de causar doença.",
+    "explanation_ru": "Способный вызвать заболевание."
+  },
+  "science.barreira-natural": {
+    "pt": "Barreira natural",
+    "ru": "Естественный барьер",
+    "explanation_pt": "Estrutura ou condição do organismo que dificulta a entrada ou sobrevivência de microrganismos.",
+    "explanation_ru": "Защита организма, которая мешает микроорганизмам попасть внутрь или выжить."
+  },
+  "science.muco": {
+    "pt": "Muco",
+    "ru": "Слизь",
+    "explanation_pt": "Secreção que, nas vias respiratórias, ajuda a reter partículas.",
+    "explanation_ru": "Выделение, которое в дыхательных путях помогает задерживать частицы."
+  },
+  "science.cilios-respiratorios": {
+    "pt": "Cílios respiratórios",
+    "ru": "Реснички дыхательных путей",
+    "explanation_pt": "Estruturas móveis de certas células que ajudam a deslocar o muco nas vias respiratórias.",
+    "explanation_ru": "Подвижные выросты клеток, которые помогают перемещать слизь по дыхательным путям."
+  },
+  "science.higiene": {
+    "pt": "Higiene",
+    "ru": "Гигиена",
+    "explanation_pt": "Conjunto de hábitos que ajudam a proteger a saúde, como lavar as mãos.",
+    "explanation_ru": "Привычки, которые помогают защищать здоровье, например мытьё рук."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.08.01": {
+    "title": "O microscópio e o mundo invisível",
+    "url": "#aula/6/ciencias/microscopio-e-mundo-invisivel-28",
+    "terms": [
+      "science.microscopio-otico",
+      "science.microscopio-eletronico",
+      "science.ampliacao",
+      "science.resolucao-microscopio"
+    ]
+  },
+  "CN6.08.02": {
+    "title": "Microrganismos: diversidade e microbiota",
+    "url": "#aula/6/ciencias/microrganismos-e-microbiota-29",
+    "terms": [
+      "science.microrganismo",
+      "science.bacteria",
+      "science.levedura",
+      "science.bolor",
+      "science.microbiota",
+      "science.comensal",
+      "science.patogenico"
+    ]
+  },
+  "CN6.08.03": {
+    "title": "Como se protege o organismo?",
+    "url": "#aula/6/ciencias/barreiras-naturais-e-higiene-30",
+    "terms": [
+      "science.barreira-natural",
+      "science.muco",
+      "science.cilios-respiratorios",
+      "science.higiene"
+    ]
+  }
+});
