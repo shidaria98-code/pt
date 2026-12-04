@@ -1,0 +1,127 @@
+{
+  "id": "CN6.06.01",
+  "title": "Puberdade: o que muda no corpo?",
+  "theory": [
+    {
+      "title": "O que é a puberdade?",
+      "blocks": [
+        "A puberdade é uma etapa do desenvolvimento. Alterações na produção de hormonas contribuem para o crescimento e para a maturação dos órgãos do sistema reprodutor. As mudanças podem começar em idades diferentes e não acontecem todas ao mesmo tempo."
+      ]
+    },
+    {
+      "title": "Dois tipos de características",
+      "blocks": [
+        "Os caracteres sexuais primários correspondem às estruturas do sistema reprodutor, como os ovários e os testículos. Estas estruturas já existem antes da puberdade e amadurecem durante esta etapa.",
+        "Os caracteres sexuais secundários são características do corpo que se tornam mais visíveis durante a puberdade, como o desenvolvimento das mamas, o aparecimento de pelos nas axilas ou mudanças na voz."
+      ]
+    },
+    {
+      "title": "Compara dois exemplos",
+      "blocks": [
+        "Se a voz fica mais grave, mudou uma característica secundária. Quando os testículos começam a produzir espermatozoides, está a amadurecer um órgão associado aos caracteres primários. Há mudanças que podem ocorrer em pessoas com anatomias diferentes, como o crescimento dos pelos nas axilas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.puberdade",
+    "science.hormonas",
+    "science.caracteres-primarios",
+    "science.caracteres-secundarios"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que estruturas são exemplos de caracteres sexuais primários?",
+          "options": [
+            "Ovários e testículos",
+            "Pelos das axilas",
+            "Mudanças na voz"
+          ],
+          "answers": [
+            "Ovários e testículos"
+          ],
+          "explanation": "Os ovários e os testículos fazem parte do sistema reprodutor.",
+          "term": "science.caracteres-primarios"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que mudança é um exemplo de caráter sexual secundário?",
+          "options": [
+            "O desenvolvimento das mamas.",
+            "A presença de ovários antes da puberdade.",
+            "A presença de testículos antes da puberdade."
+          ],
+          "answers": [
+            "O desenvolvimento das mamas."
+          ],
+          "explanation": "É uma mudança corporal que se torna visível na puberdade.",
+          "term": "science.caracteres-secundarios"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da etapa em que o sistema reprodutor amadurece.",
+          "options": null,
+          "answers": [
+            "puberdade"
+          ],
+          "explanation": "Na puberdade ocorrem mudanças hormonais e físicas.",
+          "term": "science.puberdade"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Se duas pessoas da mesma idade estão em fases diferentes da puberdade, que conclusão é adequada?",
+          "options": [
+            "As mudanças têm sempre de começar no mesmo dia.",
+            "O início e o ritmo podem variar.",
+            "Uma delas não terá outras mudanças."
+          ],
+          "answers": [
+            "O início e o ritmo podem variar."
+          ],
+          "explanation": "As alterações da puberdade não seguem um calendário igual para todas as pessoas."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destas afirmações descreve o papel das hormonas?",
+          "options": [
+            "Funcionam como sinais que ajudam a regular mudanças no corpo.",
+            "São órgãos que transportam células reprodutoras.",
+            "São pelos que crescem durante a puberdade."
+          ],
+          "answers": [
+            "Funcionam como sinais que ajudam a regular mudanças no corpo."
+          ],
+          "explanation": "As hormonas transmitem sinais a órgãos e tecidos.",
+          "term": "science.hormonas"
+        },
+        {
+          "id": "p3",
+          "prompt": "A voz torna-se mais grave. Como se classifica esta mudança?",
+          "options": [
+            "Caráter sexual primário",
+            "Caráter sexual secundário",
+            "Formação de um órgão reprodutor"
+          ],
+          "answers": [
+            "Caráter sexual secundário"
+          ],
+          "explanation": "É uma mudança na voz associada à puberdade.",
+          "term": "science.caracteres-secundarios"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Первичные половые признаки связаны со строением репродуктивных органов. Вторичные признаки становятся заметнее в период полового созревания. Начало и темп изменений у разных людей различаются."
+}

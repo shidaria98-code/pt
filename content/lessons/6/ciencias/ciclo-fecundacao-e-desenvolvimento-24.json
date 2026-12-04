@@ -1,0 +1,135 @@
+{
+  "id": "CN6.06.03",
+  "title": "Do ciclo menstrual ao início do desenvolvimento",
+  "theory": [
+    {
+      "title": "O ciclo menstrual e a ovulação",
+      "blocks": [
+        "O primeiro dia da menstruação marca o início de um ciclo. Ao longo do ciclo, o revestimento interno do útero, o endométrio, altera-se. A ovulação é a libertação de um ovócito por um ovário. O período fértil inclui vários dias em torno da ovulação: os espermatozoides podem sobreviver durante alguns dias e o ovócito pode ser fecundado durante um intervalo curto após ser libertado. O dia da ovulação pode variar entre ciclos."
+      ]
+    },
+    {
+      "title": "Da fecundação à nidação",
+      "blocks": [
+        "A fecundação é a união de um espermatozoide com um ovócito e ocorre geralmente numa trompa uterina. Forma-se o zigoto, que começa a dividir-se. O embrião em desenvolvimento segue para o útero. Alguns dias depois, a nidação pode ocorrer quando o embrião se implanta no endométrio."
+      ]
+    },
+    {
+      "title": "Como o embrião se desenvolve no útero",
+      "blocks": [
+        "A placenta permite trocas entre a circulação da pessoa grávida e a do embrião ou feto. O cordão umbilical liga o embrião ou feto à placenta. O saco amniótico envolve-o e contém líquido amniótico, que ajuda a amortecer impactos."
+      ]
+    }
+  ],
+  "terms": [
+    "science.ciclo-menstrual",
+    "science.ovulacao",
+    "science.periodo-fertil",
+    "science.fecundacao",
+    "science.endometrio",
+    "science.nidacao",
+    "science.placenta",
+    "science.cordao-umbilical",
+    "science.saco-amniotico",
+    "science.ovocito",
+    "science.espermatozoide",
+    "science.trompas-uterinas",
+    "science.utero"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que acontecimento marca o primeiro dia do ciclo menstrual?",
+          "options": [
+            "Início da menstruação",
+            "Nidação",
+            "Formação da placenta"
+          ],
+          "answers": [
+            "Início da menstruação"
+          ],
+          "explanation": "Por convenção, o primeiro dia da menstruação é o primeiro dia do ciclo.",
+          "term": "science.ciclo-menstrual"
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde ocorre geralmente a fecundação?",
+          "options": [
+            "Numa trompa uterina",
+            "Na bexiga",
+            "No endométrio"
+          ],
+          "answers": [
+            "Numa trompa uterina"
+          ],
+          "explanation": "A união entre o espermatozoide e o ovócito ocorre geralmente numa trompa uterina."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do processo de implantação do embrião no útero.",
+          "options": null,
+          "answers": [
+            "nidação",
+            "implantação"
+          ],
+          "explanation": "A nidação é a implantação do embrião no endométrio.",
+          "term": "science.nidacao"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a sequência correta?",
+          "options": [
+            "Ovulação → fecundação → nidação",
+            "Nidação → ovulação → fecundação",
+            "Fecundação → nidação → ovulação"
+          ],
+          "answers": [
+            "Ovulação → fecundação → nidação"
+          ],
+          "explanation": "O ovócito é libertado antes de poder ser fecundado. A implantação ocorre depois."
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque podem ser férteis alguns dias antes da ovulação?",
+          "options": [
+            "Os espermatozoides podem sobreviver alguns dias.",
+            "O embrião já se implantou no útero.",
+            "A placenta liberta um ovócito."
+          ],
+          "answers": [
+            "Os espermatozoides podem sobreviver alguns dias."
+          ],
+          "explanation": "Podem estar presentes quando ocorre a ovulação.",
+          "term": "science.periodo-fertil"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que estrutura liga o embrião ou feto à placenta?",
+          "options": [
+            "Cordão umbilical",
+            "Trompa uterina",
+            "Endométrio"
+          ],
+          "answers": [
+            "Cordão umbilical"
+          ],
+          "explanation": "O cordão contém vasos que fazem a ligação à placenta.",
+          "term": "science.cordao-umbilical"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Овуляция — выход яйцеклетки из яичника. Оплодотворение — слияние яйцеклетки и сперматозоида, обычно в маточной трубе. Имплантация происходит позже: развивающийся эмбрион прикрепляется к слизистой матки."
+}

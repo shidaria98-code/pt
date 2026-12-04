@@ -1,0 +1,128 @@
+{
+  "id": "CN6.06.02",
+  "title": "Os sistemas reprodutores humanos",
+  "theory": [
+    {
+      "title": "Sistema reprodutor feminino",
+      "blocks": [
+        "Os ovários contêm ovócitos e produzem hormonas. Na ovulação, um ovário liberta um ovócito. As trompas uterinas podem recebê-lo e conduzi-lo em direção ao útero. O útero é um órgão muscular onde um embrião se pode desenvolver. O colo do útero liga o útero à vagina, um canal que comunica com o exterior. A vulva corresponde ao conjunto dos órgãos genitais externos."
+      ]
+    },
+    {
+      "title": "Sistema reprodutor masculino",
+      "blocks": [
+        "Os testículos produzem espermatozoides e hormonas. Os espermatozoides amadurecem nos epidídimos e podem seguir pelos canais deferentes. Líquidos produzidos por glândulas, como as vesículas seminais e a próstata, juntam-se aos espermatozoides para formar o sémen. A uretra percorre o pénis e permite a saída do sémen."
+      ]
+    },
+    {
+      "title": "Compara pela função",
+      "blocks": [
+        "- Produção de espermatozoides: testículos.\n- Libertação de um ovócito na ovulação: ovário.\n- Transporte em direção ao útero: trompa uterina.\n- Possível desenvolvimento do embrião: útero."
+      ]
+    }
+  ],
+  "terms": [
+    "science.ovarios",
+    "science.testiculos",
+    "science.ovocito",
+    "science.espermatozoide",
+    "science.trompas-uterinas",
+    "science.utero",
+    "science.hormonas",
+    "science.uretra"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que órgãos se produzem os espermatozoides?",
+          "options": [
+            "Ovários",
+            "Testículos",
+            "Vesículas seminais"
+          ],
+          "answers": [
+            "Testículos"
+          ],
+          "explanation": "Os espermatozoides são produzidos nos testículos.",
+          "term": "science.testiculos"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que estrutura pode receber o ovócito depois da ovulação?",
+          "options": [
+            "Trompa uterina",
+            "Uretra",
+            "Canal deferente"
+          ],
+          "answers": [
+            "Trompa uterina"
+          ],
+          "explanation": "A trompa pode receber o ovócito e conduzi-lo em direção ao útero."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do órgão em que se pode desenvolver um embrião.",
+          "options": null,
+          "answers": [
+            "útero"
+          ],
+          "explanation": "O útero é o órgão muscular onde o embrião se pode desenvolver.",
+          "term": "science.utero"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Onde amadurecem os espermatozoides após serem produzidos?",
+          "options": [
+            "Nos epidídimos",
+            "Na próstata",
+            "Nas trompas uterinas"
+          ],
+          "answers": [
+            "Nos epidídimos"
+          ],
+          "explanation": "Os espermatozoides amadurecem nos epidídimos antes de poderem seguir pelos canais deferentes."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a relação correta entre ovário e ovócito?",
+          "options": [
+            "Um ovário pode libertar um ovócito.",
+            "Um ovócito transporta um ovário.",
+            "O ovário é um canal de passagem do sémen."
+          ],
+          "answers": [
+            "Um ovário pode libertar um ovócito."
+          ],
+          "explanation": "A libertação do ovócito pelo ovário ocorre na ovulação.",
+          "term": "science.ovarios"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual destas estruturas armazena temporariamente urina?",
+          "options": [
+            "Útero",
+            "Bexiga",
+            "Trompa uterina"
+          ],
+          "answers": [
+            "Bexiga"
+          ],
+          "explanation": "A bexiga pertence ao sistema urinário. O útero e as trompas pertencem ao sistema reprodutor."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Яичники (ovários) содержат яйцеклетки, а яички (testículos) образуют сперматозоиды. Матка (útero) — орган, в котором может развиваться эмбрион."
+}
