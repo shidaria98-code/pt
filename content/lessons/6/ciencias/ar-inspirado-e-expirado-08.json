@@ -1,0 +1,129 @@
+{
+  "id": "CN6.02.02",
+  "title": "O que muda no ar que respiramos?",
+  "theory": [
+    {
+      "title": "Lê os valores",
+      "blocks": [
+        "Compara as percentagens aproximadas num exemplo de respiração tranquila. Os valores variam e as linhas seguintes mostram apenas três dos gases presentes no ar.",
+        "- Azoto: cerca de 78% no ar inspirado e de 78% no ar expirado.\n- Oxigénio: cerca de 21% no ar inspirado e de 16% no ar expirado.\n- Dióxido de carbono: cerca de 0,04% no ar inspirado e de 4% no ar expirado."
+      ]
+    },
+    {
+      "title": "Como explicar a diferença?",
+      "blocks": [
+        "Parte do oxigénio inspirado passa para o sangue e chega às células, onde é utilizado na respiração celular aeróbia. O dióxido de carbono vindo das células passa do sangue para os alvéolos e sai com a expiração. O azoto do ar quase não participa nestas trocas."
+      ]
+    },
+    {
+      "title": "Interpreta antes de concluir",
+      "blocks": [
+        "O ar expirado continua a conter oxigénio. Neste exemplo, a sua proporção diminui 5 pontos percentuais, de 21% para 16%. Já a proporção de dióxido de carbono aumenta, mas continua muito abaixo da proporção de azoto."
+      ]
+    }
+  ],
+  "terms": [
+    "science.ar-inspirado",
+    "science.ar-expirado",
+    "science.oxigenio",
+    "science.dioxido-carbono",
+    "science.azoto",
+    "science.respiracao-celular"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que gás mantém uma proporção próxima de 78% no exemplo?",
+          "options": [
+            "Oxigénio",
+            "Azoto",
+            "Dióxido de carbono"
+          ],
+          "answers": [
+            "Azoto"
+          ],
+          "explanation": "A proporção de azoto muda pouco entre a inspiração e a expiração.",
+          "term": "science.azoto"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que gás passa de cerca de 0,04% para 4%?",
+          "options": [
+            "Dióxido de carbono",
+            "Azoto",
+            "Oxigénio"
+          ],
+          "answers": [
+            "Dióxido de carbono"
+          ],
+          "explanation": "O sangue leva aos pulmões dióxido de carbono produzido pelas células.",
+          "term": "science.dioxido-carbono"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do gás cuja proporção diminui de 21% para 16%.",
+          "options": null,
+          "answers": [
+            "oxigénio"
+          ],
+          "explanation": "Parte do oxigénio passa para o sangue.",
+          "term": "science.oxigenio"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "No exemplo, a proporção de oxigénio diminui quantos pontos percentuais?",
+          "options": [
+            "5",
+            "16",
+            "21"
+          ],
+          "answers": [
+            "5"
+          ],
+          "explanation": "A diferença entre 21% e 16% é de 5 pontos percentuais."
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma amostra tem cerca de 16% de oxigénio e 4% de dióxido de carbono. Qual é a identificação mais provável?",
+          "options": [
+            "Ar inspirado",
+            "Ar expirado",
+            "Oxigénio puro"
+          ],
+          "answers": [
+            "Ar expirado"
+          ],
+          "explanation": "Os valores correspondem ao exemplo de ar expirado.",
+          "term": "science.ar-expirado"
+        },
+        {
+          "id": "p3",
+          "prompt": "Depois de expirar, que gás continua a representar cerca de 16% do ar neste exemplo?",
+          "options": [
+            "Oxigénio",
+            "Dióxido de carbono",
+            "Azoto"
+          ],
+          "answers": [
+            "Oxigénio"
+          ],
+          "explanation": "A proporção diminui, mas o ar expirado continua a conter oxigénio.",
+          "term": "science.oxigenio"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Ar inspirado — воздух на вдохе, ar expirado — на выдохе. В выдыхаемом воздухе меньше кислорода и больше углекислого газа. Доля азота почти не меняется."
+}
