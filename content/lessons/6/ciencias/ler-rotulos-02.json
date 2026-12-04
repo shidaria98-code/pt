@@ -1,0 +1,130 @@
+{
+  "id": "CN6.01.02",
+  "title": "Como ler um rótulo alimentar",
+  "theory": [
+    {
+      "title": "O que vais aprender",
+      "blocks": [
+        "Localizar a denominação, os alergénios, a quantidade líquida e a informação sobre datas num rótulo."
+      ]
+    },
+    {
+      "title": "Quatro informações, quatro perguntas",
+      "blocks": [
+        "- Denominação: que tipo de alimento está na embalagem?\n- Alergénios: que ingredientes assinalados podem causar alergias?\n- Quantidade líquida: quanto produto há dentro da embalagem?\n- Data: até quando se aplica a indicação de qualidade ou de segurança?"
+      ]
+    },
+    {
+      "title": "Dois exemplos fictícios",
+      "blocks": [
+        "Iogurte natural · Ingredientes: LEITE e fermentos lácteos · 125 g · Consumir até 10/12 · Conservar no frigorífico.",
+        "Tostas de trigo · Ingredientes: farinha de TRIGO, óleo de girassol e sal · 200 g · Consumir de preferência antes de 20/12."
+      ]
+    },
+    {
+      "title": "Lê também as palavras antes da data",
+      "blocks": [
+        "No exemplo do iogurte, «consumir até» indica a data-limite de consumo. Nas tostas, «consumir de preferência antes de» indica a data de durabilidade mínima, associada à qualidade quando o produto é conservado como indicado. Na lista de ingredientes, o destaque ajuda a localizar os alergénios declarados."
+      ]
+    }
+  ],
+  "terms": [
+    "science.rotulo",
+    "science.denominacao",
+    "science.alergenio",
+    "science.quantidade",
+    "science.durabilidade",
+    "science.limite"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que informação indica o tipo de alimento na primeira embalagem?",
+          "options": [
+            "125 g",
+            "Iogurte natural",
+            "10/12"
+          ],
+          "answers": [
+            "Iogurte natural"
+          ],
+          "explanation": "Esta é a denominação do alimento.",
+          "term": "science.denominacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que ingrediente é destacado na lista do iogurte?",
+          "options": [
+            "Sal",
+            "Trigo",
+            "Leite"
+          ],
+          "answers": [
+            "Leite"
+          ],
+          "explanation": "LEITE aparece em maiúsculas no rótulo apresentado."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a quantidade líquida das tostas?",
+          "options": [
+            "20/12",
+            "200 g",
+            "125 g"
+          ],
+          "answers": [
+            "200 g"
+          ],
+          "explanation": "A quantidade líquida indica quanto produto está dentro da embalagem."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual dos dois exemplos usa uma data-limite de consumo?",
+          "options": [
+            "Iogurte natural",
+            "Tostas de trigo"
+          ],
+          "answers": [
+            "Iogurte natural"
+          ],
+          "explanation": "As palavras «consumir até» identificam este tipo de data."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que indicação aparece nas tostas?",
+          "options": [
+            "Data-limite de consumo",
+            "Data de durabilidade mínima"
+          ],
+          "answers": [
+            "Data de durabilidade mínima"
+          ],
+          "explanation": "A expressão «consumir de preferência antes de» refere-se à durabilidade mínima.",
+          "term": "science.durabilidade"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que palavra destacada nas tostas identifica um alergénio?",
+          "options": null,
+          "answers": [
+            "trigo"
+          ],
+          "explanation": "TRIGO é o ingrediente destacado no exemplo."
+        }
+      ]
+    }
+  ],
+  "supportRu": "На этикетке сначала найди название продукта, затем выделенные слова в составе и количество. Перед датой ищи слова «consumir até» или «consumir de preferência antes de»: это разные указания."
+}
