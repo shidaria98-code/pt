@@ -1,0 +1,124 @@
+{
+  "id": "CN6.07.02",
+  "title": "Como viajam as sementes?",
+  "theory": [
+    {
+      "title": "Quando o fruto amadurece",
+      "blocks": [
+        "Em muitas plantas, o fruto protege as sementes durante o seu desenvolvimento. Na dispersão, as sementes podem afastar-se da planta que lhes deu origem. Em algumas espécies, desloca-se a semente. Noutras, desloca-se o fruto inteiro."
+      ]
+    },
+    {
+      "title": "Pistas na forma e no material",
+      "blocks": [
+        "- Uma estrutura leve com pelos, como no dente-de-leão, pode ser levada pelo vento.\n- Um fruto ou semente com ganchos pode prender-se ao pelo de um animal.\n- Uma ave pode comer um fruto carnudo e transportar sementes, que em algumas espécies são depois libertadas com as fezes.\n- Alguns frutos flutuam e podem ser transportados pela água."
+      ]
+    },
+    {
+      "title": "Porque interessa a distância?",
+      "blocks": [
+        "A dispersão pode reduzir a competição entre plantas jovens pela luz, pela água e pelo espaço. Também pode levar sementes a novos locais. Para se desenvolverem, as sementes ainda precisam de encontrar condições adequadas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.dispersao-sementes",
+    "science.fruto",
+    "science.semente",
+    "science.competicao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que agente é mais provável quando um fruto leve tem pelos que funcionam como um paraquedas?",
+          "options": [
+            "Vento",
+            "Água no subsolo",
+            "Insetos polinizadores"
+          ],
+          "answers": [
+            "Vento"
+          ],
+          "explanation": "Os pelos ajudam a estrutura leve a manter-se no ar."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que característica ajuda um fruto a prender-se ao pelo de um animal?",
+          "options": [
+            "Ganchos",
+            "Superfície muito lisa",
+            "Pétalas grandes"
+          ],
+          "answers": [
+            "Ganchos"
+          ],
+          "explanation": "Os ganchos prendem-se ao pelo e permitem o transporte."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do processo pelo qual as sementes são transportadas para outros locais.",
+          "options": null,
+          "answers": [
+            "dispersão",
+            "dispersão de sementes"
+          ],
+          "explanation": "O transporte das sementes para outros locais chama-se dispersão.",
+          "term": "science.dispersao-sementes"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como pode uma ave ajudar a dispersar sementes de um fruto que comeu?",
+          "options": [
+            "Pode transportar e libertar sementes noutro local.",
+            "Transforma todas as sementes em pólen.",
+            "Impede que as sementes saiam do fruto."
+          ],
+          "answers": [
+            "Pode transportar e libertar sementes noutro local."
+          ],
+          "explanation": "Algumas sementes passam pelo tubo digestivo e são libertadas longe da planta."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é uma vantagem da dispersão?",
+          "options": [
+            "Pode reduzir a competição por água, luz e espaço.",
+            "Garante que todas as sementes germinam.",
+            "Elimina a necessidade de água para germinar."
+          ],
+          "answers": [
+            "Pode reduzir a competição por água, luz e espaço."
+          ],
+          "explanation": "Sementes espalhadas podem desenvolver-se em locais com menos competição.",
+          "term": "science.competicao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que característica favorece o transporte pela água?",
+          "options": [
+            "Flutuar",
+            "Prender-se ao pelo",
+            "Atrair insetos pela cor da pétala"
+          ],
+          "answers": [
+            "Flutuar"
+          ],
+          "explanation": "Um fruto que flutua pode ser levado pela corrente."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Распространение семян — перенос от материнского растения. Семена и плоды могут переноситься ветром, водой или животными."
+}

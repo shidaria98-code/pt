@@ -1409,3 +1409,168 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.07.01",
+    "slug": "flor-e-polinizacao-25",
+    "title": "Da flor à polinização",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Identificar partes da flor e relacionar agentes de polinização com o transporte do pólen"
+    }
+  },
+  {
+    "id": "CN6.07.02",
+    "slug": "dispersao-de-sementes-26",
+    "title": "Como viajam as sementes?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Explicar a dispersão das sementes e as suas vantagens"
+    }
+  },
+  {
+    "id": "CN6.07.03",
+    "slug": "germinacao-de-sementes-27",
+    "title": "O que precisa uma semente para germinar?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Relacionar a germinação com água, oxigénio e temperatura adequada"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.sepalas": {
+    "pt": "Sépalas",
+    "ru": "Чашелистики",
+    "explanation_pt": "Peças florais que geralmente protegem o botão floral.",
+    "explanation_ru": "Части цветка, которые обычно защищают бутон до раскрытия."
+  },
+  "science.petalas": {
+    "pt": "Pétalas",
+    "ru": "Лепестки",
+    "explanation_pt": "Peças florais que podem atrair polinizadores pela cor, forma ou outros sinais.",
+    "explanation_ru": "Части цветка, которые могут привлекать опылителей, например цветом или формой."
+  },
+  "science.estames": {
+    "pt": "Estames",
+    "ru": "Тычинки",
+    "explanation_pt": "Órgãos da flor cujas anteras produzem pólen.",
+    "explanation_ru": "Органы цветка, в пыльниках которых образуется пыльца."
+  },
+  "science.pistilo": {
+    "pt": "Pistilo",
+    "ru": "Пестик",
+    "explanation_pt": "Estrutura reprodutora da flor constituída por estigma, estilete e ovário.",
+    "explanation_ru": "Орган цветка, состоящий из рыльца, столбика и завязи."
+  },
+  "science.estigma": {
+    "pt": "Estigma",
+    "ru": "Рыльце пестика",
+    "explanation_pt": "Parte do pistilo que recebe o pólen.",
+    "explanation_ru": "Часть пестика, на которую попадает пыльца."
+  },
+  "science.polen": {
+    "pt": "Pólen",
+    "ru": "Пыльца",
+    "explanation_pt": "Conjunto de grãos produzidos nas anteras e envolvidos na reprodução da planta.",
+    "explanation_ru": "Мелкие зёрна, которые образуются в пыльниках и участвуют в размножении растения."
+  },
+  "science.polinizacao": {
+    "pt": "Polinização",
+    "ru": "Опыление",
+    "explanation_pt": "Transferência de grãos de pólen da antera para o estigma.",
+    "explanation_ru": "Перенос пыльцы с пыльника на рыльце пестика."
+  },
+  "science.dispersao-sementes": {
+    "pt": "Dispersão de sementes",
+    "ru": "Распространение семян",
+    "explanation_pt": "Transporte de sementes para outros locais, por agentes como o vento, a água ou os animais.",
+    "explanation_ru": "Перенос семян в другие места, например ветром, водой или животными."
+  },
+  "science.fruto": {
+    "pt": "Fruto",
+    "ru": "Плод",
+    "explanation_pt": "Estrutura que geralmente se desenvolve a partir do ovário da flor e protege sementes.",
+    "explanation_ru": "Часть растения, которая обычно образуется из завязи цветка и защищает семена."
+  },
+  "science.semente": {
+    "pt": "Semente",
+    "ru": "Семя",
+    "explanation_pt": "Estrutura que contém o embrião da planta e pode germinar em condições adequadas.",
+    "explanation_ru": "В семени находится зародыш растения. При подходящих условиях семя может прорасти."
+  },
+  "science.competicao": {
+    "pt": "Competição",
+    "ru": "Конкуренция",
+    "explanation_pt": "Disputa por recursos limitados como água, luz ou espaço.",
+    "explanation_ru": "Ситуация, когда растениям или другим организмам нужны одни и те же ограниченные ресурсы."
+  },
+  "science.germinacao": {
+    "pt": "Germinação",
+    "ru": "Прорастание",
+    "explanation_pt": "Início do crescimento do embrião de uma semente.",
+    "explanation_ru": "Начало роста зародыша внутри семени."
+  },
+  "science.radicula": {
+    "pt": "Radícula",
+    "ru": "Зародышевый корешок",
+    "explanation_pt": "Estrutura do embrião que dá origem à primeira raiz.",
+    "explanation_ru": "Часть зародыша, из которой развивается первый корень."
+  },
+  "science.plantula": {
+    "pt": "Plântula",
+    "ru": "Проросток",
+    "explanation_pt": "Planta jovem que resulta da germinação de uma semente.",
+    "explanation_ru": "Молодое растение, которое развивается из проросшего семени."
+  },
+  "science.reservas-semente": {
+    "pt": "Reservas da semente",
+    "ru": "Запас питательных веществ семени",
+    "explanation_pt": "Substâncias armazenadas na semente que alimentam a plântula no início do crescimento.",
+    "explanation_ru": "Вещества, запасённые в семени. Сначала проросток растёт за их счёт."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.07.01": {
+    "title": "Da flor à polinização",
+    "url": "#aula/6/ciencias/flor-e-polinizacao-25",
+    "terms": [
+      "science.sepalas",
+      "science.petalas",
+      "science.estames",
+      "science.pistilo",
+      "science.estigma",
+      "science.polen",
+      "science.polinizacao"
+    ]
+  },
+  "CN6.07.02": {
+    "title": "Como viajam as sementes?",
+    "url": "#aula/6/ciencias/dispersao-de-sementes-26",
+    "terms": [
+      "science.dispersao-sementes",
+      "science.fruto",
+      "science.semente",
+      "science.competicao"
+    ]
+  },
+  "CN6.07.03": {
+    "title": "O que precisa uma semente para germinar?",
+    "url": "#aula/6/ciencias/germinacao-de-sementes-27",
+    "terms": [
+      "science.germinacao",
+      "science.radicula",
+      "science.plantula",
+      "science.reservas-semente",
+      "science.semente",
+      "science.oxigenio"
+    ]
+  }
+});
