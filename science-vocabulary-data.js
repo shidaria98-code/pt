@@ -210,3 +210,190 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.01.04",
+    "slug": "dentes-e-carie-04",
+    "title": "Os dentes e a prevenção da cárie",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Tipos de dentes, funções e prevenção da cárie"
+    }
+  },
+  {
+    "id": "CN6.01.05",
+    "slug": "absorcao-e-assimilacao-05",
+    "title": "Absorção e assimilação dos nutrientes",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Absorção, assimilação e destino dos resíduos"
+    }
+  },
+  {
+    "id": "CN6.01.06",
+    "slug": "digestao-nos-animais-06",
+    "title": "Como digerem os alimentos diferentes animais?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Comparação dos sistemas digestivos e relação com a alimentação"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.incisivos": {
+    "pt": "Incisivos",
+    "ru": "Резцы",
+    "explanation_pt": "Dentes da frente que cortam os alimentos.",
+    "explanation_ru": "Передние зубы, которыми откусывают кусок."
+  },
+  "science.caninos": {
+    "pt": "Caninos",
+    "ru": "Клыки",
+    "explanation_pt": "Dentes pontiagudos que ajudam a rasgar os alimentos.",
+    "explanation_ru": "Заострённые зубы, которыми можно разрывать пищу."
+  },
+  "science.pre-molares": {
+    "pt": "Pré-molares",
+    "ru": "Малые коренные зубы",
+    "explanation_pt": "Dentes entre os caninos e os molares que ajudam a esmagar e triturar.",
+    "explanation_ru": "Зубы между клыками и большими коренными. Они помогают измельчать пищу."
+  },
+  "science.molares": {
+    "pt": "Molares",
+    "ru": "Большие коренные зубы",
+    "explanation_pt": "Dentes posteriores de superfície larga que trituram os alimentos.",
+    "explanation_ru": "Задние зубы с широкой поверхностью, которыми пережёвывают пищу."
+  },
+  "science.esmalte": {
+    "pt": "Esmalte dentário",
+    "ru": "Зубная эмаль",
+    "explanation_pt": "Camada externa e dura que protege a coroa do dente.",
+    "explanation_ru": "Твёрдый наружный слой, который защищает видимую часть зуба."
+  },
+  "science.placa-bacteriana": {
+    "pt": "Placa bacteriana",
+    "ru": "Зубной налёт",
+    "explanation_pt": "Película aderente que contém bactérias e se forma na superfície dos dentes.",
+    "explanation_ru": "Плёнка с бактериями, которая образуется на поверхности зубов."
+  },
+  "science.carie": {
+    "pt": "Cárie dentária",
+    "ru": "Кариес",
+    "explanation_pt": "Lesão do dente associada à perda de minerais devido a ataques ácidos repetidos.",
+    "explanation_ru": "Повреждение зуба. При частом воздействии кислот зуб теряет минералы, и в нём может образоваться полость."
+  },
+  "science.assimilacao": {
+    "pt": "Assimilação",
+    "ru": "Усвоение питательных веществ клетками",
+    "explanation_pt": "Utilização dos nutrientes pelas células do organismo.",
+    "explanation_ru": "Клетки используют поступившие вещества для получения энергии, роста и восстановления."
+  },
+  "science.glicose": {
+    "pt": "Glicose",
+    "ru": "Глюкоза",
+    "explanation_pt": "Açúcar simples que as células podem utilizar para obter energia.",
+    "explanation_ru": "Простой сахар, из которого клетки могут получать энергию."
+  },
+  "science.aminoacidos": {
+    "pt": "Aminoácidos",
+    "ru": "Аминокислоты",
+    "explanation_pt": "Substâncias que as células usam para construir proteínas.",
+    "explanation_ru": "Вещества, из которых клетки строят белки."
+  },
+  "science.linfa": {
+    "pt": "Linfa",
+    "ru": "Лимфа",
+    "explanation_pt": "Líquido que circula nos vasos linfáticos.",
+    "explanation_ru": "Жидкость, которая течёт по лимфатическим сосудам."
+  },
+  "science.intestino-grosso": {
+    "pt": "Intestino grosso",
+    "ru": "Толстый кишечник",
+    "explanation_pt": "Parte final do tubo digestivo onde se absorve parte da água e se formam as fezes.",
+    "explanation_ru": "Здесь всасывается часть оставшейся воды и формируются каловые массы."
+  },
+  "science.papo": {
+    "pt": "Papo",
+    "ru": "Зоб",
+    "explanation_pt": "Dilatação do esófago que armazena temporariamente o alimento em algumas aves.",
+    "explanation_ru": "Расширение пищевода у некоторых птиц, где пища задерживается на время."
+  },
+  "science.moela": {
+    "pt": "Moela",
+    "ru": "Мышечный желудок птицы",
+    "explanation_pt": "Parte musculosa do estômago das aves que ajuda a triturar os alimentos.",
+    "explanation_ru": "Сильные мышцы этой части желудка перетирают корм."
+  },
+  "science.ruminante": {
+    "pt": "Ruminante",
+    "ru": "Жвачное животное",
+    "explanation_pt": "Mamífero que volta a mastigar alimento previamente engolido.",
+    "explanation_ru": "Млекопитающее, которое возвращает часть проглоченной пищи в рот и снова её жуёт."
+  },
+  "science.rumen": {
+    "pt": "Rúmen",
+    "ru": "Рубец",
+    "explanation_pt": "Compartimento do estômago dos ruminantes onde microrganismos ajudam a transformar alimentos vegetais.",
+    "explanation_ru": "Отдел желудка жвачных, где микроорганизмы помогают перерабатывать растительную пищу."
+  },
+  "science.ruminacao": {
+    "pt": "Ruminação",
+    "ru": "Пережёвывание жвачки",
+    "explanation_pt": "Processo em que o alimento previamente engolido volta à boca, é mastigado e segue de novo para o estômago.",
+    "explanation_ru": "Животное возвращает часть проглоченной пищи в рот, снова жуёт и проглатывает."
+  },
+  "science.omnivoro": {
+    "pt": "Omnívoro",
+    "ru": "Всеядное животное",
+    "explanation_pt": "Animal que se alimenta de produtos de origem vegetal e animal.",
+    "explanation_ru": "Животное, которое ест пищу и растительного, и животного происхождения."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.01.04": {
+    "title": "Os dentes e a prevenção da cárie",
+    "url": "#aula/6/ciencias/dentes-e-carie-04",
+    "terms": [
+      "science.incisivos",
+      "science.caninos",
+      "science.pre-molares",
+      "science.molares",
+      "science.esmalte",
+      "science.placa-bacteriana",
+      "science.carie"
+    ]
+  },
+  "CN6.01.05": {
+    "title": "Absorção e assimilação dos nutrientes",
+    "url": "#aula/6/ciencias/absorcao-e-assimilacao-05",
+    "terms": [
+      "science.digestao",
+      "science.absorcao",
+      "science.delgado",
+      "science.assimilacao",
+      "science.glicose",
+      "science.aminoacidos",
+      "science.linfa",
+      "science.intestino-grosso"
+    ]
+  },
+  "CN6.01.06": {
+    "title": "Como digerem os alimentos diferentes animais?",
+    "url": "#aula/6/ciencias/digestao-nos-animais-06",
+    "terms": [
+      "science.papo",
+      "science.moela",
+      "science.ruminante",
+      "science.rumen",
+      "science.ruminacao",
+      "science.omnivoro"
+    ]
+  }
+});
