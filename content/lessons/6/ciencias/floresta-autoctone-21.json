@@ -1,0 +1,127 @@
+{
+  "id": "CN6.05.03",
+  "title": "Porque proteger a floresta autóctone?",
+  "theory": [
+    {
+      "title": "O que quer dizer autóctone?",
+      "blocks": [
+        "Uma espécie autóctone ocorre naturalmente numa região. No Parque Natural do Alvão há carvalhais autóctones, com carvalho-alvarinho em zonas de influência atlântica. O sobreiro também ocorre no parque, em algumas encostas mais expostas e quentes."
+      ]
+    },
+    {
+      "title": "O que muda quando uma floresta se perde?",
+      "blocks": [
+        "As plantas são produtoras: usam a fotossíntese para formar matéria orgânica que sustenta cadeias alimentares. Uma floresta oferece alimento, abrigo e locais de reprodução. As raízes ajudam a fixar o solo e a vegetação protege-o do impacto direto da chuva, sobretudo em encostas."
+      ]
+    },
+    {
+      "title": "Como ajudar a recuperar uma área degradada?",
+      "blocks": [
+        "Primeiro verifica-se se existem plantas locais jovens a crescer de novo. Proteger essa regeneração pode ajudar a floresta a recuperar. Quando é necessário plantar, escolhem-se espécies autóctones adequadas ao solo e ao clima do local. Acompanhar a sobrevivência das plantas ao longo do tempo ajuda a avaliar se a medida funcionou."
+      ]
+    }
+  ],
+  "terms": [
+    "science.especie-autoctone",
+    "science.floresta-autoctone",
+    "science.biodiversidade",
+    "science.regeneracao-natural",
+    "science.produtor",
+    "science.fotossintese"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que significa dizer que uma espécie é autóctone?",
+          "options": [
+            "Ocorre naturalmente na região.",
+            "Foi sempre plantada por pessoas.",
+            "Só existe em jardins."
+          ],
+          "answers": [
+            "Ocorre naturalmente na região."
+          ],
+          "explanation": "O termo refere-se à ocorrência natural numa região.",
+          "term": "science.especie-autoctone"
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque são as plantas produtoras numa cadeia alimentar?",
+          "options": [
+            "Formam matéria orgânica por fotossíntese.",
+            "Comem outros animais.",
+            "Absorvem açúcar já pronto do ar."
+          ],
+          "answers": [
+            "Formam matéria orgânica por fotossíntese."
+          ],
+          "explanation": "Essa matéria pode servir de alimento a outros seres vivos.",
+          "term": "science.produtor"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da variedade de seres vivos e ecossistemas.",
+          "options": null,
+          "answers": [
+            "biodiversidade"
+          ],
+          "explanation": "A biodiversidade inclui a variedade dos organismos e dos ecossistemas.",
+          "term": "science.biodiversidade"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é um efeito provável quando se perde a cobertura vegetal numa encosta?",
+          "options": [
+            "A chuva pode arrastar mais solo.",
+            "O solo fica sempre mais protegido.",
+            "Deixa de existir chuva."
+          ],
+          "answers": [
+            "A chuva pode arrastar mais solo."
+          ],
+          "explanation": "A vegetação e as raízes ajudam a proteger o solo da erosão."
+        },
+        {
+          "id": "p2",
+          "prompt": "Numa área degradada já crescem pequenos carvalhos locais. Que medida ajuda a recuperação?",
+          "options": [
+            "Proteger os carvalhos jovens e acompanhar o seu crescimento.",
+            "Arrancar os carvalhos para substituir tudo.",
+            "Escolher espécies ao acaso."
+          ],
+          "answers": [
+            "Proteger os carvalhos jovens e acompanhar o seu crescimento."
+          ],
+          "explanation": "Assim aproveita-se a regeneração natural e verifica-se se as plantas sobrevivem.",
+          "term": "science.regeneracao-natural"
+        },
+        {
+          "id": "p3",
+          "prompt": "Se for necessário plantar, qual é o melhor critério entre os exemplos?",
+          "options": [
+            "Escolher espécies autóctones adequadas ao solo e ao clima locais.",
+            "Escolher a mesma espécie em todos os locais.",
+            "Escolher apenas pela cor da folha."
+          ],
+          "answers": [
+            "Escolher espécies autóctones adequadas ao solo e ao clima locais."
+          ],
+          "explanation": "As condições do local influenciam a sobrevivência e o desenvolvimento das plantas."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Floresta autóctone — лес, основу которого составляют виды, естественно встречающиеся в этой местности. При восстановлении леса выбирают растения, подходящие для местных условий."
+}

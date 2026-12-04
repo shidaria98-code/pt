@@ -1,0 +1,125 @@
+{
+  "id": "CN6.05.02",
+  "title": "Como testar o efeito da luz na fotossíntese?",
+  "theory": [
+    {
+      "title": "Uma pergunta que podemos testar",
+      "blocks": [
+        "Em condições semelhantes, haverá diferença na libertação de gás por uma planta aquática quando muda a intensidade da luz? Num ensaio escolar com supervisão, comparam-se períodos com a mesma planta, luz LED em duas intensidades e temperatura semelhante."
+      ]
+    },
+    {
+      "title": "O que mudar, medir e manter",
+      "blocks": [
+        "Muda a intensidade da luz. Depois de um período de adaptação igual em cada condição, conta as bolhas durante um minuto. Mantém a mesma planta, o volume e a composição da água e a duração das observações. Regista a temperatura e repete as contagens."
+      ]
+    },
+    {
+      "title": "Dados ilustrativos",
+      "blocks": [
+        "- Luz menos intensa: 4, 5 e 6 bolhas por minuto. Média: 5.\n- Luz mais intensa: 11, 12 e 13 bolhas por minuto. Média: 12.",
+        "Neste exemplo, observaram-se mais bolhas com luz mais intensa. A contagem é um indicador indireto da libertação de gás: as bolhas podem ter tamanhos diferentes, e a contagem por si só não identifica o gás. A temperatura e a disponibilidade de dióxido de carbono também podem influenciar a fotossíntese."
+      ]
+    }
+  ],
+  "terms": [
+    "science.intensidade-luminosa",
+    "science.variavel-experimental",
+    "science.indicador-indireto",
+    "science.fotossintese",
+    "science.oxigenio"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o fator que se altera de propósito neste ensaio?",
+          "options": [
+            "Volume de água",
+            "Intensidade da luz",
+            "Duração da contagem"
+          ],
+          "answers": [
+            "Intensidade da luz"
+          ],
+          "explanation": "O ensaio compara duas condições de iluminação.",
+          "term": "science.intensidade-luminosa"
+        },
+        {
+          "id": "p2",
+          "prompt": "O que se mede em cada ensaio?",
+          "options": [
+            "Bolhas por minuto",
+            "Massa das raízes",
+            "Tamanho do recipiente"
+          ],
+          "answers": [
+            "Bolhas por minuto"
+          ],
+          "explanation": "Usa-se o mesmo intervalo de tempo para comparar os resultados."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a média das contagens 4, 5 e 6? Escreve só o número.",
+          "options": null,
+          "answers": [
+            "5"
+          ],
+          "explanation": "A soma é 15. Dividindo pelas três contagens obtemos 5."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Se a lâmpada também aquecer a água, porque fica a comparação mais difícil?",
+          "options": [
+            "A temperatura e a luz mudam ao mesmo tempo.",
+            "Todas as bolhas ficam do mesmo tamanho.",
+            "Deixa de haver água no recipiente."
+          ],
+          "answers": [
+            "A temperatura e a luz mudam ao mesmo tempo."
+          ],
+          "explanation": "Nesse caso, não se consegue atribuir a diferença apenas à luz."
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que condição se observou maior média de bolhas nos dados?",
+          "options": [
+            "Luz menos intensa",
+            "Luz mais intensa",
+            "As duas médias foram iguais"
+          ],
+          "answers": [
+            "Luz mais intensa"
+          ],
+          "explanation": "A média foi de 12 bolhas por minuto, comparada com 5."
+        },
+        {
+          "id": "p3",
+          "prompt": "O que se pode concluir só pela contagem das bolhas?",
+          "options": [
+            "Mede o volume exato de oxigénio.",
+            "Compara quantas bolhas se observaram em cada condição.",
+            "Mostra que todas as plantas respondem sempre da mesma forma."
+          ],
+          "answers": [
+            "Compara quantas bolhas se observaram em cada condição."
+          ],
+          "explanation": "A contagem permite comparar os ensaios, mas não identifica o gás nem mede o seu volume exato.",
+          "term": "science.indicador-indireto"
+        }
+      ]
+    }
+  ],
+  "supportRu": "В опыте меняют один фактор — освещённость. Температуру, объём воды и время наблюдения сохраняют одинаковыми. Пузырьки дают только косвенную оценку выделения газа."
+}
