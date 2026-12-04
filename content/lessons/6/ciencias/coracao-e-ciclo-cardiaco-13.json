@@ -1,0 +1,127 @@
+{
+  "id": "CN6.03.01",
+  "title": "O coração e o ciclo cardíaco",
+  "theory": [
+    {
+      "title": "Uma bomba com quatro cavidades",
+      "blocks": [
+        "Nos mamíferos, incluindo o ser humano, o coração tem duas aurículas e dois ventrículos. As aurículas recebem sangue que chega pelas veias. Os ventrículos enviam sangue para fora do coração através de artérias. Um septo separa os lados direito e esquerdo."
+      ]
+    },
+    {
+      "title": "Cada lado tem um destino",
+      "blocks": [
+        "O ventrículo direito envia sangue para os pulmões. O ventrículo esquerdo envia sangue para o resto do corpo. A parede muscular do ventrículo esquerdo é mais espessa, porque precisa de gerar maior pressão para impulsionar o sangue pela circulação sistémica."
+      ]
+    },
+    {
+      "title": "Segue um batimento",
+      "blocks": [
+        "- Na fase de relaxamento geral, as cavidades relaxam e os ventrículos começam a encher.\n- As aurículas contraem-se e completam o enchimento dos ventrículos.\n- Os ventrículos contraem-se e fazem o sangue sair para as artérias.",
+        "A contração chama-se sístole. O relaxamento chama-se diástole. As válvulas abrem e fecham conforme as diferenças de pressão e ajudam a impedir o refluxo do sangue."
+      ]
+    }
+  ],
+  "terms": [
+    "science.auriculas",
+    "science.ventriculos",
+    "science.septo-cardiaco",
+    "science.valvulas-cardiacas",
+    "science.sistole",
+    "science.diastole",
+    "science.ciclo-cardiaco"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que cavidades recebem o sangue que chega pelas veias?",
+          "options": [
+            "Aurículas",
+            "Ventrículos",
+            "Válvulas"
+          ],
+          "answers": [
+            "Aurículas"
+          ],
+          "explanation": "O sangue que regressa ao coração entra primeiro nas aurículas.",
+          "term": "science.auriculas"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que estrutura impede o sangue de voltar para trás?",
+          "options": [
+            "Septo",
+            "Válvula",
+            "Capilar"
+          ],
+          "answers": [
+            "Válvula"
+          ],
+          "explanation": "As válvulas fecham quando a diferença de pressão tenderia a fazer o sangue voltar para trás."
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome da fase de contração.",
+          "options": null,
+          "answers": [
+            "sístole"
+          ],
+          "explanation": "Sístole significa contração de uma cavidade cardíaca.",
+          "term": "science.sistole"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Na sístole dos ventrículos, para onde é impulsionado o sangue?",
+          "options": [
+            "Para as artérias.",
+            "Para as aurículas.",
+            "Para o septo."
+          ],
+          "answers": [
+            "Para as artérias."
+          ],
+          "explanation": "O ventrículo direito envia sangue para a artéria pulmonar e o esquerdo para a aorta."
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque é mais espessa a parede do ventrículo esquerdo?",
+          "options": [
+            "Precisa de gerar maior pressão para enviar sangue ao corpo.",
+            "Só envia sangue para os pulmões.",
+            "Recebe sangue diretamente das veias."
+          ],
+          "answers": [
+            "Precisa de gerar maior pressão para enviar sangue ao corpo."
+          ],
+          "explanation": "A parede mais musculosa ajuda a gerar a pressão necessária à circulação sistémica."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a sequência simplificada de um batimento, a partir do relaxamento geral?",
+          "options": [
+            "Relaxamento → contração das aurículas → contração dos ventrículos",
+            "Contração dos ventrículos → contração das aurículas → relaxamento",
+            "Relaxamento → contração dos ventrículos → contração das aurículas"
+          ],
+          "answers": [
+            "Relaxamento → contração das aurículas → contração dos ventrículos"
+          ],
+          "explanation": "As aurículas completam o enchimento antes de os ventrículos impulsionarem o sangue."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Предсердия (aurículas) принимают кровь, желудочки (ventrículos) выталкивают её. Клапаны (válvulas) закрываются, чтобы кровь не текла обратно."
+}

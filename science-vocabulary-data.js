@@ -720,3 +720,178 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.03.01",
+    "slug": "coracao-e-ciclo-cardiaco-13",
+    "title": "O coração e o ciclo cardíaco",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Estruturas do coração dos mamíferos e fases do ciclo cardíaco"
+    }
+  },
+  {
+    "id": "CN6.03.02",
+    "slug": "arterias-veias-e-capilares-14",
+    "title": "Artérias, veias e capilares",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Estrutura, sentido do fluxo e função dos vasos sanguíneos"
+    }
+  },
+  {
+    "id": "CN6.03.03",
+    "slug": "circulacao-pulmonar-e-sistemica-15",
+    "title": "Circulação pulmonar e sistémica",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Percurso do sangue e conteúdo de oxigénio nos dois circuitos"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.auriculas": {
+    "pt": "Aurículas",
+    "ru": "Предсердия",
+    "explanation_pt": "Cavidades superiores do coração que recebem sangue das veias.",
+    "explanation_ru": "Верхние камеры сердца. В них поступает кровь из вен."
+  },
+  "science.ventriculos": {
+    "pt": "Ventrículos",
+    "ru": "Желудочки сердца",
+    "explanation_pt": "Cavidades inferiores que impulsionam o sangue para as artérias.",
+    "explanation_ru": "Нижние камеры сердца. Они выталкивают кровь в артерии."
+  },
+  "science.septo-cardiaco": {
+    "pt": "Septo cardíaco",
+    "ru": "Перегородка сердца",
+    "explanation_pt": "Parede que separa os lados direito e esquerdo do coração.",
+    "explanation_ru": "Стенка между правой и левой половинами сердца."
+  },
+  "science.valvulas-cardiacas": {
+    "pt": "Válvulas cardíacas",
+    "ru": "Клапаны сердца",
+    "explanation_pt": "Estruturas que regulam a passagem do sangue e impedem o seu refluxo.",
+    "explanation_ru": "Пропускают кровь вперёд и закрываются, чтобы она не текла обратно."
+  },
+  "science.sistole": {
+    "pt": "Sístole",
+    "ru": "Систола",
+    "explanation_pt": "Fase de contração de uma cavidade do coração.",
+    "explanation_ru": "Фаза, в которой камера сердца сокращается."
+  },
+  "science.diastole": {
+    "pt": "Diástole",
+    "ru": "Диастола",
+    "explanation_pt": "Fase de relaxamento de uma cavidade do coração.",
+    "explanation_ru": "Фаза, в которой камера сердца расслабляется и может наполняться кровью."
+  },
+  "science.ciclo-cardiaco": {
+    "pt": "Ciclo cardíaco",
+    "ru": "Сердечный цикл",
+    "explanation_pt": "Sequência de contrações e relaxamentos que se repete em cada batimento.",
+    "explanation_ru": "Последовательность сокращений и расслаблений камер сердца за одно сердцебиение."
+  },
+  "science.arteria": {
+    "pt": "Artéria",
+    "ru": "Артерия",
+    "explanation_pt": "Vaso sanguíneo que conduz sangue para fora do coração.",
+    "explanation_ru": "Сосуд, по которому кровь движется от сердца."
+  },
+  "science.veia": {
+    "pt": "Veia",
+    "ru": "Вена",
+    "explanation_pt": "Vaso sanguíneo que conduz sangue de volta ao coração.",
+    "explanation_ru": "Сосуд, по которому кровь возвращается к сердцу."
+  },
+  "science.vaso-sanguineo": {
+    "pt": "Vaso sanguíneo",
+    "ru": "Кровеносный сосуд",
+    "explanation_pt": "Canal por onde circula o sangue.",
+    "explanation_ru": "Трубка в организме, по которой течёт кровь."
+  },
+  "science.circulacao-pulmonar": {
+    "pt": "Circulação pulmonar",
+    "ru": "Малый круг кровообращения",
+    "explanation_pt": "Percurso do sangue do ventrículo direito aos pulmões e destes à aurícula esquerda.",
+    "explanation_ru": "Кровь идёт из правого желудочка в лёгкие, а затем в левое предсердие."
+  },
+  "science.circulacao-sistemica": {
+    "pt": "Circulação sistémica",
+    "ru": "Большой круг кровообращения",
+    "explanation_pt": "Percurso do sangue do ventrículo esquerdo aos tecidos do corpo e destes à aurícula direita.",
+    "explanation_ru": "Кровь идёт из левого желудочка к тканям тела, а затем в правое предсердие."
+  },
+  "science.aorta": {
+    "pt": "Aorta",
+    "ru": "Аорта",
+    "explanation_pt": "Artéria principal que leva sangue do ventrículo esquerdo à circulação sistémica.",
+    "explanation_ru": "Главная артерия, по которой кровь выходит из левого желудочка к органам и тканям."
+  },
+  "science.veias-cavas": {
+    "pt": "Veias cavas",
+    "ru": "Полые вены",
+    "explanation_pt": "Duas grandes veias que trazem sangue do corpo à aurícula direita.",
+    "explanation_ru": "Две крупные вены, по которым кровь от тела поступает в правое предсердие."
+  },
+  "science.sangue-arterial": {
+    "pt": "Sangue arterial",
+    "ru": "Артериальная кровь",
+    "explanation_pt": "Sangue com teor relativamente elevado de oxigénio.",
+    "explanation_ru": "Кровь, в которой относительно много кислорода."
+  },
+  "science.sangue-venoso": {
+    "pt": "Sangue venoso",
+    "ru": "Венозная кровь",
+    "explanation_pt": "Sangue com teor relativamente baixo de oxigénio.",
+    "explanation_ru": "Кровь, в которой относительно мало кислорода."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.03.01": {
+    "title": "O coração e o ciclo cardíaco",
+    "url": "#aula/6/ciencias/coracao-e-ciclo-cardiaco-13",
+    "terms": [
+      "science.auriculas",
+      "science.ventriculos",
+      "science.septo-cardiaco",
+      "science.valvulas-cardiacas",
+      "science.sistole",
+      "science.diastole",
+      "science.ciclo-cardiaco"
+    ]
+  },
+  "CN6.03.02": {
+    "title": "Artérias, veias e capilares",
+    "url": "#aula/6/ciencias/arterias-veias-e-capilares-14",
+    "terms": [
+      "science.arteria",
+      "science.veia",
+      "science.vaso-sanguineo",
+      "science.capilares",
+      "science.trocas-gasosas"
+    ]
+  },
+  "CN6.03.03": {
+    "title": "Circulação pulmonar e sistémica",
+    "url": "#aula/6/ciencias/circulacao-pulmonar-e-sistemica-15",
+    "terms": [
+      "science.circulacao-pulmonar",
+      "science.circulacao-sistemica",
+      "science.aorta",
+      "science.veias-cavas",
+      "science.sangue-arterial",
+      "science.sangue-venoso",
+      "science.arteria",
+      "science.veia",
+      "science.capilares"
+    ]
+  }
+});
