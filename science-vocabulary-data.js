@@ -1056,3 +1056,159 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.05.01",
+    "slug": "fotossintese-e-respiracao-19",
+    "title": "Fotossíntese e respiração celular",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Relacionar a fotossíntese com a nutrição e a respiração celular"
+    }
+  },
+  {
+    "id": "CN6.05.02",
+    "slug": "luz-e-fotossintese-20",
+    "title": "Como testar o efeito da luz na fotossíntese?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Interpretar uma experiência sobre fatores da fotossíntese"
+    }
+  },
+  {
+    "id": "CN6.05.03",
+    "slug": "floresta-autoctone-21",
+    "title": "Porque proteger a floresta autóctone?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Relacionar plantas, biodiversidade e conservação da floresta autóctone"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.fotossintese": {
+    "pt": "Fotossíntese",
+    "ru": "Фотосинтез",
+    "explanation_pt": "Processo em que a planta usa energia luminosa para produzir açúcares a partir de água e dióxido de carbono, libertando oxigénio.",
+    "explanation_ru": "Растение использует энергию света, чтобы образовать сахара из воды и углекислого газа. При этом выделяется кислород."
+  },
+  "science.clorofila": {
+    "pt": "Clorofila",
+    "ru": "Хлорофилл",
+    "explanation_pt": "Pigmento verde que absorve energia luminosa para a fotossíntese.",
+    "explanation_ru": "Зелёный пигмент, который поглощает свет для фотосинтеза."
+  },
+  "science.cloroplastos": {
+    "pt": "Cloroplastos",
+    "ru": "Хлоропласты",
+    "explanation_pt": "Estruturas das células vegetais onde ocorre a fotossíntese.",
+    "explanation_ru": "Части растительной клетки, в которых происходит фотосинтез."
+  },
+  "science.estomas": {
+    "pt": "Estomas",
+    "ru": "Устьица",
+    "explanation_pt": "Pequenas aberturas, sobretudo nas folhas, que permitem trocas gasosas.",
+    "explanation_ru": "Мелкие отверстия, в основном на листьях, через которые растение обменивается газами со средой."
+  },
+  "science.amido": {
+    "pt": "Amido",
+    "ru": "Крахмал",
+    "explanation_pt": "Substância que muitas plantas produzem a partir de açúcares e usam como reserva.",
+    "explanation_ru": "Вещество, которое многие растения образуют из сахаров и хранят про запас."
+  },
+  "science.intensidade-luminosa": {
+    "pt": "Intensidade da luz",
+    "ru": "Интенсивность света",
+    "explanation_pt": "Medida de quão forte é a iluminação num local.",
+    "explanation_ru": "Показывает, насколько ярко освещено место, например поверхность листа."
+  },
+  "science.variavel-experimental": {
+    "pt": "Variável experimental",
+    "ru": "Переменная в опыте",
+    "explanation_pt": "Fator que pode mudar, ser medido ou ser mantido constante numa experiência.",
+    "explanation_ru": "Условие опыта, которое можно менять, измерять или сохранять одинаковым."
+  },
+  "science.indicador-indireto": {
+    "pt": "Indicador indireto",
+    "ru": "Косвенный показатель",
+    "explanation_pt": "Observação ou medida que dá pistas sobre um processo sem o medir diretamente.",
+    "explanation_ru": "Наблюдение, по которому судят о процессе, хотя сам процесс напрямую не измеряют."
+  },
+  "science.especie-autoctone": {
+    "pt": "Espécie autóctone",
+    "ru": "Местный вид",
+    "explanation_pt": "Espécie que ocorre naturalmente na região em causa.",
+    "explanation_ru": "Вид, который естественно встречается в данной местности."
+  },
+  "science.floresta-autoctone": {
+    "pt": "Floresta autóctone",
+    "ru": "Лес из местных видов",
+    "explanation_pt": "Floresta formada predominantemente por espécies que ocorrem naturalmente na região.",
+    "explanation_ru": "Лес, в котором преобладают виды, естественно встречающиеся в этой местности."
+  },
+  "science.biodiversidade": {
+    "pt": "Biodiversidade",
+    "ru": "Биоразнообразие",
+    "explanation_pt": "Variedade de seres vivos e dos ecossistemas em que vivem.",
+    "explanation_ru": "Разнообразие живых организмов и экосистем, в которых они живут."
+  },
+  "science.regeneracao-natural": {
+    "pt": "Regeneração natural",
+    "ru": "Естественное восстановление",
+    "explanation_pt": "Recuperação da vegetação por processos como a germinação de sementes ou o rebentamento de plantas presentes no local.",
+    "explanation_ru": "Растительность восстанавливается сама, например из семян или новых побегов сохранившихся растений."
+  },
+  "science.produtor": {
+    "pt": "Produtor",
+    "ru": "Производитель органических веществ",
+    "explanation_pt": "Organismo que produz matéria orgânica a partir de substâncias inorgânicas, como uma planta por fotossíntese.",
+    "explanation_ru": "Организм, который создаёт органические вещества из неорганических. Например, растение образует сахара при фотосинтезе."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.05.01": {
+    "title": "Fotossíntese e respiração celular",
+    "url": "#aula/6/ciencias/fotossintese-e-respiracao-19",
+    "terms": [
+      "science.fotossintese",
+      "science.clorofila",
+      "science.cloroplastos",
+      "science.estomas",
+      "science.amido",
+      "science.respiracao-celular",
+      "science.glicose",
+      "science.dioxido-carbono",
+      "science.oxigenio"
+    ]
+  },
+  "CN6.05.02": {
+    "title": "Como testar o efeito da luz na fotossíntese?",
+    "url": "#aula/6/ciencias/luz-e-fotossintese-20",
+    "terms": [
+      "science.intensidade-luminosa",
+      "science.variavel-experimental",
+      "science.indicador-indireto",
+      "science.fotossintese",
+      "science.oxigenio"
+    ]
+  },
+  "CN6.05.03": {
+    "title": "Porque proteger a floresta autóctone?",
+    "url": "#aula/6/ciencias/floresta-autoctone-21",
+    "terms": [
+      "science.especie-autoctone",
+      "science.floresta-autoctone",
+      "science.biodiversidade",
+      "science.regeneracao-natural",
+      "science.produtor",
+      "science.fotossintese"
+    ]
+  }
+});

@@ -1,0 +1,131 @@
+{
+  "id": "CN6.05.01",
+  "title": "Fotossíntese e respiração celular",
+  "theory": [
+    {
+      "title": "Como produz a planta açúcares?",
+      "blocks": [
+        "As raízes absorvem água. O dióxido de carbono entra principalmente por pequenas aberturas nas folhas, os estomas. Nos cloroplastos, a clorofila absorve energia luminosa. A planta usa essa energia para produzir açúcares a partir de água e dióxido de carbono, libertando oxigénio."
+      ]
+    },
+    {
+      "title": "Para onde vão os açúcares?",
+      "blocks": [
+        "A planta utiliza açúcares para crescer, pode armazená-los sob a forma de amido e utiliza-os na respiração celular. Na respiração aeróbia, as células usam açúcares e oxigénio para obter energia utilizável e libertam dióxido de carbono e água."
+      ]
+    },
+    {
+      "title": "Luz e escuridão",
+      "blocks": [
+        "A fotossíntese precisa de luz. As células vivas da planta respiram de dia e de noite. À luz, os dois processos podem ocorrer ao mesmo tempo. No escuro, a fotossíntese para por falta de luz, mas a respiração celular continua."
+      ]
+    }
+  ],
+  "terms": [
+    "science.fotossintese",
+    "science.clorofila",
+    "science.cloroplastos",
+    "science.estomas",
+    "science.amido",
+    "science.respiracao-celular",
+    "science.glicose",
+    "science.dioxido-carbono",
+    "science.oxigenio"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe ou escreve a resposta.",
+      "prompt_ru": "Выбери или впиши ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fonte de energia permite a fotossíntese?",
+          "options": [
+            "Luz",
+            "Oxigénio",
+            "Amido"
+          ],
+          "answers": [
+            "Luz"
+          ],
+          "explanation": "A clorofila absorve parte da energia da luz."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que gás entra nas folhas e é utilizado na fotossíntese?",
+          "options": [
+            "Azoto",
+            "Dióxido de carbono",
+            "Oxigénio"
+          ],
+          "answers": [
+            "Dióxido de carbono"
+          ],
+          "explanation": "A planta utiliza dióxido de carbono e água para produzir açúcares.",
+          "term": "science.dioxido-carbono"
+        },
+        {
+          "id": "p3",
+          "prompt": "Escreve o nome do pigmento verde que absorve a luz.",
+          "options": null,
+          "answers": [
+            "clorofila"
+          ],
+          "explanation": "A clorofila absorve energia luminosa nos cloroplastos.",
+          "term": "science.clorofila"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que substância a planta produz por fotossíntese e pode usar na respiração celular?",
+          "options": [
+            "Glicose",
+            "Ureia",
+            "Sal"
+          ],
+          "answers": [
+            "Glicose"
+          ],
+          "explanation": "A glicose é um açúcar que as células podem utilizar na respiração celular.",
+          "term": "science.glicose"
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma planta fica no escuro. Que processo pode continuar?",
+          "options": [
+            "Fotossíntese sem luz",
+            "Respiração celular",
+            "Nenhum dos dois"
+          ],
+          "answers": [
+            "Respiração celular"
+          ],
+          "explanation": "A respiração celular pode continuar no escuro.",
+          "term": "science.respiracao-celular"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é uma forma de armazenar parte dos açúcares produzidos?",
+          "options": [
+            "Sob a forma de amido",
+            "Sob a forma de dióxido de carbono",
+            "Sob a forma de água"
+          ],
+          "answers": [
+            "Sob a forma de amido"
+          ],
+          "explanation": "Muitas plantas transformam parte dos açúcares em amido de reserva.",
+          "term": "science.amido"
+        }
+      ]
+    }
+  ],
+  "supportRu": "При фотосинтезе растение использует свет, воду и углекислый газ для образования сахаров. Клеточное дыхание помогает клеткам получать из сахаров энергию для работы и идёт и днём, и ночью."
+}
