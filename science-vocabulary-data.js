@@ -1897,3 +1897,244 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.09.01",
+    "slug": "alimentacao-preparacao-e-aditivos-34",
+    "title": "Alimentação equilibrada, preparação e aditivos",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=12",
+      "target": "Avaliar escolhas alimentares, técnicas de preparação e funções dos aditivos"
+    }
+  },
+  {
+    "id": "CN6.09.02",
+    "slug": "habitos-e-saude-digestiva-35",
+    "title": "Hábitos que ajudam o sistema digestivo",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=13",
+      "target": "Relacionar fibras, água e hábitos do quotidiano com o funcionamento intestinal"
+    }
+  },
+  {
+    "id": "CN6.09.03",
+    "slug": "saude-respiratoria-e-cardiovascular-36",
+    "title": "Cuidar dos pulmões e do coração",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=14",
+      "target": "Analisar fatores de risco respiratórios e cardiovasculares e medidas de prevenção"
+    }
+  },
+  {
+    "id": "CN6.09.04",
+    "slug": "cuidados-pele-e-sistema-urinario-37",
+    "title": "Cuidados com a pele e o sistema urinário",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Justificar medidas de proteção da pele e cuidados com o sistema urinário"
+    }
+  },
+  {
+    "id": "CN6.09.05",
+    "slug": "simulacao-chamada-112-38",
+    "title": "Emergência: simular uma chamada para o 112",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Simular o reconhecimento de uma emergência e o acionamento do 112"
+    }
+  },
+  {
+    "id": "CN6.09.06",
+    "slug": "seivas-das-plantas-39",
+    "title": "Da raiz à folha: as seivas das plantas",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=15",
+      "target": "Relacionar as substâncias transportadas com a fotossíntese"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.aditivo-alimentar": {
+    "pt": "Aditivo alimentar",
+    "ru": "Пищевая добавка",
+    "explanation_pt": "Substância adicionada a um alimento para cumprir uma função tecnológica.",
+    "explanation_ru": "Вещество, которое добавляют в продукт с определённой целью, например чтобы он дольше хранился."
+  },
+  "science.conservante": {
+    "pt": "Conservante",
+    "ru": "Консервант",
+    "explanation_pt": "Aditivo que ajuda a prolongar a conservação de um alimento.",
+    "explanation_ru": "Добавка, которая помогает продукту дольше храниться."
+  },
+  "science.antioxidante-alimentar": {
+    "pt": "Antioxidante alimentar",
+    "ru": "Пищевой антиоксидант",
+    "explanation_pt": "Aditivo que atrasa alterações causadas pela oxidação.",
+    "explanation_ru": "Добавка, которая замедляет изменения продукта из-за окисления."
+  },
+  "science.contaminacao-cruzada": {
+    "pt": "Contaminação cruzada",
+    "ru": "Перекрёстное загрязнение",
+    "explanation_pt": "Transferência de contaminantes de um alimento, objeto ou superfície para outro.",
+    "explanation_ru": "Перенос загрязнений с одного продукта, предмета или поверхности на другие."
+  },
+  "science.fibra-alimentar": {
+    "pt": "Fibra alimentar",
+    "ru": "Пищевые волокна",
+    "explanation_pt": "Componentes de alimentos vegetais que não são digeridos pelas enzimas humanas e ajudam o funcionamento intestinal.",
+    "explanation_ru": "Компоненты растительной пищи, которые человеческие ферменты не переваривают. Они помогают работе кишечника."
+  },
+  "science.hidratacao": {
+    "pt": "Hidratação",
+    "ru": "Поддержание водного баланса",
+    "explanation_pt": "Manutenção de água suficiente no organismo.",
+    "explanation_ru": "Поддержание достаточного количества воды в организме."
+  },
+  "science.fator-de-risco": {
+    "pt": "Fator de risco",
+    "ru": "Фактор риска",
+    "explanation_pt": "Condição ou exposição associada a uma probabilidade maior de um problema de saúde.",
+    "explanation_ru": "Условие или воздействие, которое повышает вероятность проблемы со здоровьем."
+  },
+  "science.indice-qualidade-ar": {
+    "pt": "Índice de qualidade do ar",
+    "ru": "Индекс качества воздуха",
+    "explanation_pt": "Indicador que resume medições de poluentes atmosféricos.",
+    "explanation_ru": "Показатель, который обобщает данные об уровне загрязнения воздуха."
+  },
+  "science.espirometro": {
+    "pt": "Espirómetro",
+    "ru": "Спирометр",
+    "explanation_pt": "Aparelho utilizado para medir características do ar mobilizado na respiração.",
+    "explanation_ru": "Прибор, который помогает оценить, как человек выдыхает воздух."
+  },
+  "science.radiacao-ultravioleta": {
+    "pt": "Radiação ultravioleta",
+    "ru": "Ультрафиолетовое излучение",
+    "explanation_pt": "Parte da radiação solar que, em excesso, pode danificar a pele.",
+    "explanation_ru": "Часть солнечного излучения. При чрезмерном воздействии может повредить кожу."
+  },
+  "science.emergencia-medica": {
+    "pt": "Emergência médica",
+    "ru": "Неотложная медицинская ситуация",
+    "explanation_pt": "Situação em que é necessário pedir ajuda médica imediata.",
+    "explanation_ru": "Ситуация, в которой необходимо немедленно вызвать медицинскую помощь."
+  },
+  "science.respiracao-agonal": {
+    "pt": "Respiração agónica",
+    "ru": "Агональное дыхание",
+    "explanation_pt": "Suspiros anormais e irregulares que podem ocorrer numa paragem cardiorrespiratória.",
+    "explanation_ru": "Редкие нерегулярные вздохи, которые могут быть признаком остановки кровообращения и дыхания."
+  },
+  "science.xilema": {
+    "pt": "Xilema",
+    "ru": "Ксилема",
+    "explanation_pt": "Tecido que transporta água e sais minerais, principalmente desde as raízes.",
+    "explanation_ru": "Ткань растения, по которой вода и минеральные вещества движутся преимущественно от корней."
+  },
+  "science.floema": {
+    "pt": "Floema",
+    "ru": "Флоэма",
+    "explanation_pt": "Tecido que distribui açúcares entre partes da planta.",
+    "explanation_ru": "Ткань растения, по которой сахара перемещаются между его частями."
+  },
+  "science.seiva-bruta": {
+    "pt": "Seiva bruta",
+    "ru": "Ксилемный сок",
+    "explanation_pt": "Água com sais minerais transportada no xilema.",
+    "explanation_ru": "Вода с растворёнными минеральными веществами, которая движется по ксилеме."
+  },
+  "science.seiva-elaborada": {
+    "pt": "Seiva elaborada",
+    "ru": "Флоэмный сок",
+    "explanation_pt": "Líquido com açúcares dissolvidos transportado no floema.",
+    "explanation_ru": "Жидкость с растворёнными сахарами, которая движется по флоэме."
+  },
+  "science.transpiracao-vegetal": {
+    "pt": "Transpiração",
+    "ru": "Транспирация",
+    "explanation_pt": "Perda de água em forma de vapor, sobretudo através dos estomas.",
+    "explanation_ru": "Испарение воды растением, преимущественно через устьица листьев."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.09.01": {
+    "title": "Alimentação equilibrada, preparação e aditivos",
+    "url": "#aula/6/ciencias/alimentacao-preparacao-e-aditivos-34",
+    "terms": [
+      "science.aditivo-alimentar",
+      "science.conservante",
+      "science.antioxidante-alimentar",
+      "science.contaminacao-cruzada",
+      "science.rotulo",
+      "science.pasteurizacao"
+    ]
+  },
+  "CN6.09.02": {
+    "title": "Hábitos que ajudam o sistema digestivo",
+    "url": "#aula/6/ciencias/habitos-e-saude-digestiva-35",
+    "terms": [
+      "science.fibra-alimentar",
+      "science.hidratacao",
+      "science.digestao",
+      "science.intestino-grosso",
+      "science.agua"
+    ]
+  },
+  "CN6.09.03": {
+    "title": "Cuidar dos pulmões e do coração",
+    "url": "#aula/6/ciencias/saude-respiratoria-e-cardiovascular-36",
+    "terms": [
+      "science.fator-de-risco",
+      "science.indice-qualidade-ar",
+      "science.espirometro",
+      "science.ventilacao",
+      "science.ciclo-cardiaco"
+    ]
+  },
+  "CN6.09.04": {
+    "title": "Cuidados com a pele e o sistema urinário",
+    "url": "#aula/6/ciencias/cuidados-pele-e-sistema-urinario-37",
+    "terms": [
+      "science.radiacao-ultravioleta",
+      "science.epiderme",
+      "science.rins",
+      "science.bexiga",
+      "science.hidratacao"
+    ]
+  },
+  "CN6.09.05": {
+    "title": "Emergência: simular uma chamada para o 112",
+    "url": "#aula/6/ciencias/simulacao-chamada-112-38",
+    "terms": [
+      "science.emergencia-medica",
+      "science.respiracao-agonal"
+    ]
+  },
+  "CN6.09.06": {
+    "title": "Da raiz à folha: as seivas das plantas",
+    "url": "#aula/6/ciencias/seivas-das-plantas-39",
+    "terms": [
+      "science.xilema",
+      "science.floema",
+      "science.seiva-bruta",
+      "science.seiva-elaborada",
+      "science.transpiracao-vegetal",
+      "science.estomas",
+      "science.fotossintese"
+    ]
+  }
+});

@@ -1,0 +1,102 @@
+{
+  "id": "CN6.09.04",
+  "title": "Cuidados com a pele e o sistema urinário",
+  "theory": [
+    {
+      "title": "Proteger a pele",
+      "blocks": [
+        "A pele funciona como barreira e participa na regulação da temperatura. A exposição excessiva à radiação ultravioleta pode danificá-la. Num dia de sol, escolher sombra, roupa que cubra a pele e proteção solar nas zonas expostas ajuda a reduzir essa exposição."
+      ]
+    },
+    {
+      "title": "Cuidar do sistema urinário",
+      "blocks": [
+        "Os rins ajudam a regular a água e os sais do organismo. Beber água regularmente e ir à casa de banho quando surge vontade são hábitos úteis. As necessidades de água podem variar com a atividade e a temperatura."
+      ]
+    },
+    {
+      "title": "Decide e justifica",
+      "blocks": [
+        "Num passeio escolar, levar água e fazer pausas permite beber e utilizar a casa de banho. Procurar sombra nas paragens protege a pele. Cada ação responde a uma necessidade diferente do organismo."
+      ]
+    }
+  ],
+  "terms": [
+    "science.radiacao-ultravioleta",
+    "science.epiderme",
+    "science.rins",
+    "science.bexiga",
+    "science.hidratacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que medida reduz a exposição direta ao sol durante uma pausa?",
+          "options": [
+            "Procurar sombra.",
+            "Retirar o chapéu.",
+            "Procurar um local mais exposto."
+          ],
+          "answers": [
+            "Procurar sombra."
+          ],
+          "explanation": "A sombra ajuda a reduzir a exposição à radiação solar."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que órgãos regulam a água e os sais e formam a urina?",
+          "options": [
+            "Bexiga",
+            "Pulmões",
+            "Rins"
+          ],
+          "answers": [
+            "Rins"
+          ],
+          "explanation": "Os rins ajustam a quantidade de água e sais eliminados.",
+          "term": "science.rins"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é um hábito útil para o sistema urinário?",
+          "options": [
+            "Beber água regularmente e ir à casa de banho quando necessário.",
+            "Evitar beber água durante o passeio.",
+            "Adiar repetidamente a ida à casa de banho."
+          ],
+          "answers": [
+            "Beber água regularmente e ir à casa de banho quando necessário."
+          ],
+          "explanation": "Beber água e responder à vontade de urinar são hábitos úteis."
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque faz sentido usar roupa que cubra a pele ao sol?",
+          "options": [
+            "Muda a composição do ar.",
+            "Ajuda a reduzir a exposição da pele à radiação ultravioleta.",
+            "Impede os rins de formar urina."
+          ],
+          "answers": [
+            "Ajuda a reduzir a exposição da pele à radiação ultravioleta."
+          ],
+          "explanation": "A roupa oferece proteção física contra parte da radiação solar.",
+          "term": "science.radiacao-ultravioleta"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Кожа защищает организм. На солнце помогают тень и одежда. Чтобы заботиться о мочевыделительной системе, пей воду в течение дня и не откладывай поход в туалет надолго."
+}
