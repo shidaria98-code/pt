@@ -1212,3 +1212,200 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN6.06.01",
+    "slug": "puberdade-22",
+    "title": "Puberdade: o que muda no corpo?",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Distinguir caracteres sexuais primários e secundários"
+    }
+  },
+  {
+    "id": "CN6.06.02",
+    "slug": "sistemas-reprodutores-23",
+    "title": "Os sistemas reprodutores humanos",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Relacionar órgãos dos sistemas reprodutores com as suas funções"
+    }
+  },
+  {
+    "id": "CN6.06.03",
+    "slug": "ciclo-fecundacao-e-desenvolvimento-24",
+    "title": "Do ciclo menstrual ao início do desenvolvimento",
+    "year": "6",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ciencias_naturais.pdf#page=16",
+      "target": "Relacionar ovulação e período fértil e explicar fecundação, nidação e anexos embrionários"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.puberdade": {
+    "pt": "Puberdade",
+    "ru": "Половое созревание",
+    "explanation_pt": "Etapa do desenvolvimento em que ocorrem mudanças no corpo e amadurece o sistema reprodutor.",
+    "explanation_ru": "Период, когда тело меняется и репродуктивная система созревает."
+  },
+  "science.hormonas": {
+    "pt": "Hormonas",
+    "ru": "Гормоны",
+    "explanation_pt": "Substâncias produzidas pelo organismo que funcionam como sinais para diferentes órgãos e tecidos.",
+    "explanation_ru": "Вещества, с помощью которых организм передаёт сигналы разным органам и тканям."
+  },
+  "science.caracteres-primarios": {
+    "pt": "Caracteres sexuais primários",
+    "ru": "Первичные половые признаки",
+    "explanation_pt": "Características relacionadas com o próprio sistema reprodutor.",
+    "explanation_ru": "Признаки, связанные со строением репродуктивных органов."
+  },
+  "science.caracteres-secundarios": {
+    "pt": "Caracteres sexuais secundários",
+    "ru": "Вторичные половые признаки",
+    "explanation_pt": "Características que se desenvolvem ou tornam mais visíveis na puberdade e não são órgãos reprodutores.",
+    "explanation_ru": "Изменения внешних признаков тела при половом созревании, например рост волос под мышками."
+  },
+  "science.ovarios": {
+    "pt": "Ovários",
+    "ru": "Яичники",
+    "explanation_pt": "Órgãos que contêm ovócitos e produzem hormonas.",
+    "explanation_ru": "Органы, в которых находятся яйцеклетки и вырабатываются гормоны."
+  },
+  "science.testiculos": {
+    "pt": "Testículos",
+    "ru": "Яички",
+    "explanation_pt": "Órgãos que produzem espermatozoides e hormonas.",
+    "explanation_ru": "Органы, которые образуют сперматозоиды и вырабатывают гормоны."
+  },
+  "science.ovocito": {
+    "pt": "Ovócito",
+    "ru": "Яйцеклетка",
+    "explanation_pt": "Célula reprodutora feminina que pode ser libertada por um ovário durante a ovulação.",
+    "explanation_ru": "Женская половая клетка, которая может выйти из яичника при овуляции."
+  },
+  "science.espermatozoide": {
+    "pt": "Espermatozoide",
+    "ru": "Сперматозоид",
+    "explanation_pt": "Célula reprodutora masculina produzida nos testículos.",
+    "explanation_ru": "Мужская половая клетка, которая образуется в яичках."
+  },
+  "science.trompas-uterinas": {
+    "pt": "Trompas uterinas",
+    "ru": "Маточные трубы",
+    "explanation_pt": "Canais que podem receber um ovócito libertado por um ovário e conduzi-lo em direção ao útero.",
+    "explanation_ru": "Трубки, в одну из которых может попасть яйцеклетка после выхода из яичника."
+  },
+  "science.utero": {
+    "pt": "Útero",
+    "ru": "Матка",
+    "explanation_pt": "Órgão muscular onde se pode desenvolver um embrião.",
+    "explanation_ru": "Мышечный орган, в котором может развиваться эмбрион."
+  },
+  "science.ciclo-menstrual": {
+    "pt": "Ciclo menstrual",
+    "ru": "Менструальный цикл",
+    "explanation_pt": "Sequência de alterações nos ovários e no útero, contada a partir do primeiro dia da menstruação.",
+    "explanation_ru": "Изменения в яичниках и матке. Началом цикла считают первый день менструации."
+  },
+  "science.ovulacao": {
+    "pt": "Ovulação",
+    "ru": "Овуляция",
+    "explanation_pt": "Libertação de um ovócito por um ovário.",
+    "explanation_ru": "Выход яйцеклетки из яичника."
+  },
+  "science.periodo-fertil": {
+    "pt": "Período fértil",
+    "ru": "Фертильный период",
+    "explanation_pt": "Dias em torno da ovulação em que pode ocorrer fecundação.",
+    "explanation_ru": "Дни вокруг овуляции, когда возможно оплодотворение."
+  },
+  "science.fecundacao": {
+    "pt": "Fecundação",
+    "ru": "Оплодотворение",
+    "explanation_pt": "União de um espermatozoide com um ovócito que origina um zigoto.",
+    "explanation_ru": "Слияние сперматозоида и яйцеклетки, в результате которого образуется зигота."
+  },
+  "science.endometrio": {
+    "pt": "Endométrio",
+    "ru": "Эндометрий",
+    "explanation_pt": "Revestimento interno do útero.",
+    "explanation_ru": "Внутренняя оболочка матки."
+  },
+  "science.nidacao": {
+    "pt": "Nidação",
+    "ru": "Имплантация",
+    "explanation_pt": "Implantação do embrião no revestimento interno do útero.",
+    "explanation_ru": "Прикрепление развивающегося эмбриона к внутренней оболочке матки."
+  },
+  "science.placenta": {
+    "pt": "Placenta",
+    "ru": "Плацента",
+    "explanation_pt": "Órgão temporário que permite trocas entre a circulação da pessoa grávida e a do embrião ou feto.",
+    "explanation_ru": "Временный орган, через который происходит обмен веществами между организмом беременной и эмбрионом или плодом."
+  },
+  "science.cordao-umbilical": {
+    "pt": "Cordão umbilical",
+    "ru": "Пуповина",
+    "explanation_pt": "Estrutura que liga o embrião ou feto à placenta.",
+    "explanation_ru": "Соединяет эмбрион или плод с плацентой."
+  },
+  "science.saco-amniotico": {
+    "pt": "Saco amniótico",
+    "ru": "Амниотический мешок",
+    "explanation_pt": "Membranas que envolvem o embrião ou feto e contêm líquido amniótico.",
+    "explanation_ru": "Оболочки, окружающие эмбрион или плод. Внутри находится околоплодная жидкость."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN6.06.01": {
+    "title": "Puberdade: o que muda no corpo?",
+    "url": "#aula/6/ciencias/puberdade-22",
+    "terms": [
+      "science.puberdade",
+      "science.hormonas",
+      "science.caracteres-primarios",
+      "science.caracteres-secundarios"
+    ]
+  },
+  "CN6.06.02": {
+    "title": "Os sistemas reprodutores humanos",
+    "url": "#aula/6/ciencias/sistemas-reprodutores-23",
+    "terms": [
+      "science.ovarios",
+      "science.testiculos",
+      "science.ovocito",
+      "science.espermatozoide",
+      "science.trompas-uterinas",
+      "science.utero",
+      "science.hormonas",
+      "science.uretra"
+    ]
+  },
+  "CN6.06.03": {
+    "title": "Do ciclo menstrual ao início do desenvolvimento",
+    "url": "#aula/6/ciencias/ciclo-fecundacao-e-desenvolvimento-24",
+    "terms": [
+      "science.ciclo-menstrual",
+      "science.ovulacao",
+      "science.periodo-fertil",
+      "science.fecundacao",
+      "science.endometrio",
+      "science.nidacao",
+      "science.placenta",
+      "science.cordao-umbilical",
+      "science.saco-amniotico",
+      "science.ovocito",
+      "science.espermatozoide",
+      "science.trompas-uterinas",
+      "science.utero"
+    ]
+  }
+});
