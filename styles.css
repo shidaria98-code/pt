@@ -272,3 +272,12 @@ select:hover:not(:disabled), input[type="search"]:hover { border-color: #275dc1;
 .fraction-line span { position: absolute; width: 1.4rem; margin-left: -.7rem; text-align: center; font-size: .85rem; }
 .fraction-line span::before { content: ""; display: block; margin: -.35rem auto .25rem; height: .65rem; width: 1px; background: #18468f; }
 .fraction-line [data-selected]::before { width: .75rem; height: .75rem; border-radius: 50%; background: #2459b7; }
+
+.topic-list, .topic nav ol { padding-inline-start: 1.4rem; }
+.topic-list li, .topic nav li { margin-block: .3rem; }
+.topic-list a, .topic nav button { display: inline-block; padding-block: .4rem; }
+.topic nav button { text-align: start; color: #18468f; }
+.topic-step { margin-block-start: 2rem; padding-block-start: 1rem; border-block-start: 1px solid #c3d2e6; }
+.topic-step > h2 { scroll-margin-top: 6rem; }
+.study-map fieldset { display: flex; gap: .5rem 1rem; flex-wrap: wrap; }
+.study-map img, .study-map svg { width: min(100%, 33rem); display: block; }
