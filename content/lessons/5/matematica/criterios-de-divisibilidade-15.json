@@ -1,0 +1,93 @@
+{
+  "id": "MAT5.02.02",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Critérios de divisibilidade",
+  "intro": "Um critério de divisibilidade ajuda a verificar se uma divisão é exata sem fazer a conta toda. Um número é divisível por 2 se terminar em 0, 2, 4, 6 ou 8; por 5 se terminar em 0 ou 5; e por 10 se terminar em 0. Para 3 ou 9 soma os algarismos: se a soma for múltiplo de 3 ou de 9, o próprio número também é. Por exemplo, 135 termina em 5 e tem soma dos algarismos 9. É divisível por 5, 3 e 9, mas não por 2 nem por 10.",
+  "intro_ru": "Признак делимости помогает проверить, делится ли число без остатка. Для 2, 5 и 10 смотри на последнюю цифру. Для 3 и 9 сложи все цифры: если сумма делится на 3 или на 9, исходное число тоже делится на соответствующее число.",
+  "vocabulary": [
+    {
+      "id": "divisao-exata",
+      "pt": "divisão exata",
+      "ru": "деление без остатка",
+      "explanation_pt": "Divisão inteira cujo resto é zero.",
+      "explanation_ru": "Деление, при котором остаток равен нулю."
+    },
+    {
+      "id": "multiplo-denominador",
+      "pt": "múltiplo",
+      "ru": "кратное",
+      "explanation_pt": "Número que se obtém multiplicando outro número por um número natural.",
+      "explanation_ru": "Число, которое получается при умножении другого числа на натуральное число."
+    },
+    {
+      "id": "criterio-divisibilidade",
+      "pt": "critério de divisibilidade",
+      "ru": "признак делимости",
+      "explanation_pt": "Regra para reconhecer se um número é divisível por outro sem efetuar a divisão completa.",
+      "explanation_ru": "Правило, по которому можно проверить делимость без выполнения полного деления."
+    },
+    {
+      "id": "algarismo-das-unidades",
+      "pt": "algarismo das unidades",
+      "ru": "цифра единиц",
+      "explanation_pt": "Último algarismo de um número inteiro escrito na base dez.",
+      "explanation_ru": "Последняя цифра целого числа в десятичной записи."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual destes números é divisível por 10?",
+      "prompt_ru": "Какое из этих чисел делится на 10?",
+      "options": [
+        "125",
+        "112",
+        "130"
+      ],
+      "answer": 2,
+      "explanation": "Os múltiplos de 10 terminam em 0.",
+      "explanation_ru": "Числа, кратные 10, оканчиваются на 0."
+    },
+    {
+      "prompt": "Que número é divisível por 3, mas não por 9?",
+      "prompt_ru": "Какое число делится на 3, но не делится на 9?",
+      "options": [
+        "123",
+        "126",
+        "124"
+      ],
+      "answer": 0,
+      "explanation": "1 + 2 + 3 = 6: 6 é múltiplo de 3, mas não de 9.",
+      "explanation_ru": "1 + 2 + 3 = 6. Шесть делится на 3, но не делится на 9."
+    },
+    {
+      "prompt": "Qual é divisível por 2 e por 5 ao mesmo tempo?",
+      "prompt_ru": "Какое число делится и на 2, и на 5?",
+      "options": [
+        "45",
+        "70",
+        "42"
+      ],
+      "answer": 1,
+      "explanation": "Um número divisível por 2 e por 5 termina em 0.",
+      "explanation_ru": "Число, которое делится и на 2, и на 5, оканчивается на 0."
+    },
+    {
+      "prompt": "Porque é que 234 é divisível por 9?",
+      "prompt_ru": "Почему 234 делится на 9?",
+      "options": [
+        "Porque termina em 4.",
+        "Porque tem três algarismos.",
+        "Porque 2 + 3 + 4 = 9."
+      ],
+      "answer": 2,
+      "explanation": "A soma dos algarismos é múltiplo de 9.",
+      "explanation_ru": "Сумма цифр кратна 9.",
+      "options_ru": [
+        "Потому что последняя цифра — 4.",
+        "Потому что в числе три цифры.",
+        "Потому что 2 + 3 + 4 = 9."
+      ]
+    }
+  ]
+}

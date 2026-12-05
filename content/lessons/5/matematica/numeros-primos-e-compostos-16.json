@@ -1,0 +1,105 @@
+{
+  "id": "MAT5.02.03",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Números primos e compostos",
+  "intro": "Um número primo tem exatamente dois divisores positivos: 1 e o próprio número. Um número composto é maior do que 1 e tem mais de dois divisores positivos. O 1 tem só um divisor positivo. Na tabela de 2 a 99, podes usar o crivo: mantém 2, 3, 5 e 7 e risca os seus múltiplos maiores do que eles. Ficam os primos. Isto funciona porque qualquer número composto abaixo de 100 tem pelo menos um divisor primo menor que 10: num par de fatores, pelo menos um é menor que 10. Por exemplo, 91 = 7 × 13, mas 97 não é divisível por 2, 3, 5 nem 7.",
+  "intro_ru": "У простого числа ровно два положительных делителя: 1 и само число. У составного их больше двух. У единицы только один делитель. Чтобы найти простые числа меньше 100, вычеркни числа, кратные 2, 3, 5 и 7, сохранив сами 2, 3, 5 и 7. Например, 91 вычёркиваем, потому что 91 = 7 × 13.",
+  "vocabulary": [
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "criterio-divisibilidade",
+      "pt": "critério de divisibilidade",
+      "ru": "признак делимости",
+      "explanation_pt": "Regra para reconhecer se um número é divisível por outro sem efetuar a divisão completa.",
+      "explanation_ru": "Правило, по которому можно проверить делимость без выполнения полного деления."
+    },
+    {
+      "id": "numero-primo",
+      "pt": "número primo",
+      "ru": "простое число",
+      "explanation_pt": "Número natural com exatamente dois divisores positivos.",
+      "explanation_ru": "Натуральное число, у которого ровно два положительных делителя."
+    },
+    {
+      "id": "numero-composto",
+      "pt": "número composto",
+      "ru": "составное число",
+      "explanation_pt": "Número natural maior do que 1 que tem mais de dois divisores positivos.",
+      "explanation_ru": "Натуральное число больше 1, у которого больше двух положительных делителей."
+    },
+    {
+      "id": "crivo",
+      "pt": "crivo",
+      "ru": "решето",
+      "explanation_pt": "Método para encontrar primos, eliminando múltiplos numa lista de números.",
+      "explanation_ru": "Способ найти простые числа, вычёркивая кратные из списка."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual destes números é primo?",
+      "prompt_ru": "Какое из этих чисел простое?",
+      "options": [
+        "49",
+        "51",
+        "53"
+      ],
+      "answer": 2,
+      "explanation": "53 não é divisível por 2, 3, 5 nem 7. 49 = 7 × 7 e 51 = 3 × 17.",
+      "explanation_ru": "53 не делится на 2, 3, 5 или 7. 49 = 7 × 7, а 51 = 3 × 17."
+    },
+    {
+      "prompt": "Porque não se classifica 1 como primo?",
+      "prompt_ru": "Почему 1 не относят к простым числам?",
+      "options": [
+        "Porque tem apenas um divisor positivo.",
+        "Porque tem três divisores positivos.",
+        "Porque é par."
+      ],
+      "answer": 0,
+      "explanation": "Um primo tem exatamente dois divisores positivos.",
+      "explanation_ru": "У простого числа ровно два положительных делителя.",
+      "options_ru": [
+        "У неё только один положительный делитель.",
+        "У неё три положительных делителя.",
+        "Она чётная."
+      ]
+    },
+    {
+      "prompt": "Qual destes números é riscado ao eliminar os múltiplos de 7 maiores do que 7?",
+      "prompt_ru": "Какое число вычёркивают, когда убирают кратные 7, большие 7?",
+      "options": [
+        "71",
+        "91",
+        "97"
+      ],
+      "answer": 1,
+      "explanation": "91 = 7 × 13.",
+      "explanation_ru": "91 = 7 × 13."
+    },
+    {
+      "prompt": "Uma turma tem 29 cartões. Pode fazer grupos iguais com mais de um cartão por grupo e mais de um grupo, sem sobras?",
+      "prompt_ru": "В классе 29 карточек. Можно ли без остатка разбить их на несколько одинаковых групп, чтобы в каждой было больше одной карточки?",
+      "options": [
+        "Sim, em dois grupos.",
+        "Sim, em três grupos.",
+        "Não, porque 29 é primo."
+      ],
+      "answer": 2,
+      "explanation": "Os únicos divisores positivos de 29 são 1 e 29. Não há dois fatores maiores do que 1.",
+      "explanation_ru": "Положительные делители 29 — только 1 и 29. Разложить 29 на два множителя больше 1 нельзя.",
+      "options_ru": [
+        "Да, на две группы.",
+        "Да, на три группы.",
+        "Нет, потому что 29 — простое число."
+      ]
+    }
+  ]
+}
