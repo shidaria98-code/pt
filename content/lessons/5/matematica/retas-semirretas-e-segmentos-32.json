@@ -1,0 +1,89 @@
+{
+  "id": "MAT5.06.01",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Retas, semirretas e segmentos",
+  "intro": "Um segmento tem dois extremos. Uma semirreta tem uma origem e segue indefinidamente num sentido. Uma reta prolonga-se nos dois sentidos. Duas retas distintas no plano são paralelas se não se encontrarem, ou concorrentes se se cruzarem. Se o ângulo entre elas for 90°, são perpendiculares. Duas representações da mesma reta são coincidentes.",
+  "intro_ru": "У отрезка две конечные точки. Луч начинается в точке и продолжается бесконечно в одном направлении. Прямая бесконечна в обе стороны. Две разные прямые на плоскости параллельны, если не встречаются, и пересекаются, если имеют общую точку. Если угол пересечения равен 90°, они перпендикулярны. Два изображения одной прямой совпадают.",
+  "vocabulary": [
+    {
+      "id": "mat5-32-termo-1",
+      "pt": "reta",
+      "ru": "прямая",
+      "explanation_pt": "Linha que se prolonga sem fim nos dois sentidos.",
+      "explanation_ru": "Линия, бесконечная в обоих направлениях."
+    },
+    {
+      "id": "mat5-32-termo-2",
+      "pt": "semirreta",
+      "ru": "луч",
+      "explanation_pt": "Parte de uma reta com origem e sem fim num sentido.",
+      "explanation_ru": "Часть прямой с начальной точкой, продолжающаяся бесконечно в одном направлении."
+    },
+    {
+      "id": "mat5-32-termo-3",
+      "pt": "retas perpendiculares",
+      "ru": "перпендикулярные прямые",
+      "explanation_pt": "Retas que se cruzam formando ângulos de 90°.",
+      "explanation_ru": "Прямые, пересекающиеся под углом 90°."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual tem uma origem e continua num só sentido?",
+      "prompt_ru": "У чего есть начало и бесконечное продолжение в одну сторону?",
+      "options": [
+        "Reta",
+        "Semirreta",
+        "Segmento"
+      ],
+      "answer": 1,
+      "explanation": "Uma semirreta começa num ponto.",
+      "explanation_ru": "У луча есть начальная точка.",
+      "options_ru": [
+        "Прямая",
+        "Луч",
+        "Отрезок"
+      ]
+    },
+    {
+      "prompt": "Duas retas cruzam-se a 90°. Como são?",
+      "prompt_ru": "Две прямые пересекаются под углом 90°. Как они называются?",
+      "options": [
+        "Paralelas",
+        "Coincidentes",
+        "Perpendiculares"
+      ],
+      "answer": 2,
+      "explanation": "O ângulo reto caracteriza retas perpendiculares.",
+      "explanation_ru": "Прямой угол — признак перпендикулярных прямых.",
+      "options_ru": [
+        "Параллельные",
+        "Совпадающие",
+        "Перпендикулярные"
+      ]
+    },
+    {
+      "prompt": "Duas retas inclinadas têm a mesma direção e não se cruzam. Como são?",
+      "prompt_ru": "Две наклонные прямые имеют одно направление и не пересекаются. Какие это прямые?",
+      "options": [
+        "Paralelas",
+        "Perpendiculares",
+        "Concorrentes"
+      ],
+      "answer": 0,
+      "explanation": "Retas paralelas também podem estar inclinadas.",
+      "explanation_ru": "Параллельные прямые могут быть наклонными.",
+      "options_ru": [
+        "Параллельные",
+        "Перпендикулярные",
+        "Пересекающиеся"
+      ]
+    }
+  ],
+  "figure": {
+    "image": "assets/math/retas-semirretas-e-segmentos-32.svg",
+    "alt": "Reta com setas nas duas pontas, semirreta com origem e uma seta, segmento com dois extremos.",
+    "alt_ru": "Прямая со стрелками на двух концах, луч с началом и одной стрелкой, отрезок с двумя концами."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "MAT5.04.01",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Perguntas, recolha e tabelas de frequências",
+  "intro": "A turma quer saber como os alunos chegam à escola. Num inquérito anónimo, cada um escolhe o meio principal. Em 20 respostas, 8 indicam a pé, 6 autocarro, 4 carro e 2 bicicleta. A frequência absoluta de «a pé» é 8; a relativa é 8 ÷ 20 = 40%. Confirma que as contagens somam 20. Se aparecer uma opção impossível, verifica o registo antes de calcular. O modo de perguntar e quem responde podem afetar a conclusão.",
+  "intro_ru": "Класс выясняет, как ученики добираются до школы. Каждый анонимно выбирает один основной способ. Из 20 ответов 8 — пешком, 6 — автобусом, 4 — на машине, 2 — на велосипеде. Абсолютная частота ответа «пешком» равна 8, относительная — 8 ÷ 20 = 40%. Проверь сумму ответов и уточни странные записи. Способ опроса и состав ответивших влияют на вывод.",
+  "vocabulary": [
+    {
+      "id": "mat5-26-termo-1",
+      "pt": "pergunta estatística",
+      "ru": "статистический вопрос",
+      "explanation_pt": "Pergunta cuja resposta exige recolher e analisar dados que podem variar.",
+      "explanation_ru": "Вопрос, для ответа на который нужно собрать и изучить данные."
+    },
+    {
+      "id": "mat5-26-termo-2",
+      "pt": "frequência absoluta",
+      "ru": "абсолютная частота",
+      "explanation_pt": "Número de vezes que uma categoria ou valor aparece.",
+      "explanation_ru": "Сколько раз встречается значение или категория."
+    },
+    {
+      "id": "mat5-26-termo-3",
+      "pt": "frequência relativa",
+      "ru": "относительная частота",
+      "explanation_pt": "Frequência absoluta dividida pelo total de observações.",
+      "explanation_ru": "Число наблюдений категории, делённое на общее число наблюдений."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual pergunta permite comparar meios de transporte?",
+      "prompt_ru": "Какой вопрос позволяет сравнить способы передвижения?",
+      "options": [
+        "Como vieste hoje para a escola?",
+        "Quantos anos tem a escola?",
+        "Qual é a distância entre Lisboa e Porto?"
+      ],
+      "answer": 0,
+      "explanation": "A primeira pergunta produz uma categoria por aluno.",
+      "explanation_ru": "Первый вопрос даёт категорию для каждого ученика.",
+      "options_ru": [
+        "Как ты сегодня добрался до школы?",
+        "Сколько лет школе?",
+        "Каково расстояние между Лиссабоном и Порту?"
+      ]
+    },
+    {
+      "prompt": "Qual é a frequência relativa de «autocarro»?",
+      "prompt_ru": "Какова относительная частота ответа «автобус»?",
+      "options": [
+        "6%",
+        "30%",
+        "60%"
+      ],
+      "answer": 1,
+      "explanation": "6 ÷ 20 = 0,30.",
+      "explanation_ru": "6 ÷ 20 = 0,30."
+    },
+    {
+      "prompt": "A tabela de 20 respostas soma 21. O que fazes primeiro?",
+      "prompt_ru": "В таблице 20 ответов, но сумма частот равна 21. Что сделать сначала?",
+      "options": [
+        "Apagar a última categoria",
+        "Dividir tudo por 21",
+        "Conferir os registos originais"
+      ],
+      "answer": 2,
+      "explanation": "Pode haver uma repetição ou um erro de contagem.",
+      "explanation_ru": "Возможно, один ответ записали дважды или ошиблись при подсчёте.",
+      "options_ru": [
+        "Удалить последнюю категорию",
+        "Разделить всё на 21",
+        "Сверить исходные записи"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Faz uma tabela de frequências",
+    "title_ru": "Составь таблицу частот",
+    "steps": [
+      {
+        "pt": "Organiza as quatro respostas do exemplo numa tabela com contagem e percentagem. Confirma os dois totais.",
+        "ru": "Запиши четыре категории примера в таблицу с количеством и процентом. Проверь обе суммы."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Total de respostas",
+        "label_ru": "Число ответов",
+        "value": 20
+      },
+      {
+        "label": "Total em percentagem",
+        "label_ru": "Сумма процентов",
+        "value": 100
+      }
+    ],
+    "answer": "8 + 6 + 4 + 2 = 20 e 40% + 30% + 20% + 10% = 100%.",
+    "answer_ru": "8 + 6 + 4 + 2 = 20 и 40% + 30% + 20% + 10% = 100%."
+  }
+}

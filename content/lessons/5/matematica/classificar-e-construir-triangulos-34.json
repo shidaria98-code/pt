@@ -1,0 +1,103 @@
+{
+  "id": "MAT5.06.03",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Classificar e construir triângulos",
+  "intro": "Quanto aos lados, um triângulo pode ser equilátero (três iguais), isósceles (pelo menos dois iguais) ou escaleno (três diferentes). Quanto aos ângulos, pode ser acutângulo, retângulo ou obtusângulo. Num mesmo triângulo, ao lado maior opõe-se o ângulo maior. Para construir lados 4, 5 e 6 cm, desenha a base de 6 cm e traça arcos de raios 4 e 5 com centro nos extremos. A interseção dá o terceiro vértice. Para 2, 3 e 5 cm os segmentos ficam alinhados: não há triângulo.",
+  "intro_ru": "По сторонам треугольник может быть равносторонним, равнобедренным или разносторонним. По углам — остроугольным, прямоугольным или тупоугольным. Напротив большей стороны лежит больший угол. Для сторон 4, 5 и 6 см начерти основание 6 см и проведи дуги радиусами 4 и 5 см из его концов. Их пересечение — третья вершина. При длинах 2, 3 и 5 см отрезки окажутся на одной прямой, и треугольника не получится.",
+  "vocabulary": [
+    {
+      "id": "mat5-34-termo-1",
+      "pt": "triângulo isósceles",
+      "ru": "равнобедренный треугольник",
+      "explanation_pt": "Triângulo com pelo menos dois lados de igual comprimento.",
+      "explanation_ru": "Треугольник, у которого как минимум две стороны равны."
+    },
+    {
+      "id": "mat5-34-termo-2",
+      "pt": "desigualdade triangular",
+      "ru": "неравенство треугольника",
+      "explanation_pt": "O comprimento do maior lado tem de ser menor do que a soma dos outros dois.",
+      "explanation_ru": "Длина самой длинной стороны должна быть меньше суммы двух других."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que medidas permitem construir um triângulo?",
+      "prompt_ru": "Из каких отрезков можно построить треугольник?",
+      "options": [
+        "2, 3, 5 cm",
+        "2, 3, 6 cm",
+        "4, 5, 6 cm"
+      ],
+      "answer": 2,
+      "explanation": "No terceiro caso, 4 + 5 é maior do que 6.",
+      "explanation_ru": "В третьем случае 4 + 5 больше 6."
+    },
+    {
+      "prompt": "Como classificas pelos lados um triângulo de lados 5, 5 e 8 cm?",
+      "prompt_ru": "Как классифицировать по сторонам треугольник со сторонами 5, 5 и 8 см?",
+      "options": [
+        "Isósceles",
+        "Escaleno",
+        "Equilátero"
+      ],
+      "answer": 0,
+      "explanation": "Dois lados têm o mesmo comprimento.",
+      "explanation_ru": "Две стороны равны.",
+      "options_ru": [
+        "Равнобедренный",
+        "Разносторонний",
+        "Равносторонний"
+      ]
+    },
+    {
+      "prompt": "Num triângulo de lados 4, 5 e 6 cm, a que lado se opõe o maior ângulo?",
+      "prompt_ru": "Напротив какой стороны лежит наибольший угол в треугольнике со сторонами 4, 5 и 6 см?",
+      "options": [
+        "4 cm",
+        "6 cm",
+        "5 cm"
+      ],
+      "answer": 1,
+      "explanation": "Ao maior lado opõe-se o maior ângulo.",
+      "explanation_ru": "Наибольший угол лежит напротив наибольшей стороны."
+    },
+    {
+      "prompt": "Um triângulo tem um ângulo de 110°. Como se classifica quanto aos ângulos?",
+      "prompt_ru": "Один угол треугольника равен 110°. Как классифицировать треугольник по углам?",
+      "options": [
+        "Acutângulo",
+        "Retângulo",
+        "Obtusângulo"
+      ],
+      "answer": 2,
+      "explanation": "110° é maior do que 90°.",
+      "explanation_ru": "110° больше 90°.",
+      "options_ru": [
+        "Остроугольный",
+        "Прямоугольный",
+        "Тупоугольный"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Constrói com régua e compasso",
+    "title_ru": "Построй линейкой и циркулем",
+    "steps": [
+      {
+        "pt": "Desenha uma base de 6 cm e faz a construção descrita com arcos de raios 4 cm e 5 cm. Mede os lados. Testa também a combinação 2, 3 e 5 cm.",
+        "ru": "Начерти основание 6 см и проведи дуги радиусами 4 и 5 см. Построй треугольник и измерь стороны. Проверь также набор 2, 3 и 5 см."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Perímetro do triângulo construído (cm)",
+        "label_ru": "Периметр построенного треугольника (см)",
+        "value": 15
+      }
+    ],
+    "answer": "4 + 5 + 6 = 15 cm. Na segunda tentativa, 2 + 3 = 5 e os segmentos ficam alinhados.",
+    "answer_ru": "4 + 5 + 6 = 15 см. Во второй попытке 2 + 3 = 5, и отрезки лежат на одной прямой."
+  }
+}

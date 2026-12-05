@@ -1,0 +1,67 @@
+{
+  "id": "MAT5.04.04",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Média, moda e conclusões",
+  "intro": "Cinco alunos leram 1, 2, 2, 3 e 7 livros. A média é 15 ÷ 5 = 3 livros: seria a quantidade de cada um se distribuíssemos todos os livros por igual. A moda é 2. Se o 7 fosse 12, a média passaria para 4, mas a moda continuaria a ser 2. Para meios de transporte, podemos indicar a moda; não se calcula a média de nomes de categorias.",
+  "intro_ru": "Пять учеников прочитали 1, 2, 2, 3 и 7 книг. Среднее равно 15 ÷ 5 = 3: столько пришлось бы на каждого, если бы книги распределили поровну. Мода равна 2. Если заменить 7 на 12, среднее станет 4, а мода останется 2. Для способов передвижения можно назвать моду, а среднее из названий категорий не вычисляют.",
+  "vocabulary": [
+    {
+      "id": "mat5-29-termo-1",
+      "pt": "média aritmética",
+      "ru": "среднее арифметическое",
+      "explanation_pt": "Soma dos valores dividida pelo número de valores.",
+      "explanation_ru": "Сумма значений, делённая на их количество."
+    },
+    {
+      "id": "mat5-29-termo-2",
+      "pt": "moda estatística",
+      "ru": "мода",
+      "explanation_pt": "Valor ou categoria que aparece com maior frequência.",
+      "explanation_ru": "Значение или категория, которые встречаются чаще всего."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a média de 2, 3, 3 e 8?",
+      "prompt_ru": "Чему равно среднее чисел 2, 3, 3 и 8?",
+      "options": [
+        "3",
+        "4",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "(2 + 3 + 3 + 8) ÷ 4 = 4.",
+      "explanation_ru": "(2 + 3 + 3 + 8) ÷ 4 = 4."
+    },
+    {
+      "prompt": "Qual é a moda desses quatro valores?",
+      "prompt_ru": "Чему равна мода этих четырёх значений?",
+      "options": [
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "O 3 é o único valor que aparece duas vezes.",
+      "explanation_ru": "Только 3 встречается два раза."
+    },
+    {
+      "prompt": "O que acontece à média se substituirmos 8 por 12?",
+      "prompt_ru": "Как изменится среднее, если заменить 8 на 12?",
+      "options": [
+        "Diminui 1",
+        "Não muda",
+        "Aumenta 1"
+      ],
+      "answer": 2,
+      "explanation": "A soma aumenta 4, distribuídos por quatro valores.",
+      "explanation_ru": "Сумма увеличивается на 4. Делим прибавку на четыре значения.",
+      "options_ru": [
+        "Уменьшится на 1",
+        "Не изменится",
+        "Увеличится на 1"
+      ]
+    }
+  ]
+}

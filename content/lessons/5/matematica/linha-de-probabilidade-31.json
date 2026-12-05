@@ -1,0 +1,72 @@
+{
+  "id": "MAT5.05.01",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Probabilidade: da frequência à estimativa",
+  "intro": "Dos 20 alunos do inquérito, 8 foram a pé. Ao escolher ao acaso uma dessas 20 respostas, a probabilidade de ler «a pé» é 8 ÷ 20 = 40%. Para prever o resultado de um novo inquérito, 40% é apenas uma estimativa: outra turma ou outro dia pode dar uma frequência diferente. Na linha de 0% a 100%, assinala 40% entre 0% e 50%, mais perto de 50%.",
+  "intro_ru": "Из 20 опрошенных учеников 8 пришли пешком. При случайном выборе одного из этих 20 ответов вероятность получить «пешком» равна 8 ÷ 20 = 40%. Для нового опроса 40% — лишь оценка: в другом классе или в другой день частота может измениться. На шкале от 0% до 100% отметь 40% между 0% и 50%, ближе к 50%.",
+  "vocabulary": [
+    {
+      "id": "mat5-31-termo-1",
+      "pt": "estimativa de probabilidade",
+      "ru": "оценка вероятности",
+      "explanation_pt": "Valor aproximado que indica quão provável é um acontecimento.",
+      "explanation_ru": "Приблизительное число, показывающее, насколько вероятно событие."
+    },
+    {
+      "id": "mat5-31-termo-2",
+      "pt": "escala de probabilidade",
+      "ru": "шкала вероятности",
+      "explanation_pt": "Escala de 0% (impossível) a 100% (certo), com 50% a meio.",
+      "explanation_ru": "Шкала от 0% для невозможного события до 100% для достоверного. 50% находится посередине."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que valor indica um acontecimento impossível?",
+      "prompt_ru": "Какое значение соответствует невозможному событию?",
+      "options": [
+        "0%",
+        "50%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "O extremo 0% indica impossibilidade.",
+      "explanation_ru": "Крайняя отметка 0% соответствует невозможному событию."
+    },
+    {
+      "prompt": "Em 40 observações, ocorreram 30 casos do tipo estudado. Qual é a frequência relativa?",
+      "prompt_ru": "В 40 наблюдениях нужное событие произошло 30 раз. Какова относительная частота?",
+      "options": [
+        "30%",
+        "70%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "30 ÷ 40 = 0,75 = 75%.",
+      "explanation_ru": "30 ÷ 40 = 0,75 = 75%."
+    },
+    {
+      "prompt": "Uma turma obteve 40%. Podemos afirmar que outra turma obterá exatamente o mesmo?",
+      "prompt_ru": "В одном классе получили 40%. Можно ли утверждать, что в другом классе получится ровно столько же?",
+      "options": [
+        "Sim, sempre.",
+        "Não, o resultado depende do grupo observado.",
+        "Sim, se tiver o mesmo número de alunos."
+      ],
+      "answer": 1,
+      "explanation": "O tamanho igual não garante que os comportamentos sejam iguais.",
+      "explanation_ru": "Одинаковый размер класса не гарантирует одинаковых ответов.",
+      "options_ru": [
+        "Да, всегда.",
+        "Нет, результат зависит от группы.",
+        "Да, если в классах поровну учеников."
+      ]
+    }
+  ],
+  "figure": {
+    "image": "assets/math/linha-de-probabilidade-31.svg",
+    "alt": "Escala linear com 0% à esquerda, 50% a meio, 100% à direita e 40% assinalado.",
+    "alt_ru": "Линейная шкала от 0% до 100% с серединой 50% и отметкой 40%."
+  }
+}

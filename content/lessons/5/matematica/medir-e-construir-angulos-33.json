@@ -1,0 +1,91 @@
+{
+  "id": "MAT5.06.02",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Medir, estimar e construir ângulos",
+  "intro": "Um ângulo mede a abertura entre duas semirretas com a mesma origem. Usa 45°, 90° e 180° como referências. Para medir, põe o centro do transferidor no vértice e alinha um lado com o zero. Lê a escala que começa nesse zero. Para construir 65°, desenha o primeiro lado, marca 65° na escala certa e une o vértice à marca.",
+  "intro_ru": "Угол показывает раскрытие между двумя лучами с общим началом. Сравнивай его с 45°, 90° и 180°. При измерении совмести центр транспортира с вершиной, а одну сторону — с нулём. Читай шкалу, которая начинается с этого нуля. Чтобы построить 65°, начерти первую сторону, отметь 65° на нужной шкале и проведи луч через отметку.",
+  "vocabulary": [
+    {
+      "id": "mat5-33-termo-1",
+      "pt": "transferidor",
+      "ru": "транспортир",
+      "explanation_pt": "Instrumento para medir ou construir ângulos em graus.",
+      "explanation_ru": "Инструмент для измерения и построения углов в градусах."
+    },
+    {
+      "id": "mat5-33-termo-2",
+      "pt": "grau de angulo",
+      "ru": "градус",
+      "explanation_pt": "Unidade de amplitude angular. Uma volta completa tem 360 graus.",
+      "explanation_ru": "Единица величины угла. В полном обороте 360 градусов."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Um ângulo parece maior do que 90° e menor do que 180°. Qual é uma estimativa possível?",
+      "prompt_ru": "Угол больше 90°, но меньше 180°. Какая оценка подходит?",
+      "options": [
+        "45°",
+        "120°",
+        "200°"
+      ],
+      "answer": 1,
+      "explanation": "120° está entre 90° e 180°.",
+      "explanation_ru": "120° находится между 90° и 180°."
+    },
+    {
+      "prompt": "Onde colocas o centro do transferidor?",
+      "prompt_ru": "Куда ставить центр транспортира?",
+      "options": [
+        "No vértice",
+        "Na ponta do lado mais comprido",
+        "Na marca de 90°"
+      ],
+      "answer": 0,
+      "explanation": "O centro deve coincidir com a origem das duas semirretas.",
+      "explanation_ru": "Центр должен совпасть с началом двух лучей.",
+      "options_ru": [
+        "На вершину",
+        "На конец более длинной стороны",
+        "На отметку 90°"
+      ]
+    },
+    {
+      "prompt": "O ângulo é menor que 90°, mas lês 65° e 115° nas duas escalas. Qual escolhes?",
+      "prompt_ru": "Угол меньше 90°, а на двух шкалах указаны 65° и 115°. Что выбрать?",
+      "options": [
+        "115°",
+        "90°",
+        "65°"
+      ],
+      "answer": 2,
+      "explanation": "A estimativa confirma a escolha da escala que dá 65°.",
+      "explanation_ru": "Оценка подтверждает выбор шкалы, на которой 65°."
+    }
+  ],
+  "practice": {
+    "title": "Constrói e volta a medir",
+    "title_ru": "Построй и измерь",
+    "steps": [
+      {
+        "pt": "Desenha dois ângulos com transferidor, de 65° e 125°. Mede-os novamente depois de rodar o papel. Indica o que obtiveste.",
+        "ru": "Построй транспортиром углы 65° и 125°. Поверни лист и измерь углы снова. Запиши результаты."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Primeiro ângulo (°)",
+        "label_ru": "Первый угол (°)",
+        "value": 65
+      },
+      {
+        "label": "Segundo ângulo (°)",
+        "label_ru": "Второй угол (°)",
+        "value": 125
+      }
+    ],
+    "answer": "Rodar o papel conserva a abertura de ambos os ângulos.",
+    "answer_ru": "Поворот листа не меняет величину углов."
+  }
+}

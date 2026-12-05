@@ -1,0 +1,82 @@
+{
+  "id": "MAT5.04.03",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Barras justapostas e leitura crítica",
+  "intro": "Compara duas turmas no mesmo gráfico. Na A, 8 de 20 alunos vão a pé (40%); na B, 9 de 30 vão a pé (30%). Para cada meio de transporte, põe as duas barras lado a lado, usa a mesma escala e indica a turma por cor e legenda. As contagens respondem a «quantos?»; as percentagens respondem a «que parte da turma?». Uma escala que começa acima de zero pode exagerar visualmente a diferença entre barras.",
+  "intro_ru": "Сравним два класса. В A пешком ходят 8 из 20 (40%), в B — 9 из 30 (30%). Для каждого способа поставь два столбца рядом, используй общую шкалу и обозначь классы цветом и легендой. Число показывает, сколько учеников, а процент — какую часть класса они составляют. Усечённая шкала может зрительно преувеличить разницу высот.",
+  "vocabulary": [
+    {
+      "id": "mat5-28-termo-1",
+      "pt": "barras justapostas",
+      "ru": "сгруппированные столбцы",
+      "explanation_pt": "Barras lado a lado para comparar grupos na mesma categoria.",
+      "explanation_ru": "Столбцы рядом друг с другом для сравнения групп в одной категории."
+    },
+    {
+      "id": "mat5-28-termo-2",
+      "pt": "ponto percentual",
+      "ru": "процентный пункт",
+      "explanation_pt": "Unidade usada para indicar a diferença entre duas percentagens.",
+      "explanation_ru": "Единица разницы между двумя процентами."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em que turma é maior a percentagem que vai a pé?",
+      "prompt_ru": "В каком классе выше доля тех, кто ходит пешком?",
+      "options": [
+        "A",
+        "B",
+        "A percentagem é igual"
+      ],
+      "answer": 0,
+      "explanation": "40% é maior do que 30%.",
+      "explanation_ru": "40% больше 30%.",
+      "options_ru": [
+        "A",
+        "B",
+        "Доли равны"
+      ]
+    },
+    {
+      "prompt": "Em que turma vão a pé mais alunos em número absoluto?",
+      "prompt_ru": "В каком классе пешком ходит больше учеников по числу?",
+      "options": [
+        "A",
+        "B",
+        "O número é igual"
+      ],
+      "answer": 1,
+      "explanation": "9 alunos são mais do que 8.",
+      "explanation_ru": "9 учеников больше, чем 8.",
+      "options_ru": [
+        "A",
+        "B",
+        "Число одинаковое"
+      ]
+    },
+    {
+      "prompt": "Que alteração pode exagerar a diferença de altura entre barras?",
+      "prompt_ru": "Какое изменение может зрительно преувеличить разницу высот столбцов?",
+      "options": [
+        "Adicionar a fonte",
+        "Indicar as turmas na legenda",
+        "Começar o eixo vertical em 25%"
+      ],
+      "answer": 2,
+      "explanation": "Ao ocultar o troço de 0% a 25%, a diferença ocupa mais da altura visível.",
+      "explanation_ru": "Если скрыть участок от 0% до 25%, разница займёт большую часть видимой высоты.",
+      "options_ru": [
+        "Добавить источник",
+        "Указать классы в легенде",
+        "Начать вертикальную ось с 25%"
+      ]
+    }
+  ],
+  "figure": {
+    "image": "assets/math/barras-justapostas-e-leitura-critica-28.svg",
+    "alt": "Barras lado a lado: na turma A, a pé 40% e outros meios 60%; na turma B, a pé 30% e outros meios 70%.",
+    "alt_ru": "Сгруппированные столбцы: класс A — пешком 40%, остальное 60%; класс B — пешком 30%, остальное 70%."
+  }
+}
