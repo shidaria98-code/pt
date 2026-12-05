@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.01.12",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Dividir decimais por números naturais",
+  "intro": "Para repartir 3,6 L por três recipientes iguais, pensa em 36 décimas de litro: 36 ÷ 3 = 12 décimas, ou 1,2 L. Também podes decompor o número: 8,4 ÷ 4 = (8 ÷ 4) + (0,4 ÷ 4) = 2 + 0,1 = 2,1. A multiplicação verifica a divisão: 2,1 × 4 = 8,4.",
+  "intro_ru": "Чтобы разделить 3,6 л на три равные порции, запиши 3,6 как 36 десятых. 36 ÷ 3 = 12 десятых, то есть 1,2 л. Можно также разделить число по частям: 8,4 ÷ 4 = 8 ÷ 4 + 0,4 ÷ 4 = 2,1. Проверь результат обратным действием — умножением.",
+  "vocabulary": [
+    {
+      "id": "decimal",
+      "pt": "número decimal",
+      "ru": "десятичная дробь",
+      "explanation_pt": "Número que pode ser escrito com vírgula e um número finito de algarismos depois dela.",
+      "explanation_ru": "Число, которое можно записать с конечным количеством цифр после запятой."
+    },
+    {
+      "id": "decima",
+      "pt": "décima",
+      "ru": "десятая доля",
+      "explanation_pt": "Uma de dez partes iguais da unidade.",
+      "explanation_ru": "Одна из десяти равных частей целого."
+    },
+    {
+      "id": "dividendo",
+      "pt": "dividendo",
+      "ru": "делимое",
+      "explanation_pt": "Número que se divide.",
+      "explanation_ru": "Число, которое делят."
+    },
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "quociente",
+      "pt": "quociente",
+      "ru": "частное",
+      "explanation_pt": "Resultado de uma divisão.",
+      "explanation_ru": "Результат деления."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Calcula 3,6 ÷ 3.",
+      "prompt_ru": "Вычисли 3,6 ÷ 3.",
+      "options": [
+        "12",
+        "0,12",
+        "1,2"
+      ],
+      "answer": 2,
+      "explanation": "São 36 décimas divididas por três: 12 décimas, ou 1,2.",
+      "explanation_ru": "36 десятых делим на три и получаем 12 десятых, или 1,2."
+    },
+    {
+      "prompt": "Repartem-se 7,5 m de corda em cinco partes iguais. Qual é o comprimento de cada parte?",
+      "prompt_ru": "Верёвку длиной 7,5 м делят на пять равных частей. Какова длина каждой?",
+      "options": [
+        "1,5 m",
+        "1,05 m",
+        "15 m"
+      ],
+      "answer": 0,
+      "explanation": "75 décimas divididas por cinco dão 15 décimas, ou 1,5 m.",
+      "explanation_ru": "75 десятых делим на пять: 15 десятых, то есть 1,5 м."
+    },
+    {
+      "prompt": "Que operação verifica que 8,4 ÷ 4 = 2,1?",
+      "prompt_ru": "Как проверить, что 8,4 ÷ 4 = 2,1?",
+      "options": [
+        "8,4 + 4 = 2,1",
+        "2,1 × 4 = 8,4",
+        "2,1 ÷ 4 = 8,4"
+      ],
+      "answer": 1,
+      "explanation": "Multiplicar o quociente pelo divisor recupera o dividendo.",
+      "explanation_ru": "Если умножить частное на делитель, получим делимое."
+    },
+    {
+      "prompt": "Calcula 0,84 ÷ 4.",
+      "prompt_ru": "Вычисли 0,84 ÷ 4.",
+      "options": [
+        "2,1",
+        "0,021",
+        "0,21"
+      ],
+      "answer": 2,
+      "explanation": "84 centésimas a dividir por quatro dão 21 centésimas.",
+      "explanation_ru": "84 сотых делим на четыре и получаем 21 сотую."
+    }
+  ]
+}

@@ -399,3 +399,105 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "multiplicar-decimais-11",
+    "title": "Multiplicar números decimais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=40",
+      "target": "Multiplicar decimais e explicar o valor das casas decimais"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "dividir-decimais-por-naturais-12",
+    "title": "Dividir decimais por números naturais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=41",
+      "target": "Dividir decimais por naturais e verificar o quociente pela multiplicação"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "dividir-por-decimais-13",
+    "title": "Dividir por números decimais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=41",
+      "target": "Relacionar a divisão por 0,1, 0,01 e 0,001 com a multiplicação e dividir por outros decimais"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "fator-multiplicacao": {
+    "pt": "fator",
+    "ru": "множитель",
+    "explanation_pt": "Cada um dos números que se multiplicam para obter um produto.",
+    "explanation_ru": "Каждое из чисел, которые перемножают."
+  },
+  "dividendo": {
+    "pt": "dividendo",
+    "ru": "делимое",
+    "explanation_pt": "Número que se divide.",
+    "explanation_ru": "Число, которое делят."
+  },
+  "divisor": {
+    "pt": "divisor",
+    "ru": "делитель",
+    "explanation_pt": "Número pelo qual se divide.",
+    "explanation_ru": "Число, на которое делят."
+  },
+  "quociente": {
+    "pt": "quociente",
+    "ru": "частное",
+    "explanation_pt": "Resultado de uma divisão.",
+    "explanation_ru": "Результат деления."
+  },
+  "quociente-invariante": {
+    "pt": "conservação do quociente",
+    "ru": "сохранение частного",
+    "explanation_pt": "Ao multiplicar o dividendo e o divisor pelo mesmo número positivo, o resultado da divisão mantém-se.",
+    "explanation_ru": "Если умножить делимое и делитель на одно и то же положительное число, частное не изменится."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.01.11": {
+    "title": "Multiplicar números decimais",
+    "url": "#aula/5/matematica/multiplicar-decimais-11",
+    "terms": [
+      "produto",
+      "decima",
+      "centesima",
+      "milesima",
+      "fator-multiplicacao"
+    ]
+  },
+  "MAT5.01.12": {
+    "title": "Dividir decimais por números naturais",
+    "url": "#aula/5/matematica/dividir-decimais-por-naturais-12",
+    "terms": [
+      "decimal",
+      "decima",
+      "dividendo",
+      "divisor",
+      "quociente"
+    ]
+  },
+  "MAT5.01.13": {
+    "title": "Dividir por números decimais",
+    "url": "#aula/5/matematica/dividir-por-decimais-13",
+    "terms": [
+      "divisor",
+      "dividendo",
+      "quociente",
+      "decima",
+      "centesima",
+      "milesima",
+      "quociente-invariante"
+    ]
+  }
+});

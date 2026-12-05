@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.01.11",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Multiplicar números decimais",
+  "intro": "Para calcular 3 × 1,25, podes somar 1,25 três vezes: 3,75. Para calcular 0,4 × 0,25, pensa em 4 décimas vezes 25 centésimas: 4 × 25 = 100 milésimas, ou 0,100 = 0,1. Assim se explica a regra: no produto de um número com uma casa decimal por outro com duas, podes começar por escrever três casas e depois retirar zeros finais. Multiplicar por 0,1, 0,01 e 0,001 dá, respetivamente, um décimo, um centésimo e um milésimo do valor inicial.",
+  "intro_ru": "3 × 1,25 — это три раза по 1,25, то есть 3,75. Для 0,4 × 0,25 умножь 4 десятых на 25 сотых: получатся 100 тысячных, или 0,1. Умножить на 0,1, 0,01 или 0,001 — значит найти одну десятую, сотую или тысячную числа.",
+  "vocabulary": [
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "decima",
+      "pt": "décima",
+      "ru": "десятая доля",
+      "explanation_pt": "Uma de dez partes iguais da unidade.",
+      "explanation_ru": "Одна из десяти равных частей целого."
+    },
+    {
+      "id": "centesima",
+      "pt": "centésima",
+      "ru": "сотая доля",
+      "explanation_pt": "Uma de cem partes iguais da unidade.",
+      "explanation_ru": "Одна из ста равных частей целого."
+    },
+    {
+      "id": "milesima",
+      "pt": "milésima",
+      "ru": "тысячная доля",
+      "explanation_pt": "Uma de mil partes iguais da unidade.",
+      "explanation_ru": "Одна из тысячи равных частей целого."
+    },
+    {
+      "id": "fator-multiplicacao",
+      "pt": "fator",
+      "ru": "множитель",
+      "explanation_pt": "Cada um dos números que se multiplicam para obter um produto.",
+      "explanation_ru": "Каждое из чисел, которые перемножают."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Calcula 4 × 1,25.",
+      "prompt_ru": "Вычисли 4 × 1,25.",
+      "options": [
+        "5",
+        "0,5",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "Quatro vezes 125 centésimas são 500 centésimas, ou 5.",
+      "explanation_ru": "Четыре раза по 125 сотых — это 500 сотых, или 5."
+    },
+    {
+      "prompt": "Calcula 0,4 × 0,25.",
+      "prompt_ru": "Вычисли 0,4 × 0,25.",
+      "options": [
+        "1",
+        "0,1",
+        "0,01"
+      ],
+      "answer": 1,
+      "explanation": "Quatro décimas vezes 25 centésimas dão 100 milésimas, ou 0,1.",
+      "explanation_ru": "Четыре десятых умножаем на 25 сотых и получаем 100 тысячных, или 0,1."
+    },
+    {
+      "prompt": "Que operação dá o mesmo resultado que 37 × 0,01?",
+      "prompt_ru": "Какое действие даёт тот же результат, что и 37 × 0,01?",
+      "options": [
+        "37 × 100",
+        "37 ÷ 10",
+        "37 ÷ 100"
+      ],
+      "answer": 2,
+      "explanation": "Multiplicar por uma centésima equivale a dividir por 100.",
+      "explanation_ru": "Умножить на одну сотую — то же самое, что разделить на 100."
+    },
+    {
+      "prompt": "Uma etiqueta custa 0,35 €. Quanto custam seis etiquetas iguais?",
+      "prompt_ru": "Одна этикетка стоит 0,35 €. Сколько стоят шесть?",
+      "options": [
+        "0,21 €",
+        "2,10 €",
+        "21 €"
+      ],
+      "answer": 1,
+      "explanation": "Seis vezes 35 cêntimos são 210 cêntimos, ou 2,10 €.",
+      "explanation_ru": "Шесть раз по 35 центов — это 210 центов, или 2,10 €."
+    }
+  ]
+}
