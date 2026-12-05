@@ -1,0 +1,149 @@
+{
+  "id": "MAT6.05.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Probabilidade: resultados equiprováveis",
+  "intro": "Quando lanças um dado equilibrado, não sabes qual vai ser a face de cima. Os seis resultados possíveis têm a mesma probabilidade: são equiprováveis. Sair um número par e sair um número ímpar também têm a mesma probabilidade, porque cada acontecimento corresponde a três dessas faces. Agora imagina um saco com três fichas azuis e uma amarela, iguais em tamanho e forma. Se tirares uma ficha ao acaso, cada ficha tem a mesma possibilidade de sair, mas as cores têm probabilidades diferentes. Confirma sempre o que estás a comparar: fichas individuais, cores ou outro acontecimento.",
+  "intro_ru": "Когда бросаешь правильный кубик, заранее неизвестно, какая грань окажется сверху. У всех шести исходов одинаковые шансы: они равновозможны. Чётное и нечётное число тоже выпадают с одинаковой вероятностью, потому что каждому событию соответствуют три грани. Представь мешок с тремя синими и одной жёлтой фишкой одинаковой формы и размера. Если доставать наугад, шанс у каждой отдельной фишки одинаковый, а у цветов — разный. Всегда проверяй, что сравниваешь: отдельные фишки, цвета или другие события.",
+  "vocabulary": [
+    {
+      "id": "experiencia-aleatoria",
+      "pt": "experiência aleatória",
+      "ru": "случайный эксперимент",
+      "explanation_pt": "Experiência cujo resultado não sabemos de antemão, embora possamos indicar resultados possíveis.",
+      "explanation_ru": "Действие, для которого можно перечислить возможные исходы, но заранее неизвестно, какой выпадет."
+    },
+    {
+      "id": "resultado-possivel",
+      "pt": "resultado possível",
+      "ru": "возможный исход",
+      "explanation_pt": "Um dos resultados que podem ocorrer numa realização da experiência.",
+      "explanation_ru": "Один из результатов, которые могут получиться при одной попытке."
+    },
+    {
+      "id": "resultados-equiprovaveis",
+      "pt": "resultados equiprováveis",
+      "ru": "равновозможные исходы",
+      "explanation_pt": "Resultados que têm a mesma probabilidade de ocorrer.",
+      "explanation_ru": "Исходы с одинаковой вероятностью."
+    },
+    {
+      "id": "acontecimento-probabilidade",
+      "pt": "acontecimento",
+      "ru": "событие",
+      "explanation_pt": "Algo que pode acontecer na experiência. Por exemplo, sair um número par ao lançar um dado.",
+      "explanation_ru": "То, что может произойти в эксперименте. Например, на кубике выпадет чётное число."
+    },
+    {
+      "id": "probabilidade-acontecimento",
+      "pt": "probabilidade",
+      "ru": "вероятность",
+      "explanation_pt": "Medida que indica a possibilidade de um acontecimento ocorrer.",
+      "explanation_ru": "Величина, которая показывает, насколько возможно наступление события."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que experiência tem um resultado que não conheces de antemão?",
+      "prompt_ru": "В каком действии результат заранее неизвестен?",
+      "options": [
+        "Contar os lados de um quadrado",
+        "Lançar um dado equilibrado",
+        "Somar 3 e 4"
+      ],
+      "options_ru": [
+        "Посчитать стороны квадрата",
+        "Бросить правильный кубик",
+        "Сложить 3 и 4"
+      ],
+      "answer": 1,
+      "explanation": "O dado pode mostrar qualquer uma das seis faces. Só depois do lançamento sabemos qual saiu.",
+      "explanation_ru": "У кубика может выпасть любая из шести граней. Какая именно выпадет, станет известно после броска."
+    },
+    {
+      "prompt": "Num dado equilibrado, que comparação entre sair 1 e sair 6 é correta?",
+      "prompt_ru": "Как соотносятся шансы выбросить 1 и 6 на правильном кубике?",
+      "options": [
+        "Sair 1 é mais provável.",
+        "Sair 6 é mais provável.",
+        "Sair 1 e sair 6 têm a mesma probabilidade."
+      ],
+      "options_ru": [
+        "Единица выпадет с большей вероятностью.",
+        "Шестёрка выпадет с большей вероятностью.",
+        "У единицы и шестёрки одинаковая вероятность."
+      ],
+      "answer": 2,
+      "explanation": "Cada face do dado equilibrado tem a mesma possibilidade de sair, qualquer que seja o número nela escrito.",
+      "explanation_ru": "У всех граней правильного кубика одинаковые шансы, независимо от числа на грани."
+    },
+    {
+      "prompt": "Ao lançar um dado equilibrado, «sair um número par» e «sair um número ímpar» são igualmente prováveis?",
+      "prompt_ru": "Одинаковы ли шансы выбросить чётное и нечётное число на правильном кубике?",
+      "options": [
+        "Sim, cada acontecimento corresponde a três faces equiprováveis.",
+        "Não, porque 6 é par.",
+        "Não, porque só pode sair uma face de cada vez."
+      ],
+      "options_ru": [
+        "Да, каждому событию соответствуют три равновозможные грани.",
+        "Нет, потому что 6 — чётное число.",
+        "Нет, потому что за раз может выпасть только одна грань."
+      ],
+      "answer": 0,
+      "explanation": "Os pares são 2, 4 e 6. Os ímpares são 1, 3 e 5. Há três faces equiprováveis para cada acontecimento.",
+      "explanation_ru": "Чётные — 2, 4 и 6. Нечётные — 1, 3 и 5. Каждому событию соответствуют три равновозможных исхода."
+    },
+    {
+      "prompt": "Tiras ao acaso uma ficha de um saco com três azuis e uma amarela, todas do mesmo tamanho e forma. Que cor é mais provável?",
+      "prompt_ru": "Из мешка с тремя синими и одной жёлтой фишкой наугад достают одну. Все фишки одинаковой формы и размера. Какой цвет вероятнее?",
+      "options": [
+        "Amarela",
+        "Azul",
+        "As duas cores são igualmente prováveis"
+      ],
+      "options_ru": [
+        "Жёлтый",
+        "Синий",
+        "Оба цвета равновозможны"
+      ],
+      "answer": 1,
+      "explanation": "Cada ficha tem a mesma possibilidade de sair. Há três fichas que dão azul e uma que dá amarelo.",
+      "explanation_ru": "Каждую фишку можно вытянуть с одинаковой вероятностью. Синих фишек три, жёлтая одна."
+    },
+    {
+      "prompt": "Uma roleta equilibrada está dividida em quatro setores iguais: dois verdes e dois laranja. Que cor tem maior probabilidade?",
+      "prompt_ru": "Правильная рулетка разделена на четыре равных сектора: два зелёных и два оранжевых. Какой цвет вероятнее?",
+      "options": [
+        "Verde",
+        "Laranja",
+        "As duas cores têm a mesma probabilidade"
+      ],
+      "options_ru": [
+        "Зелёный",
+        "Оранжевый",
+        "У обоих цветов одинаковая вероятность"
+      ],
+      "answer": 2,
+      "explanation": "Cada setor é igualmente provável e há dois setores de cada cor.",
+      "explanation_ru": "У каждого сектора одинаковый шанс. Секторов каждого цвета по два."
+    },
+    {
+      "prompt": "Um pião pode cair com o bico para cima ou para baixo. Basta saber que há duas possibilidades para concluir que são equiprováveis?",
+      "prompt_ru": "Волчок может упасть остриём вверх или вниз. Достаточно ли двух вариантов, чтобы считать их равновозможными?",
+      "options": [
+        "Não. É preciso investigar se a forma do pião e a maneira de o lançar favorecem um resultado.",
+        "Sim. Sempre que há dois resultados, têm a mesma probabilidade.",
+        "Sim, desde que o pião caia uma única vez."
+      ],
+      "options_ru": [
+        "Нет. Нужно проверить, влияет ли форма волчка и способ запуска на шансы исходов.",
+        "Да. Если исходов два, их вероятности всегда одинаковы.",
+        "Да, если волчок упадёт только один раз."
+      ],
+      "answer": 0,
+      "explanation": "Dois resultados possíveis podem ter probabilidades diferentes. Repetir a experiência em condições semelhantes permite comparar as frequências observadas.",
+      "explanation_ru": "Два возможных исхода могут иметь разные вероятности. Повторение опыта в похожих условиях позволяет сравнить, как часто наблюдается каждый исход."
+    }
+  ]
+}
