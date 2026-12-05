@@ -5,3 +5,6 @@
 .hgp-reading th { text-align: start; }
 .hgp-reading svg, .hgp-reading img { max-width: 100%; height: auto; }
 .hgp-reading pre { overflow-x: auto; }
+
+.reading-start { background: #edf4ff; border: 1px solid #c4d7f4; border-radius: .65rem; padding: 1rem; margin-block: 1rem; }
+.reading-start h2 { margin-block-start: 0; }
