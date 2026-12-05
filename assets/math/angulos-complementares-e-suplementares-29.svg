@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59" text-anchor="middle"><text x="147" y="55" font-size="21">Complementares</text><text x="430" y="55" font-size="21">Suplementares</text>
+<text x="147" y="310" font-size="21">35° + 55° = 90°</text><text x="430" y="310" font-size="21">110° + 70° = 180°</text></g>
+<g stroke="#173e59" stroke-width="3" stroke-linejoin="round" fill="none"><path d="M62 107V235H235M62 235l123-86"/><path d="M313 235H550M430 235l-43-118"/></g>
+<g fill="none" stroke-width="3"><path d="M108 235A46 46 0 0 0 99.7 208.6M479 235A49 49 0 0 0 413.2 189" stroke="#1462a0"/><path d="M113.6 198.9A63 63 0 0 0 62 172M408.5 175.8A63 63 0 0 0 367 235" stroke="#963925"/></g>
+<g font-size="18" text-anchor="middle"><text x="135" y="214" fill="#1462a0">35°</text><text x="97" y="161" fill="#963925">55°</text><text x="475" y="174" fill="#1462a0">110°</text><text x="354" y="184" fill="#963925">70°</text></g></svg>

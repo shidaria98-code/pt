@@ -1,0 +1,103 @@
+{
+  "id": "MAT6.06.04",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Ângulos complementares e suplementares",
+  "intro": "Dois ângulos são complementares se as suas amplitudes somarem 90°. São suplementares se a soma for 180°. No esquema, 35° e 55° completam um ângulo reto, enquanto 110° e 70° completam um ângulo raso. Os dois ângulos podem estar juntos ou separados: o que conta é a soma. Se mantiveres fixos os lados exteriores e rodares o raio que divide o ângulo, uma parte aumenta tanto quanto a outra diminui. Por exemplo, 110° + 70° e 125° + 55° dão ambos 180°.",
+  "intro_ru": "Два угла дополняют друг друга до 90°, если их сумма образует прямой угол. Если сумма равна 180°, они дополняют друг друга до развёрнутого угла. На схеме 35° и 55° вместе дают 90°, а 110° и 70° дают 180°. Углы можно нарисовать рядом или отдельно: важна сумма. Если крайние стороны закреплены, а луч между ними поворачивается, одна часть увеличивается ровно настолько, насколько уменьшается другая. Например, и 110° + 70°, и 125° + 55° дают 180°.",
+  "figure": {
+    "image": "assets/math/angulos-complementares-e-suplementares-29.svg",
+    "alt": "Um ângulo reto de 90° dividido em 35° e 55°. Um ângulo raso de 180° dividido em 110° e 70°.",
+    "alt_ru": "Прямой угол 90° разделён на 35° и 55°. Развёрнутый угол 180° разделён на 110° и 70°."
+  },
+  "vocabulary": [
+    {
+      "id": "angulos-complementares",
+      "pt": "ângulos complementares",
+      "ru": "дополнительные до 90° углы",
+      "explanation_pt": "Dois ângulos cuja soma das amplitudes é 90°.",
+      "explanation_ru": "Два угла, сумма которых равна 90°."
+    },
+    {
+      "id": "angulos-suplementares",
+      "pt": "ângulos suplementares",
+      "ru": "дополнительные до 180° углы",
+      "explanation_pt": "Dois ângulos cuja soma das amplitudes é 180°.",
+      "explanation_ru": "Два угла, сумма которых равна 180°."
+    },
+    {
+      "id": "amplitude-de-um-angulo",
+      "pt": "amplitude de um ângulo",
+      "ru": "величина угла",
+      "explanation_pt": "Medida da abertura entre os dois lados do ângulo, expressa, por exemplo, em graus.",
+      "explanation_ru": "Мера раскрытия между сторонами угла. Её можно выразить в градусах."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o complemento de 35°?",
+      "prompt_ru": "Какой угол вместе с 35° даёт 90°?",
+      "options": [
+        "45°",
+        "55°",
+        "145°"
+      ],
+      "answer": 1,
+      "explanation": "90° − 35° = 55°.",
+      "explanation_ru": "90° − 35° = 55°."
+    },
+    {
+      "prompt": "Qual é o suplemento de 110°?",
+      "prompt_ru": "Какой угол вместе со 110° даёт 180°?",
+      "options": [
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "180° − 110° = 70°.",
+      "explanation_ru": "180° − 110° = 70°."
+    },
+    {
+      "prompt": "Dois ângulos medem 20° e 70°, mas estão em desenhos separados. São complementares?",
+      "prompt_ru": "Углы 20° и 70° изображены отдельно. Дополняют ли они друг друга до 90°?",
+      "options": [
+        "Não, porque estão separados.",
+        "Só se tiverem um lado em comum.",
+        "Sim, porque as amplitudes somam 90°."
+      ],
+      "answer": 2,
+      "explanation": "A classificação depende da soma, mesmo quando os ângulos estão separados.",
+      "explanation_ru": "Важна сумма величин, даже если углы нарисованы отдельно.",
+      "options_ru": [
+        "Нет, потому что они нарисованы отдельно.",
+        "Только если у них есть общая сторона.",
+        "Да, потому что их сумма равна 90°."
+      ]
+    },
+    {
+      "prompt": "Um ângulo raso foi dividido em 110° e 70°. Se a primeira parte aumentar 15° e a abertura total ficar igual, quanto mede a segunda parte?",
+      "prompt_ru": "Развёрнутый угол разделили на 110° и 70°. Первую часть увеличили на 15°, сохранив общую величину. Чему равна вторая часть?",
+      "options": [
+        "55°",
+        "70°",
+        "85°"
+      ],
+      "answer": 0,
+      "explanation": "A primeira parte passou a 125°. A segunda é 180° − 125° = 55°.",
+      "explanation_ru": "Первая часть стала равна 125°. Вторая равна 180° − 125° = 55°."
+    },
+    {
+      "prompt": "Uma dobradiça aberta a 90° tem um marcador que divide essa abertura em dois ângulos iguais. Quanto mede cada ângulo?",
+      "prompt_ru": "Петля раскрыта на 90°. Метка делит угол раскрытия на две равные части. Чему равна каждая часть?",
+      "options": [
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "answer": 2,
+      "explanation": "A abertura total é 90°, por isso cada metade mede 90° ÷ 2 = 45°.",
+      "explanation_ru": "Общая величина равна 90°, поэтому каждая половина равна 90° ÷ 2 = 45°."
+    }
+  ]
+}
