@@ -717,3 +717,120 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "regularidades-e-sequencias-20",
+    "title": "Regularidades e sequências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=46",
+      "target": "Identificar uma lei de formação e continuar sequências"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "termo-geral-e-posicao-21",
+    "title": "Da posição ao termo geral",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=46",
+      "target": "Representar uma sequência por uma regra direta e verificar se um número lhe pertence"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "expressoes-com-letras-22",
+    "title": "Expressões com letras",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=47",
+      "target": "Traduzir situações em expressões e calcular o valor por substituição"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "sequencia-numerica": {
+    "pt": "sequência numérica",
+    "ru": "числовая последовательность",
+    "explanation_pt": "Lista ordenada de números, em que cada número ocupa uma posição.",
+    "explanation_ru": "Числа, записанные в определённом порядке. У каждого числа есть своё место."
+  },
+  "termo-sequencia": {
+    "pt": "termo de uma sequência",
+    "ru": "член последовательности",
+    "explanation_pt": "Elemento que ocupa uma posição numa sequência.",
+    "explanation_ru": "Элемент, который стоит на определённом месте в последовательности."
+  },
+  "lei-formacao": {
+    "pt": "lei de formação",
+    "ru": "правило построения",
+    "explanation_pt": "Regra que indica como obter os termos de uma sequência.",
+    "explanation_ru": "Правило, по которому можно получить члены последовательности."
+  },
+  "posicao-sequencia": {
+    "pt": "posição",
+    "ru": "номер члена",
+    "explanation_pt": "Lugar ocupado por um termo na sequência.",
+    "explanation_ru": "Место члена в последовательности."
+  },
+  "termo-geral": {
+    "pt": "termo geral",
+    "ru": "формула общего члена",
+    "explanation_pt": "Regra que permite calcular um termo a partir da sua posição.",
+    "explanation_ru": "Правило, по которому можно вычислить член по его номеру."
+  },
+  "expressao-algebrica": {
+    "pt": "expressão algébrica",
+    "ru": "алгебраическое выражение",
+    "explanation_pt": "Expressão que combina números, letras e operações.",
+    "explanation_ru": "Запись, в которой есть числа, буквы и математические действия."
+  },
+  "variavel-algebra": {
+    "pt": "variável",
+    "ru": "переменная",
+    "explanation_pt": "Letra que representa um número que pode assumir valores diferentes.",
+    "explanation_ru": "Буква, которая может принимать разные числовые значения."
+  },
+  "substituicao-algebra": {
+    "pt": "substituição",
+    "ru": "подстановка",
+    "explanation_pt": "Troca de uma letra por um valor na expressão.",
+    "explanation_ru": "Замена буквы её числовым значением в выражении."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.03.01": {
+    "title": "Regularidades e sequências",
+    "url": "#aula/5/matematica/regularidades-e-sequencias-20",
+    "terms": [
+      "duplicacao",
+      "sequencia-numerica",
+      "termo-sequencia",
+      "lei-formacao"
+    ]
+  },
+  "MAT5.03.02": {
+    "title": "Da posição ao termo geral",
+    "url": "#aula/5/matematica/termo-geral-e-posicao-21",
+    "terms": [
+      "sequencia-numerica",
+      "termo-sequencia",
+      "lei-formacao",
+      "divisao-exata",
+      "posicao-sequencia",
+      "termo-geral"
+    ]
+  },
+  "MAT5.03.03": {
+    "title": "Expressões com letras",
+    "url": "#aula/5/matematica/expressoes-com-letras-22",
+    "terms": [
+      "produto",
+      "expressao-algebrica",
+      "variavel-algebra",
+      "substituicao-algebra"
+    ]
+  }
+});
