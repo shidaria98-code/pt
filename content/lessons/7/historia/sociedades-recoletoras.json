@@ -117,6 +117,48 @@
           "explanation_ru": "Находки указывают на огонь. По ним нельзя определить длительность стоянки или наличие земледелия."
         }
       ]
+    },
+    {
+      "id": "HIS7.01.01.V3",
+      "prompt": "Observa o esquema dos vestígios.",
+      "prompt_ru": "Посмотри на схему находок.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que hipótese apoiam as marcas de corte no osso?",
+          "prompt_ru": "Какой вывод поддерживают надрезы на кости?",
+          "options": [
+            "O animal foi cortado naquele local ou perto dele.",
+            "O grupo viveu ali durante três anos.",
+            "O grupo criava todos os animais que comia."
+          ],
+          "answers": [
+            "O animal foi cortado naquele local ou perto dele."
+          ],
+          "explanation": "As marcas indicam ação de corte; a proximidade da lasca dá contexto à interpretação.",
+          "explanation_ru": "Следы указывают на разрезание. Каменный отщеп рядом помогает истолковать находку."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que informação não podes obter só com estes vestígios?",
+          "prompt_ru": "Чего нельзя узнать только по этим находкам?",
+          "options": [
+            "Que há marcas no osso.",
+            "Que existe uma lasca próxima.",
+            "Quanto tempo o grupo permaneceu no local."
+          ],
+          "answers": [
+            "Quanto tempo o grupo permaneceu no local."
+          ],
+          "explanation": "A duração da ocupação exige outros vestígios ou métodos de datação.",
+          "explanation_ru": "Чтобы узнать, сколько длилась стоянка, нужны другие находки или методы датировки."
+        }
+      ]
     }
-  ]
+  ],
+  "figure": {
+    "kind": "finds",
+    "alt": "Esquema de um local com uma lasca de pedra e um osso com marcas de corte.",
+    "alt_ru": "Схема находок: каменный отщеп и кость со следами надрезов."
+  }
 }

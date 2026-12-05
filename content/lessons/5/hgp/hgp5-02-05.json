@@ -211,6 +211,34 @@
         }
       ],
       "id": "HGP5.02.05.E02"
+    },
+    {
+      "id": "HGP5.02.05.V01",
+      "prompt": "Localiza os povos sem consultar o esquema.",
+      "prompt_ru": "Вспомни, где жили народы, без подсказки.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que povo ocupava sobretudo o leste e o sul da península?",
+          "prompt_ru": "Какой народ жил преимущественно на востоке и юге полуострова?",
+          "options": [
+            "Iberos",
+            "Celtas",
+            "Celtiberos"
+          ],
+          "answers": [
+            "Iberos"
+          ],
+          "explanation": "Os Iberos ocupavam sobretudo as regiões orientais e meridionais.",
+          "explanation_ru": "Иберы жили преимущественно в восточных и южных областях."
+        }
+      ]
     }
-  ]
+  ],
+  "figure": {
+    "kind": "iberia",
+    "alt": "Esquema sem fronteiras antigas: Iberos a leste e a sul; Celtas na Meseta e a noroeste; Celtiberos sobretudo no interior oriental.",
+    "alt_ru": "Условная схема без древних границ: иберы на востоке и юге, кельты на Месете и северо-западе, кельтиберы преимущественно в восточной части внутренних областей."
+  },
+  "supportRu": "Смотри на приблизительное расположение областей, где жили разные народы. Условные отметки на схеме показывают области расселения. Иберы жили в основном на востоке и юге, кельты — во внутренних районах и на северо-западе, кельтиберы — преимущественно в восточной части внутренних районов."
 }

@@ -7,9 +7,16 @@
       "blocks": [
         "Uma calçada, um muro e uma encosta permitem observar a geodiversidade. Para distinguir minerais, combina brilho, dureza, cor e modo como se partem. O quartzo risca vidro e não tem planos regulares de clivagem; o feldspato também pode riscar vidro, mas mostra planos de clivagem. A calcite é mais macia e faz efervescência com ácido adequado em demonstração do professor. Biotite escura e moscovite clara separam-se em lâminas; a olivina surge frequentemente em grãos verdes. Regista duas propriedades por amostra e confirma com uma chave."
       ]
+    },
+    {
+      "title": "Chave simples de identificação",
+      "blocks": [
+        "- Se a amostra se separa em lâminas claras, procura moscovite; se as lâminas são escuras, procura biotite.\n- Se risca vidro e apresenta planos regulares de clivagem, procura feldspato; se não apresenta esses planos, considera quartzo.\n- Uma amostra mais macia que faz efervescência numa demonstração do professor pode ser calcite.",
+        "Esta chave é para comparar as amostras descritas na aula. Confirma sempre com mais de uma propriedade."
+      ]
     }
   ],
-  "supportRu": "Каменная мостовая, стена и склон показывают георазнообразие. Минералы определяют по сочетанию признаков: блеску, твёрдости, цвету и характеру раскалывания. Кварц царапает стекло и не раскалывается по ровным плоскостям; у полевого шпата такие плоскости есть. Кальцит мягче и выделяет пузырьки при демонстрационной пробе с кислотой. Тёмный биотит и светлый мусковит расщепляются на пластинки, оливин часто образует зелёные зёрна.",
+  "supportRu": "Каменная мостовая, стена и склон показывают георазнообразие. Минералы определяют по сочетанию признаков: блеску, твёрдости, цвету и характеру раскалывания. Кварц царапает стекло и не раскалывается по ровным плоскостям; у полевого шпата такие плоскости есть. Кальцит мягче и выделяет пузырьки при демонстрационной пробе с кислотой. Тёмный биотит и светлый мусковит расщепляются на пластинки, оливин часто образует зелёные зёрна. Если образец царапает стекло, проверь, есть ли ровные плоскости раскалывания: у полевого шпата они есть, у кварца их нет.",
   "terms": [
     "science.cn7-01-1",
     "science.cn7-01-2"
@@ -58,6 +65,28 @@
           "explanation": "O feldspato tem clivagem; o quartzo não apresenta esses planos.",
           "explanation_ru": "У полевого шпата есть плоскости спайности, у кварца их нет.",
           "term": "science.cn7-01-2"
+        }
+      ]
+    },
+    {
+      "id": "CN7.01.01.V02",
+      "prompt": "Identifica uma amostra a partir de duas pistas.",
+      "prompt_ru": "Определи минерал по двум признакам.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A amostra risca vidro e tem planos regulares de clivagem. Qual é o mineral mais provável nesta chave?",
+          "prompt_ru": "Образец царапает стекло и раскалывается по ровным плоскостям. Какой минерал наиболее вероятен?",
+          "options": [
+            "Quartzo",
+            "Feldspato",
+            "Calcite"
+          ],
+          "answers": [
+            "Feldspato"
+          ],
+          "explanation": "O quartzo também risca vidro. Os planos regulares de clivagem apontam para o feldspato.",
+          "explanation_ru": "Кварц тоже царапает стекло. Ровные плоскости раскалывания указывают на полевой шпат."
         }
       ]
     }
