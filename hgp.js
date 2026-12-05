@@ -91,7 +91,8 @@ function renderHgpActivity(activity, draft) {
   return `<form class="hgp-activity" data-activity="${safe(activity.id)}">
     ${(activity.context ?? []).map(text => `<p>${safe(text)}</p>`).join("")}
     <fieldset class="question">
-      <legend><strong>${safe(activity.prompt)}</strong>${russian(activity.prompt_ru, "span")}</legend>
+      <legend><strong>${safe(activity.prompt)}</strong></legend>
+      ${studySupport(activity.prompt, activity.prompt_ru)}
       ${activity.parts.map(part => {
         const answer = draft[part.id] ?? "";
         const control = part.options
@@ -101,7 +102,8 @@ function renderHgpActivity(activity, draft) {
             </select>`
           : `<input type="text" name="${safe(part.id)}" value="${safe(answer)}" autocomplete="off">`;
         return `<div class="hgp-part">
-          <label><span>${safe(part.prompt)}</span>${russian(part.prompt_ru, "span")}${control}</label>
+          <label><span>${safe(part.prompt)}</span>${control}</label>
+          ${studySupport(part.prompt, part.prompt_ru)}
           <p class="feedback" data-feedback hidden></p>
         </div>`;
       }).join("")}
@@ -128,7 +130,8 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
     return Object.fromEntries(activity.parts.map(part => [part.id, values.get(part.id) ?? ""]));
   }
 
-  function showResult(answers) {
+  const attempted = new Set();
+  function showResult(answers, guide = false) {
     let earned = 0;
     let total = 0;
     activity.parts.forEach((part, index) => {
@@ -138,6 +141,12 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
       const message = messages[index];
       const status = evaluation.correct ? "Correto." : evaluation.answer ? "Resposta incorreta." : "Sem resposta.";
       const expected = evaluation.correct ? "" : ` Resposta: ${part.answers[0]}.`;
+      if (guide && evaluation.answer && !evaluation.correct && !attempted.has(part.id)) {
+        attempted.add(part.id);
+        message.textContent = retryCue(part.prompt, { slug: "" }) + " Tenta outra vez.";
+        message.hidden = false;
+        return;
+      }
       message.textContent = `${status}${expected} ${evaluation.detail}`;
       if (part.explanation_ru) message.insertAdjacentHTML("beforeend", russian(part.explanation_ru, "span"));
       if (part.review) message.insertAdjacentHTML("beforeend", ` <a href="${safe(part.review.url)}">Rever: ${safe(part.review.title)}</a>`);
@@ -165,7 +174,7 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
   form.addEventListener("submit", event => {
     event.preventDefault();
     const answers = currentAnswers();
-    previous = { answers, ...showResult(answers) };
+    previous = { answers, ...showResult(answers, true) };
     queueVocabularyErrors(activity.parts, answers, dictionary);
     updateHgpStorage("pt-hgp-drafts", lessonId, activity.id, answers);
     updateHgpStorage("pt-hgp-progress", lessonId, activity.id, previous);
@@ -209,6 +218,9 @@ function renderHgpLesson(lesson, dictionary, area, entry) {
     if (entry.slug === "aula-01-05") renderIberiaMap(area, lesson.id, dictionary);
     renderHgpTimeline(area, entry.slug);
   }
+  if (!area.querySelector(".study-map")) renderStudyStart(entry, [...checks, ...practice].flatMap(activity => activity.parts).map(part => ({
+    ...part, answer: part.options?.indexOf(part.answers[0])
+  })).filter(part => !part.options || part.answer >= 0), area);
 }
 
 function renderIberiaMap(area, lessonId, dictionary) {
