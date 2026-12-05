@@ -256,7 +256,7 @@ function renderRoute(focus = true) {
     page.innerHTML = `<a href="${entry.subject === "hgp" && year === "5" ? hgpLink : entry.subject === "hgp" ? "./hgp6/?v=aulas#tema-01" : catalogLink(year)}">
       ${entry.subject === "hgp" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
       <article class="panel">
-        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" ? " · demonstração" : ""}</p>
+        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" && !entry.curriculum ? " · demonstração" : ""}</p>
         ${heading(entry.title)}
         ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">Aprendizagens Essenciais, DGE</a></p>` : ""}
         <div id="lesson"><p role="status">A carregar…</p></div>

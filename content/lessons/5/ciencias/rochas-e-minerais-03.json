@@ -1,0 +1,137 @@
+{
+  "id": "CN5.01.03",
+  "title": "Rochas e minerais",
+  "theory": [
+    {
+      "title": "Um mineral ou uma rocha?",
+      "blocks": [
+        "Um mineral é uma substância natural com composição e estrutura características. Uma rocha é constituída por um ou mais minerais. O granito, por exemplo, pode conter quartzo, feldspatos e micas. O quartzo é um mineral. O granito é a rocha."
+      ]
+    },
+    {
+      "title": "Três grupos de rochas",
+      "blocks": [
+        "- Magmáticas: formam-se quando magma ou lava arrefece e solidifica. Exemplo: granito.\n- Sedimentares: muitas formam-se pela acumulação e consolidação de sedimentos. Exemplo: arenito.\n- Metamórficas: resultam da transformação de rochas preexistentes por pressão e/ou calor, sem fusão total. Exemplo: mármore."
+      ]
+    },
+    {
+      "title": "Dos materiais às atividades humanas",
+      "blocks": [
+        "A resistência do granito torna-o útil para pavimentos. O mármore pode ser usado em revestimentos e esculturas. O quartzo é uma fonte de sílica usada no fabrico do vidro."
+      ]
+    },
+    {
+      "title": "Observa materiais do teu percurso",
+      "blocks": [
+        "Identifica um material de construção no pátio, numa fotografia ou no caminho para a escola. Regista onde o viste, como é usado e duas características visíveis. Para identificar a rocha com segurança, confirma o nome com uma fonte local ou com o professor."
+      ]
+    }
+  ],
+  "terms": [
+    "science.mineral",
+    "science.rocha",
+    "science.rocha-magmatica",
+    "science.rocha-sedimentar",
+    "science.rocha-metamorfica"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual destes exemplos é um mineral?",
+          "options": [
+            "Granito",
+            "Quartzo",
+            "Mármore"
+          ],
+          "answers": [
+            "Quartzo"
+          ],
+          "explanation": "O quartzo é um mineral que pode integrar o granito.",
+          "term": "science.mineral"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que grupo inclui o granito?",
+          "options": [
+            "Sedimentar",
+            "Metamórfico",
+            "Magmático"
+          ],
+          "answers": [
+            "Magmático"
+          ],
+          "explanation": "O granito forma-se quando o magma arrefece e solidifica.",
+          "term": "science.rocha-magmatica"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que rocha pode formar-se a partir de grãos de areia acumulados e consolidados?",
+          "options": [
+            "Arenito",
+            "Granito",
+            "Mármore"
+          ],
+          "answers": [
+            "Arenito"
+          ],
+          "explanation": "O arenito é um exemplo de rocha sedimentar.",
+          "term": "science.rocha-sedimentar"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que processo explica a formação do mármore?",
+          "options": [
+            "Evaporação da água de um charco",
+            "Transformação de outra rocha por pressão e calor",
+            "Arrefecimento de lava"
+          ],
+          "answers": [
+            "Transformação de outra rocha por pressão e calor"
+          ],
+          "explanation": "O mármore é uma rocha metamórfica.",
+          "term": "science.rocha-metamorfica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é uma razão para usar granito num pavimento?",
+          "options": [
+            "Dissolve-se facilmente com chuva.",
+            "É feito de um só mineral.",
+            "É resistente ao desgaste."
+          ],
+          "answers": [
+            "É resistente ao desgaste."
+          ],
+          "explanation": "A resistência ao desgaste é útil num pavimento."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual frase relaciona corretamente rochas e minerais?",
+          "options": [
+            "Uma rocha pode conter um ou mais minerais.",
+            "Um mineral contém sempre várias rochas.",
+            "Cada rocha contém sempre exatamente um mineral."
+          ],
+          "answers": [
+            "Uma rocha pode conter um ou mais minerais."
+          ],
+          "explanation": "As rochas podem ter um ou vários minerais na sua composição.",
+          "term": "science.rocha"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Минерал — природное вещество, а горная порода состоит из одного или нескольких минералов. Магматические породы образуются при охлаждении расплава. Осадочные связаны с накоплением осадков, а метаморфические — с изменением уже существующих пород."
+}

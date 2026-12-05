@@ -1,0 +1,136 @@
+{
+  "id": "CN5.01.01",
+  "title": "A Terra e as condições para a vida",
+  "theory": [
+    {
+      "title": "Porque encontramos vida na Terra?",
+      "blocks": [
+        "Na Terra existem água líquida, uma atmosfera e regiões com temperaturas que permitem a vida. A água participa no funcionamento dos seres vivos. A atmosfera contém gases importantes e ajuda a moderar as temperaturas. Cada espécie tem as suas próprias necessidades."
+      ]
+    },
+    {
+      "title": "Quatro subsistemas ligados",
+      "blocks": [
+        "- Atmosfera: camada de gases que envolve a Terra.\n- Hidrosfera: conjunto da água do planeta, incluindo gelo e vapor de água.\n- Geosfera: parte sólida da Terra, que inclui as rochas.\n- Biosfera: conjunto dos seres vivos e das zonas onde existe vida."
+      ]
+    },
+    {
+      "title": "Compara dois ambientes",
+      "blocks": [
+        "Um charco é um ambiente aquático, onde a água é o meio em que vive, por exemplo, um girino. Um prado é um ambiente terrestre, onde um gafanhoto pode viver entre plantas sobre o solo. Ambos têm seres vivos, água, materiais sólidos e contacto com o ar."
+      ]
+    },
+    {
+      "title": "Observa e regista",
+      "blocks": [
+        "Num passeio acompanhado ou em fotografias de um local conhecido, compara um ambiente aquático e um terrestre. Regista o meio dominante, dois elementos não vivos e dois seres vivos observados. Se não reconheceres uma espécie, descreve o que vês."
+      ]
+    }
+  ],
+  "terms": [
+    "science.atmosfera",
+    "science.hidrosfera",
+    "science.geosfera",
+    "science.biosfera",
+    "science.ambiente-aquatico",
+    "science.ambiente-terrestre"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A que subsistema pertence um lago?",
+          "options": [
+            "Hidrosfera",
+            "Atmosfera",
+            "Geosfera"
+          ],
+          "answers": [
+            "Hidrosfera"
+          ],
+          "explanation": "A água do lago faz parte da hidrosfera.",
+          "term": "science.hidrosfera"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual destes ambientes é aquático?",
+          "options": [
+            "Prado",
+            "Charco",
+            "Floresta"
+          ],
+          "answers": [
+            "Charco"
+          ],
+          "explanation": "Num charco a água é o meio dominante.",
+          "term": "science.ambiente-aquatico"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que combinação favorece a vida na Terra?",
+          "options": [
+            "Ausência de ar e de água",
+            "Só rochas e temperaturas extremas",
+            "Água líquida, atmosfera e temperaturas adequadas"
+          ],
+          "answers": [
+            "Água líquida, atmosfera e temperaturas adequadas"
+          ],
+          "explanation": "Estas condições contribuem para o funcionamento dos seres vivos."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma planta cresce junto a uma rocha. Que subsistemas representam a planta e a rocha?",
+          "options": [
+            "Biosfera e geosfera",
+            "Atmosfera e hidrosfera",
+            "Geosfera e atmosfera"
+          ],
+          "answers": [
+            "Biosfera e geosfera"
+          ],
+          "explanation": "A planta é um ser vivo. A rocha pertence à parte sólida da Terra."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é o conjunto de notas mais útil para comparar um charco e um prado?",
+          "options": [
+            "Só o nome do observador",
+            "Meio dominante, seres vivos e elementos não vivos",
+            "Só o tamanho das fotografias"
+          ],
+          "answers": [
+            "Meio dominante, seres vivos e elementos não vivos"
+          ],
+          "explanation": "Os mesmos critérios permitem comparar os ambientes."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que nome damos à camada de gases que envolve a Terra?",
+          "options": [
+            "Geosfera",
+            "Biosfera",
+            "Atmosfera"
+          ],
+          "answers": [
+            "Atmosfera"
+          ],
+          "explanation": "A atmosfera é a camada de gases da Terra.",
+          "term": "science.atmosfera"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Для жизни на Земле важны жидкая вода, атмосфера и подходящая температура. Водоём — водная среда, а лесная тропинка — наземная. В одном месте взаимодействуют вода, воздух, горные породы и живые организмы."
+}

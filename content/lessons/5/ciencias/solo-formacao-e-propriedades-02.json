@@ -1,0 +1,134 @@
+{
+  "id": "CN5.01.02",
+  "title": "O solo: como se forma e para que serve?",
+  "theory": [
+    {
+      "title": "Da rocha ao solo",
+      "blocks": [
+        "A água e as mudanças de temperatura podem alterar e fragmentar rochas. As raízes podem alargar fendas. Ao longo do tempo, os fragmentos minerais misturam-se com matéria orgânica resultante da decomposição de restos de seres vivos."
+      ]
+    },
+    {
+      "title": "O que existe num solo?",
+      "blocks": [
+        "O solo pode conter partículas minerais, matéria orgânica, água, ar e seres vivos. A água e o ar ocupam espaços entre as partículas. A textura depende das proporções de partículas de vários tamanhos. A permeabilidade descreve a facilidade com que a água atravessa o solo."
+      ]
+    },
+    {
+      "title": "Compara dados ilustrativos",
+      "blocks": [
+        "Em duas amostras com o mesmo volume e a mesma compactação de preparação, verteu-se a mesma quantidade de água. Em dois minutos, passaram 35 mL pela amostra A e 12 mL pela amostra B. Nessas condições, a água atravessou mais facilmente a amostra A."
+      ]
+    },
+    {
+      "title": "Solo e atividades humanas",
+      "blocks": [
+        "O solo suporta as raízes e fornece água e sais minerais às plantas. Também serve de habitat a muitos seres vivos. Na agricultura, manter o solo coberto com vegetação pode ajudar a reduzir a erosão causada pela chuva."
+      ]
+    }
+  ],
+  "terms": [
+    "science.solo",
+    "science.materia-organica-solo",
+    "science.permeabilidade-solo",
+    "science.erosao-solo"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que pode contribuir para fragmentar uma rocha?",
+          "options": [
+            "Água, variações de temperatura e raízes",
+            "Só a cor da rocha",
+            "A ausência de qualquer alteração"
+          ],
+          "answers": [
+            "Água, variações de temperatura e raízes"
+          ],
+          "explanation": "Fatores atmosféricos e seres vivos podem contribuir para a alteração das rochas."
+        },
+        {
+          "id": "p2",
+          "prompt": "O que pode ocupar os espaços entre as partículas do solo?",
+          "options": [
+            "Só pedras grandes",
+            "Água e ar",
+            "Apenas raízes"
+          ],
+          "answers": [
+            "Água e ar"
+          ],
+          "explanation": "Os espaços entre as partículas podem conter água e ar."
+        },
+        {
+          "id": "p3",
+          "prompt": "Por que amostra passou mais água no mesmo tempo?",
+          "options": [
+            "B",
+            "Pelas duas passou o mesmo volume",
+            "A"
+          ],
+          "answers": [
+            "A"
+          ],
+          "explanation": "Na amostra A passaram 35 mL, enquanto na B passaram 12 mL.",
+          "term": "science.permeabilidade-solo"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que condição se deve manter igual ao comparar as duas amostras?",
+          "options": [
+            "Quantidade de água vertida",
+            "Nome de cada amostra",
+            "Resultado observado"
+          ],
+          "answers": [
+            "Quantidade de água vertida"
+          ],
+          "explanation": "Usar a mesma quantidade de água ajuda a fazer uma comparação justa."
+        },
+        {
+          "id": "p2",
+          "prompt": "Como pode a vegetação ajudar a proteger o solo numa encosta?",
+          "options": [
+            "Aumentando sempre o impacto da chuva",
+            "Ajudando a reduzir a erosão",
+            "Impedindo a passagem de toda a água"
+          ],
+          "answers": [
+            "Ajudando a reduzir a erosão"
+          ],
+          "explanation": "A cobertura vegetal pode reduzir o impacto da chuva e as raízes ajudam a fixar partículas.",
+          "term": "science.erosao-solo"
+        },
+        {
+          "id": "p3",
+          "prompt": "De onde vem parte da matéria orgânica do solo?",
+          "options": [
+            "Só da água da chuva",
+            "Só das rochas",
+            "De restos de seres vivos"
+          ],
+          "answers": [
+            "De restos de seres vivos"
+          ],
+          "explanation": "Os restos de seres vivos decompõem-se e contribuem para a matéria orgânica.",
+          "term": "science.materia-organica-solo"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Почва формируется постепенно. Вода, изменения температуры и живые организмы воздействуют на породы. В почве есть минеральные частицы, органическое вещество, вода и воздух."
+}
