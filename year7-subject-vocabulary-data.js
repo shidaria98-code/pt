@@ -31,6 +31,39 @@ const YEAR7_SUBJECT_LESSONS = [
       "url": "https://dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=11",
       "target": "Organização dos corpos celestes e localização da Terra no Universo"
     }
+  },
+  {
+    "id": "HIS7.01.02",
+    "year": "7",
+    "subject": "historia",
+    "slug": "neolitico-e-sociedades-produtoras",
+    "title": "O Neolítico e as sociedades produtoras",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/historia_3c_7a_ff.pdf#page=6",
+      "target": "Agricultura, domesticação e sedentarização"
+    }
+  },
+  {
+    "id": "GEO7.01.02",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "latitude-e-longitude",
+    "title": "Coordenadas geográficas: latitude e longitude",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=21",
+      "target": "Localização absoluta através de coordenadas geográficas"
+    }
+  },
+  {
+    "id": "FQ7.01.02",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "distancias-no-universo",
+    "title": "Distâncias no Universo: unidade astronómica e ano-luz",
+    "curriculum": {
+      "url": "https://dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=11",
+      "target": "Interpretar e usar unidades de distância à escala do Universo"
+    }
   }
 ];
 
@@ -94,6 +127,66 @@ Object.assign(HGP_WORDS, {
     "ru": "экзопланета",
     "explanation_pt": "Planeta que se encontra fora do Sistema Solar.",
     "explanation_ru": "Планета за пределами Солнечной системы."
+  },
+  "historia.sociedade-produtora": {
+    "pt": "sociedade produtora",
+    "ru": "производящее общество",
+    "explanation_pt": "Comunidade que obtém parte dos alimentos que consome através da agricultura ou da criação de animais.",
+    "explanation_ru": "Сообщество, которое выращивает растения или разводит животных для получения пищи."
+  },
+  "historia.domesticacao": {
+    "pt": "domesticação",
+    "ru": "одомашнивание",
+    "explanation_pt": "Processo pelo qual populações de plantas ou animais se tornam adaptadas ao cultivo ou à criação por pessoas ao longo de gerações.",
+    "explanation_ru": "Процесс, при котором растения или животные за несколько поколений приспосабливаются к выращиванию или разведению человеком."
+  },
+  "historia.sedentarizacao": {
+    "pt": "sedentarização",
+    "ru": "переход к оседлости",
+    "explanation_pt": "Processo de fixação de uma comunidade num lugar durante períodos prolongados.",
+    "explanation_ru": "Переход к длительной жизни на одном месте."
+  },
+  "geografia.latitude": {
+    "pt": "latitude",
+    "ru": "широта",
+    "explanation_pt": "Distância angular de um lugar ao equador, para norte ou para sul.",
+    "explanation_ru": "Угловое расстояние от экватора к северу или югу."
+  },
+  "geografia.longitude": {
+    "pt": "longitude",
+    "ru": "долгота",
+    "explanation_pt": "Distância angular de um lugar ao meridiano de Greenwich, para este ou para oeste.",
+    "explanation_ru": "Угловое расстояние от Гринвичского меридиана к востоку или западу."
+  },
+  "geografia.equador": {
+    "pt": "equador",
+    "ru": "экватор",
+    "explanation_pt": "Paralelo de latitude 0° que separa os hemisférios Norte e Sul.",
+    "explanation_ru": "Параллель с широтой 0°, которая разделяет Северное и Южное полушария."
+  },
+  "geografia.greenwich": {
+    "pt": "meridiano de Greenwich",
+    "ru": "Гринвичский меридиан",
+    "explanation_pt": "Meridiano de referência que tem longitude 0°.",
+    "explanation_ru": "Меридиан, от которого отсчитывают долготу."
+  },
+  "fisico-quimica.unidade-astronomica": {
+    "pt": "unidade astronómica",
+    "ru": "астрономическая единица",
+    "explanation_pt": "Unidade de distância correspondente a cerca de 150 milhões de quilómetros.",
+    "explanation_ru": "Единица расстояния, примерно равная 150 миллионам километров."
+  },
+  "fisico-quimica.ano-luz": {
+    "pt": "ano-luz",
+    "ru": "световой год",
+    "explanation_pt": "Distância que a luz percorre no vácuo durante um ano.",
+    "explanation_ru": "Расстояние, которое свет проходит в вакууме за один год."
+  },
+  "fisico-quimica.vacuo": {
+    "pt": "vácuo",
+    "ru": "вакуум",
+    "explanation_pt": "Região do espaço sem matéria, no modelo ideal.",
+    "explanation_ru": "В идеальной модели — область пространства без вещества."
   }
 });
 
@@ -130,6 +223,40 @@ Object.assign(HGP_WORD_LESSONS, {
       "fisico-quimica.satelite-natural",
       "fisico-quimica.galaxia",
       "fisico-quimica.exoplaneta"
+    ]
+  },
+  "HIS7.01.02": {
+    "title": "O Neolítico e as sociedades produtoras",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/neolitico-e-sociedades-produtoras",
+    "terms": [
+      "historia.sociedade-produtora",
+      "historia.domesticacao",
+      "historia.sedentarizacao"
+    ]
+  },
+  "GEO7.01.02": {
+    "title": "Coordenadas geográficas: latitude e longitude",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/latitude-e-longitude",
+    "terms": [
+      "geografia.latitude",
+      "geografia.longitude",
+      "geografia.equador",
+      "geografia.greenwich"
+    ]
+  },
+  "FQ7.01.02": {
+    "title": "Distâncias no Universo: unidade astronómica e ano-luz",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "url": "#aula/7/fisico-quimica/distancias-no-universo",
+    "terms": [
+      "fisico-quimica.unidade-astronomica",
+      "fisico-quimica.ano-luz",
+      "fisico-quimica.vacuo"
     ]
   }
 });

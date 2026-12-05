@@ -1,0 +1,117 @@
+{
+  "id": "FQ7.01.02",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Distâncias no Universo: unidade astronómica e ano-luz",
+  "theory": [
+    {
+      "title": "A unidade astronómica",
+      "blocks": [
+        "Para distâncias dentro do Sistema Solar, é útil usar a unidade astronómica (ua). Uma ua corresponde aproximadamente à distância média da Terra ao Sol, cerca de 150 milhões de quilómetros. Se um objeto estiver a 3 ua do Sol, essa distância será de aproximadamente 450 milhões de quilómetros."
+      ]
+    },
+    {
+      "title": "O ano-luz",
+      "blocks": [
+        "O ano-luz (al) é uma unidade de distância. Corresponde ao percurso da luz no vácuo durante um ano, cerca de 9,46 biliões de quilómetros (9,46 × 10¹² km). Para descrever distâncias a estrelas distantes, os anos-luz são mais práticos do que os quilómetros ou as unidades astronómicas."
+      ]
+    },
+    {
+      "title": "Observar a luz do passado",
+      "blocks": [
+        "A luz demora cerca de oito minutos e vinte segundos a percorrer uma unidade astronómica. Por isso, vemos o Sol tal como era há cerca de oito minutos. Quando recebemos luz de uma estrela a 10 al, essa luz viajou aproximadamente dez anos antes de chegar até nós."
+      ]
+    }
+  ],
+  "supportRu": "Астрономическая единица (а. е.) примерно равна среднему расстоянию от Земли до Солнца: 150 млн км. Световой год — тоже расстояние: столько свет проходит в вакууме за один год, около 9,46 трлн км. Если звезда удалена на 10 световых лет, её свет добирается до нас примерно за 10 лет.",
+  "terms": [
+    "fisico-quimica.unidade-astronomica",
+    "fisico-quimica.ano-luz",
+    "fisico-quimica.vacuo"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.01.02.E1",
+      "prompt": "Qual é a unidade mais prática para indicar a distância do Sol a um planeta?",
+      "prompt_ru": "В каких единицах удобнее указать расстояние от Солнца до планеты?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Ano",
+            "Unidade astronómica",
+            "Segundo"
+          ],
+          "answers": [
+            "Unidade astronómica"
+          ],
+          "explanation": "A unidade astronómica é adequada às distâncias dentro do Sistema Solar.",
+          "explanation_ru": "Астрономические единицы удобны для расстояний внутри Солнечной системы."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.02.E2",
+      "prompt": "Que grandeza mede o ano-luz?",
+      "prompt_ru": "Какую величину измеряют в световых годах?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Tempo",
+            "Velocidade",
+            "Distância"
+          ],
+          "answers": [
+            "Distância"
+          ],
+          "explanation": "Um ano-luz é o comprimento do percurso da luz no vácuo durante um ano.",
+          "explanation_ru": "Световой год — длина пути, который свет проходит в вакууме за год."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.02.V1",
+      "prompt": "Uma estrela está a 12 al. Há quanto tempo foi emitida a luz que vemos hoje?",
+      "prompt_ru": "Звезда находится в 12 световых годах. Как давно она испустила свет, который мы видим сегодня?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Há cerca de 12 anos",
+            "Há cerca de 12 minutos",
+            "Agora mesmo"
+          ],
+          "answers": [
+            "Há cerca de 12 anos"
+          ],
+          "explanation": "A luz demora cerca de um ano a percorrer cada ano-luz.",
+          "explanation_ru": "На каждый световой год пути свету нужен примерно один год."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.02.V2",
+      "prompt": "Um objeto está a 2 ua do Sol. Escreve apenas o número de milhões de quilómetros correspondente, usando 150 milhões de quilómetros por ua.",
+      "prompt_ru": "Объект находится в 2 а. е. от Солнца. Запиши только число миллионов километров, считая 150 млн км на одну а. е.",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escreve a resposta.",
+          "prompt_ru": "Введи ответ.",
+          "answers": [
+            "300"
+          ],
+          "explanation": "2 × 150 = 300 milhões de quilómetros.",
+          "explanation_ru": "Две астрономические единицы — примерно 300 миллионов километров."
+        }
+      ]
+    }
+  ]
+}

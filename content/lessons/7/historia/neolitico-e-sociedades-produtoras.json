@@ -1,0 +1,122 @@
+{
+  "id": "HIS7.01.02",
+  "year": 7,
+  "subject": "historia",
+  "title": "O Neolítico e as sociedades produtoras",
+  "theory": [
+    {
+      "title": "Da recoleção à produção",
+      "blocks": [
+        "No Paleolítico, os grupos humanos obtinham alimentos pela caça, pela pesca e pela recoleção. Em diferentes regiões e em momentos diferentes, algumas comunidades começaram a cultivar plantas e a criar animais. A domesticação desenvolveu-se ao longo de muitas gerações. A agricultura e a pastorícia podiam coexistir com a caça e a recoleção."
+      ]
+    },
+    {
+      "title": "Viver num lugar durante mais tempo",
+      "blocks": [
+        "Cuidar dos campos e guardar as colheitas favorecia a instalação em aldeias. A este processo chamamos sedentarização. Em muitas comunidades, os recipientes de cerâmica serviam para guardar alimentos e os instrumentos de pedra polida ajudavam a realizar tarefas como cortar madeira. A mudança foi gradual. Algumas comunidades de caçadores-recoletores também viveram em lugares fixos."
+      ]
+    },
+    {
+      "title": "Ler vestígios em conjunto",
+      "blocks": [
+        "Imagina que numa escavação aparecem grãos carbonizados de trigo cultivado, silos e bases de casas. Os grãos e os silos sugerem produção e armazenamento de alimentos. As casas indicam que o local tinha estruturas de habitação. Para avaliar quanto tempo durou a ocupação, é preciso estudar também a sequência das camadas e outros vestígios."
+      ]
+    }
+  ],
+  "supportRu": "В разных регионах и в разное время люди начали выращивать растения и разводить животных. Уход за полями и хранение урожая способствовали оседлости, то есть жизни на одном месте. Охота и собирательство могли сохраняться. Зёрна культурной пшеницы, хранилища и остатки домов дают разные сведения об одном поселении. Вместе эти находки помогают понять, как там жили.",
+  "terms": [
+    "historia.sociedade-produtora",
+    "historia.domesticacao",
+    "historia.sedentarizacao"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.01.02.E1",
+      "prompt": "Que atividade caracteriza uma sociedade produtora?",
+      "prompt_ru": "Какая деятельность характерна для производящего общества?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Cultivar trigo",
+            "Recolher frutos silvestres",
+            "Pescar num rio"
+          ],
+          "answers": [
+            "Cultivar trigo"
+          ],
+          "explanation": "Cultivar trigo permite produzir alimento.",
+          "explanation_ru": "Выращивая пшеницу, люди производят пищу."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.02.E2",
+      "prompt": "Que ligação existe entre agricultura e sedentarização?",
+      "prompt_ru": "Как связаны земледелие и переход к оседлости?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "O cultivo obrigava à mudança diária de acampamento",
+            "Cuidar dos campos e guardar a colheita favorecia a permanência no local",
+            "As aldeias surgiram ao mesmo tempo em todo o mundo"
+          ],
+          "answers": [
+            "Cuidar dos campos e guardar a colheita favorecia a permanência no local"
+          ],
+          "explanation": "O trabalho dos campos e o armazenamento ligavam a comunidade ao local.",
+          "explanation_ru": "Уход за полями и хранение урожая связывали общину с этим местом."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.02.V1",
+      "prompt": "Que conjunto apoia melhor a hipótese de uma aldeia agrícola?",
+      "prompt_ru": "Какие находки лучше всего подтверждают существование земледельческого поселения?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Ossos de animais selvagens e conchas",
+            "Uma pedra isolada",
+            "Bases de casas, silos e grãos de trigo cultivado"
+          ],
+          "answers": [
+            "Bases de casas, silos e grãos de trigo cultivado"
+          ],
+          "explanation": "Os dados combinam habitação, armazenamento e plantas cultivadas.",
+          "explanation_ru": "Находки указывают на жильё, хранение запасов и выращивание растений."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.02.V2",
+      "prompt": "Qual é a afirmação mais rigorosa sobre a transição para a agricultura?",
+      "prompt_ru": "Какое утверждение о переходе к земледелию точнее всего?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Ocorreu em épocas diferentes e podia coexistir com a caça",
+            "Terminou com a caça no dia em que se semeou pela primeira vez",
+            "Ocorreu na mesma data em todas as regiões"
+          ],
+          "answers": [
+            "Ocorreu em épocas diferentes e podia coexistir com a caça"
+          ],
+          "explanation": "A transição foi gradual e variou entre regiões.",
+          "explanation_ru": "Переход шёл постепенно и в разные сроки в разных регионах."
+        }
+      ]
+    }
+  ]
+}

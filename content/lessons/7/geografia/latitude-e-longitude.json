@@ -1,0 +1,119 @@
+{
+  "id": "GEO7.01.02",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Coordenadas geográficas: latitude e longitude",
+  "theory": [
+    {
+      "title": "Localização relativa e absoluta",
+      "blocks": [
+        "Dizer que um parque fica a norte da escola é indicar a sua localização relativa: a escola serve de referência. A localização absoluta de um ponto pode ser expressa por duas coordenadas, latitude e longitude. Nestas aulas, escrevemos primeiro a latitude e depois a longitude."
+      ]
+    },
+    {
+      "title": "Latitude: a referência é o equador",
+      "blocks": [
+        "O equador tem latitude de 0° e separa os hemisférios Norte e Sul. A latitude é a distância angular ao equador, medida de 0° a 90° para norte ou para sul. Os pontos no mesmo paralelo têm a mesma latitude."
+      ]
+    },
+    {
+      "title": "Longitude: a referência é Greenwich",
+      "blocks": [
+        "O meridiano de Greenwich marca 0° de longitude. A longitude é a distância angular a esse meridiano, medida até 180° para este ou para oeste. Por exemplo, o ponto 38° N, 9° O está a norte do equador e a oeste de Greenwich. Em mapas internacionais, W pode aparecer no lugar de O."
+      ]
+    }
+  ],
+  "supportRu": "Относительное положение указывают по отношению к другому объекту, например «к северу от школы». Для абсолютного положения можно использовать координаты: сначала широту, затем долготу. Широту считают от экватора к северу или югу, долготу — от Гринвичского меридиана к востоку или западу. В португальской записи O означает oeste — запад. На международных картах можно увидеть W.",
+  "terms": [
+    "geografia.latitude",
+    "geografia.longitude",
+    "geografia.equador",
+    "geografia.greenwich"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.01.02.E1",
+      "prompt": "Qual é a referência para medir a latitude?",
+      "prompt_ru": "От какой линии отсчитывают широту?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Meridiano de Greenwich",
+            "Equador",
+            "Polo Norte"
+          ],
+          "answers": [
+            "Equador"
+          ],
+          "explanation": "A latitude mede-se a partir do equador, que marca 0°.",
+          "explanation_ru": "Широту отсчитывают от экватора, где она равна 0°."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.02.E2",
+      "prompt": "Em 25° S, 40° O, que valor representa a longitude?",
+      "prompt_ru": "Какая часть записи 25° S, 40° O обозначает долготу?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "40° O",
+            "25° S",
+            "25° O"
+          ],
+          "answers": [
+            "40° O"
+          ],
+          "explanation": "A longitude é a segunda coordenada. O significa oeste.",
+          "explanation_ru": "Долгота — вторая координата. O означает запад."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.02.V1",
+      "prompt": "Em relação ao equador e a Greenwich, onde fica 12° N, 30° E?",
+      "prompt_ru": "Где находится точка 12° N, 30° E относительно экватора и Гринвича?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "A sul e a este",
+            "A norte e a oeste",
+            "A norte e a este"
+          ],
+          "answers": [
+            "A norte e a este"
+          ],
+          "explanation": "N indica norte do equador e E indica este de Greenwich.",
+          "explanation_ru": "N означает к северу от экватора, E — к востоку от Гринвича."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.02.V2",
+      "prompt": "Dois pontos têm coordenadas 15° N, 30° O e 15° N, 42° O. Escreve apenas o número de graus da latitude comum.",
+      "prompt_ru": "У точек координаты 15° N, 30° O и 15° N, 42° O. Запиши только число градусов их общей широты.",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escreve a resposta.",
+          "prompt_ru": "Введи ответ.",
+          "answers": [
+            "15",
+            "15°"
+          ],
+          "explanation": "A latitude de ambos é 15° N. As longitudes são diferentes.",
+          "explanation_ru": "Широта обеих точек — 15° северной широты. Долготы разные."
+        }
+      ]
+    }
+  ]
+}
