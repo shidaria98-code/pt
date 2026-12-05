@@ -1,0 +1,60 @@
+{
+  "id": "MAT8.02.03",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Equações do 1.º grau a uma incógnita",
+  "intro": "Para preservar as soluções, soma ou subtrai a mesma expressão aos dois membros, ou multiplica e divide ambos pelo mesmo número não nulo. Em 2(x − 3) = x + 5, obtemos 2x − 6 = x + 5 e x = 11. Confirma substituindo: os dois membros dão 16. Ao eliminar denominadores, multiplica todos os termos pelo mínimo múltiplo comum. Se os termos em x se anularem, uma igualdade sempre verdadeira indica infinitas soluções e uma igualdade falsa indica ausência de solução.",
+  "intro_ru": "Чтобы сохранить решения, прибавляй или вычитай одно и то же в обеих частях либо умножай и дели обе части на одно ненулевое число. Из 2(x − 3) = x + 5 получаем 2x − 6 = x + 5 и x = 11. Проверка подстановкой даёт 16 в обеих частях. Чтобы убрать знаменатели, умножь каждый член на их НОК. Если члены с x исчезли, верное равенство даёт бесконечно много решений, а неверное — ни одного.",
+  "vocabulary": [
+    {
+      "id": "mat8-equacoes-do-primeiro-grau-10-termo",
+      "pt": "Equações equivalentes",
+      "ru": "равносильные уравнения",
+      "explanation_pt": "Equações com o mesmo conjunto de soluções.",
+      "explanation_ru": "Уравнения с одним и тем же множеством решений."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a solução de x/3 + 2 = 5?",
+      "prompt_ru": "Каково решение x/3 + 2 = 5?",
+      "options": [
+        "1",
+        "9",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "x/3 = 3, portanto x = 9.",
+      "explanation_ru": "x/3 = 3, значит x = 9."
+    },
+    {
+      "prompt": "Qual é a solução de 3(x − 2) = x + 4?",
+      "prompt_ru": "Каково решение 3(x − 2) = x + 4?",
+      "options": [
+        "2",
+        "−5",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "3x − 6 = x + 4, logo 2x = 10.",
+      "explanation_ru": "3x − 6 = x + 4, поэтому 2x = 10."
+    },
+    {
+      "prompt": "Qual é o conjunto de soluções de 2x + 1 = 2x + 3?",
+      "prompt_ru": "Каково множество решений уравнения 2x + 1 = 2x + 3?",
+      "options": [
+        "Vazio",
+        "Todos os números reais",
+        "Apenas x = 1"
+      ],
+      "answer": 0,
+      "explanation": "Subtrair 2x dá 1 = 3, uma igualdade falsa.",
+      "explanation_ru": "После вычитания 2x получаем неверное равенство 1 = 3.",
+      "options_ru": [
+        "Пустое",
+        "Все действительные числа",
+        "Только x = 1"
+      ]
+    }
+  ]
+}

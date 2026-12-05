@@ -2956,3 +2956,148 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "monomios-e-polinomios-08",
+    "title": "Monómios e polinómios",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=40",
+      "target": "Monómios e polinómios"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "operacoes-com-polinomios-09",
+    "title": "Adicionar e multiplicar polinómios",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=40",
+      "target": "Adicionar e multiplicar polinómios"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "equacoes-do-primeiro-grau-10",
+    "title": "Equações do 1.º grau a uma incógnita",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=41",
+      "target": "Equações do 1.º grau a uma incógnita"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "formulas-e-equacoes-duas-incognitas-11",
+    "title": "Fórmulas e equações com duas incógnitas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=42",
+      "target": "Fórmulas e equações com duas incógnitas"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "sistemas-por-substituicao-12",
+    "title": "Sistemas de equações: substituição e gráficos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=42",
+      "target": "Sistemas de equações: substituição e gráficos"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "funcoes-afins-13",
+    "title": "Funções afins: tabela, expressão e gráfico",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=43",
+      "target": "Funções afins: tabela, expressão e gráfico"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat8-monomios-e-polinomios-08-termo": {
+    "pt": "Monómio",
+    "ru": "одночлен",
+    "explanation_pt": "Expressão formada por um coeficiente e um produto de variáveis com expoentes inteiros não negativos.",
+    "explanation_ru": "Выражение из числового коэффициента и произведения переменных в целых неотрицательных степенях."
+  },
+  "mat8-operacoes-com-polinomios-09-termo": {
+    "pt": "Termos semelhantes",
+    "ru": "подобные слагаемые",
+    "explanation_pt": "Monómios com a mesma parte literal.",
+    "explanation_ru": "Одночлены с одинаковой буквенной частью."
+  },
+  "mat8-equacoes-do-primeiro-grau-10-termo": {
+    "pt": "Equações equivalentes",
+    "ru": "равносильные уравнения",
+    "explanation_pt": "Equações com o mesmo conjunto de soluções.",
+    "explanation_ru": "Уравнения с одним и тем же множеством решений."
+  },
+  "mat8-formulas-e-equacoes-duas-incognitas-11-termo": {
+    "pt": "Equação literal",
+    "ru": "уравнение с буквенными параметрами",
+    "explanation_pt": "Igualdade com várias letras na qual se pode isolar uma letra escolhida.",
+    "explanation_ru": "Равенство с несколькими буквами, в котором можно выразить одну из них."
+  },
+  "mat8-sistemas-por-substituicao-12-termo": {
+    "pt": "Sistema de equações",
+    "ru": "система уравнений",
+    "explanation_pt": "Conjunto de equações cujas soluções têm de satisfazer todas as igualdades ao mesmo tempo.",
+    "explanation_ru": "Несколько уравнений, которым решение должно удовлетворять одновременно."
+  },
+  "mat8-funcoes-afins-13-termo": {
+    "pt": "Função afim",
+    "ru": "аффинная функция",
+    "explanation_pt": "Função da forma f(x) = ax + b; o gráfico em ℝ é uma reta.",
+    "explanation_ru": "Функция вида f(x) = ax + b. Её график на ℝ — прямая."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT8.02.01": {
+    "title": "Monómios e polinómios",
+    "url": "#aula/8/matematica/monomios-e-polinomios-08",
+    "terms": [
+      "mat8-monomios-e-polinomios-08-termo"
+    ]
+  },
+  "MAT8.02.02": {
+    "title": "Adicionar e multiplicar polinómios",
+    "url": "#aula/8/matematica/operacoes-com-polinomios-09",
+    "terms": [
+      "mat8-operacoes-com-polinomios-09-termo"
+    ]
+  },
+  "MAT8.02.03": {
+    "title": "Equações do 1.º grau a uma incógnita",
+    "url": "#aula/8/matematica/equacoes-do-primeiro-grau-10",
+    "terms": [
+      "mat8-equacoes-do-primeiro-grau-10-termo"
+    ]
+  },
+  "MAT8.02.04": {
+    "title": "Fórmulas e equações com duas incógnitas",
+    "url": "#aula/8/matematica/formulas-e-equacoes-duas-incognitas-11",
+    "terms": [
+      "mat8-formulas-e-equacoes-duas-incognitas-11-termo"
+    ]
+  },
+  "MAT8.02.05": {
+    "title": "Sistemas de equações: substituição e gráficos",
+    "url": "#aula/8/matematica/sistemas-por-substituicao-12",
+    "terms": [
+      "mat8-sistemas-por-substituicao-12-termo"
+    ]
+  },
+  "MAT8.02.06": {
+    "title": "Funções afins: tabela, expressão e gráfico",
+    "url": "#aula/8/matematica/funcoes-afins-13",
+    "terms": [
+      "mat8-funcoes-afins-13-termo"
+    ]
+  }
+});
