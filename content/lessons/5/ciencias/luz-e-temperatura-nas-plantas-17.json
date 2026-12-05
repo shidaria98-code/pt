@@ -1,0 +1,129 @@
+{
+  "id": "CN5.06.02",
+  "title": "Como influenciam a luz e a temperatura as plantas?",
+  "theory": [
+    {
+      "title": "Luz para produzir açúcares",
+      "blocks": [
+        "Com luz, as partes verdes da planta podem produzir açúcares por fotossíntese. Uma plântula pode crescer durante algum tempo com as reservas da semente. Em pouca luz, algumas plântulas ficam alongadas e pálidas. A altura, por si só, não mostra que a planta esteja a desenvolver-se bem."
+      ]
+    },
+    {
+      "title": "Temperatura e desenvolvimento",
+      "blocks": [
+        "Cada espécie desenvolve-se melhor dentro de certas condições de temperatura. O frio pode abrandar o desenvolvimento e o calor excessivo pode prejudicar a planta. Em condições mais quentes, pode também perder-se mais água. Ao testar a temperatura, é importante manter comparáveis a luz e a rega."
+      ]
+    },
+    {
+      "title": "Compara condições",
+      "blocks": [
+        "Num exemplo ilustrativo, duas plântulas da mesma espécie recebem a mesma água. Uma recebe luz adequada e apresenta folhas verdes. A outra recebe pouca luz e fica mais alta e pálida. Regista altura e cor em vez de decidir apenas pelo comprimento do caule."
+      ]
+    }
+  ],
+  "terms": [
+    "science.desenvolvimento-vegetal",
+    "science.condicoes-de-luz",
+    "science.fotossintese",
+    "science.plantula",
+    "science.reservas-semente",
+    "science.fator-abiotico"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que processo usa a luz para produzir açúcares?",
+          "options": [
+            "Drenagem",
+            "Infiltração",
+            "Fotossíntese"
+          ],
+          "answers": [
+            "Fotossíntese"
+          ],
+          "explanation": "A fotossíntese utiliza energia da luz.",
+          "term": "science.fotossintese"
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma plântula cresce no escuro durante pouco tempo. De onde vem o alimento inicial?",
+          "options": [
+            "Das reservas da semente",
+            "Da luz que não recebe",
+            "Do recipiente"
+          ],
+          "answers": [
+            "Das reservas da semente"
+          ],
+          "explanation": "A semente fornece reservas nas primeiras fases.",
+          "term": "science.reservas-semente"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que dados ajudam a comparar as duas plântulas?",
+          "options": [
+            "Só a cor do vaso",
+            "Altura e cor das folhas",
+            "O nome do observador"
+          ],
+          "answers": [
+            "Altura e cor das folhas"
+          ],
+          "explanation": "Registar mais do que uma característica melhora a comparação."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Se o objetivo for testar a temperatura, o que convém manter comparável?",
+          "options": [
+            "Apenas a cor dos recipientes",
+            "A temperatura dos dois grupos",
+            "A luz e a quantidade de água"
+          ],
+          "answers": [
+            "A luz e a quantidade de água"
+          ],
+          "explanation": "A luz e a rega também influenciam as plantas e devem manter-se comparáveis."
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma plântula com pouca luz ficou mais alta e pálida. Qual é a melhor conclusão?",
+          "options": [
+            "A altura, sozinha, não demonstra melhor desenvolvimento.",
+            "A planta mais alta está sempre mais saudável.",
+            "A planta mais alta recebeu necessariamente mais luz."
+          ],
+          "answers": [
+            "A altura, sozinha, não demonstra melhor desenvolvimento."
+          ],
+          "explanation": "A cor e outras características também precisam de ser consideradas."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que afirmação está correta sobre a temperatura?",
+          "options": [
+            "Todas as espécies crescem melhor à mesma temperatura.",
+            "As condições mais favoráveis variam consoante a espécie.",
+            "O calor extremo beneficia sempre as plantas."
+          ],
+          "answers": [
+            "As condições mais favoráveis variam consoante a espécie."
+          ],
+          "explanation": "As espécies não têm todas as mesmas condições favoráveis."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Свет даёт растению энергию для фотосинтеза. Температура влияет на развитие, но подходящий диапазон зависит от вида растения. Более высокий росток не всегда развивался лучше."
+}

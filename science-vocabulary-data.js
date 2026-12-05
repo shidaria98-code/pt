@@ -2872,3 +2872,120 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.06.01",
+    "slug": "solo-e-agua-nas-plantas-16",
+    "title": "Solo e água: o que precisam as raízes?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Relacionar o solo e a água com o desenvolvimento das plantas"
+    }
+  },
+  {
+    "id": "CN5.06.02",
+    "slug": "luz-e-temperatura-nas-plantas-17",
+    "title": "Como influenciam a luz e a temperatura as plantas?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Interpretar efeitos da luz e da temperatura no desenvolvimento das plantas"
+    }
+  },
+  {
+    "id": "CN5.06.03",
+    "slug": "experiencia-crescimento-das-plantas-18",
+    "title": "Como comparar o crescimento das plantas?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Planear uma comparação e interpretar dados sobre o efeito da luz"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.raiz": {
+    "pt": "Raiz",
+    "ru": "Корень",
+    "explanation_pt": "Órgão que geralmente fixa a planta e absorve água e sais minerais.",
+    "explanation_ru": "Орган растения, который обычно закрепляет его и поглощает воду и минеральные вещества."
+  },
+  "science.drenagem-solo": {
+    "pt": "Drenagem do solo",
+    "ru": "Дренаж почвы",
+    "explanation_pt": "Saída da água em excesso do solo ou do vaso.",
+    "explanation_ru": "Отвод лишней воды из почвы или горшка."
+  },
+  "science.encharcamento": {
+    "pt": "Encharcamento",
+    "ru": "Переувлажнение почвы",
+    "explanation_pt": "Condição em que o excesso de água preenche muitos espaços do solo que poderiam conter ar.",
+    "explanation_ru": "Состояние, при котором лишняя вода заполняет множество промежутков в почве, вытесняя воздух."
+  },
+  "science.desenvolvimento-vegetal": {
+    "pt": "Desenvolvimento da planta",
+    "ru": "Развитие растения",
+    "explanation_pt": "Mudanças que a planta apresenta ao longo do tempo, incluindo crescimento e formação de estruturas.",
+    "explanation_ru": "Изменения растения со временем, включая рост и появление новых органов."
+  },
+  "science.condicoes-de-luz": {
+    "pt": "Condições de luz",
+    "ru": "Условия освещения",
+    "explanation_pt": "Quantidade e duração da luz a que a planta fica exposta.",
+    "explanation_ru": "Количество света и время, в течение которого растение его получает."
+  },
+  "science.controlo-de-condicoes": {
+    "pt": "Controlo de condições",
+    "ru": "Контроль условий опыта",
+    "explanation_pt": "Manutenção de condições semelhantes, além do fator que se pretende testar.",
+    "explanation_ru": "Сохранение одинаковых или сходных условий, кроме фактора, который проверяют."
+  },
+  "science.registo-de-observacao": {
+    "pt": "Registo de observação",
+    "ru": "Запись наблюдений",
+    "explanation_pt": "Anotação do que se observou ou mediu, com os critérios usados.",
+    "explanation_ru": "Запись того, что наблюдали или измерили, и того, как это делали."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.06.01": {
+    "title": "Solo e água: o que precisam as raízes?",
+    "url": "#aula/5/ciencias/solo-e-agua-nas-plantas-16",
+    "terms": [
+      "science.raiz",
+      "science.drenagem-solo",
+      "science.encharcamento",
+      "science.solo",
+      "science.agua",
+      "science.minerais",
+      "science.oxigenio"
+    ]
+  },
+  "CN5.06.02": {
+    "title": "Como influenciam a luz e a temperatura as plantas?",
+    "url": "#aula/5/ciencias/luz-e-temperatura-nas-plantas-17",
+    "terms": [
+      "science.desenvolvimento-vegetal",
+      "science.condicoes-de-luz",
+      "science.fotossintese",
+      "science.plantula",
+      "science.reservas-semente",
+      "science.fator-abiotico"
+    ]
+  },
+  "CN5.06.03": {
+    "title": "Como comparar o crescimento das plantas?",
+    "url": "#aula/5/ciencias/experiencia-crescimento-das-plantas-18",
+    "terms": [
+      "science.controlo-de-condicoes",
+      "science.registo-de-observacao",
+      "science.variavel-experimental",
+      "science.condicoes-de-luz"
+    ]
+  }
+});
