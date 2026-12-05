@@ -142,6 +142,39 @@ const HGP5_SEQUENCES = [
 ];
 
 const HGP5_EXPLORATIONS = {
+  "02-01": {
+    supportRu: "По отдельной находке трудно понять, как жили люди. Серп помогает предположить, что здесь собирали урожай. Если рядом нашли обугленные зёрна и остатки домов, у археолога появляется несколько независимых подсказок.",
+    comparison: {
+      caption: "O que podemos inferir dos vestígios?",
+      headers: ["Vestígio", "Hipótese", "Outra pista a procurar"],
+      rows: [
+        ["Ponta de pedra", "Pode ter sido usada para caçar.", "Marcas de uso e ossos de animais."],
+        ["Grãos carbonizados", "As pessoas podiam cultivar e guardar cereais.", "Recipientes, foices e estruturas de armazenamento."],
+        ["Restos de casas", "O lugar pode ter sido ocupado durante períodos longos.", "Várias construções, lareiras e objetos do dia a dia."]
+      ]
+    },
+    extra: [{ title: "O que muda quando se começa a produzir alimentos?", blocks: [
+      "Cultivar significa voltar ao mesmo terreno para semear, cuidar das plantas e colher. Guardar parte da colheita exige recipientes ou outros espaços de armazenamento. Juntas, estas atividades ajudam a explicar por que muitas comunidades se fixaram em aldeias.",
+      "A mudança foi gradual e aconteceu em momentos diferentes. Uma comunidade que cultivava cereais podia continuar a caçar e a recolher frutos. Para investigar o que mudou num lugar concreto, compara vestígios de épocas diferentes e procura várias pistas que sustentem a mesma interpretação."
+    ] }],
+    apply: ["Que conjunto de vestígios apoia melhor a hipótese de agricultura numa aldeia?", ["Uma ponta de pedra isolada", "Grãos, foices e locais de armazenamento", "Ossos de um animal selvagem"], "Grãos, foices e locais de armazenamento", "As pistas em conjunto apontam para a colheita, o uso de cereais e a sua conservação."]
+  },
+  "02-05": {
+    supportRu: "Обмен между народами можно изучать по находкам. Если сосуд привезли издалека, это говорит о перемещении вещи. Чтобы понять, кто её привёз и как часто происходил обмен, нужны дополнительные находки.",
+    figure: { kind: "iberia", alt: "Esquema das áreas aproximadas de presença de Iberos, Celtas e Celtiberos.", alt_ru: "Приблизительные области расселения иберов, кельтов и кельтиберов." },
+    extra: [{ title: "Ler um objeto como fonte de comércio", blocks: ["Uma ânfora encontrada junto de um porto peninsular pode ter transportado produtos pelo Mediterrâneo. Para investigar a sua origem, um arqueólogo pode comparar a forma e a argila com exemplares encontrados noutros lugares. A presença de vários objetos semelhantes em camadas da mesma época reforça a hipótese de contactos regulares."] }]
+  },
+  "02-08": {
+    supportRu: "Римское завоевание длилось долго. После него жизнь менялась через дороги, города, торговлю и распространение латыни. В разных местах эти изменения шли по-разному.",
+    comparison: {
+      caption: "Como podemos observar a romanização?",
+      headers: ["Vestígio", "Mudança que ajuda a investigar"],
+      rows: [["Estrada", "Circulação de tropas, mercadorias e pessoas."], ["Inscrição em latim", "Uso público da língua em certos contextos."], ["Edifício de termas", "Presença de práticas romanas de convívio e higiene."]]
+    },
+    extra: [{ title: "Conquista e mudanças no quotidiano", blocks: ["A conquista é o processo de impor controlo militar e político. A romanização envolve mudanças na língua, nas práticas e na organização do território ao longo do tempo. Em Conímbriga, as ruínas de casas e termas dão pistas sobre a vida urbana. Para saber como viviam as populações rurais, seria preciso estudar também vestígios fora das cidades."] }],
+    apply: ["Que vestígio permite investigar diretamente o uso público do latim?", ["Uma inscrição em latim", "O traçado de uma estrada", "Uma canalização"], "Uma inscrição em latim", "A inscrição preserva palavras escritas e mostra um contexto em que a língua era usada."]
+  },
+
   "01-01": {
     supportRu: "Глобус помогает понять форму Земли, а карта — найти нужное место. Экватор делит Землю на северное и южное полушария. Параллели помогают определить широту, а меридианы — долготу. По условным знакам узнаём, что показано на карте, по масштабу — как далеко один объект от другого.",
     figure: { kind: "earth-grid", alt: "Esquema do globo com polos, equador, paralelos e meridiano de Greenwich.", alt_ru: "Схема глобуса с полюсами, экватором, параллелями и меридианом Гринвича." },
