@@ -1,0 +1,262 @@
+{
+  "id": "MAT6.REV.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Revisão final",
+  "revision": true,
+  "intro": "Revê Números, Álgebra, Dados e Probabilidades, e Geometria e Medida. Escolhe uma resposta em cada questão e verifica no fim. Podes consultar o apoio em russo junto de cada pergunta quando estiver ativo. Usa as ligações da correção para retomar os temas que precisares de rever.",
+  "intro_ru": "Повтори числа, алгебру, статистику и вероятность, геометрию и измерения. Выбери один ответ в каждом задании и проверь работу в конце. Русскую подсказку можно раскрыть рядом с вопросом, если включена языковая поддержка. После проверки открой нужный урок по ссылке в разборе.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Qual é o maior número de grupos iguais que se podem fazer com 18 lápis e 24 canetas, sem sobras?",
+      "prompt_ru": "Сколько максимум одинаковых наборов можно собрать из 18 карандашей и 24 ручек без остатка?",
+      "options": [
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "O maior divisor comum de 18 e 24 é 6.",
+      "explanation_ru": "Наибольший общий делитель 18 и 24 равен 6.",
+      "review": {
+        "slug": "maximo-divisor-comum-02",
+        "title": "Máximo divisor comum"
+      }
+    },
+    {
+      "prompt": "Dois autocarros partem juntos. Um sai de 8 em 8 minutos e outro de 12 em 12. Daqui a quantos minutos voltam a partir juntos?",
+      "prompt_ru": "Два автобуса отправились одновременно. Один выезжает каждые 8 минут, другой — каждые 12. Через сколько минут они снова отправятся вместе?",
+      "options": [
+        "24",
+        "20",
+        "96"
+      ],
+      "answer": 0,
+      "explanation": "24 é o menor múltiplo positivo comum de 8 e 12.",
+      "explanation_ru": "24 — наименьшее положительное число, кратное и 8, и 12.",
+      "review": {
+        "slug": "minimo-multiplo-comum-03",
+        "title": "Mínimo múltiplo comum"
+      }
+    },
+    {
+      "prompt": "Quantas porções de 1/4 de litro cabem em 3/2 litros?",
+      "prompt_ru": "Сколько порций по 1/4 литра можно получить из 3/2 литра?",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Dividir por 1/4 equivale a multiplicar por 4: 3/2 × 4 = 6.",
+      "explanation_ru": "Деление на 1/4 равносильно умножению на 4: 3/2 × 4 = 6.",
+      "review": {
+        "slug": "dividir-fracoes-10",
+        "title": "Dividir frações: quantas vezes cabe?"
+      }
+    },
+    {
+      "prompt": "Qual é o valor de (1/2)² + 3/4?",
+      "prompt_ru": "Чему равно (1/2)² + 3/4?",
+      "options": [
+        "1",
+        "7/4",
+        "5/4"
+      ],
+      "answer": 0,
+      "explanation": "Primeiro calculamos a potência: (1/2)² = 1/4. Depois somamos 1/4 + 3/4 = 1.",
+      "explanation_ru": "Сначала возводим дробь в квадрат: (1/2)² = 1/4. Затем складываем: 1/4 + 3/4 = 1.",
+      "review": {
+        "slug": "expressoes-numericas-e-prioridades-12",
+        "title": "Expressões numéricas e ordem das operações"
+      }
+    },
+    {
+      "prompt": "Na sequência 1/2, 1/4, 1/8, …, cada termo é metade do anterior. Qual é o quarto termo?",
+      "prompt_ru": "В последовательности 1/2, 1/4, 1/8, … каждый член вдвое меньше предыдущего. Чему равен четвёртый член?",
+      "options": [
+        "1/10",
+        "1/12",
+        "1/16"
+      ],
+      "answer": 2,
+      "explanation": "Multiplicamos 1/8 por 1/2 e obtemos 1/16.",
+      "explanation_ru": "Умножаем 1/8 на 1/2 и получаем 1/16.",
+      "review": {
+        "slug": "sequencias-com-fracoes-e-potencias-14",
+        "title": "Sequências com frações e potências"
+      }
+    },
+    {
+      "prompt": "Num gráfico, a reta do preço passa por (0; 0) e (4; 10). Quanto custam 6 unidades?",
+      "prompt_ru": "На графике прямая цены проходит через (0; 0) и (4; 10). Сколько стоят 6 единиц?",
+      "options": [
+        "12,50 €",
+        "15 €",
+        "25 €"
+      ],
+      "answer": 1,
+      "explanation": "O preço por unidade é 10 ÷ 4 = 2,50 €. Logo, 6 × 2,50 € = 15 €.",
+      "explanation_ru": "Цена за единицу равна 10 ÷ 4 = 2,50 €. Значит, 6 × 2,50 € = 15 €.",
+      "review": {
+        "slug": "proporcionalidade-direta-tabela-e-formula-16",
+        "title": "Proporcionalidade direta: da tabela à fórmula"
+      }
+    },
+    {
+      "prompt": "O preço de uma entrega é y = 3 + 2x. Que ponto mostra que o preço não é diretamente proporcional a x?",
+      "prompt_ru": "Цена доставки задаётся формулой y = 3 + 2x. Какая точка показывает, что цена не прямо пропорциональна x?",
+      "options": [
+        "(0; 0)",
+        "(0; 3)",
+        "(3; 0)"
+      ],
+      "answer": 1,
+      "explanation": "Quando x = 0, o preço é 3. O gráfico não passa pela origem.",
+      "explanation_ru": "При x = 0 цена равна 3. График не проходит через начало координат.",
+      "review": {
+        "slug": "proporcionalidade-direta-tabela-e-formula-16",
+        "title": "Proporcionalidade direta: da tabela à fórmula"
+      }
+    },
+    {
+      "prompt": "Dos 20 percursos observados, 8 demoraram pelo menos 15 minutos. Qual é a frequência relativa?",
+      "prompt_ru": "Из 20 поездок 8 заняли не менее 15 минут. Чему равна относительная частота?",
+      "options": [
+        "8%",
+        "25%",
+        "40%"
+      ],
+      "answer": 2,
+      "explanation": "8 ÷ 20 = 0,4 = 40%.",
+      "explanation_ru": "8 ÷ 20 = 0,4 = 40%.",
+      "review": {
+        "slug": "tabelas-de-frequencias-por-classes-19",
+        "title": "Tabelas de frequências por classes"
+      }
+    },
+    {
+      "prompt": "As classes [0, 5[, [5, 10[ e [10, 15[ têm frequências 2, 5 e 5. Quais são as classes modais?",
+      "prompt_ru": "Частоты интервалов [0, 5[, [5, 10[ и [10, 15[ равны 2, 5 и 5. Какие интервалы модальные?",
+      "options": [
+        "[5, 10[ e [10, 15[",
+        "Só [0, 5[",
+        "Só [10, 15["
+      ],
+      "answer": 0,
+      "explanation": "As duas últimas classes partilham a frequência máxima, 5.",
+      "explanation_ru": "Два последних интервала имеют одну и ту же максимальную частоту — 5.",
+      "options_ru": [
+        "[5, 10[ и [10, 15[",
+        "Только [0, 5[",
+        "Только [10, 15["
+      ],
+      "review": {
+        "slug": "classe-modal-e-interpretacao-dos-dados-23",
+        "title": "Classe modal e interpretação dos dados"
+      }
+    },
+    {
+      "prompt": "Tiras ao acaso uma ficha de um saco com quatro verdes e duas azuis, todas iguais exceto na cor. Que afirmação é correta?",
+      "prompt_ru": "Из мешка наугад достают одну фишку. Там четыре зелёных и две синих, одинаковых по форме и размеру. Какое утверждение верно?",
+      "options": [
+        "As duas cores são equiprováveis.",
+        "Azul é mais provável.",
+        "Verde é mais provável."
+      ],
+      "answer": 2,
+      "explanation": "Cada ficha tem a mesma possibilidade de sair, mas há mais fichas verdes.",
+      "explanation_ru": "У каждой отдельной фишки одинаковый шанс, а зелёных фишек больше.",
+      "options_ru": [
+        "Оба цвета равновозможны.",
+        "Синий цвет вероятнее.",
+        "Зелёный цвет вероятнее."
+      ],
+      "review": {
+        "slug": "probabilidade-e-resultados-equiprovaveis-25",
+        "title": "Probabilidade: resultados equiprováveis"
+      }
+    },
+    {
+      "prompt": "Qual é a área de um círculo de diâmetro 6 m? Usa π ≈ 3,14.",
+      "prompt_ru": "Чему равна площадь круга диаметром 6 м? Используй π ≈ 3,14.",
+      "options": [
+        "18,84 m²",
+        "28,26 m²",
+        "113,04 m²"
+      ],
+      "answer": 1,
+      "explanation": "O raio mede 3 m. A área é aproximadamente 3,14 × 3² = 28,26 m².",
+      "explanation_ru": "Радиус равен 3 м. Площадь примерно равна 3,14 × 3² = 28,26 м².",
+      "review": {
+        "slug": "circunferencia-pi-e-area-do-circulo-28",
+        "title": "Circunferência, π e área do círculo"
+      }
+    },
+    {
+      "prompt": "Dois ângulos internos não adjacentes a um ângulo externo medem 38° e 67°. Quanto mede o ângulo externo?",
+      "prompt_ru": "Два внутренних угла, не соседних с внешним, равны 38° и 67°. Чему равен внешний угол?",
+      "options": [
+        "105°",
+        "75°",
+        "29°"
+      ],
+      "answer": 0,
+      "explanation": "O ângulo externo é igual à soma dos dois internos não adjacentes: 38° + 67° = 105°.",
+      "explanation_ru": "Внешний угол равен сумме двух внутренних, не соседних с ним: 38° + 67° = 105°.",
+      "review": {
+        "slug": "angulos-do-triangulo-30",
+        "title": "Ângulos internos e externos do triângulo"
+      }
+    },
+    {
+      "prompt": "Uma caixa tem dimensões interiores de 3 dm, 2 dm e 4 dm. Quantos litros cabem nela?",
+      "prompt_ru": "Внутренние размеры коробки — 3 дм, 2 дм и 4 дм. Сколько литров она вмещает?",
+      "options": [
+        "9 L",
+        "12 L",
+        "24 L"
+      ],
+      "answer": 2,
+      "explanation": "3 × 2 × 4 = 24 dm³, que correspondem a 24 L.",
+      "explanation_ru": "3 × 2 × 4 = 24 дм³, то есть 24 л.",
+      "review": {
+        "slug": "volume-do-cubo-e-do-paralelepipedo-31",
+        "title": "Volume, unidades, cubo e paralelepípedo"
+      }
+    },
+    {
+      "prompt": "Qual é o volume exato de um cilindro de raio 2 cm e altura 7 cm?",
+      "prompt_ru": "Чему равен точный объём цилиндра радиусом 2 см и высотой 7 см?",
+      "options": [
+        "14π cm³",
+        "28π cm³",
+        "49π cm³"
+      ],
+      "answer": 1,
+      "explanation": "V = π × r² × h = π × 2² × 7 = 28π cm³.",
+      "explanation_ru": "V = π × r² × h = π × 2² × 7 = 28π см³.",
+      "review": {
+        "slug": "volume-do-cilindro-32",
+        "title": "Volume do cilindro e de sólidos compostos"
+      }
+    },
+    {
+      "prompt": "Uma rosácea tem oito pétalas iguais igualmente espaçadas. Qual é o menor ângulo positivo de rotação que a faz coincidir consigo própria?",
+      "prompt_ru": "У розетки восемь одинаковых лепестков через равные промежутки. Какой наименьший положительный угол поворота совмещает розетку с исходным узором?",
+      "options": [
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "O menor passo é 360° ÷ 8 = 45°.",
+      "explanation_ru": "Наименьший шаг равен 360° ÷ 8 = 45°.",
+      "review": {
+        "slug": "simetria-das-rosaceas-34",
+        "title": "Rosáceas: simetria de rotação e de reflexão"
+      }
+    }
+  ]
+}
