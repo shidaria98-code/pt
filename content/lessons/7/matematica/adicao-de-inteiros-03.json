@@ -1,0 +1,55 @@
+{
+  "id": "MAT7.01.03",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Adição de números inteiros",
+  "intro": "Na reta, somar um número positivo desloca-nos para a direita; somar um negativo desloca-nos para a esquerda. Partindo de −3, somar 5 dá 2. Para duas parcelas de sinais diferentes, compara os módulos: a diferença toma o sinal da parcela de maior módulo. Podes trocar a ordem das parcelas (comutatividade) ou mudar os agrupamentos (associatividade). Em −7 + 4 + 7, junta primeiro os simétricos −7 e 7.",
+  "intro_ru": "На прямой прибавление положительного числа сдвигает вправо, отрицательного — влево. Если начать с −3 и прибавить 5, получится 2. При разных знаках вычти меньший модуль из большего и возьми знак слагаемого с большим модулем. Слагаемые можно менять местами и группировать. В выражении −7 + 4 + 7 удобно сначала сложить противоположные числа.",
+  "vocabulary": [
+    {
+      "id": "mat7-adicao-de-inteiros-03-termo",
+      "pt": "Parcela",
+      "ru": "слагаемое",
+      "explanation_pt": "Cada número que se adiciona numa soma.",
+      "explanation_ru": "Каждое число, которое участвует в сложении."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto é −8 + 3?",
+      "prompt_ru": "Чему равно −8 + 3?",
+      "options": [
+        "−5",
+        "5",
+        "−11"
+      ],
+      "answer": 0,
+      "explanation": "A partir de −8, avança três unidades para a direita.",
+      "explanation_ru": "От −8 сдвигаемся на три единицы вправо."
+    },
+    {
+      "prompt": "Quanto é −4 + (−6)?",
+      "prompt_ru": "Чему равно −4 + (−6)?",
+      "options": [
+        "2",
+        "−10",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Dá dois deslocamentos para a esquerda, de quatro e seis unidades.",
+      "explanation_ru": "Два сдвига влево по четыре и шесть единиц."
+    },
+    {
+      "prompt": "Qual é o valor de −12 + 9 + 12?",
+      "prompt_ru": "Чему равно −12 + 9 + 12?",
+      "options": [
+        "−9",
+        "21",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Agrupa −12 e 12: a sua soma é zero.",
+      "explanation_ru": "Сгруппируем −12 и 12: их сумма равна нулю."
+    }
+  ]
+}

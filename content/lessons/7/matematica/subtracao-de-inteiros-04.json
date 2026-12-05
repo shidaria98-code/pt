@@ -1,0 +1,55 @@
+{
+  "id": "MAT7.01.04",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Subtração de números inteiros",
+  "intro": "Subtrair um inteiro equivale a somar o seu simétrico: a − b = a + (−b). Por exemplo, −2 − (−5) = −2 + 5 = 3. Para calcular uma variação, subtrai o valor inicial ao final. Se a temperatura passa de −5 °C a −2 °C, aumenta 3 °C. Trocar a ordem de uma subtração geralmente altera o resultado.",
+  "intro_ru": "Вычесть целое число — значит прибавить противоположное: a − b = a + (−b). Например, −2 − (−5) = −2 + 5 = 3. Чтобы найти изменение, вычти начальное значение из конечного. Если температура изменилась с −5 °C до −2 °C, она выросла на 3 °C. При перестановке чисел разность обычно меняется.",
+  "vocabulary": [
+    {
+      "id": "mat7-subtracao-de-inteiros-04-termo",
+      "pt": "Subtrativo",
+      "ru": "вычитаемое",
+      "explanation_pt": "Número que se subtrai a outro na diferença.",
+      "explanation_ru": "Число, которое вычитают из другого."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto é 4 − (−3)?",
+      "prompt_ru": "Чему равно 4 − (−3)?",
+      "options": [
+        "1",
+        "7",
+        "−7"
+      ],
+      "answer": 1,
+      "explanation": "Subtrair −3 equivale a somar 3.",
+      "explanation_ru": "Вычесть −3 — значит прибавить 3."
+    },
+    {
+      "prompt": "Quanto é −5 − 4?",
+      "prompt_ru": "Чему равно −5 − 4?",
+      "options": [
+        "−1",
+        "1",
+        "−9"
+      ],
+      "answer": 2,
+      "explanation": "Somamos o simétrico de 4: −5 + (−4) = −9.",
+      "explanation_ru": "Прибавляем противоположное к 4 число: −5 + (−4) = −9."
+    },
+    {
+      "prompt": "A temperatura mudou de −2 °C para −7 °C. Qual foi a variação final menos inicial?",
+      "prompt_ru": "Температура изменилась с −2 °C до −7 °C. Чему равно конечное значение минус начальное?",
+      "options": [
+        "−5 °C",
+        "5 °C",
+        "−9 °C"
+      ],
+      "answer": 0,
+      "explanation": "−7 − (−2) = −5.",
+      "explanation_ru": "−7 − (−2) = −5."
+    }
+  ]
+}

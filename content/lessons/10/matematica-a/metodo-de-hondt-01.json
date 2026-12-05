@@ -1,0 +1,55 @@
+{
+  "id": "MAT10.01.01",
+  "year": 10,
+  "subject": "matematica-a",
+  "title": "Método de Hondt: votos e mandatos",
+  "intro": "No método de Hondt, escreve para cada lista os quocientes votos ÷ 1, votos ÷ 2, votos ÷ 3, e assim por diante. Atribui os mandatos aos maiores quocientes, um mandato por quociente selecionado. Num exemplo sem empates, A tem 100 votos, B tem 72 e C tem 28. Para três lugares, os maiores quocientes são 100 (A), 72 (B) e 50 (A). Logo A recebe dois lugares e B recebe um. A percentagem de mandatos pode diferir da percentagem de votos.",
+  "intro_ru": "По методу д’Ондта для каждого списка вычисляют частные: голоса ÷ 1, голоса ÷ 2, голоса ÷ 3 и так далее. Мандаты распределяют по наибольшим частным. Пусть у A 100 голосов, у B 72, у C 28. Для трёх мест берём 100 (A), 72 (B) и 50 (A). У A два места, у B одно. Доля мест может отличаться от доли голосов.",
+  "vocabulary": [
+    {
+      "id": "mat10-metodo-de-hondt-01-termo",
+      "pt": "Quociente eleitoral",
+      "ru": "избирательное частное",
+      "explanation_pt": "Resultado de dividir os votos de uma lista por um divisor usado na distribuição de mandatos.",
+      "explanation_ru": "Результат деления числа голосов списка на делитель, используемый при распределении мандатов."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o segundo quociente da lista B?",
+      "prompt_ru": "Чему равно второе частное списка B?",
+      "options": [
+        "24",
+        "36",
+        "72"
+      ],
+      "answer": 1,
+      "explanation": "72 ÷ 2 = 36.",
+      "explanation_ru": "72 ÷ 2 = 36."
+    },
+    {
+      "prompt": "Que lista recebe o terceiro mandato?",
+      "prompt_ru": "Какой список получает третий мандат?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 0,
+      "explanation": "O terceiro maior quociente é 50, da lista A.",
+      "explanation_ru": "Третье по величине частное — 50 у списка A."
+    },
+    {
+      "prompt": "Com os mesmos votos, quem recebe o quarto mandato?",
+      "prompt_ru": "Кто получает четвёртый мандат при тех же голосах?",
+      "options": [
+        "C",
+        "A",
+        "B"
+      ],
+      "answer": 2,
+      "explanation": "Depois de 100, 72 e 50, o maior quociente disponível é B ÷ 2 = 36, superior a 100 ÷ 3 e a 28.",
+      "explanation_ru": "После 100, 72 и 50 наибольшее оставшееся частное — 72 ÷ 2 = 36, больше 100 ÷ 3 и 28."
+    }
+  ]
+}

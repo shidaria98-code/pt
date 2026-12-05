@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.01.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Notação científica e potências de dez",
+  "intro": "0,00042 = 4,2 × 10⁻⁴. O expoente negativo representa um recíproco: 10⁻⁴ = 1/10 000. Para comparar dois positivos normalizados, compara primeiro os expoentes; se forem iguais, compara os coeficientes. A metade de 4,2 × 10⁻⁴ é 2,1 × 10⁻⁴. Se o coeficiente sair do intervalo de 1 a 10, volta a ajustar a potência.",
+  "intro_ru": "0,00042 = 4,2 × 10⁻⁴. Отрицательная степень означает обратное число: 10⁻⁴ = 1/10 000. В стандартной записи положительных чисел сначала сравни показатели степени, затем коэффициенты, если показатели равны. Половина от 4,2 × 10⁻⁴ равна 2,1 × 10⁻⁴. Если коэффициент вышел за диапазон от 1 до 10, поправь степень.",
+  "vocabulary": [
+    {
+      "id": "mat8-notacao-cientifica-01-termo",
+      "pt": "Notação científica",
+      "ru": "стандартный вид числа",
+      "explanation_pt": "Escrita de um número positivo como a × 10ⁿ, com 1 ≤ a < 10 e n inteiro.",
+      "explanation_ru": "Запись положительного числа как a × 10ⁿ, где 1 ≤ a < 10, а n целое."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a escrita de 0,00056 em notação científica?",
+      "prompt_ru": "Как записать 0,00056 в стандартном виде?",
+      "options": [
+        "5,6 × 10⁴",
+        "5,6 × 10⁻⁴",
+        "0,56 × 10⁻³"
+      ],
+      "answer": 1,
+      "explanation": "O coeficiente normalizado é 5,6 e a potência é 10⁻⁴.",
+      "explanation_ru": "Коэффициент равен 5,6, степень — 10⁻⁴."
+    },
+    {
+      "prompt": "Qual número é maior?",
+      "prompt_ru": "Какое число больше?",
+      "options": [
+        "7 × 10⁻⁵",
+        "2 × 10⁻⁴",
+        "9 × 10⁻⁶"
+      ],
+      "answer": 1,
+      "explanation": "A potência 10⁻⁴ tem o maior expoente.",
+      "explanation_ru": "Наибольший показатель здесь −4."
+    },
+    {
+      "prompt": "Qual é o dobro de 6 × 10⁻³ em notação científica?",
+      "prompt_ru": "Чему равно удвоенное 6 × 10⁻³ в стандартном виде?",
+      "options": [
+        "1,2 × 10⁻²",
+        "12 × 10⁻²",
+        "3 × 10⁻³"
+      ],
+      "answer": 0,
+      "explanation": "12 × 10⁻³ = 1,2 × 10⁻².",
+      "explanation_ru": "12 × 10⁻³ = 1,2 × 10⁻²."
+    }
+  ]
+}
