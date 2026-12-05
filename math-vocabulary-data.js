@@ -1780,3 +1780,52 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "poligonos-concavos-e-convexos-26",
+  "title": "Polígonos côncavos e convexos",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=53",
+    "target": "Distinguir polígonos côncavos e convexos usando segmentos entre pontos interiores."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "poligono-convexo": {
+    "pt": "polígono convexo",
+    "ru": "выпуклый многоугольник",
+    "explanation_pt": "Polígono em que o segmento entre quaisquer dois pontos interiores fica todo dentro da figura.",
+    "explanation_ru": "Многоугольник, в котором отрезок между любыми двумя внутренними точками целиком лежит внутри фигуры."
+  },
+  "poligono-concavo": {
+    "pt": "polígono côncavo",
+    "ru": "вогнутый многоугольник",
+    "explanation_pt": "Polígono em que existe pelo menos um par de pontos interiores cujo segmento passa em parte pelo exterior da figura.",
+    "explanation_ru": "Многоугольник, в котором можно найти две внутренние точки так, что часть отрезка между ними проходит снаружи фигуры."
+  },
+  "segmento-de-reta": {
+    "pt": "segmento de reta",
+    "ru": "отрезок",
+    "explanation_pt": "Parte de uma reta compreendida entre dois pontos, incluindo esses pontos.",
+    "explanation_ru": "Часть прямой между двумя точками вместе с этими точками."
+  },
+  "ponto-interior-poligono": {
+    "pt": "ponto interior",
+    "ru": "внутренняя точка",
+    "explanation_pt": "Ponto situado dentro da figura, fora do seu contorno.",
+    "explanation_ru": "Точка, которая находится внутри фигуры, вне её границы."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.06.01": {
+    "title": "Polígonos côncavos e convexos",
+    "url": "#aula/6/matematica/poligonos-concavos-e-convexos-26",
+    "terms": [
+      "poligono-convexo",
+      "poligono-concavo",
+      "segmento-de-reta",
+      "ponto-interior-poligono"
+    ]
+  }
+});
