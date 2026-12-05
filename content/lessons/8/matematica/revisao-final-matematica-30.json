@@ -1,0 +1,316 @@
+{
+  "id": "MAT8.REV.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Revisão final de Matemática",
+  "revision": true,
+  "intro": "Revê os quatro temas do curso: Números (questões 1–5), Álgebra (6–9), Dados e Probabilidades (10–14), Geometria e Medida (15–19). Escolhe uma resposta por questão e verifica no fim. As explicações incluem ligações para rever cada conteúdo. Em modo Português + russo, podes abrir o apoio linguístico junto da pergunta.",
+  "intro_ru": "Повтори четыре раздела курса: числа (задания 1–5), алгебра (6–9), статистика и вероятность (10–14), геометрия и измерения (15–19). Выбери по одному ответу и нажми кнопку проверки в конце. В разборе будут ссылки на уроки. В режиме Português + russo рядом с вопросом можно открыть русскую подсказку.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Qual fração tem uma dízima finita?",
+      "prompt_ru": "У какой дроби конечная десятичная запись?",
+      "options": [
+        "2/9",
+        "7/40",
+        "5/12"
+      ],
+      "answer": 1,
+      "explanation": "40 = 2³ × 5. Na fração irredutível, só aparecem os fatores primos 2 e 5 no denominador.",
+      "explanation_ru": "40 = 2³ × 5. В знаменателе несократимой дроби только простые множители 2 и 5.",
+      "review": {
+        "slug": "numeros-racionais-e-dizimas-02",
+        "title": "Números racionais e dízimas"
+      }
+    },
+    {
+      "prompt": "Quanto vale (−5/6) ÷ (−10/9)?",
+      "prompt_ru": "Чему равно (−5/6) ÷ (−10/9)?",
+      "options": [
+        "−3/4",
+        "4/3",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "Multiplica (−5/6) pelo inverso (−9/10) e simplifica 45/60.",
+      "explanation_ru": "Умножь (−5/6) на обратную дробь (−9/10) и сократи 45/60.",
+      "review": {
+        "slug": "multiplicar-e-dividir-racionais-03",
+        "title": "Multiplicação e divisão de racionais"
+      }
+    },
+    {
+      "prompt": "Quanto vale (2/3)⁻²?",
+      "prompt_ru": "Чему равно (2/3)⁻²?",
+      "options": [
+        "9/4",
+        "−4/9",
+        "4/9"
+      ],
+      "answer": 0,
+      "explanation": "O expoente negativo inverte a base: (3/2)² = 9/4.",
+      "explanation_ru": "Отрицательный показатель означает, что сначала берём обратную дробь: (3/2)² = 9/4.",
+      "review": {
+        "slug": "potencias-de-base-racional-04",
+        "title": "Potências de base racional e expoente inteiro"
+      }
+    },
+    {
+      "prompt": "Qual é a escrita de 0,000073 em notação científica?",
+      "prompt_ru": "Как записать 0,000073 в стандартном виде?",
+      "options": [
+        "7,3 × 10⁻⁴",
+        "7,3 × 10⁻⁵",
+        "73 × 10⁻⁵"
+      ],
+      "answer": 1,
+      "explanation": "O coeficiente é 7,3 e o expoente é −5.",
+      "explanation_ru": "Коэффициент равен 7,3, показатель степени равен −5.",
+      "review": {
+        "slug": "notacao-cientifica-01",
+        "title": "Notação científica e potências de dez"
+      }
+    },
+    {
+      "prompt": "Entre que inteiros consecutivos está √90?",
+      "prompt_ru": "Между какими соседними целыми числами находится √90?",
+      "options": [
+        "8 e 9",
+        "10 e 11",
+        "9 e 10"
+      ],
+      "answer": 2,
+      "explanation": "9² = 81 e 10² = 100.",
+      "explanation_ru": "9² = 81 и 10² = 100.",
+      "review": {
+        "slug": "raizes-quadradas-06",
+        "title": "Quadrados perfeitos e raízes quadradas"
+      }
+    },
+    {
+      "prompt": "Qual é o resultado de (x − 4)(x + 2)?",
+      "prompt_ru": "Раскрой скобки: (x − 4)(x + 2).",
+      "options": [
+        "x² − 2x − 8",
+        "x² − 6x − 8",
+        "x² + 2x + 8"
+      ],
+      "answer": 0,
+      "explanation": "Distribui: x² + 2x − 4x − 8.",
+      "explanation_ru": "После раскрытия получаем x² + 2x − 4x − 8.",
+      "review": {
+        "slug": "operacoes-com-polinomios-09",
+        "title": "Adicionar e multiplicar polinómios"
+      }
+    },
+    {
+      "prompt": "Qual é a solução de (x − 1)/2 = x − 3?",
+      "prompt_ru": "Каково решение (x − 1)/2 = x − 3?",
+      "options": [
+        "−5",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Multiplica por 2: x − 1 = 2x − 6. Logo, x = 5.",
+      "explanation_ru": "Умножь обе части на 2: x − 1 = 2x − 6. Значит, x = 5.",
+      "review": {
+        "slug": "equacoes-do-primeiro-grau-10",
+        "title": "Equações do 1.º grau a uma incógnita"
+      }
+    },
+    {
+      "prompt": "Que par resolve y = x + 2 e 2x + y = 11?",
+      "prompt_ru": "Какая пара решает систему y = x + 2 и 2x + y = 11?",
+      "options": [
+        "(5; 3)",
+        "(2; 4)",
+        "(3; 5)"
+      ],
+      "answer": 2,
+      "explanation": "Substituindo y, obtemos 3x + 2 = 11, logo x = 3 e y = 5.",
+      "explanation_ru": "Подставляем y: 3x + 2 = 11, значит x = 3, y = 5.",
+      "review": {
+        "slug": "sistemas-por-substituicao-12",
+        "title": "Sistemas de equações: substituição e gráficos"
+      }
+    },
+    {
+      "prompt": "Uma reta passa por (0; 4) e (3; 10). Qual função representa?",
+      "prompt_ru": "Прямая проходит через (0; 4) и (3; 10). Какую функцию она задаёт?",
+      "options": [
+        "f(x) = 2x + 4",
+        "f(x) = 3x + 4",
+        "f(x) = 6x + 4"
+      ],
+      "answer": 0,
+      "explanation": "O declive é (10 − 4) ÷ 3 = 2 e f(0) = 4.",
+      "explanation_ru": "Наклон равен (10 − 4) ÷ 3 = 2, а f(0) = 4.",
+      "review": {
+        "slug": "funcoes-afins-13",
+        "title": "Funções afins: tabela, expressão e gráfico"
+      }
+    },
+    {
+      "prompt": "Numa tabela com classes [0, 4[, [4, 8[ e [8, 12[, em que classe entra o valor 8?",
+      "prompt_ru": "В таблице с интервалами [0, 4[, [4, 8[ и [8, 12[ куда входит значение 8?",
+      "options": [
+        "[0, 4[",
+        "[8, 12[",
+        "[4, 8["
+      ],
+      "answer": 1,
+      "explanation": "Inclui-se o limite esquerdo e exclui-se o direito.",
+      "explanation_ru": "Левая граница включается, правая исключается.",
+      "review": {
+        "slug": "recolha-e-classes-de-dados-14",
+        "title": "Recolha e agrupamento de dados discretos"
+      }
+    },
+    {
+      "prompt": "Ordenados os valores 2, 3, 3, 6, 7 e 9, qual é a mediana?",
+      "prompt_ru": "Чему равна медиана ряда 2, 3, 3, 6, 7, 9?",
+      "options": [
+        "3",
+        "6",
+        "4,5"
+      ],
+      "answer": 2,
+      "explanation": "A mediana é a média dos dois centrais: (3 + 6) ÷ 2.",
+      "explanation_ru": "Медиана — среднее двух центральных значений: (3 + 6) ÷ 2.",
+      "review": {
+        "slug": "mediana-e-quartis-15",
+        "title": "Mediana e quartis"
+      }
+    },
+    {
+      "prompt": "Os cinco valores de um diagrama são mínimo 0, Q₁ = 2, mediana 4, Q₃ = 7, máximo 12. Qual é a amplitude interquartil?",
+      "prompt_ru": "На диаграмме минимум 0, Q₁ = 2, медиана 4, Q₃ = 7, максимум 12. Чему равен межквартильный размах?",
+      "options": [
+        "5",
+        "12",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "A largura da caixa é Q₃ − Q₁ = 7 − 2 = 5.",
+      "explanation_ru": "Ширина прямоугольника равна Q₃ − Q₁ = 7 − 2 = 5.",
+      "review": {
+        "slug": "diagramas-de-extremos-e-quartis-17",
+        "title": "Diagramas de extremos e quartis"
+      }
+    },
+    {
+      "prompt": "Uma caixa tem 2 fichas verdes, 5 azuis e 3 vermelhas, iguais exceto na cor. Qual é a probabilidade de retirar ao acaso uma ficha verde ou vermelha?",
+      "prompt_ru": "В коробке 2 зелёные, 5 синих и 3 красные фишки, одинаковые во всём, кроме цвета. Какова вероятность наугад вытащить зелёную или красную?",
+      "options": [
+        "3/10",
+        "1/2",
+        "7/10"
+      ],
+      "answer": 1,
+      "explanation": "Há 2 + 3 = 5 fichas favoráveis em 10 igualmente prováveis.",
+      "explanation_ru": "Подходят 2 + 3 = 5 фишек из 10 равновозможных.",
+      "review": {
+        "slug": "tabelas-de-probabilidade-21",
+        "title": "Tabelas de probabilidade"
+      }
+    },
+    {
+      "prompt": "Num ensaio repetido 80 vezes, um resultado ocorreu 18 vezes. Qual foi a sua frequência relativa?",
+      "prompt_ru": "В 80 повторениях один исход наблюдался 18 раз. Какова его относительная частота?",
+      "options": [
+        "18%",
+        "45%",
+        "22,5%"
+      ],
+      "answer": 2,
+      "explanation": "18 ÷ 80 = 0,225 = 22,5%.",
+      "explanation_ru": "18 ÷ 80 = 0,225 = 22,5%.",
+      "review": {
+        "slug": "frequencia-relativa-e-simulacao-22",
+        "title": "Frequência relativa e simulação"
+      }
+    },
+    {
+      "prompt": "Qual é a diagonal de um retângulo de lados 9 cm e 12 cm?",
+      "prompt_ru": "Чему равна диагональ прямоугольника со сторонами 9 см и 12 см?",
+      "options": [
+        "15 cm",
+        "21 cm",
+        "12 cm"
+      ],
+      "answer": 0,
+      "explanation": "A diagonal é a hipotenusa: √(9² + 12²) = 15 cm.",
+      "explanation_ru": "Диагональ — гипотенуза: √(9² + 12²) = 15 см.",
+      "review": {
+        "slug": "teorema-de-pitagoras-23",
+        "title": "Teorema de Pitágoras: demonstração e aplicações"
+      }
+    },
+    {
+      "prompt": "Um polígono regular tem perímetro 36 cm e apótema 5 cm. Qual é a área?",
+      "prompt_ru": "Периметр правильного многоугольника — 36 см, апофема — 5 см. Чему равна площадь?",
+      "options": [
+        "180 cm²",
+        "90 cm²",
+        "41 cm²"
+      ],
+      "answer": 1,
+      "explanation": "A = P × a ÷ 2 = 36 × 5 ÷ 2.",
+      "explanation_ru": "A = P × a ÷ 2 = 36 × 5 ÷ 2.",
+      "review": {
+        "slug": "area-de-poligonos-regulares-24",
+        "title": "Área de polígonos regulares"
+      }
+    },
+    {
+      "prompt": "Aplica a P(2; −1) as translações de vetores (−3; 4) e (2; −1). Qual é a imagem final?",
+      "prompt_ru": "К точке P(2; −1) применили переносы на векторы (−3; 4) и (2; −1). Каковы координаты итоговой точки?",
+      "options": [
+        "(−1; 3)",
+        "(3; 2)",
+        "(1; 2)"
+      ],
+      "answer": 2,
+      "explanation": "O vetor soma é (−1; 3). Somando a P, dá (1; 2).",
+      "explanation_ru": "Сумма векторов равна (−1; 3). Прибавляем к P и получаем (1; 2).",
+      "review": {
+        "slug": "vetores-e-translacoes-25",
+        "title": "Vetores, translações e composição"
+      }
+    },
+    {
+      "prompt": "Num cone de raio 2 cm e geratriz 8 cm, que ângulo tem o setor da planificação lateral?",
+      "prompt_ru": "У конуса радиус 2 см и образующая 8 см. Чему равен угол сектора боковой развёртки?",
+      "options": [
+        "90°",
+        "180°",
+        "45°"
+      ],
+      "answer": 0,
+      "explanation": "A fração do círculo é r/g = 2/8 = 1/4. Um quarto de volta mede 90°.",
+      "explanation_ru": "Сектор занимает r/g = 2/8 = 1/4 круга. Четверть оборота — 90°.",
+      "review": {
+        "slug": "planificacoes-cilindro-e-cone-27",
+        "title": "Planificações e áreas do cilindro e do cone"
+      }
+    },
+    {
+      "prompt": "Qual é a área total de uma semiesfera fechada de raio 2 cm, incluindo a base circular?",
+      "prompt_ru": "Чему равна полная площадь поверхности полушара радиусом 2 см с учётом круглого основания?",
+      "options": [
+        "8π cm²",
+        "12π cm²",
+        "16π cm²"
+      ],
+      "answer": 1,
+      "explanation": "A parte curva mede 2πr² e a base πr², logo 3π × 4 = 12π cm².",
+      "explanation_ru": "Кривая часть равна 2πr², основание — πr². Всего 3π × 4 = 12π см².",
+      "review": {
+        "slug": "esfera-area-e-volume-29",
+        "title": "Esfera: área, volume e composição"
+      }
+    }
+  ]
+}
