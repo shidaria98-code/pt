@@ -560,10 +560,11 @@ function lessonTopic(entry) {
   if (entry.topic) return entry.topic;
   if (entry.year === "7" && entry.subject === "historia") return "Das sociedades recoletoras às primeiras sociedades produtoras";
   if (entry.subject === "hgp") return entry.year === "5" ? HGP_TOPIC : "Portugal no século XVIII";
+  if (entry.year === "5" && entry.subject === "matematica" && entry.slug === "fracoes-decimais-percentagens-08") return "Frações";
   const n = Number(entry.slug.match(/-(\d+)$/)?.[1]);
   const bands = {
     matematica: {
-      5: [[8, "Frações"], [13, "Decimais"], [19, "Divisibilidade e potências"], [25, "Álgebra"], [31, "Dados e probabilidades"], [38, "Geometria e medida"]],
+      5: [[7, "Frações"], [13, "Decimais"], [19, "Divisibilidade e potências"], [25, "Álgebra"], [31, "Dados e probabilidades"], [38, "Geometria e medida"]],
       6: [[6, "Divisibilidade e potências"], [13, "Frações e cálculo"], [16, "Álgebra e proporcionalidade"], [25, "Dados e probabilidades"], [34, "Geometria e medida"], [35, "Revisão"]],
       7: [[9, "Números"], [14, "Álgebra"], [20, "Dados e probabilidades"], [26, "Geometria e medida"], [27, "Revisão"], [28, "Geometria e medida"]],
       8: [[7, "Números"], [13, "Álgebra"], [22, "Dados e probabilidades"], [29, "Geometria e medida"], [30, "Revisão"]]
@@ -585,6 +586,60 @@ function pickerOptions(values, selected, empty) {
   ).join("")}`;
 }
 
+
+function subjectTopics(entries) {
+  const topics = new Map();
+  for (const entry of entries) {
+    const topic = lessonTopic(entry) || entry.title;
+    if (!topics.has(topic)) topics.set(topic, []);
+    topics.get(topic).push(entry);
+  }
+  return topics;
+}
+
+const topicUrl = entry => `#tema/${entry.year}/${entry.subject}/${entry.slug}`;
+
+
+function topicBrief(entry, title) {
+  if (entry.year !== "5" || entry.subject !== "matematica") return "";
+  if (title === "Frações") return `<p>Uma fração é um número. Vais representá-la, compará-la e usá-la para resolver problemas de partilha e de medida.</p>
+    ${russian("Дробь — это число. Ты научишься показывать дроби на рисунке и на прямой, сравнивать их и использовать в задачах.")}
+    <p>Imagina duas fitas do mesmo comprimento. Numa marcas 1/2 e na outra 2/4. As marcas ficam no mesmo ponto: dividiste a unidade de maneiras diferentes, mas mediste o mesmo comprimento. Esta ideia ajuda a comparar, somar e subtrair frações.</p>
+    ${russian("Возьми две ленты одинаковой длины. Отметь на одной 1/2, а на другой 2/4. Отметки совпадут. На этом свойстве основаны сравнение, сложение и вычитание дробей.")}`;
+  if (title === "Decimais") return `<p>Vais comparar, arredondar, multiplicar e dividir números decimais. Imagina que tens de cortar uma fita de 1,2 m em três partes iguais. Cada parte mede 0,4 m, porque 3 × 0,4 m = 1,2 m.</p>
+    ${russian("Ты научишься сравнивать, округлять, умножать и делить десятичные числа. Если разделить ленту длиной 1,2 м на три равные части, каждая будет длиной 0,4 м.")}
+    ${lessonComparison({ caption: "O valor de cada algarismo", headers: ["Número", "Unidades", "Décimas", "Centésimas"], rows: [["1,2", "1", "2", "0"], ["1,20", "1", "2", "0"], ["1,02", "1", "0", "2"]] })}
+    <p>1,2 e 1,20 ocupam o mesmo ponto na reta. Já 1,02 é menor: tem duas centésimas depois da unidade, enquanto 1,2 tem duas décimas.</p>
+    ${russian("1,2 и 1,20 — одна точка на прямой. Число 1,02 меньше: после единицы у него две сотых, а у 1,2 — две десятых.")}`;
+  return "";
+}
+
+function renderTopic(title, entries, currentRender) {
+  const first = entries[0];
+  const timeline = HGP6_TIMELINES[title];
+  page.innerHTML = `<a href="${catalogLink(first.year)}/${first.subject}">← ${safe(subjectLabel(first.subject))} · ${yearLabel(first.year)}</a>
+    <article class="panel topic">
+      ${heading(title)}
+      <nav aria-label="Nesta aula"><ol>${entries.map((item, index) =>
+        `<li><button type="button" data-topic-step="${index}">${safe(item.title)}</button></li>`
+      ).join("")}</ol></nav>
+      ${topicBrief(first, title)}
+      ${timeline ? `<section><h2>Cronologia</h2><ol>${timeline.map(event => `<li>${safe(event)}</li>`).join("")}</ol></section>` : ""}
+      ${entries.map((item, index) => `<section class="topic-step">
+        <h2 tabindex="-1" data-step-title>${safe(item.title)}</h2>
+        <div data-step-content>${item.url ? `<a href="${safe(entryUrl(item))}">Abrir a leitura</a>` : '<p role="status">A carregar…</p>'}</div>
+      </section>`).join("")}
+    </article>`;
+  const steps = [...page.querySelectorAll("[data-step-content]")];
+  page.querySelector("[aria-label='Nesta aula']").addEventListener("click", event => {
+    const button = event.target.closest("[data-topic-step]");
+    if (button) steps[Number(button.dataset.topicStep)].previousElementSibling.focus();
+  });
+  entries.forEach((item, index) => {
+    if (!item.url) openLesson(item, currentRender, steps[index], true);
+  });
+}
+
 function renderCatalog(selectedYear, selectedSubject) {
   const entries = CATALOG.filter(entry => (!selectedYear || entry.year === selectedYear)
     && (!selectedSubject || entry.subject === selectedSubject));
@@ -602,21 +657,14 @@ function renderCatalog(selectedYear, selectedSubject) {
     </div>
     <div class="catalog-results">${[...groups.values()].map(group => {
       const { year: groupYear, subject } = group[0];
-      const topics = new Map();
-      for (const entry of group) {
-        const topic = lessonTopic(entry) || entry.title;
-        if (!topics.has(topic)) topics.set(topic, []);
-        topics.get(topic).push(entry);
-      }
+      const topics = subjectTopics(group);
       return `<article class="subject">
         <h2><a href="#disciplinas/${groupYear}/${subject}">${safe(subjectLabel(subject))} · ${yearLabel(groupYear)}</a></h2>
-        <p class="muted">${group.length} ${group.length === 1 ? "material disponível" : "materiais disponíveis"}</p>
-        ${[...topics].map(([topic, lessons]) => `<details class="lesson-menu"${selectedSubject && topics.size === 1 ? " open" : ""}>
-          <summary>${safe(topic)} (${lessons.length})</summary>
-          ${HGP6_TIMELINES[topic] ? `<p><strong>Cronologia</strong></p><ol>${HGP6_TIMELINES[topic].map(event => `<li>${safe(event)}</li>`).join("")}</ol>` : ""}
-          <ul>${lessons.map(entry => `<li><a href="${safe(entryUrl(entry))}">${safe(entry.title)}</a>
-            ${entry.url ? '<small> · Leitura</small>' : entry.material ? '<small> · Ficha de estudo</small>' : ""}</li>`).join("")}</ul>
-        </details>`).join("")}
+        <ul class="topic-list">${[...topics].map(([topic, entries]) => {
+          const first = entries[0];
+          const url = entries.length === 1 ? entryUrl(first) : topicUrl(first);
+          return `<li><a href="${safe(url)}">${safe(topic)}</a></li>`;
+        }).join("")}</ul>
       </article>`;
     }).join("") || "<p>Não há materiais publicados para esta seleção.</p>"}</div>`;
 }
@@ -701,8 +749,8 @@ function renderLesson(lesson, area, entry) {
     ${lessonWordTools(lessonKey(entry))}` : ""}
     ${lesson.practice ? renderLessonPractice(lesson.practice) : ""}
     <h2>Praticar</h2>
-    ${previous ? `<p class="muted" id="previous-result">Último resultado: ${safe(previous.correct)}/${safe(previous.total)}</p>` : ""}
-    <form id="quiz">
+    ${previous ? `<p class="muted" data-previous-result>Último resultado: ${safe(previous.correct)}/${safe(previous.total)}</p>` : ""}
+    <form data-quiz>
       ${lesson.questions.map((question, index) =>
         `<fieldset class="question">
           <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${lesson.revision ? "" : russian(question.prompt_ru, "span")}</legend>
@@ -713,18 +761,18 @@ function renderLesson(lesson, area, entry) {
             `<label><input type="radio" name="q${index}" value="${choice}">
               <span>${safe(option)} ${lesson.revision ? "" : russian(question.options_ru?.[choice], "span")}</span></label>`
           ).join("")}
-          <div id="feedback-${index}" class="feedback"></div>
+          <div data-quiz-feedback="${index}" class="feedback"></div>
         </fieldset>`
       ).join("")}
       <button class="primary" type="submit">Verificar respostas</button>
-      <p id="result" role="status"></p>
+      <p data-quiz-result role="status"></p>
     </form>`;
 
 
   if (fractionVisual) connectFractionModel(area, lesson.visual === "fraction-line");
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
-  $("#quiz").addEventListener("submit", event => {
+  area.querySelector("form[data-quiz]").addEventListener("submit", event => {
     event.preventDefault();
     const answers = new FormData(event.currentTarget);
     let correct = 0;
@@ -732,24 +780,44 @@ function renderLesson(lesson, area, entry) {
       const answer = answers.get(`q${index}`);
       const ok = answer !== null && Number(answer) === question.answer;
       if (ok) correct++;
-      $(`#feedback-${index}`).innerHTML =
+      area.querySelector(`[data-quiz-feedback="${index}"]`).innerHTML =
         `<p>${ok ? "Correto." : answer === null ? "Sem resposta." : "Resposta incorreta."} ${safe(question.explanation)}</p>${russian(question.explanation_ru)}${question.review ?
           `<p><a href="#aula/${lesson.year}/${lesson.subject}/${safe(question.review.slug)}">Rever: ${safe(question.review.title)}</a></p>` : ""}`;
     });
-    $("#previous-result")?.remove();
-    $("#result").textContent = `Resultado: ${correct}/${lesson.questions.length}`;
+    area.querySelector("[data-previous-result]")?.remove();
+    area.querySelector("[data-quiz-result]").textContent = `Resultado: ${correct}/${lesson.questions.length}`;
     const progress = load("pt-progress", {});
     progress[lesson.id] = { correct, total: lesson.questions.length, updatedAt: new Date().toISOString() };
     save("pt-progress", progress);
   });
 }
 
-async function openLesson(entry, currentRender) {
-  const area = $("#lesson");
+
+function prepareTopicStep(area, entry) {
+  for (const heading of area.querySelectorAll("h2")) {
+    const subheading = document.createElement("h3");
+    for (const attribute of heading.attributes) subheading.setAttribute(attribute.name, attribute.value);
+    subheading.append(...heading.childNodes);
+    heading.replaceWith(subheading);
+  }
+  // Keep labels and controls unique when several existing lessons share a page.
+  for (const element of area.querySelectorAll("[id]")) {
+    const original = element.id;
+    element.id = `${entry.slug}-${original}`;
+    for (const label of area.querySelectorAll("[for], [aria-labelledby]")) {
+      for (const attribute of ["for", "aria-labelledby"]) {
+        if (label.getAttribute(attribute) === original) label.setAttribute(attribute, element.id);
+      }
+    }
+  }
+}
+
+async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = false) {
   try {
     if (entry.material) {
       rememberLessonWords(entry, entry.material.terms.map(id => ({ ...HGP_WORDS[id], id })));
       renderHgpLesson(entry.material, HGP_WORDS, area, entry);
+      if (inTopic) prepareTopicStep(area, entry);
       return;
     }
     const path = `./content/lessons/${entry.year}/${entry.subject}`;
@@ -781,10 +849,11 @@ async function openLesson(entry, currentRender) {
     rememberLessonWords(entry, words);
     if (structured) renderHgpLesson(lesson, dictionary, area, entry);
     else renderLesson(lesson, area, entry);
+    if (inTopic) prepareTopicStep(area, entry);
   } catch {
     if (currentRender !== renderId) return;
     area.innerHTML = '<p role="alert">Não foi possível carregar a aula.</p><button type="button">Tentar novamente</button>';
-    area.querySelector("button").addEventListener("click", renderRoute);
+    area.querySelector("button").addEventListener("click", () => openLesson(entry, currentRender, area, inTopic));
   }
 }
 
@@ -797,6 +866,9 @@ function renderRoute(focus = true) {
   const entry = route === "aula" && !extra.length && LESSONS.find(lesson =>
     lesson.year === selectedYear && lesson.subject === subject && lesson.slug === slug
   );
+  const topic = route === "tema" && !extra.length && [...subjectTopics(
+    CATALOG.filter(item => item.year === selectedYear && item.subject === subject)
+  )].find(([, items]) => items[0].slug === slug && items.length > 1);
   let active = route;
   if (hash === "inicio") {
     page.innerHTML = `<section class="hero">
@@ -828,6 +900,9 @@ function renderRoute(focus = true) {
   } else if (`#${hash}` === hgpLink) {
     active = "disciplinas";
     page.innerHTML = renderHgpTopic();
+  } else if (topic) {
+    active = "disciplinas";
+    renderTopic(...topic, currentRender);
   } else if (entry) {
     active = "disciplinas";
     const year = entry.year;
