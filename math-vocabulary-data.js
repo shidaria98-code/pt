@@ -3101,3 +3101,125 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "recolha-e-classes-de-dados-14",
+    "title": "Recolha e agrupamento de dados discretos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=46",
+      "target": "Recolha e agrupamento de dados discretos"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "mediana-e-quartis-15",
+    "title": "Mediana e quartis",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=49",
+      "target": "Mediana e quartis"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "amplitude-e-amplitude-interquartil-16",
+    "title": "Amplitude e amplitude interquartil",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=49",
+      "target": "Amplitude e amplitude interquartil"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "diagramas-de-extremos-e-quartis-17",
+    "title": "Diagramas de extremos e quartis",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=47",
+      "target": "Diagramas de extremos e quartis"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "comparar-dados-e-comunicar-18",
+    "title": "Comparar distribuições e comunicar resultados",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=50",
+      "target": "Comparar distribuições e comunicar resultados"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat8-recolha-e-classes-de-dados-14-termo": {
+    "pt": "Variável quantitativa discreta",
+    "ru": "дискретная количественная переменная",
+    "explanation_pt": "Característica registada por contagem ou por valores separados.",
+    "explanation_ru": "Числовой признак, который принимает отдельные значения, например результаты подсчёта."
+  },
+  "mat8-mediana-e-quartis-15-termo": {
+    "pt": "Quartil",
+    "ru": "квартиль",
+    "explanation_pt": "Valor que localiza uma divisão dos dados ordenados em partes; Q₂ é a mediana.",
+    "explanation_ru": "Значение, задающее границу части упорядоченных данных. Q₂ — медиана."
+  },
+  "mat8-amplitude-e-amplitude-interquartil-16-termo": {
+    "pt": "Amplitude interquartil",
+    "ru": "межквартильный размах",
+    "explanation_pt": "Diferença Q₃ − Q₁ que mede a largura da parte central da distribuição.",
+    "explanation_ru": "Разность Q₃ − Q₁, которая показывает ширину центральной части распределения."
+  },
+  "mat8-diagramas-de-extremos-e-quartis-17-termo": {
+    "pt": "Diagrama de extremos e quartis",
+    "ru": "диаграмма размаха",
+    "explanation_pt": "Representação do mínimo, Q₁, mediana, Q₃ e máximo numa escala comum.",
+    "explanation_ru": "Изображение минимума, Q₁, медианы, Q₃ и максимума на общей шкале."
+  },
+  "mat8-comparar-dados-e-comunicar-18-termo": {
+    "pt": "Distribuição de dados",
+    "ru": "распределение данных",
+    "explanation_pt": "Forma como os valores observados se repartem ao longo da escala.",
+    "explanation_ru": "То, как наблюдаемые значения распределяются по шкале."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT8.03.01": {
+    "title": "Recolha e agrupamento de dados discretos",
+    "url": "#aula/8/matematica/recolha-e-classes-de-dados-14",
+    "terms": [
+      "mat8-recolha-e-classes-de-dados-14-termo"
+    ]
+  },
+  "MAT8.03.02": {
+    "title": "Mediana e quartis",
+    "url": "#aula/8/matematica/mediana-e-quartis-15",
+    "terms": [
+      "mat8-mediana-e-quartis-15-termo"
+    ]
+  },
+  "MAT8.03.03": {
+    "title": "Amplitude e amplitude interquartil",
+    "url": "#aula/8/matematica/amplitude-e-amplitude-interquartil-16",
+    "terms": [
+      "mat8-amplitude-e-amplitude-interquartil-16-termo"
+    ]
+  },
+  "MAT8.03.04": {
+    "title": "Diagramas de extremos e quartis",
+    "url": "#aula/8/matematica/diagramas-de-extremos-e-quartis-17",
+    "terms": [
+      "mat8-diagramas-de-extremos-e-quartis-17-termo"
+    ]
+  },
+  "MAT8.03.05": {
+    "title": "Comparar distribuições e comunicar resultados",
+    "url": "#aula/8/matematica/comparar-dados-e-comunicar-18",
+    "terms": [
+      "mat8-comparar-dados-e-comunicar-18-termo"
+    ]
+  }
+});

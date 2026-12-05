@@ -1,0 +1,98 @@
+{
+  "id": "MAT8.03.05",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Comparar distribuições e comunicar resultados",
+  "intro": "Nos dois grupos, a mediana foi 3 páginas. A teve média 3,5 e B, 3. O valor 9 aumenta a média de A, mas uma conclusão não deve assentar apenas nesse máximo. Para mostrar a dispersão central, compara as caixas numa escala comum. Para responder sobre a frequência de cada valor, escolhe a lista ou uma tabela não agrupada. No relatório, indica as condições e o número de observações e limita a conclusão aos grupos observados.",
+  "intro_ru": "В каждой группе медиана равна 3 страницам. Среднее у A — 3,5, у B — 3. Значение 9 повышает среднее A, но вывод нельзя строить только по максимуму. Для сравнения разброса центральной части используй диаграммы на общей шкале. Если нужна частота каждого значения, возьми исходный список или несгруппированную таблицу. В отчёте укажи условия и число наблюдений и ограничь вывод изученными группами.",
+  "vocabulary": [
+    {
+      "id": "mat8-comparar-dados-e-comunicar-18-termo",
+      "pt": "Distribuição de dados",
+      "ru": "распределение данных",
+      "explanation_pt": "Forma como os valores observados se repartem ao longo da escala.",
+      "explanation_ru": "То, как наблюдаемые значения распределяются по шкале."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual conclusão é sustentada pelos dados?",
+      "prompt_ru": "Какой вывод подтверждают данные?",
+      "options": [
+        "As medianas são iguais nos grupos observados.",
+        "Todos os alunos de A leram mais.",
+        "B terá sempre menor média."
+      ],
+      "answer": 0,
+      "explanation": "As medianas foram ambas 3, mas os valores individuais sobrepõem-se.",
+      "explanation_ru": "Обе медианы равны 3, а отдельные значения в группах пересекаются.",
+      "options_ru": [
+        "В наблюдаемых группах медианы равны.",
+        "Все ученики A прочитали больше.",
+        "У B среднее всегда будет ниже."
+      ]
+    },
+    {
+      "prompt": "De uma tabela apenas com classes e frequências podes recuperar a média exata?",
+      "prompt_ru": "Можно ли восстановить точное среднее только по таблице интервалов и частот?",
+      "options": [
+        "Sempre",
+        "Geralmente não",
+        "Sim, se houver quatro classes"
+      ],
+      "answer": 1,
+      "explanation": "A tabela por classes não indica os valores individuais dentro dos intervalos.",
+      "explanation_ru": "Таблица интервалов не показывает отдельные значения внутри них.",
+      "options_ru": [
+        "Всегда",
+        "Как правило, нет",
+        "Да, если интервалов четыре"
+      ]
+    },
+    {
+      "prompt": "Qual pergunta faz sentido para um estudo seguinte?",
+      "prompt_ru": "Какой вопрос подходит для следующего исследования?",
+      "options": [
+        "Que cor têm os títulos?",
+        "Que grupo é sempre melhor?",
+        "O padrão mantém-se com outro texto de dificuldade semelhante?"
+      ],
+      "answer": 2,
+      "explanation": "Repetir com condições comparáveis ajuda a avaliar a estabilidade do padrão.",
+      "explanation_ru": "Повтор в сопоставимых условиях помогает проверить устойчивость результата.",
+      "options_ru": [
+        "Какого цвета заголовки?",
+        "Какая группа всегда лучше?",
+        "Сохранится ли результат на другом тексте похожей сложности?"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Investiga e apresenta",
+    "title_ru": "Проведи исследование и представь результат",
+    "steps": [
+      {
+        "pt": "Em dois pequenos grupos de voluntários, recolhe anonimamente páginas completas lidas durante o mesmo tempo e com textos de dificuldade comparável. Se não recolheres dados, usa as listas simuladas A e B.",
+        "ru": "В двух небольших группах добровольцев анонимно запиши число страниц за одно и то же время на текстах сопоставимой сложности. Если не собираешь данные, используй учебные списки A и B."
+      },
+      {
+        "pt": "Faz uma tabela, dois diagramas numa escala comum e um póster ou relatório. Inclui a pergunta, as condições, a fonte, uma diferença e uma limitação. Para a autocorreção usa os dados simulados das turmas.",
+        "ru": "Сделай таблицу, две диаграммы на общей шкале и плакат или отчёт. Укажи вопрос, условия, источник, одно различие и одно ограничение. Для автопроверки используй учебные данные классов."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Média de A",
+        "label_ru": "Среднее A",
+        "value": 3.5
+      },
+      {
+        "label": "Média de B",
+        "label_ru": "Среднее B",
+        "value": 3
+      }
+    ],
+    "answer": "A: 28 ÷ 8 = 3,5. B: 24 ÷ 8 = 3. As medianas são iguais; a maior amplitude total é de A e a maior interquartil é de B.",
+    "answer_ru": "A: 28 ÷ 8 = 3,5. B: 24 ÷ 8 = 3. Медианы равны, полный размах больше у A, межквартильный — у B."
+  }
+}

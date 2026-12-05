@@ -1,0 +1,84 @@
+{
+  "id": "MAT8.03.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Recolha e agrupamento de dados discretos",
+  "intro": "Quantas páginas lê cada aluno num intervalo de 15 minutos? Regista um valor por aluno nas mesmas condições e sem nomes. Num exemplo simulado, a turma A deu 1, 2, 2, 3, 3, 4, 4, 9. Estes dados são discretos: contam-se páginas completas. Para resumir, usa [0, 3[, [3, 6[, [6, 9[ e [9, 12[, com frequências 3, 4, 0 e 1. Cada classe inclui o limite esquerdo e exclui o direito. Conserva a lista original para calcular medidas exatas.",
+  "intro_ru": "Сколько страниц каждый ученик читает за 15 минут? Запиши по одному числу на ученика в одинаковых условиях, без имён. В учебном примере у класса A результаты такие: 1, 2, 2, 3, 3, 4, 4, 9. Это дискретные данные: считаем целые страницы. Для сводки используем интервалы [0, 3[, [3, 6[, [6, 9[ и [9, 12[ с частотами 3, 4, 0 и 1. Левая граница входит, правая нет. Сохрани исходный список для точных вычислений.",
+  "vocabulary": [
+    {
+      "id": "mat8-recolha-e-classes-de-dados-14-termo",
+      "pt": "Variável quantitativa discreta",
+      "ru": "дискретная количественная переменная",
+      "explanation_pt": "Característica registada por contagem ou por valores separados.",
+      "explanation_ru": "Числовой признак, который принимает отдельные значения, например результаты подсчёта."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em que classe entra a contagem de 9 páginas?",
+      "prompt_ru": "В какой интервал попадает 9 страниц?",
+      "options": [
+        "[6, 9[",
+        "[9, 12[",
+        "[3, 6["
+      ],
+      "answer": 1,
+      "explanation": "9 é o limite esquerdo da última classe.",
+      "explanation_ru": "9 — левая граница последнего интервала."
+    },
+    {
+      "prompt": "Qual é a frequência relativa de [3, 6[?",
+      "prompt_ru": "Какова относительная частота [3, 6[?",
+      "options": [
+        "25%",
+        "37,5%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "Quatro dos oito valores pertencem à classe: 4 ÷ 8 = 50%.",
+      "explanation_ru": "В интервале четыре результата из восьми: 4 ÷ 8 = 50%."
+    },
+    {
+      "prompt": "Que dado merece verificação antes de agrupar?",
+      "prompt_ru": "Какую запись стоит проверить перед группировкой?",
+      "options": [
+        "2 páginas completas",
+        "−1 página completa",
+        "0 páginas completas"
+      ],
+      "answer": 1,
+      "explanation": "O número de páginas completas não pode ser negativo.",
+      "explanation_ru": "Число полностью прочитанных страниц не может быть отрицательным.",
+      "options_ru": [
+        "2 полные страницы",
+        "−1 полная страница",
+        "0 полных страниц"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Da lista à tabela",
+    "title_ru": "От списка к таблице",
+    "steps": [
+      {
+        "pt": "Organiza 1, 1, 2, 3, 3, 4, 5, 5 nas classes [0, 3[, [3, 6[, [6, 9[ e [9, 12[. Confirma que a soma é oito e calcula a frequência relativa da segunda classe.",
+        "ru": "Распредели 1, 1, 2, 3, 3, 4, 5, 5 по интервалам [0, 3[, [3, 6[, [6, 9[ и [9, 12[. Проверь сумму и вычисли относительную частоту второго интервала."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Frequência de [0, 3[",
+        "label_ru": "Частота [0, 3[",
+        "value": 3
+      },
+      {
+        "label": "Percentagem em [3, 6[",
+        "label_ru": "Доля в [3, 6[ (%)",
+        "value": 62.5
+      }
+    ],
+    "answer": "As frequências são 3, 5, 0 e 0. A segunda classe representa 5 ÷ 8 = 62,5%.",
+    "answer_ru": "Частоты равны 3, 5, 0 и 0. Второй интервал содержит 5 ÷ 8 = 62,5% результатов."
+  }
+}
