@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59" text-anchor="middle">
+<text x="300" y="52" font-size="24" font-weight="600">Compara os lados e os ângulos</text>
+<g font-size="20" font-weight="600"><text x="100" y="105">A · Quadrado</text><text x="300" y="105">B · Retângulo</text><text x="500" y="105">C · Losango</text></g>
+<g fill="#b9dfe0" stroke="#173e59" stroke-width="3" stroke-linejoin="round"><rect x="54" y="138" width="92" height="92"/><rect x="232" y="150" width="136" height="68"/><polygon points="434,224 522,224 566,147.79 478,147.79"/></g>
+<g font-size="16"><text x="100" y="185">90°</text><text x="300" y="190">90°</text><text x="465" y="212">60°</text><text x="493" y="172">120°</text></g>
+<g font-size="17"><text x="100" y="287">4 lados de 4 cm</text><text x="300" y="287">6 cm × 3 cm</text><text x="500" y="287">4 lados de 4 cm</text><text x="100" y="316">4 ângulos de 90°</text><text x="300" y="316">4 ângulos de 90°</text><text x="500" y="316">2 de 60° e 2 de 120°</text></g>
+</g>
+</svg>

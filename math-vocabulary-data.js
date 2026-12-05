@@ -1829,3 +1829,52 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "poligonos-regulares-e-irregulares-27",
+  "title": "Polígonos regulares e irregulares",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=53",
+    "target": "Distinguir polígonos regulares de irregulares e resolver problemas de perímetro."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "poligono-regular": {
+    "pt": "polígono regular",
+    "ru": "правильный многоугольник",
+    "explanation_pt": "Polígono com todos os lados do mesmo comprimento e todos os ângulos internos da mesma amplitude.",
+    "explanation_ru": "Многоугольник, у которого все стороны равны и все внутренние углы равны."
+  },
+  "poligono-irregular": {
+    "pt": "polígono irregular",
+    "ru": "неправильный многоугольник",
+    "explanation_pt": "Polígono em que há lados de comprimentos diferentes ou ângulos internos de amplitudes diferentes.",
+    "explanation_ru": "Многоугольник, у которого отличаются длины сторон, величины внутренних углов или и то и другое."
+  },
+  "lados-congruentes": {
+    "pt": "lados congruentes",
+    "ru": "равные стороны",
+    "explanation_pt": "Lados que têm o mesmo comprimento.",
+    "explanation_ru": "Стороны одинаковой длины."
+  },
+  "angulos-congruentes": {
+    "pt": "ângulos congruentes",
+    "ru": "равные углы",
+    "explanation_pt": "Ângulos que têm a mesma amplitude.",
+    "explanation_ru": "Углы одной величины, например два угла по 90°."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.06.02": {
+    "title": "Polígonos regulares e irregulares",
+    "url": "#aula/6/matematica/poligonos-regulares-e-irregulares-27",
+    "terms": [
+      "poligono-regular",
+      "poligono-irregular",
+      "lados-congruentes",
+      "angulos-congruentes"
+    ]
+  }
+});
