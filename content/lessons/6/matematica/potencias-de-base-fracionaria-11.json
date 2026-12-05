@@ -1,0 +1,95 @@
+{
+  "id": "MAT6.02.05",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Potências de base fracionária",
+  "intro": "Em (2/3)³, os parênteses mostram que toda a fração é a base. Multiplicamos três fatores iguais a 2/3: (2/3)³ = (2 × 2 × 2)/(3 × 3 × 3) = 8/27. Imagina uma tira de papel. Se mantiveres metade da tira e depois metade da parte que ficou, restará (1/2)² = 1/4 da tira inicial. Cada novo passo multiplica a quantidade anterior por 1/2.",
+  "intro_ru": "В записи (2/3)³ скобки показывают, что основание — вся дробь. Умножаем её саму на себя трижды как множитель: (2/3)³ = 8/27. Если сначала оставить половину полоски, а затем половину оставшейся части, получится четверть исходной полоски.",
+  "vocabulary": [
+    {
+      "id": "base-potencia",
+      "pt": "base de uma potência",
+      "ru": "основание степени",
+      "explanation_pt": "Número que se repete como fator.",
+      "explanation_ru": "Число, которое повторяется как множитель."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "parenteses",
+      "pt": "parênteses",
+      "ru": "скобки",
+      "explanation_pt": "Sinais que agrupam uma parte da expressão.",
+      "explanation_ru": "Знаки, которые объединяют часть выражения."
+    },
+    {
+      "id": "base-fracionaria",
+      "pt": "base fracionária",
+      "ru": "дробное основание",
+      "explanation_pt": "Fração que funciona como base de uma potência.",
+      "explanation_ru": "Дробь, которую повторяют как множитель при возведении в степень."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que produto representa (2/3)³?",
+      "prompt_ru": "Какое произведение соответствует (2/3)³?",
+      "options": [
+        "2/3 × 3",
+        "2/3 × 2/3 × 2/3",
+        "2³/3"
+      ],
+      "answer": 1,
+      "explanation": "A base inteira 2/3 aparece como fator três vezes.",
+      "explanation_ru": "Вся дробь 2/3 повторяется как множитель три раза."
+    },
+    {
+      "prompt": "Calcula (3/5)².",
+      "prompt_ru": "Вычисли (3/5)².",
+      "options": [
+        "9/25",
+        "6/10",
+        "9/5"
+      ],
+      "answer": 0,
+      "explanation": "Elevamos tanto o numerador como o denominador ao quadrado: 9/25.",
+      "explanation_ru": "Возводим в квадрат и числитель, и знаменатель: 9/25."
+    },
+    {
+      "prompt": "Ficas com metade de uma tira e repetes a redução mais duas vezes. Que parte da tira original fica?",
+      "prompt_ru": "Ты оставляешь половину полоски, а затем ещё дважды оставляешь половину остатка. Какая часть исходной полоски останется?",
+      "options": [
+        "3/2",
+        "1/4",
+        "1/8"
+      ],
+      "answer": 2,
+      "explanation": "Ao todo, multiplicaste três vezes por 1/2: (1/2)³ = 1/8.",
+      "explanation_ru": "Всего умножили на 1/2 три раза: (1/2)³ = 1/8."
+    },
+    {
+      "prompt": "Qual é a diferença entre (2/3)² e 2/3²?",
+      "prompt_ru": "Чем отличаются (2/3)² и 2/3²?",
+      "options": [
+        "As duas expressões dão 4/9.",
+        "A primeira dá 4/9 e a segunda 2/9.",
+        "A primeira dá 2/9 e a segunda 4/9."
+      ],
+      "answer": 1,
+      "explanation": "Com parênteses, toda a fração é a base. Sem parênteses, a potência 3² está no denominador.",
+      "explanation_ru": "Со скобками возводим в квадрат всю дробь. Без скобок показатель относится к знаменателю."
+    }
+  ]
+}

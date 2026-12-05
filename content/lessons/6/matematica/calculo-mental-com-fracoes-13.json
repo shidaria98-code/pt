@@ -1,0 +1,88 @@
+{
+  "id": "MAT6.02.07",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Cálculo mental com frações",
+  "intro": "Na adição, podes mudar a ordem e reagrupar parcelas. Em 1/4 + 2/3 + 3/4, junta primeiro 1/4 e 3/4 para obter 1; a soma é 1 + 2/3 = 5/3. Na multiplicação, também podes reorganizar os fatores. Em 3/4 × 2/5 × 4/3, junta 3/4 e 4/3: são inversos e o seu produto é 1. Resta 2/5. Estas estratégias ajudam quando reconheces uma unidade ou um par de inversos.",
+  "intro_ru": "При сложении можно переставлять и группировать слагаемые. В сумме 1/4 + 2/3 + 3/4 удобно сначала сложить 1/4 и 3/4. При умножении можно сгруппировать обратные числа: 3/4 × 2/5 × 4/3 = (3/4 × 4/3) × 2/5 = 2/5.",
+  "vocabulary": [
+    {
+      "id": "inverso-multiplicativo",
+      "pt": "inverso de um número",
+      "ru": "обратное число",
+      "explanation_pt": "Número que, multiplicado pelo número original, dá 1. O zero não tem inverso.",
+      "explanation_ru": "Число, которое при умножении на исходное даёт 1. У нуля обратного числа нет."
+    },
+    {
+      "id": "adicao-fracoes",
+      "pt": "adição de frações",
+      "ru": "сложение дробей",
+      "explanation_pt": "Operação que reúne quantidades fracionárias da mesma unidade.",
+      "explanation_ru": "Действие, при котором складывают дробные количества, выраженные в одной единице."
+    },
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "reagrupar-calculo",
+      "pt": "reagrupar",
+      "ru": "перегруппировать",
+      "explanation_pt": "Organizar parcelas ou fatores em grupos diferentes, sem alterar a soma ou o produto.",
+      "explanation_ru": "Объединить слагаемые или множители по-другому, не меняя сумму или произведение."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em 1/4 + 2/3 + 3/4, que parcelas convém juntar primeiro para obter 1?",
+      "prompt_ru": "Какие слагаемые в 1/4 + 2/3 + 3/4 удобно сложить сначала, чтобы получить 1?",
+      "options": [
+        "1/4 e 2/3",
+        "2/3 e 3/4",
+        "1/4 e 3/4"
+      ],
+      "answer": 2,
+      "explanation": "As duas frações são quartos e somam 4/4 = 1.",
+      "explanation_ru": "Доли одинаковые: 1/4 + 3/4 = 4/4 = 1."
+    },
+    {
+      "prompt": "Calcula 3/4 × 2/5 × 4/3.",
+      "prompt_ru": "Вычисли 3/4 × 2/5 × 4/3.",
+      "options": [
+        "2/5",
+        "1",
+        "1/5"
+      ],
+      "answer": 0,
+      "explanation": "Reagrupando 3/4 com 4/3, o produto desses dois fatores é 1.",
+      "explanation_ru": "Перегруппируем: 3/4 × 4/3 = 1. Остаётся 2/5."
+    },
+    {
+      "prompt": "Calcula 2/5 + 1/6 + 3/5.",
+      "prompt_ru": "Вычисли 2/5 + 1/6 + 3/5.",
+      "options": [
+        "1/6",
+        "7/6",
+        "6/11"
+      ],
+      "answer": 1,
+      "explanation": "2/5 + 3/5 = 1, depois 1 + 1/6 = 7/6.",
+      "explanation_ru": "2/5 + 3/5 = 1, затем 1 + 1/6 = 7/6."
+    },
+    {
+      "prompt": "Calcula 5/7 × 3/8 × 7/5 × 8/3.",
+      "prompt_ru": "Вычисли 5/7 × 3/8 × 7/5 × 8/3.",
+      "options": [
+        "5/7",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Há dois pares de inversos. Cada par dá 1, logo o produto é 1.",
+      "explanation_ru": "Здесь две пары обратных чисел. Произведение каждой пары равно 1, поэтому ответ — 1."
+    }
+  ]
+}

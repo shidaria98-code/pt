@@ -1234,3 +1234,95 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "potencias-de-base-fracionaria-11",
+    "title": "Potências de base fracionária",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=38",
+      "target": "Calcular potências de base fracionária e interpretar reduções sucessivas"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "expressoes-numericas-e-prioridades-12",
+    "title": "Expressões numéricas e ordem das operações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=38",
+      "target": "Representar situações e calcular expressões com parênteses, potências e as quatro operações"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "calculo-mental-com-fracoes-13",
+    "title": "Cálculo mental com frações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=39",
+      "target": "Aplicar propriedades da adição e da multiplicação para simplificar cálculos com frações"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "base-fracionaria": {
+    "pt": "base fracionária",
+    "ru": "дробное основание",
+    "explanation_pt": "Fração que funciona como base de uma potência.",
+    "explanation_ru": "Дробь, которую повторяют как множитель при возведении в степень."
+  },
+  "expressao-numerica": {
+    "pt": "expressão numérica",
+    "ru": "числовое выражение",
+    "explanation_pt": "Escrita com números, operações e, quando necessário, parênteses.",
+    "explanation_ru": "Запись из чисел и действий, при необходимости со скобками."
+  },
+  "prioridade-operacoes": {
+    "pt": "prioridade das operações",
+    "ru": "порядок действий",
+    "explanation_pt": "Regras que determinam quais as operações a efetuar primeiro numa expressão.",
+    "explanation_ru": "Правила, которые показывают, какие действия выполняют первыми."
+  },
+  "reagrupar-calculo": {
+    "pt": "reagrupar",
+    "ru": "перегруппировать",
+    "explanation_pt": "Organizar parcelas ou fatores em grupos diferentes, sem alterar a soma ou o produto.",
+    "explanation_ru": "Объединить слагаемые или множители по-другому, не меняя сумму или произведение."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.02.05": {
+    "title": "Potências de base fracionária",
+    "url": "#aula/6/matematica/potencias-de-base-fracionaria-11",
+    "terms": [
+      "base-potencia",
+      "expoente",
+      "potencia",
+      "parenteses",
+      "base-fracionaria"
+    ]
+  },
+  "MAT6.02.06": {
+    "title": "Expressões numéricas e ordem das operações",
+    "url": "#aula/6/matematica/expressoes-numericas-e-prioridades-12",
+    "terms": [
+      "parenteses",
+      "potencia",
+      "expressao-numerica",
+      "prioridade-operacoes"
+    ]
+  },
+  "MAT6.02.07": {
+    "title": "Cálculo mental com frações",
+    "url": "#aula/6/matematica/calculo-mental-com-fracoes-13",
+    "terms": [
+      "inverso-multiplicativo",
+      "adicao-fracoes",
+      "produto",
+      "reagrupar-calculo"
+    ]
+  }
+});

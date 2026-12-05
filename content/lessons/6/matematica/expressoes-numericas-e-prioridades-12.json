@@ -1,0 +1,88 @@
+{
+  "id": "MAT6.02.06",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Expressões numéricas e ordem das operações",
+  "intro": "Começa pelos parênteses, calculando as operações no seu interior pela mesma ordem de prioridades. Depois calcula potências, seguidas de multiplicações e divisões, e finalmente adições e subtrações. Operações com a mesma prioridade fazem-se da esquerda para a direita. Por exemplo, 18 ÷ 3 × 2 = 6 × 2 = 12. Já 18 ÷ (3 × 2) = 18 ÷ 6 = 3. Se houver três sacos com quatro maçãs e duas peras em cada um, a expressão 3 × (4 + 2) representa o total de frutos.",
+  "intro_ru": "Сначала вычисляй в скобках, соблюдая внутри них тот же порядок. Затем степени, потом умножение и деление, затем сложение и вычитание. Действия одного приоритета выполняй слева направо. Например, 18 ÷ 3 × 2 = 12, а 18 ÷ (3 × 2) = 3.",
+  "vocabulary": [
+    {
+      "id": "parenteses",
+      "pt": "parênteses",
+      "ru": "скобки",
+      "explanation_pt": "Sinais que agrupam uma parte da expressão.",
+      "explanation_ru": "Знаки, которые объединяют часть выражения."
+    },
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "expressao-numerica",
+      "pt": "expressão numérica",
+      "ru": "числовое выражение",
+      "explanation_pt": "Escrita com números, operações e, quando necessário, parênteses.",
+      "explanation_ru": "Запись из чисел и действий, при необходимости со скобками."
+    },
+    {
+      "id": "prioridade-operacoes",
+      "pt": "prioridade das operações",
+      "ru": "порядок действий",
+      "explanation_pt": "Regras que determinam quais as operações a efetuar primeiro numa expressão.",
+      "explanation_ru": "Правила, которые показывают, какие действия выполняют первыми."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Calcula 2 + 3² × 2.",
+      "prompt_ru": "Вычисли 2 + 3² × 2.",
+      "options": [
+        "100",
+        "20",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "A potência dá 9, depois fazemos 9 × 2 e finalmente somamos 2.",
+      "explanation_ru": "Сначала 3² = 9, затем 9 × 2 = 18, затем прибавляем 2."
+    },
+    {
+      "prompt": "Calcula 18 ÷ 3 × 2.",
+      "prompt_ru": "Вычисли 18 ÷ 3 × 2.",
+      "options": [
+        "12",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "A divisão e a multiplicação têm a mesma prioridade: calcula da esquerda para a direita.",
+      "explanation_ru": "У деления и умножения одинаковый приоритет: считаем слева направо."
+    },
+    {
+      "prompt": "Qual é o valor de 18 ÷ (3 × 2) + 4?",
+      "prompt_ru": "Чему равно 18 ÷ (3 × 2) + 4?",
+      "options": [
+        "16",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Nos parênteses obtemos 6; 18 ÷ 6 + 4 = 7.",
+      "explanation_ru": "В скобках получается 6; 18 ÷ 6 + 4 = 7."
+    },
+    {
+      "prompt": "Há três sacos, cada um com quatro maçãs e duas peras. Que expressão representa o total de frutos?",
+      "prompt_ru": "Есть три пакета. В каждом четыре яблока и две груши. Какое выражение показывает общее количество фруктов?",
+      "options": [
+        "3 × 4 + 2",
+        "3 × (4 + 2)",
+        "(3 + 4) × 2"
+      ],
+      "answer": 1,
+      "explanation": "O total de cada saco é 4 + 2 e há três sacos.",
+      "explanation_ru": "В каждом пакете 4 + 2 фрукта, а пакетов три."
+    }
+  ]
+}
