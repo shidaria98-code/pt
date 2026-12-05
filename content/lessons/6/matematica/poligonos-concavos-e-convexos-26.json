@@ -1,0 +1,130 @@
+{
+  "id": "MAT6.06.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Polígonos côncavos e convexos",
+  "intro": "Imagina que desenhas dois pontos no interior de um polígono e os unes com uma régua. Num polígono convexo, como o retângulo A, o segmento fica todo dentro, quaisquer que sejam os dois pontos interiores escolhidos. Num polígono côncavo, como a figura B, consegues encontrar pelo menos dois pontos interiores cujo segmento passa em parte pelo exterior. No desenho B, a parte tracejada atravessa a abertura. Frase útil: «O polígono é côncavo porque uma parte do segmento fica no exterior.»",
+  "intro_ru": "Представь, что ты отметил две точки внутри многоугольника и соединил их по линейке. В выпуклом многоугольнике, например в прямоугольнике A, отрезок целиком остаётся внутри, какие бы две внутренние точки ты ни выбрал. В вогнутом многоугольнике B найдётся хотя бы одна пара точек, для которой часть отрезка проходит снаружи. На рисунке эта часть показана пунктиром. Фраза для ответа: «Многоугольник вогнутый, потому что часть отрезка проходит снаружи».",
+  "figure": {
+    "image": "assets/math/poligonos-concavos-e-convexos-26.svg",
+    "alt": "Na figura A, o segmento que liga dois pontos interiores de um retângulo fica todo dentro. Na figura B, o segmento liga pontos nos braços de um polígono em U e passa pelo exterior na abertura.",
+    "alt_ru": "На рисунке A отрезок между двумя внутренними точками целиком внутри прямоугольника. На рисунке B отрезок соединяет точки в боковых частях П-образной фигуры. Его средняя часть проходит снаружи, через вырез."
+  },
+  "vocabulary": [
+    {
+      "id": "poligono-convexo",
+      "pt": "polígono convexo",
+      "ru": "выпуклый многоугольник",
+      "explanation_pt": "Polígono em que o segmento entre quaisquer dois pontos interiores fica todo dentro da figura.",
+      "explanation_ru": "Многоугольник, в котором отрезок между любыми двумя внутренними точками целиком лежит внутри фигуры."
+    },
+    {
+      "id": "poligono-concavo",
+      "pt": "polígono côncavo",
+      "ru": "вогнутый многоугольник",
+      "explanation_pt": "Polígono em que existe pelo menos um par de pontos interiores cujo segmento passa em parte pelo exterior da figura.",
+      "explanation_ru": "Многоугольник, в котором можно найти две внутренние точки так, что часть отрезка между ними проходит снаружи фигуры."
+    },
+    {
+      "id": "segmento-de-reta",
+      "pt": "segmento de reta",
+      "ru": "отрезок",
+      "explanation_pt": "Parte de uma reta compreendida entre dois pontos, incluindo esses pontos.",
+      "explanation_ru": "Часть прямой между двумя точками вместе с этими точками."
+    },
+    {
+      "id": "ponto-interior-poligono",
+      "pt": "ponto interior",
+      "ru": "внутренняя точка",
+      "explanation_pt": "Ponto situado dentro da figura, fora do seu contorno.",
+      "explanation_ru": "Точка, которая находится внутри фигуры, вне её границы."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "No desenho, em que figura o segmento entre os dois pontos passa pelo exterior do polígono?",
+      "prompt_ru": "На каком рисунке часть отрезка между двумя точками проходит снаружи многоугольника?",
+      "options": [
+        "Só em A",
+        "Só em B",
+        "Em A e em B"
+      ],
+      "options_ru": [
+        "Только на A",
+        "Только на B",
+        "На A и на B"
+      ],
+      "answer": 1,
+      "explanation": "Na figura B, a parte tracejada atravessa a abertura da figura e fica no exterior.",
+      "explanation_ru": "На рисунке B пунктирная часть проходит через вырез снаружи фигуры."
+    },
+    {
+      "prompt": "Encontraste dois pontos interiores cujo segmento sai da figura. Que conclusão podes tirar?",
+      "prompt_ru": "Ты нашёл две внутренние точки, отрезок между которыми выходит за пределы фигуры. Какой вывод можно сделать?",
+      "options": [
+        "O polígono é côncavo.",
+        "O polígono é convexo.",
+        "A figura tem quatro lados."
+      ],
+      "options_ru": [
+        "Многоугольник вогнутый.",
+        "Многоугольник выпуклый.",
+        "У фигуры четыре стороны."
+      ],
+      "answer": 0,
+      "explanation": "Um só par de pontos com esse comportamento basta para mostrar que o polígono é côncavo.",
+      "explanation_ru": "Одной такой пары точек достаточно, чтобы показать, что многоугольник вогнутый."
+    },
+    {
+      "prompt": "Num polígono desconhecido, um segmento entre dois pontos interiores ficou todo lá dentro. Isso demonstra que o polígono é convexo?",
+      "prompt_ru": "В незнакомом многоугольнике один отрезок между внутренними точками целиком остался внутри. Доказывает ли это выпуклость?",
+      "options": [
+        "Sim, basta testar um segmento.",
+        "Sim, desde que o segmento seja horizontal.",
+        "Não. Para ser convexo, a condição tem de valer para todos os pares de pontos interiores."
+      ],
+      "options_ru": [
+        "Да, достаточно проверить один отрезок.",
+        "Да, если отрезок горизонтальный.",
+        "Нет. Для выпуклой фигуры условие должно выполняться для любой пары внутренних точек."
+      ],
+      "answer": 2,
+      "explanation": "Também podes desenhar segmentos inteiramente dentro de um dos braços da figura B, que é côncava.",
+      "explanation_ru": "В вогнутой фигуре B тоже можно провести отрезок целиком внутри, например в одной из её боковых частей."
+    },
+    {
+      "prompt": "Num retângulo, o que acontece ao segmento que liga quaisquer dois pontos interiores?",
+      "prompt_ru": "Что происходит с отрезком между любыми двумя внутренними точками прямоугольника?",
+      "options": [
+        "Fica todo dentro do retângulo.",
+        "Sai sempre do retângulo.",
+        "Só fica dentro se for paralelo a um lado."
+      ],
+      "options_ru": [
+        "Целиком остаётся внутри прямоугольника.",
+        "Всегда выходит за пределы прямоугольника.",
+        "Остаётся внутри, только если параллелен стороне."
+      ],
+      "answer": 0,
+      "explanation": "Um retângulo é convexo. A direção do segmento não altera essa propriedade.",
+      "explanation_ru": "Прямоугольник выпуклый. Направление отрезка не меняет это свойство."
+    },
+    {
+      "prompt": "Se rodarmos a figura B um quarto de volta, como fica classificada?",
+      "prompt_ru": "Если повернуть фигуру B на четверть оборота, какой она будет?",
+      "options": [
+        "Passa a ser convexa.",
+        "Continua a ser côncava.",
+        "A classificação depende de a abertura ficar à esquerda ou à direita."
+      ],
+      "options_ru": [
+        "Станет выпуклой.",
+        "Останется вогнутой.",
+        "Это зависит от того, окажется вырез слева или справа."
+      ],
+      "answer": 1,
+      "explanation": "Ao rodar a figura, o segmento roda com ela e continua a passar em parte pelo exterior.",
+      "explanation_ru": "Отрезок поворачивается вместе с фигурой, и его часть по-прежнему проходит снаружи."
+    }
+  ]
+}

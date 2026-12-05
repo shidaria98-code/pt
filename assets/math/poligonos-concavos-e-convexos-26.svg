@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59" font-size="22" font-weight="600" text-anchor="middle">
+<text x="151" y="72">A · Convexo</text><text x="445" y="72">B · Côncavo</text>
+</g>
+<g fill="#b9dfe0" stroke="#173e59" stroke-width="3" stroke-linejoin="round">
+<rect x="50" y="101" width="202" height="174"/>
+<polygon points="344,101 400,101 400,219 490,219 490,101 546,101 546,275 344,275"/>
+</g>
+<g stroke="#a43624" stroke-width="4">
+<path d="M91 211L210 162M373 163H400M490 163H518" fill="none"/>
+<path d="M400 163H490" stroke-dasharray="7 5"/>
+</g>
+<g fill="#a43624"><circle cx="91" cy="211" r="5"/><circle cx="210" cy="162" r="5"/><circle cx="373" cy="163" r="5"/><circle cx="518" cy="163" r="5"/></g>
+<path d="M130 325h40" stroke="#a43624" stroke-width="4" stroke-dasharray="7 5"/>
+<text x="182" y="332" font-size="18" fill="#173e59">Parte do segmento no exterior</text>
+</svg>
