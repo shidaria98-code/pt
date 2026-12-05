@@ -1934,3 +1934,45 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "angulos-complementares-e-suplementares-29",
+  "title": "Ângulos complementares e suplementares",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=55",
+    "target": "Classificar ângulos complementares e suplementares e reconhecer a invariância da soma."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "angulos-complementares": {
+    "pt": "ângulos complementares",
+    "ru": "дополнительные до 90° углы",
+    "explanation_pt": "Dois ângulos cuja soma das amplitudes é 90°.",
+    "explanation_ru": "Два угла, сумма которых равна 90°."
+  },
+  "angulos-suplementares": {
+    "pt": "ângulos suplementares",
+    "ru": "дополнительные до 180° углы",
+    "explanation_pt": "Dois ângulos cuja soma das amplitudes é 180°.",
+    "explanation_ru": "Два угла, сумма которых равна 180°."
+  },
+  "amplitude-de-um-angulo": {
+    "pt": "amplitude de um ângulo",
+    "ru": "величина угла",
+    "explanation_pt": "Medida da abertura entre os dois lados do ângulo, expressa, por exemplo, em graus.",
+    "explanation_ru": "Мера раскрытия между сторонами угла. Её можно выразить в градусах."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.06.04": {
+    "title": "Ângulos complementares e suplementares",
+    "url": "#aula/6/matematica/angulos-complementares-e-suplementares-29",
+    "terms": [
+      "angulos-complementares",
+      "angulos-suplementares",
+      "amplitude-de-um-angulo"
+    ]
+  }
+});
