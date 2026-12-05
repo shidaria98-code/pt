@@ -2161,3 +2161,10 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "revisao-final-35",
+  "title": "Revisão final"
+});

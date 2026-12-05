@@ -179,23 +179,26 @@ function renderLesson(lesson, area) {
       <img src="./${safe(lesson.figure.image)}" alt="${safe(lesson.figure.alt)}" width="600" height="382" style="width: 100%; height: auto; display: block">
       ${russian(lesson.figure.alt_ru, "figcaption")}
     </figure>` : ""}
-    <h2>O meu vocabulário</h2>
+    ${lesson.vocabulary.length ? `<h2>O meu vocabulário</h2>
     <dl>${lesson.vocabulary.map(word =>
       `<div class="term"><dt><a href="${wordHash(word.id)}"><strong>${safe(word.pt)}</strong></a> ${russian(word.ru, "span")}</dt>
         <dd>${word.explanation_pt ? `<p>${safe(word.explanation_pt)}</p>` : ""}${russian(word.explanation_ru)}</dd></div>`
     ).join("")}</dl>
     <button class="primary" id="add-words" type="button">Guardar palavras no dicionário</button>
-    <p id="word-status" role="status"></p>
+    <p id="word-status" role="status"></p>` : ""}
     ${lesson.practice ? renderLessonPractice(lesson.practice) : ""}
     <h2>Praticar</h2>
     ${previous ? `<p class="muted" id="previous-result">Último resultado: ${safe(previous.correct)}/${safe(previous.total)}</p>` : ""}
     <form id="quiz">
       ${lesson.questions.map((question, index) =>
         `<fieldset class="question">
-          <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${russian(question.prompt_ru, "span")}</legend>
+          <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${lesson.revision ? "" : russian(question.prompt_ru, "span")}</legend>
+          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details><summary>Apoio em russo</summary>
+            <p>${safe(question.prompt_ru)}</p>
+            ${question.options_ru ? `<ol>${question.options_ru.map(option => `<li>${safe(option)}</li>`).join("")}</ol>` : ""}</details>` : ""}
           ${question.options.map((option, choice) =>
             `<label><input type="radio" name="q${index}" value="${choice}">
-              <span>${safe(option)} ${russian(question.options_ru?.[choice], "span")}</span></label>`
+              <span>${safe(option)} ${lesson.revision ? "" : russian(question.options_ru?.[choice], "span")}</span></label>`
           ).join("")}
           <div id="feedback-${index}" class="feedback"></div>
         </fieldset>`
@@ -204,7 +207,7 @@ function renderLesson(lesson, area) {
       <p id="result" role="status"></p>
     </form>`;
 
-  $("#add-words").addEventListener("click", () => saveWords(lesson.vocabulary));
+  $("#add-words")?.addEventListener("click", () => saveWords(lesson.vocabulary));
 
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
@@ -217,7 +220,8 @@ function renderLesson(lesson, area) {
       const ok = answer !== null && Number(answer) === question.answer;
       if (ok) correct++;
       $(`#feedback-${index}`).innerHTML =
-        `<p>${ok ? "Correto." : answer === null ? "Sem resposta." : "Resposta incorreta."} ${safe(question.explanation)}</p>${russian(question.explanation_ru)}`;
+        `<p>${ok ? "Correto." : answer === null ? "Sem resposta." : "Resposta incorreta."} ${safe(question.explanation)}</p>${russian(question.explanation_ru)}${question.review ?
+          `<p><a href="#aula/${lesson.year}/${lesson.subject}/${safe(question.review.slug)}">Rever: ${safe(question.review.title)}</a></p>` : ""}`;
     });
     $("#previous-result")?.remove();
     $("#result").textContent = `Resultado: ${correct}/${lesson.questions.length}`;
