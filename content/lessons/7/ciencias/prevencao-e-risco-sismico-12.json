@@ -1,0 +1,71 @@
+{
+  "id": "CN7.01.12",
+  "title": "Risco sísmico e preparação",
+  "theory": [
+    {
+      "title": "Risco sísmico e preparação",
+      "blocks": [
+        "Duas localidades com perigo sísmico semelhante podem ter riscos diferentes se os edifícios e a exposição forem diferentes. Antes de um sismo, identifica no plano da escola locais de proteção e pontos de encontro e discute como fixar mobiliário alto. Durante um exercício, segue as instruções da escola e as orientações da Proteção Civil. Depois, compara o que correu bem e o que precisa de ser melhorado. Pesquisa a campanha A Terra Treme e verifica a origem e data do material consultado."
+      ]
+    }
+  ],
+  "supportRu": "Два города с похожей сейсмической опасностью могут иметь разный риск из-за качества зданий и количества людей или объектов в зоне воздействия. До землетрясения найди на плане школы безопасные места и точки сбора и обсуди крепление высокой мебели. На тренировке следуй школьному плану и указаниям гражданской защиты. После обсуди, что сработало и что улучшить.",
+  "terms": [
+    "science.cn7-12-1",
+    "science.cn7-12-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fator pode aumentar o risco sem mudar o perigo sísmico?",
+          "prompt_ru": "Что может увеличить риск при той же сейсмической опасности?",
+          "options": [
+            "Melhor preparação",
+            "Edifícios mais vulneráveis",
+            "Menor população exposta"
+          ],
+          "answers": [
+            "Edifícios mais vulneráveis"
+          ],
+          "explanation": "Edifícios vulneráveis podem sofrer mais danos com o mesmo abalo.",
+          "explanation_ru": "Уязвимые здания могут сильнее пострадать при тех же толчках.",
+          "term": "science.cn7-12-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fonte é mais adequada para preparar o exercício escolar?",
+          "prompt_ru": "Какой источник лучше для подготовки школьной тренировки?",
+          "options": [
+            "Orientações oficiais e plano da escola",
+            "Mensagem anónima sem data",
+            "Vídeo sem origem identificada"
+          ],
+          "answers": [
+            "Orientações oficiais e plano da escola"
+          ],
+          "explanation": "As fontes oficiais permitem confirmar procedimentos e contexto.",
+          "explanation_ru": "Официальные источники позволяют уточнить порядок действий и контекст.",
+          "term": "science.cn7-12-2"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "A Terra Treme · Proteção Civil",
+      "url": "https://www.aterratreme.pt/"
+    }
+  ]
+}

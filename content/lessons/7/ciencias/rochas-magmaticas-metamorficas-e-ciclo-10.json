@@ -1,0 +1,71 @@
+{
+  "id": "CN7.01.10",
+  "title": "Rochas magmáticas, metamórficas e ciclo das rochas",
+  "theory": [
+    {
+      "title": "Rochas magmáticas, metamórficas e ciclo das rochas",
+      "blocks": [
+        "O granito solidifica em profundidade e costuma ter cristais visíveis; o basalto arrefece rapidamente à superfície e tende a ter grão fino. Xisto, mármore e quartzito são metamórficos: o mármore pode derivar de calcário e o quartzito de arenito rico em quartzo. O ciclo liga meteorização, deposição e diagénese a metamorfismo, fusão e solidificação. Uma rocha pode seguir percursos diferentes. Em Portugal, o granito é comum no Norte, há calcários na região centro-ocidental e basalto nas ilhas vulcânicas; verifica a distribuição numa carta geológica antes de identificar uma amostra."
+      ]
+    }
+  ],
+  "supportRu": "Гранит застывает в глубине и обычно имеет видимые кристаллы. Базальт быстро остывает на поверхности и чаще мелкозернистый. Сланец, мрамор и кварцит метаморфические. Мрамор может образоваться из известняка, кварцит — из богатого кварцем песчаника. Круговорот связывает выветривание, отложение и диагенез с метаморфизмом, плавлением и застыванием. В Португалии граниты распространены на севере, известняки — на западе центральной части, а базальты — на вулканических островах. Сверяйся с геологической картой.",
+  "terms": [
+    "science.cn7-10-1",
+    "science.cn7-10-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que par liga corretamente uma rocha à sua transformação metamórfica?",
+          "prompt_ru": "Какая пара правильно связывает исходную породу с метаморфической?",
+          "options": [
+            "Calcário → mármore",
+            "Basalto → carvão",
+            "Granito → areia por fusão"
+          ],
+          "answers": [
+            "Calcário → mármore"
+          ],
+          "explanation": "O calcário pode recristalizar e dar mármore.",
+          "explanation_ru": "Известняк может перекристаллизоваться в мрамор.",
+          "term": "science.cn7-10-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Por que costuma o basalto ter cristais menores do que o granito?",
+          "prompt_ru": "Почему у базальта обычно кристаллы меньше, чем у гранита?",
+          "options": [
+            "Contém sempre fósseis",
+            "Forma-se por compactação de areia",
+            "Arrefece mais depressa"
+          ],
+          "answers": [
+            "Arrefece mais depressa"
+          ],
+          "explanation": "Há menos tempo para o crescimento dos cristais.",
+          "explanation_ru": "У кристаллов меньше времени для роста.",
+          "term": "science.cn7-10-2"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "GeoPortal do LNEG",
+      "url": "https://www.lneg.pt/area/geologia-e-recursos-geologicos/geoinformacao/geoportal/"
+    }
+  ]
+}

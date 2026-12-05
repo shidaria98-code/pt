@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.08",
+  "title": "Dobras, falhas e montanhas",
+  "theory": [
+    {
+      "title": "Dobras, falhas e montanhas",
+      "blocks": [
+        "Rochas submetidas a esforços podem dobrar ou fraturar. Temperatura, pressão, material e velocidade da deformação influenciam a resposta. Uma dobra encurva as camadas; uma falha desloca blocos ao longo de uma fratura. A convergência de placas pode espessar a crosta e levantar cadeias montanhosas. Compara camadas de plasticina comprimidas com dois blocos que deslizam: são modelos, não reproduzem a escala ou o tempo geológico."
+      ]
+    }
+  ],
+  "supportRu": "Под действием сил породы могут изгибаться или разрушаться. Результат зависит от температуры, давления, материала и скорости деформации. Складка изгибает слои, а по разлому блоки смещаются. Сближение плит может утолщать кору и поднимать горы. Сравни сжатые пластилиновые слои со сдвигом двух блоков.",
+  "terms": [
+    "science.cn7-08-1",
+    "science.cn7-08-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Camadas curvadas sem deslocamento numa fratura representam o quê?",
+          "prompt_ru": "Что изображают изогнутые слои без смещения по трещине?",
+          "options": [
+            "Falha",
+            "Dorsal",
+            "Dobra"
+          ],
+          "answers": [
+            "Dobra"
+          ],
+          "explanation": "Uma dobra caracteriza-se pelo encurvamento das camadas.",
+          "explanation_ru": "Для складки характерен изгиб слоёв.",
+          "term": "science.cn7-08-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que pode acontecer à crosta durante uma colisão continental?",
+          "prompt_ru": "Что может произойти с корой при столкновении континентов?",
+          "options": [
+            "As camadas tornam-se todas horizontais",
+            "A crosta espessa e formam-se montanhas",
+            "A crosta deixa de existir de imediato"
+          ],
+          "answers": [
+            "A crosta espessa e formam-se montanhas"
+          ],
+          "explanation": "A compressão favorece o espessamento e o soerguimento.",
+          "explanation_ru": "Сжатие способствует утолщению и подъёму коры.",
+          "term": "science.cn7-08-2"
+        }
+      ]
+    }
+  ]
+}

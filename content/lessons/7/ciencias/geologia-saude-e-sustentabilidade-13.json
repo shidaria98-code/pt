@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.13",
+  "title": "Geologia, saúde e sustentabilidade",
+  "theory": [
+    {
+      "title": "Geologia, saúde e sustentabilidade",
+      "blocks": [
+        "A geologia orienta a localização de água subterrânea, minerais e recursos energéticos, informa o uso do solo agrícola e ajuda a avaliar terrenos para construção. Rochas e solos também influenciam a saúde: em certos locais, o radão de origem geológica pode acumular-se em interiores; o risco avalia-se com medições e informação oficial. Compara propostas para uma pedreira: identifica o material necessário, efeitos na paisagem e na água, redução de resíduos e recuperação do local. A geodiversidade sustenta solos, relevo e habitats."
+      ]
+    }
+  ],
+  "supportRu": "Геология помогает искать подземную воду, минералы и энергетические ресурсы, выбирать сельскохозяйственные почвы и оценивать участки под строительство. Породы и почвы влияют и на здоровье: в некоторых местах радон геологического происхождения может накапливаться внутри зданий. Оценка требует измерений и официальной информации. Сравни проекты карьера по потребности в сырье, влиянию на ландшафт и воду, сокращению отходов и восстановлению участка. Георазнообразие поддерживает почвы, рельеф и места обитания.",
+  "terms": [
+    "science.cn7-13-1",
+    "science.cn7-13-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que dado é mais útil para avaliar radão num edifício concreto?",
+          "prompt_ru": "Что полезнее всего для оценки радона в конкретном здании?",
+          "options": [
+            "Uma medição adequada no próprio edifício",
+            "A cor das paredes",
+            "A quantidade de janelas no desenho da rua"
+          ],
+          "answers": [
+            "Uma medição adequada no próprio edifício"
+          ],
+          "explanation": "A concentração num edifício deve ser avaliada com medição adequada.",
+          "explanation_ru": "Концентрацию в здании оценивают подходящим измерением.",
+          "term": "science.cn7-13-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que proposta reduz a extração de matéria-prima?",
+          "prompt_ru": "Какое предложение сокращает добычу сырья?",
+          "options": [
+            "Misturar todos os resíduos para deitar fora",
+            "Aumentar o desperdício na obra",
+            "Reutilizar materiais adequados de demolição"
+          ],
+          "answers": [
+            "Reutilizar materiais adequados de demolição"
+          ],
+          "explanation": "Reutilizar materiais adequados reduz a necessidade de material novo.",
+          "explanation_ru": "Повторное использование подходящего материала уменьшает спрос на новое сырьё.",
+          "term": "science.cn7-13-2"
+        }
+      ]
+    }
+  ]
+}

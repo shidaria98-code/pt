@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.06",
+  "title": "Deriva continental e fundo oceânico",
+  "theory": [
+    {
+      "title": "Deriva continental e fundo oceânico",
+      "blocks": [
+        "Wegener reuniu indícios como o encaixe aproximado das margens, fósseis semelhantes em continentes afastados, continuidade de rochas e indícios paleoclimáticos. Compara também as formas de relevo: cadeias montanhosas e planícies nos continentes; plataformas, taludes, planícies abissais, dorsais e fossas nos oceanos. O mapeamento do fundo e a idade das rochas permitiram testar explicações novas: as rochas oceânicas tendem a ser mais jovens junto das dorsais."
+      ]
+    }
+  ],
+  "supportRu": "Вегенер сопоставил очертания материков, ископаемые на разных континентах, сходные породы и признаки древнего климата. На материках есть горные цепи и равнины; на океанском дне — шельф, континентальный склон, глубоководные равнины, хребты и желоба. Картирование и датирование показали, что океанская кора ближе к хребтам обычно моложе.",
+  "terms": [
+    "science.cn7-06-1",
+    "science.cn7-06-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual evidência apoia uma ligação antiga entre dois continentes?",
+          "prompt_ru": "Что говорит в пользу древнего соединения двух континентов?",
+          "options": [
+            "O mesmo número de cidades",
+            "Fósseis terrestres semelhantes em camadas da mesma idade",
+            "A mesma cor num mapa"
+          ],
+          "answers": [
+            "Fósseis terrestres semelhantes em camadas da mesma idade"
+          ],
+          "explanation": "Fósseis e camadas correlacionáveis são evidência geológica.",
+          "explanation_ru": "Сопоставимые ископаемые и слои — геологическое свидетельство.",
+          "term": "science.cn7-06-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Onde se espera encontrar a rocha oceânica mais jovem?",
+          "prompt_ru": "Где обычно находится самая молодая океаническая порода?",
+          "options": [
+            "Junto à dorsal",
+            "Em qualquer praia",
+            "No centro de todos os continentes"
+          ],
+          "answers": [
+            "Junto à dorsal"
+          ],
+          "explanation": "Forma-se nova crosta nas dorsais.",
+          "explanation_ru": "Новая кора образуется у хребтов.",
+          "term": "science.cn7-06-2"
+        }
+      ]
+    }
+  ]
+}

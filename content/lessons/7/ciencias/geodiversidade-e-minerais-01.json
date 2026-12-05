@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.01",
+  "title": "Geodiversidade e identificação de minerais",
+  "theory": [
+    {
+      "title": "Geodiversidade e identificação de minerais",
+      "blocks": [
+        "Uma calçada, um muro e uma encosta permitem observar a geodiversidade. Para distinguir minerais, combina brilho, dureza, cor e modo como se partem. O quartzo risca vidro e não tem planos regulares de clivagem; o feldspato também pode riscar vidro, mas mostra planos de clivagem. A calcite é mais macia e faz efervescência com ácido adequado em demonstração do professor. Biotite escura e moscovite clara separam-se em lâminas; a olivina surge frequentemente em grãos verdes. Regista duas propriedades por amostra e confirma com uma chave."
+      ]
+    }
+  ],
+  "supportRu": "Каменная мостовая, стена и склон показывают георазнообразие. Минералы определяют по сочетанию признаков: блеску, твёрдости, цвету и характеру раскалывания. Кварц царапает стекло и не раскалывается по ровным плоскостям; у полевого шпата такие плоскости есть. Кальцит мягче и выделяет пузырьки при демонстрационной пробе с кислотой. Тёмный биотит и светлый мусковит расщепляются на пластинки, оливин часто образует зелёные зёрна.",
+  "terms": [
+    "science.cn7-01-1",
+    "science.cn7-01-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual destes minerais se separa em lâminas claras?",
+          "prompt_ru": "Какой минерал расщепляется на светлые пластинки?",
+          "options": [
+            "Moscovite",
+            "Olivina",
+            "Quartzo"
+          ],
+          "answers": [
+            "Moscovite"
+          ],
+          "explanation": "A moscovite é uma mica geralmente clara.",
+          "explanation_ru": "Мусковит — обычно светлая слюда.",
+          "term": "science.cn7-01-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que observação ajuda a distinguir feldspato de quartzo?",
+          "prompt_ru": "Какой признак поможет отличить полевой шпат от кварца?",
+          "options": [
+            "O local onde foi comprado",
+            "O tamanho da amostra",
+            "Planos regulares de clivagem"
+          ],
+          "answers": [
+            "Planos regulares de clivagem"
+          ],
+          "explanation": "O feldspato tem clivagem; o quartzo não apresenta esses planos.",
+          "explanation_ru": "У полевого шпата есть плоскости спайности, у кварца их нет.",
+          "term": "science.cn7-01-2"
+        }
+      ]
+    }
+  ]
+}

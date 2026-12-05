@@ -102,7 +102,7 @@ function renderHgpActivity(activity, draft) {
             </select>`
           : `<input type="text" name="${safe(part.id)}" value="${safe(answer)}" autocomplete="off">`;
         return `<div class="hgp-part">
-          <label><span>${safe(part.prompt)}</span>${control}</label>
+          <label><span>${safe(part.prompt)}</span>${russian(part.prompt_ru, "span")}${control}</label>
           <p class="feedback" data-feedback hidden></p>
         </div>`;
       }).join("")}
@@ -140,6 +140,7 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
       const status = evaluation.correct ? "Correto." : evaluation.answer ? "Resposta incorreta." : "Sem resposta.";
       const expected = evaluation.correct ? "" : ` Resposta: ${part.answers[0]}.`;
       message.textContent = `${status}${expected} ${evaluation.detail}`;
+      if (part.explanation_ru) message.insertAdjacentHTML("beforeend", russian(part.explanation_ru, "span"));
       message.hidden = false;
     });
     result.textContent = `Resultado: ${earned}/${total} ${total === 1 ? "ponto" : "pontos"}.`;
@@ -194,6 +195,8 @@ function renderHgpLesson(lesson, dictionary, area) {
       <p><a href="#dicionario/treinar/${safe(lesson.id)}">Treinar as palavras da aula</a></p>
     </section>
     ${renderHgpAtlas(lesson.atlas)}
+    ${lesson.references?.length ? `<section><h2>Fontes para explorar</h2><ul>${lesson.references.map(reference =>
+      `<li><a href="${safe(reference.url)}">${safe(reference.title)}</a></li>`).join("")}</ul></section>` : ""}
     ${section("Praticar", practice)}
     ${section("Verificar", checks)}`;
   area.querySelector("#add-words").addEventListener("click", () => saveWords(terms));

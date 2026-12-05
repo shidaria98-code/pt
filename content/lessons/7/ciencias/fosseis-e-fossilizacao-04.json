@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.04",
+  "title": "Fósseis e fossilização",
+  "theory": [
+    {
+      "title": "Fósseis e fossilização",
+      "blocks": [
+        "Uma concha enterrada rapidamente pode escapar à destruição. Com o tempo, minerais podem preencher poros ou substituir matéria original; se a concha desaparecer, pode ficar um molde. Pegadas também são fósseis. Faz uma impressão de concha em plasticina para representar um molde e aponta o que o modelo não reproduz: a duração e as mudanças químicas. Um conjunto de fósseis pode ajudar a reconstruir um ambiente antigo, mas o registo é incompleto."
+      ]
+    }
+  ],
+  "supportRu": "Быстро погребённая раковина может сохраниться. Со временем минералы заполняют поры или замещают исходное вещество. Если раковина исчезнет, может остаться отпечаток. Следы ног тоже бывают ископаемыми. Сделай отпечаток раковины в пластилине и назови ограничения модели: она не воспроизводит длительность и химические изменения. По нескольким находкам можно восстановить древнюю среду.",
+  "terms": [
+    "science.cn7-04-1",
+    "science.cn7-04-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma pegada preservada é que tipo de evidência?",
+          "prompt_ru": "Каким свидетельством будет сохранившийся отпечаток ноги?",
+          "options": [
+            "Vestígio de atividade",
+            "Mineral novo sem relação com a vida",
+            "Rocha magmática"
+          ],
+          "answers": [
+            "Vestígio de atividade"
+          ],
+          "explanation": "A pegada regista a atividade de um organismo.",
+          "explanation_ru": "След сохраняет свидетельство деятельности организма.",
+          "term": "science.cn7-04-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que conclusão é mais sólida ao encontrar vários fósseis de organismos marinhos na mesma camada?",
+          "prompt_ru": "Какой вывод лучше всего обоснован находкой нескольких морских окаменелостей в одном слое?",
+          "options": [
+            "A camada tem exatamente 100 anos",
+            "Toda a região é hoje oceano",
+            "A camada pode ter-se formado num ambiente marinho"
+          ],
+          "answers": [
+            "A camada pode ter-se formado num ambiente marinho"
+          ],
+          "explanation": "Os fósseis apoiam uma interpretação do ambiente antigo.",
+          "explanation_ru": "Окаменелости помогают определить древнюю среду.",
+          "term": "science.cn7-04-2"
+        }
+      ]
+    }
+  ]
+}

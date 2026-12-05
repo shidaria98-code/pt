@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.02",
+  "title": "Paisagens, erosão e dinâmica dos rios",
+  "theory": [
+    {
+      "title": "Paisagens, erosão e dinâmica dos rios",
+      "blocks": [
+        "A meteorização altera a rocha no local; a erosão remove materiais, o transporte desloca-os e a deposição acumula-os. Água, vento, gelo e seres vivos intervêm na modelação do relevo. No Maciço Calcário Estremenho, a dissolução do calcário favorece formas cársicas; no litoral, as ondas podem recuar uma arriba. Num modelo de rio, compara o mesmo volume de água em duas inclinações e regista onde acabam areia e cascalho. Quando a corrente perde velocidade, os grãos maiores tendem a depositar-se primeiro."
+      ]
+    }
+  ],
+  "supportRu": "Выветривание меняет породу на месте, эрозия разрушает и удаляет материал, перенос перемещает его, а отложение накапливает. Вода, ветер, лёд и живые организмы меняют рельеф. В известняковых районах Португалии растворение породы образует карст. В модели реки сравни одинаковый объём воды при двух наклонах и отметь, где оседают песок и гравий. При замедлении потока крупные зёрна обычно оседают первыми.",
+  "terms": [
+    "science.cn7-02-1",
+    "science.cn7-02-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que processo acumula areia quando a corrente abranda?",
+          "prompt_ru": "Как называется накопление песка, когда поток замедляется?",
+          "options": [
+            "Meteorização",
+            "Fusão",
+            "Deposição"
+          ],
+          "answers": [
+            "Deposição"
+          ],
+          "explanation": "Depositar significa deixar o material transportado acumular-se.",
+          "explanation_ru": "При отложении перенесённый материал накапливается.",
+          "term": "science.cn7-02-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que variável deves manter igual para testar só o efeito do declive?",
+          "prompt_ru": "Что оставить одинаковым, чтобы проверить только влияние наклона?",
+          "options": [
+            "Distância que os grãos percorrem",
+            "Volume de água",
+            "Declive"
+          ],
+          "answers": [
+            "Volume de água"
+          ],
+          "explanation": "Mantém o volume de água igual e altera apenas o declive.",
+          "explanation_ru": "Оставь объём воды одинаковым и измени только наклон.",
+          "term": "science.cn7-02-2"
+        }
+      ]
+    }
+  ]
+}
