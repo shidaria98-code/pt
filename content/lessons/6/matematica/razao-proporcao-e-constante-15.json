@@ -1,0 +1,88 @@
+{
+  "id": "MAT6.03.02",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Razão, proporção e constante",
+  "intro": "Mistura dois copos de concentrado com três de água. A razão de concentrado para água é 2:3, que também se pode escrever 2/3. A fração de concentrado na mistura inteira é 2/5. A ordem importa: a razão de água para concentrado é 3:2. A igualdade 2/3 = 4/6 é uma proporção. Se x for o número de copos de concentrado e y o número de copos de água, então y = (3/2) × x. A constante 3/2 indica quantos copos de água correspondem a um copo de concentrado.",
+  "intro_ru": "Для смеси из двух стаканов концентрата и трёх стаканов воды отношение концентрата к воде равно 2:3. Доля концентрата во всей смеси — 2/5. Равенство отношений 2/3 = 4/6 называют пропорцией. Если x — количество концентрата, а y — количество воды, то y = (3/2) × x. Коэффициент 3/2 показывает, сколько воды приходится на единицу концентрата.",
+  "vocabulary": [
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "razao-matematica",
+      "pt": "razão",
+      "ru": "отношение",
+      "explanation_pt": "Quociente que compara duas quantidades numa ordem definida.",
+      "explanation_ru": "Частное, которое сравнивает две величины в заданном порядке."
+    },
+    {
+      "id": "proporcao-matematica",
+      "pt": "proporção",
+      "ru": "пропорция",
+      "explanation_pt": "Igualdade entre duas razões.",
+      "explanation_ru": "Равенство двух отношений."
+    },
+    {
+      "id": "constante-proporcionalidade",
+      "pt": "constante de proporcionalidade",
+      "ru": "коэффициент пропорциональности",
+      "explanation_pt": "Número fixo pelo qual se multiplica uma grandeza para obter a outra numa relação de proporcionalidade direta.",
+      "explanation_ru": "Постоянное число, на которое умножают одну величину, чтобы получить другую при прямой пропорциональности."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Há dois copos de concentrado e três de água. Qual é a razão de concentrado para água?",
+      "prompt_ru": "Есть два стакана концентрата и три стакана воды. Каково отношение концентрата к воде?",
+      "options": [
+        "2:3",
+        "2:5",
+        "3:2"
+      ],
+      "answer": 0,
+      "explanation": "Comparamos concentrado com água, por esta ordem.",
+      "explanation_ru": "Сравниваем концентрат с водой именно в таком порядке."
+    },
+    {
+      "prompt": "Qual é a fração de concentrado na mistura inteira?",
+      "prompt_ru": "Какую долю всей смеси составляет концентрат?",
+      "options": [
+        "2/3",
+        "3/5",
+        "2/5"
+      ],
+      "answer": 2,
+      "explanation": "Há dois copos de concentrado num total de cinco copos.",
+      "explanation_ru": "Из пяти стаканов два — концентрат."
+    },
+    {
+      "prompt": "Qual é uma proporção verdadeira?",
+      "prompt_ru": "Какая пропорция верна?",
+      "options": [
+        "2/3 = 4/5",
+        "2/3 = 4/6",
+        "2/3 = 3/2"
+      ],
+      "answer": 1,
+      "explanation": "Multiplicando ambos os termos de 2/3 por 2, obtemos 4/6.",
+      "explanation_ru": "Умножив числитель и знаменатель 2/3 на 2, получаем 4/6."
+    },
+    {
+      "prompt": "Em y = (3/2) × x, quanto vale y quando x = 8?",
+      "prompt_ru": "В формуле y = (3/2) × x чему равно y при x = 8?",
+      "options": [
+        "12",
+        "10",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "(3/2) × 8 = 3 × 4 = 12.",
+      "explanation_ru": "(3/2) × 8 = 3 × 4 = 12."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "MAT6.03.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Sequências com frações e potências",
+  "intro": "A sequência 1, 1/2, 1/4, 1/8, … começa em 1 e, a cada passo, multiplica por 1/2. O primeiro termo tem posição 1, pelo que o termo na posição n é (1/2)ⁿ⁻¹: para chegar ao quarto termo foram precisos três passos. Outra sequência pode crescer somando sempre a mesma fração: 1/4, 3/4, 5/4, … aumenta 1/2 a cada passo. Para testar se um número pertence, usa a regra dada e procura a sua posição.",
+  "intro_ru": "Последовательность 1, 1/2, 1/4, 1/8, … на каждом шаге умножается на 1/2. Член с номером n равен (1/2) в степени n − 1: до четвёртого члена три шага. Другая последовательность, 1/4, 3/4, 5/4, … растёт: каждый раз прибавляется 1/2.",
+  "vocabulary": [
+    {
+      "id": "lei-formacao",
+      "pt": "lei de formação",
+      "ru": "правило построения",
+      "explanation_pt": "Regra que indica como obter os termos de uma sequência.",
+      "explanation_ru": "Правило, по которому можно получить члены последовательности."
+    },
+    {
+      "id": "termo-geral",
+      "pt": "termo geral",
+      "ru": "формула общего члена",
+      "explanation_pt": "Regra que permite calcular um termo a partir da sua posição.",
+      "explanation_ru": "Правило, по которому можно вычислить член по его номеру."
+    },
+    {
+      "id": "base-fracionaria",
+      "pt": "base fracionária",
+      "ru": "дробное основание",
+      "explanation_pt": "Fração que funciona como base de uma potência.",
+      "explanation_ru": "Дробь, которую повторяют как множитель при возведении в степень."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "sequencia-decrescente",
+      "pt": "sequência decrescente",
+      "ru": "убывающая последовательность",
+      "explanation_pt": "Sequência em que cada termo é menor do que o anterior.",
+      "explanation_ru": "Последовательность, в которой каждый следующий член меньше предыдущего."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A sequência começa em 1 e cada termo seguinte é metade do anterior. Qual é o quinto termo?",
+      "prompt_ru": "Последовательность начинается с 1, а каждый следующий член вдвое меньше предыдущего. Какой член пятый?",
+      "options": [
+        "1/8",
+        "1/16",
+        "1/32"
+      ],
+      "answer": 1,
+      "explanation": "Do primeiro ao quinto termo há quatro passos: (1/2)⁴ = 1/16.",
+      "explanation_ru": "От первого до пятого члена четыре шага: (1/2)⁴ = 1/16."
+    },
+    {
+      "prompt": "O primeiro termo é 1/4 e soma-se 1/2 a cada passo. Qual é o quarto termo?",
+      "prompt_ru": "Первый член — 1/4. На каждом шаге прибавляют 1/2. Какой член четвёртый?",
+      "options": [
+        "7/4",
+        "5/4",
+        "4/4"
+      ],
+      "answer": 0,
+      "explanation": "Somamos três meios a 1/4: 1/4 + 6/4 = 7/4.",
+      "explanation_ru": "Прибавляем три половины: 1/4 + 6/4 = 7/4."
+    },
+    {
+      "prompt": "Qual destes números não aparece na sequência 1, 1/2, 1/4, 1/8, … obtida por sucessivas metades?",
+      "prompt_ru": "Какого числа нет в последовательности 1, 1/2, 1/4, 1/8, …, где каждый следующий член вдвое меньше?",
+      "options": [
+        "1/8",
+        "1/16",
+        "3/8"
+      ],
+      "answer": 2,
+      "explanation": "3/8 fica entre 1/2 e 1/4. A sequência passa diretamente de 1/2 para 1/4.",
+      "explanation_ru": "3/8 находится между 1/2 и 1/4, а в последовательности сразу после 1/2 идёт 1/4."
+    },
+    {
+      "prompt": "Qual é a regra para passar de um termo ao seguinte em 1/2, 3/2, 9/2, 27/2, …?",
+      "prompt_ru": "Как получить следующий член из предыдущего в последовательности 1/2, 3/2, 9/2, 27/2, …?",
+      "options": [
+        "Somar 1.",
+        "Multiplicar por 3.",
+        "Dividir por 3."
+      ],
+      "answer": 1,
+      "explanation": "Cada termo é o triplo do anterior.",
+      "explanation_ru": "Каждый член в три раза больше предыдущего.",
+      "options_ru": [
+        "Прибавить 1.",
+        "Умножить на 3.",
+        "Разделить на 3."
+      ]
+    }
+  ]
+}
