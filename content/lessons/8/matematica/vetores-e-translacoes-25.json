@@ -1,0 +1,79 @@
+{
+  "id": "MAT8.05.03",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Vetores, translações e composição",
+  "intro": "Um vetor (3; −2) desloca três unidades para a direita e duas para baixo. Ao transladar uma figura, aplica o mesmo vetor a cada vértice e liga as imagens na ordem original. A translação preserva distâncias e ângulos. Compor duas translações corresponde a somar os vetores: (3; −2) + (−1; 4) = (2; 2). Também podes representar a soma com setas consecutivas, ligando a origem da primeira à extremidade da segunda.",
+  "intro_ru": "Вектор (3; −2) задаёт сдвиг на три единицы вправо и две вниз. При параллельном переносе примени один вектор ко всем вершинам и соедини образы в исходном порядке. Длины и углы сохраняются. Два последовательных переноса равны переносу на сумму векторов: (3; −2) + (−1; 4) = (2; 2). На рисунке сумму можно построить, приложив начало второй стрелки к концу первой.",
+  "vocabulary": [
+    {
+      "id": "mat8-vetores-e-translacoes-25-termo",
+      "pt": "Vetor",
+      "ru": "вектор",
+      "explanation_pt": "Deslocamento caracterizado por direção, sentido e comprimento.",
+      "explanation_ru": "Перемещение, заданное направлением и длиной."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a imagem de A(1; 4) pela translação de vetor (3; −2)?",
+      "prompt_ru": "Куда перейдёт A(1; 4) при переносе на вектор (3; −2)?",
+      "options": [
+        "(4; 2)",
+        "(−2; 6)",
+        "(2; 7)"
+      ],
+      "answer": 0,
+      "explanation": "Soma as componentes às coordenadas: (1 + 3; 4 − 2).",
+      "explanation_ru": "Прибавляем координаты вектора: (1 + 3; 4 − 2)."
+    },
+    {
+      "prompt": "Quanto vale (−2; 5) + (3; −1)?",
+      "prompt_ru": "Чему равно (−2; 5) + (3; −1)?",
+      "options": [
+        "(−5; 6)",
+        "(−6; −5)",
+        "(1; 4)"
+      ],
+      "answer": 2,
+      "explanation": "Somamos horizontal com horizontal e vertical com vertical.",
+      "explanation_ru": "Складываем соответствующие координаты."
+    },
+    {
+      "prompt": "Que vetor desfaz a translação pelo vetor (4; −2)?",
+      "prompt_ru": "Какой вектор отменяет перенос на (4; −2)?",
+      "options": [
+        "(4; 2)",
+        "(−4; 2)",
+        "(−4; −2)"
+      ],
+      "answer": 1,
+      "explanation": "A soma dos vetores tem de ser (0; 0).",
+      "explanation_ru": "Сумма векторов должна равняться (0; 0)."
+    }
+  ],
+  "practice": {
+    "title": "Constrói duas translações",
+    "title_ru": "Построй два переноса",
+    "steps": [
+      {
+        "pt": "Desenha A(1; 1), B(3; 1) e C(1; 3). Aplica (2; −1) e depois (−1; 3) a cada vértice. Compara com a construção direta usando a soma dos vetores.",
+        "ru": "Начерти A(1; 1), B(3; 1) и C(1; 3). К каждой вершине примени перенос (2; −1), затем (−1; 3). Сравни с одним переносом на сумму векторов."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Coordenada x da imagem final de B",
+        "label_ru": "Координата x итогового образа B",
+        "value": 4
+      },
+      {
+        "label": "Coordenada y da imagem final de B",
+        "label_ru": "Координата y итогового образа B",
+        "value": 3
+      }
+    ],
+    "answer": "O vetor soma é (1; 2). As imagens são A′(2; 3), B′(4; 3) e C′(2; 5).",
+    "answer_ru": "Сумма векторов — (1; 2). Образы: A′(2; 3), B′(4; 3), C′(2; 5)."
+  }
+}

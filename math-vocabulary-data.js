@@ -3316,3 +3316,171 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "teorema-de-pitagoras-23",
+    "title": "Teorema de Pitágoras: demonstração e aplicações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=55",
+      "target": "Teorema de Pitágoras: demonstração e aplicações"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "area-de-poligonos-regulares-24",
+    "title": "Área de polígonos regulares",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=56",
+      "target": "Área de polígonos regulares"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "vetores-e-translacoes-25",
+    "title": "Vetores, translações e composição",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=56",
+      "target": "Vetores, translações e composição"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "frisos-simetrias-e-reflexao-deslizante-26",
+    "title": "Frisos e reflexão deslizante",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=57",
+      "target": "Frisos e reflexão deslizante"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "planificacoes-cilindro-e-cone-27",
+    "title": "Planificações e áreas do cilindro e do cone",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=57",
+      "target": "Planificações e áreas do cilindro e do cone"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "areas-e-volumes-de-solidos-28",
+    "title": "Áreas e volumes de pirâmides, cones e sólidos compostos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=58",
+      "target": "Áreas e volumes de pirâmides, cones e sólidos compostos"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "esfera-area-e-volume-29",
+    "title": "Esfera: área, volume e composição",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=58",
+      "target": "Esfera: área, volume e composição"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat8-teorema-de-pitagoras-23-termo": {
+    "pt": "Hipotenusa",
+    "ru": "гипотенуза",
+    "explanation_pt": "Lado oposto ao ângulo reto num triângulo retângulo.",
+    "explanation_ru": "Сторона прямоугольного треугольника напротив прямого угла."
+  },
+  "mat8-area-de-poligonos-regulares-24-termo": {
+    "pt": "Apótema",
+    "ru": "апофема",
+    "explanation_pt": "Distância perpendicular do centro de um polígono regular a um dos seus lados.",
+    "explanation_ru": "Перпендикулярное расстояние от центра правильного многоугольника до его стороны."
+  },
+  "mat8-vetores-e-translacoes-25-termo": {
+    "pt": "Vetor",
+    "ru": "вектор",
+    "explanation_pt": "Deslocamento caracterizado por direção, sentido e comprimento.",
+    "explanation_ru": "Перемещение, заданное направлением и длиной."
+  },
+  "mat8-frisos-simetrias-e-reflexao-deslizante-26-termo": {
+    "pt": "Reflexão deslizante",
+    "ru": "скользящее отражение",
+    "explanation_pt": "Composição de uma reflexão numa reta com uma translação paralela a essa reta.",
+    "explanation_ru": "Сочетание отражения относительно прямой и переноса вдоль неё."
+  },
+  "mat8-planificacoes-cilindro-e-cone-27-termo": {
+    "pt": "Geratriz do cone",
+    "ru": "образующая конуса",
+    "explanation_pt": "Segmento que liga o vértice a um ponto da circunferência da base, pela superfície lateral.",
+    "explanation_ru": "Отрезок от вершины до точки окружности основания, лежащий на боковой поверхности."
+  },
+  "mat8-areas-e-volumes-de-solidos-28-termo": {
+    "pt": "Volume da pirâmide",
+    "ru": "объём пирамиды",
+    "explanation_pt": "Um terço do produto da área da base pela altura perpendicular.",
+    "explanation_ru": "Одна треть произведения площади основания на высоту, перпендикулярную основанию."
+  },
+  "mat8-esfera-area-e-volume-29-termo": {
+    "pt": "Esfera",
+    "ru": "сфера и шар",
+    "explanation_pt": "Sólido limitado pelos pontos à mesma distância do seu centro; essa distância é o raio.",
+    "explanation_ru": "Шар ограничен сферой, все точки которой находятся на одном расстоянии от центра. Это расстояние — радиус."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT8.05.01": {
+    "title": "Teorema de Pitágoras: demonstração e aplicações",
+    "url": "#aula/8/matematica/teorema-de-pitagoras-23",
+    "terms": [
+      "mat8-teorema-de-pitagoras-23-termo"
+    ]
+  },
+  "MAT8.05.02": {
+    "title": "Área de polígonos regulares",
+    "url": "#aula/8/matematica/area-de-poligonos-regulares-24",
+    "terms": [
+      "mat8-area-de-poligonos-regulares-24-termo"
+    ]
+  },
+  "MAT8.05.03": {
+    "title": "Vetores, translações e composição",
+    "url": "#aula/8/matematica/vetores-e-translacoes-25",
+    "terms": [
+      "mat8-vetores-e-translacoes-25-termo"
+    ]
+  },
+  "MAT8.05.04": {
+    "title": "Frisos e reflexão deslizante",
+    "url": "#aula/8/matematica/frisos-simetrias-e-reflexao-deslizante-26",
+    "terms": [
+      "mat8-frisos-simetrias-e-reflexao-deslizante-26-termo"
+    ]
+  },
+  "MAT8.05.05": {
+    "title": "Planificações e áreas do cilindro e do cone",
+    "url": "#aula/8/matematica/planificacoes-cilindro-e-cone-27",
+    "terms": [
+      "mat8-planificacoes-cilindro-e-cone-27-termo"
+    ]
+  },
+  "MAT8.05.06": {
+    "title": "Áreas e volumes de pirâmides, cones e sólidos compostos",
+    "url": "#aula/8/matematica/areas-e-volumes-de-solidos-28",
+    "terms": [
+      "mat8-areas-e-volumes-de-solidos-28-termo"
+    ]
+  },
+  "MAT8.05.07": {
+    "title": "Esfera: área, volume e composição",
+    "url": "#aula/8/matematica/esfera-area-e-volume-29",
+    "terms": [
+      "mat8-esfera-area-e-volume-29-termo"
+    ]
+  }
+});

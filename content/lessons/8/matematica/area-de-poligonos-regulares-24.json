@@ -1,0 +1,60 @@
+{
+  "id": "MAT8.05.02",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Área de polígonos regulares",
+  "intro": "Liga o centro de um polígono regular aos seus vértices. Obténs triângulos congruentes, cada um com base igual a um lado e altura igual ao apótema a. A soma das bases é o perímetro P, por isso A = P × a ÷ 2. Num hexágono regular de lado 4 cm, os triângulos centrais são equiláteros. Metade de um deles tem hipotenusa 4 cm e um cateto de 2 cm: pelo teorema de Pitágoras, a = √12 cm.",
+  "intro_ru": "Соедини центр правильного многоугольника с вершинами. Получатся равные треугольники: основание каждого равно стороне, а высота — апофеме a. Сумма оснований равна периметру P, поэтому A = P × a ÷ 2. У правильного шестиугольника со стороной 4 см центральные треугольники равносторонние. Половина такого треугольника имеет гипотенузу 4 см и катет 2 см, так что по теореме Пифагора a = √12 см.",
+  "figure": {
+    "image": "assets/math/mat8-area-de-poligonos-regulares-24.svg",
+    "alt": "Hexágono regular dividido em seis triângulos. Um apótema vai do centro ao meio de um lado.",
+    "alt_ru": "Правильный шестиугольник разделён на шесть треугольников. Апофема идёт от центра к середине стороны."
+  },
+  "vocabulary": [
+    {
+      "id": "mat8-area-de-poligonos-regulares-24-termo",
+      "pt": "Apótema",
+      "ru": "апофема",
+      "explanation_pt": "Distância perpendicular do centro de um polígono regular a um dos seus lados.",
+      "explanation_ru": "Перпендикулярное расстояние от центра правильного многоугольника до его стороны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a área de um polígono regular com perímetro 30 cm e apótema 4 cm?",
+      "prompt_ru": "Чему равна площадь правильного многоугольника с периметром 30 см и апофемой 4 см?",
+      "options": [
+        "34 cm²",
+        "60 cm²",
+        "120 cm²"
+      ],
+      "answer": 1,
+      "explanation": "A = 30 × 4 ÷ 2 = 60 cm².",
+      "explanation_ru": "A = 30 × 4 ÷ 2 = 60 см²."
+    },
+    {
+      "prompt": "Num hexágono regular de lado 4 cm, qual é a expressão para o apótema?",
+      "prompt_ru": "Как найти апофему правильного шестиугольника со стороной 4 см?",
+      "options": [
+        "√(4² − 2²)",
+        "√(4² + 2²)",
+        "4 − 2"
+      ],
+      "answer": 0,
+      "explanation": "Na metade do triângulo equilátero, 4 é hipotenusa e 2 é um cateto.",
+      "explanation_ru": "В половине равностороннего треугольника 4 — гипотенуза, а 2 — катет."
+    },
+    {
+      "prompt": "Num quadrado de lado 8 m, quanto mede o apótema?",
+      "prompt_ru": "Чему равна апофема квадрата со стороной 8 м?",
+      "options": [
+        "2 m",
+        "8 m",
+        "4 m"
+      ],
+      "answer": 2,
+      "explanation": "Do centro ao meio de um lado percorre-se metade do lado.",
+      "explanation_ru": "От центра до середины стороны по перпендикуляру — половина стороны."
+    }
+  ]
+}

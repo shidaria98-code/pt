@@ -1,0 +1,84 @@
+{
+  "id": "MAT8.05.05",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Planificações e áreas do cilindro e do cone",
+  "intro": "A planificação de um cilindro reto é composta por dois círculos e um retângulo. O retângulo tem lados 2πr e h: a área lateral é 2πrh. Num cone reto, a superfície lateral abre num setor de raio g, a geratriz. O arco precisa de medir 2πr para coincidir com a base, então o setor ocupa a fração r/g do círculo de raio g. A área lateral é πrg; acrescenta πr² para a área total. Para determinar g, usa g² = r² + h².",
+  "intro_ru": "Развёртка прямого цилиндра состоит из двух кругов и прямоугольника со сторонами 2πr и h. Боковая площадь равна 2πrh. Боковая поверхность прямого конуса разворачивается в сектор радиуса g, где g — образующая. Длина дуги сектора равна 2πr, поэтому сектор занимает долю r/g от круга радиуса g. Боковая площадь равна πrg, а для полной прибавь πr². Образующую можно найти по g² = r² + h².",
+  "figure": {
+    "image": "assets/math/mat8-planificacoes-cilindro-e-cone-27.svg",
+    "alt": "Um cilindro abre num retângulo e dois círculos; um cone abre num setor circular e um círculo.",
+    "alt_ru": "Развёртка цилиндра — прямоугольник и два круга. Развёртка конуса — круговой сектор и круг."
+  },
+  "vocabulary": [
+    {
+      "id": "mat8-planificacoes-cilindro-e-cone-27-termo",
+      "pt": "Geratriz do cone",
+      "ru": "образующая конуса",
+      "explanation_pt": "Segmento que liga o vértice a um ponto da circunferência da base, pela superfície lateral.",
+      "explanation_ru": "Отрезок от вершины до точки окружности основания, лежащий на боковой поверхности."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o comprimento do retângulo lateral de um cilindro com r = 3 cm?",
+      "prompt_ru": "Чему равна длина прямоугольника боковой поверхности цилиндра с r = 3 см?",
+      "options": [
+        "3π cm",
+        "6π cm",
+        "9π cm"
+      ],
+      "answer": 1,
+      "explanation": "O comprimento coincide com o perímetro da base: 2π × 3.",
+      "explanation_ru": "Длина равна длине окружности основания: 2π × 3."
+    },
+    {
+      "prompt": "Num cone com r = 3 cm e g = 6 cm, qual é o ângulo do setor lateral?",
+      "prompt_ru": "У конуса r = 3 см и g = 6 см. Каков угол сектора боковой поверхности?",
+      "options": [
+        "90°",
+        "360°",
+        "180°"
+      ],
+      "answer": 2,
+      "explanation": "O setor tem a fração r/g = 1/2 de uma volta.",
+      "explanation_ru": "Сектор занимает r/g = 1/2 полного оборота."
+    },
+    {
+      "prompt": "Qual é a área total de um cone com r = 3 cm e g = 5 cm?",
+      "prompt_ru": "Чему равна полная площадь поверхности конуса с r = 3 см и g = 5 см?",
+      "options": [
+        "24π cm²",
+        "15π cm²",
+        "40π cm²"
+      ],
+      "answer": 0,
+      "explanation": "Área lateral 15π mais base 9π, em centímetros quadrados.",
+      "explanation_ru": "Боковая площадь 15π плюс площадь основания 9π в квадратных сантиметрах."
+    }
+  ],
+  "practice": {
+    "title": "Constrói duas planificações",
+    "title_ru": "Построй две развёртки",
+    "steps": [
+      {
+        "pt": "Para um cilindro de raio 2 cm e altura 5 cm, desenha dois círculos e um retângulo de altura 5 cm e comprimento aproximado 12,56 cm. Para um cone com raio 2 cm e geratriz 4 cm, desenha um setor com raio 4 cm e um círculo de raio 2 cm. Verifica a montagem com papel.",
+        "ru": "Для цилиндра с r = 2 см и h = 5 см начерти два круга и прямоугольник высотой 5 см и длиной около 12,56 см. Для конуса с радиусом 2 см и образующей 4 см начерти сектор радиуса 4 см и круг радиуса 2 см. Проверь развёртки, сложив бумагу."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Comprimento do retângulo (cm), com π ≈ 3,14",
+        "label_ru": "Длина прямоугольника (см) при π ≈ 3,14",
+        "value": 12.56
+      },
+      {
+        "label": "Ângulo do setor do cone (°)",
+        "label_ru": "Угол сектора конуса (°)",
+        "value": 180
+      }
+    ],
+    "answer": "O retângulo tem comprimento 2 × 3,14 × 2 = 12,56 cm. O setor é metade do círculo, pois 2 ÷ 4 = 1/2.",
+    "answer_ru": "Длина прямоугольника 2 × 3,14 × 2 = 12,56 см. Сектор занимает половину круга, поскольку 2 ÷ 4 = 1/2."
+  }
+}
