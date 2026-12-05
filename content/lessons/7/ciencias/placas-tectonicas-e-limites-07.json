@@ -7,13 +7,20 @@
       "blocks": [
         "A litosfera rígida inclui a crosta e a parte superior rígida do manto. A astenosfera, abaixo, é maioritariamente sólida e deforma-se lentamente. Num limite divergente, as placas afastam-se e forma-se litosfera oceânica junto ao rifte. Num convergente pode ocorrer subducção, ou colisão continental com formação de montanhas. Num transformante as placas deslizam lateralmente. À escala global, a criação de litosfera oceânica é compensada pelo seu consumo em zonas de subducção."
       ]
+    },
+    {
+      "title": "Convecção no manto",
+      "blocks": [
+        "O interior da Terra transfere calor. Em intervalos de milhões de anos, material relativamente quente e menos denso pode subir e material mais frio e denso pode afundar. É convecção num manto maioritariamente sólido. O movimento das placas e o do manto estão ligados; uma placa oceânica fria e densa também pode puxar o resto da placa ao afundar numa zona de subducção."
+      ]
     }
   ],
-  "supportRu": "Жёсткая литосфера включает кору и жёсткую верхнюю часть мантии. Ниже находится преимущественно твёрдая астеносфера, способная медленно деформироваться. При расхождении возникает новая океаническая литосфера. При сближении одна плита может погружаться под другую, а столкновение континентов образует горы. На трансформной границе плиты скользят вдоль друг друга. В глобальном масштабе образование океанической литосферы компенсируется её погружением.",
+  "supportRu": "Жёсткая литосфера включает кору и жёсткую верхнюю часть мантии. Ниже находится преимущественно твёрдая астеносфера, способная медленно деформироваться. При расхождении возникает новая океаническая литосфера. При сближении одна плита может погружаться под другую, а столкновение континентов образует горы. На трансформной границе плиты скользят вдоль друг друга. В глобальном масштабе образование океанической литосферы компенсируется её погружением.\n\nМантия в основном твёрдая, но за миллионы лет её вещество может медленно перемещаться. Более тёплое и менее плотное вещество способно подниматься, а более холодное и плотное — опускаться. Конвекция связана с движением плит. Холодная океаническая плита при погружении может тянуть за собой остальную плиту.",
   "terms": [
     "science.cn7-07-1",
     "science.cn7-07-2",
-    "science.cn7-07-3"
+    "science.cn7-07-3",
+    "science.cn7-conveccao-manto"
   ],
   "activities": [
     {
@@ -59,6 +66,29 @@
           "explanation": "As placas deslizam lateralmente ao longo do limite.",
           "explanation_ru": "Плиты скользят вдоль границы.",
           "term": "science.cn7-07-2"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "prompt": "Interpreta as evidências e escolhe a resposta.",
+      "prompt_ru": "Изучи данные и выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que ajuda uma placa oceânica fria a afundar?",
+          "prompt_ru": "Что способствует погружению холодной океанической плиты?",
+          "options": [
+            "Maior densidade",
+            "Menor densidade",
+            "Fusão de todo o manto"
+          ],
+          "answers": [
+            "Maior densidade"
+          ],
+          "explanation": "O material frio e relativamente denso tende a afundar.",
+          "explanation_ru": "Холодное и более плотное вещество склонно опускаться.",
+          "term": "science.cn7-conveccao-manto"
         }
       ]
     }

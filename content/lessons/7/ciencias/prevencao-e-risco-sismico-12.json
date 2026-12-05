@@ -7,12 +7,25 @@
       "blocks": [
         "Duas localidades com perigo sísmico semelhante podem ter riscos diferentes se os edifícios e a exposição forem diferentes. Antes de um sismo, identifica no plano da escola locais de proteção e pontos de encontro e discute como fixar mobiliário alto. Durante um exercício, segue as instruções da escola e as orientações da Proteção Civil. Depois, compara o que correu bem e o que precisa de ser melhorado. Pesquisa a campanha A Terra Treme e verifica a origem e data do material consultado."
       ]
+    },
+    {
+      "title": "Do sismo submarino ao tsunami",
+      "blocks": [
+        "Um sismo submarino pode deslocar verticalmente o fundo marinho e mover uma grande massa de água. As ondas atravessam o oceano e, em zonas pouco profundas, podem abrandar e ganhar altura. Nem todos os sismos submarinos originam tsunamis."
+      ]
+    },
+    {
+      "title": "Lê o mapa oficial de Cascais",
+      "blocks": [
+        "Na página municipal, abre os pontos de encontro e o mapa de suscetibilidade no GeoCascais. Escolhe um ponto inicial junto à costa. Marca um ponto seguro e descreve como seguirias a sinalização oficial para sair da zona exposta. Compara a tua escolha com as indicações municipais. Consulta também o que fazer antes, durante e depois do alerta."
+      ]
     }
   ],
-  "supportRu": "Два города с похожей сейсмической опасностью могут иметь разный риск из-за качества зданий и количества людей или объектов в зоне воздействия. До землетрясения найди на плане школы безопасные места и точки сбора и обсуди крепление высокой мебели. На тренировке следуй школьному плану и указаниям гражданской защиты. После обсуди, что сработало и что улучшить.",
+  "supportRu": "Два города с похожей сейсмической опасностью могут иметь разный риск из-за качества зданий и количества людей или объектов в зоне воздействия. До землетрясения найди на плане школы безопасные места и точки сбора и обсуди крепление высокой мебели. На тренировке следуй школьному плану и указаниям гражданской защиты. После обсуди, что сработало и что улучшить.\n\nПодводное землетрясение может сдвинуть морское дно вверх или вниз и привести в движение большую массу воды. У берега волны могут замедлиться и стать выше. Цунами возникает лишь при некоторых подводных землетрясениях. На сайте Кашкайша открой карту зон риска и отмеченные точки сбора. Выбери точку на побережье и проследи по официальным указателям путь к безопасному месту.",
   "terms": [
     "science.cn7-12-1",
-    "science.cn7-12-2"
+    "science.cn7-12-2",
+    "science.cn7-tsunami"
   ],
   "activities": [
     {
@@ -60,12 +73,55 @@
           "term": "science.cn7-12-2"
         }
       ]
+    },
+    {
+      "id": "V02",
+      "prompt": "Interpreta as evidências e escolhe a resposta.",
+      "prompt_ru": "Изучи данные и выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fenómeno pode iniciar um tsunami após um sismo submarino?",
+          "prompt_ru": "Какое явление может вызвать цунами после подводного землетрясения?",
+          "options": [
+            "Deslocamento vertical do fundo que põe a água em movimento",
+            "Arrefecimento de uma amostra de granito",
+            "Evaporação lenta à superfície do mar"
+          ],
+          "answers": [
+            "Deslocamento vertical do fundo que põe a água em movimento"
+          ],
+          "explanation": "A deformação brusca do fundo pode deslocar uma grande massa de água.",
+          "explanation_ru": "Резкое смещение дна может привести в движение большую массу воды.",
+          "term": "science.cn7-tsunami"
+        },
+        {
+          "id": "p2",
+          "prompt": "No exercício, onde deves confirmar o ponto de encontro?",
+          "prompt_ru": "Где в учебном упражнении нужно проверить точку сбора?",
+          "options": [
+            "Num comentário sem fonte",
+            "No mapa e na sinalização oficiais",
+            "No ponto mais perto da água"
+          ],
+          "answers": [
+            "No mapa e na sinalização oficiais"
+          ],
+          "explanation": "O município identifica locais seguros e orientações para a costa.",
+          "explanation_ru": "Муниципалитет указывает безопасные места и порядок действий для побережья.",
+          "term": "science.cn7-tsunami"
+        }
+      ]
     }
   ],
   "references": [
     {
       "title": "A Terra Treme · Proteção Civil",
       "url": "https://www.aterratreme.pt/"
+    },
+    {
+      "title": "Cascais · mapa de suscetibilidade e pontos seguros",
+      "url": "https://www.cascais.pt/tsunamis"
     }
   ]
 }
