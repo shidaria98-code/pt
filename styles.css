@@ -294,3 +294,12 @@ select:hover:not(:disabled), input[type="search"]:hover { border-color: #275dc1;
 }
 
 .study-summary { display: block; color: #405877; }
+
+.study-start { background: #edf4ff; border: 1px solid #c4d7f4; border-radius: .65rem; padding: 1rem; margin: 1rem 0; }
+.study-start h3 { margin-block-start: 0; }
+.study-start button { margin: .25rem .25rem .25rem 0; }
+.study-start select { max-width: 100%; }
+.study-support { margin-block: .45rem; }
+.study-support summary { cursor: pointer; }
+.study-support p { margin-block: .35rem; }
+.topic-entry-label { font-weight: 600; margin: .3rem 0; }
