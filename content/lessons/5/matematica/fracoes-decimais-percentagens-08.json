@@ -1,0 +1,102 @@
+{
+  "id": "MAT5.01.08",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Frações, decimais e percentagens",
+  "intro": "Imagina um quadrado dividido em 100 quadradinhos iguais. Se pintares 25, pintaste 25/100 do total, ou 0,25, ou 25%. Também podes escrever 1/4, porque 1/4 = 25/100. A percentagem diz quantas partes de cada cem consideramos. Por exemplo, 50% de 20 alunos é metade da turma: 10 alunos.",
+  "intro_ru": "Представь квадрат из 100 равных клеток. 25 закрашенных клеток — это 25/100, или 0,25, или 25%. Все три записи обозначают одну и ту же долю. 50% от 20 — это половина от 20, то есть 10.",
+  "vocabulary": [
+    {
+      "id": "fracao",
+      "pt": "fração",
+      "ru": "дробь",
+      "explanation_ru": "Число, которое показывает часть целого, например 3/4.",
+      "explanation_pt": "Número que pode representar partes iguais de um todo. Por exemplo, 3/4 representa três quartos."
+    },
+    {
+      "id": "metade",
+      "pt": "metade",
+      "ru": "половина",
+      "explanation_ru": "Одна из двух равных частей целого.",
+      "explanation_pt": "Uma das duas partes iguais de um todo."
+    },
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "decimal",
+      "pt": "número decimal",
+      "ru": "десятичная дробь",
+      "explanation_pt": "Número que pode ser escrito com vírgula e um número finito de algarismos depois dela.",
+      "explanation_ru": "Число, которое можно записать с конечным количеством цифр после запятой."
+    },
+    {
+      "id": "percentagem",
+      "pt": "percentagem",
+      "ru": "процент",
+      "explanation_pt": "Forma de exprimir uma quantidade em relação a cem.",
+      "explanation_ru": "Способ записать, сколько частей приходится на сто."
+    },
+    {
+      "id": "centesima",
+      "pt": "centésima",
+      "ru": "сотая доля",
+      "explanation_pt": "Uma de cem partes iguais da unidade.",
+      "explanation_ru": "Одна из ста равных частей целого."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que decimal equivale a 25/100?",
+      "prompt_ru": "Какая десятичная дробь равна 25/100?",
+      "options": [
+        "0,025",
+        "0,25",
+        "2,5"
+      ],
+      "answer": 1,
+      "explanation": "Vinte e cinco centésimas escrevem-se 0,25.",
+      "explanation_ru": "Двадцать пять сотых записываются как 0,25."
+    },
+    {
+      "prompt": "Quanto é 1/4 em percentagem?",
+      "prompt_ru": "Сколько процентов составляет 1/4?",
+      "options": [
+        "25%",
+        "4%",
+        "40%"
+      ],
+      "answer": 0,
+      "explanation": "1/4 = 25/100, ou 25%.",
+      "explanation_ru": "1/4 = 25/100, то есть 25%."
+    },
+    {
+      "prompt": "Qual é a igualdade correta?",
+      "prompt_ru": "Какое равенство верное?",
+      "options": [
+        "3/10 = 0,03 = 30%",
+        "3/10 = 0,3 = 3%",
+        "3/10 = 0,3 = 30%"
+      ],
+      "answer": 2,
+      "explanation": "Três décimas correspondem a trinta centésimas.",
+      "explanation_ru": "Три десятых равны тридцати сотым."
+    },
+    {
+      "prompt": "Numa turma de 20 alunos, 50% vieram a pé. Quantos foram?",
+      "prompt_ru": "Из 20 учеников 50% пришли пешком. Сколько это учеников?",
+      "options": [
+        "5",
+        "10",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "50% é metade. 20 ÷ 2 = 10.",
+      "explanation_ru": "50% — половина. 20 ÷ 2 = 10."
+    }
+  ]
+}
