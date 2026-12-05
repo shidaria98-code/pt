@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.03.04",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Expressões equivalentes",
+  "intro": "Uma turma prepara dois tabuleiros iguais. Em cada um põe n cartões verdes e três azuis. Podemos contar por tabuleiros: 2(n + 3). Também podemos contar por cores: 2n + 6. As duas expressões dão o mesmo total para qualquer número de cartões verdes por tabuleiro. Por isso, são equivalentes. Para n = 4, ambas dão 14. Esta substituição confirma o exemplo; a contagem por tabuleiros e por cores explica por que funciona para todos os valores possíveis de n.",
+  "intro_ru": "На каждом из двух одинаковых подносов лежат n зелёных карточек и 3 синие. Если считать по подносам, получится 2(n + 3). Если считать по цветам, получится 2n + 6. Обе записи дают одно и то же количество при любом допустимом n. Подстановка n = 4 проверяет один случай, а подсчёт двумя способами объясняет, почему равенство верно всегда.",
+  "vocabulary": [
+    {
+      "id": "expressao-algebrica",
+      "pt": "expressão algébrica",
+      "ru": "алгебраическое выражение",
+      "explanation_pt": "Expressão que combina números, letras e operações.",
+      "explanation_ru": "Запись, в которой есть числа, буквы и математические действия."
+    },
+    {
+      "id": "variavel-algebra",
+      "pt": "variável",
+      "ru": "переменная",
+      "explanation_pt": "Letra que representa um número que pode assumir valores diferentes.",
+      "explanation_ru": "Буква, которая может принимать разные числовые значения."
+    },
+    {
+      "id": "substituicao-algebra",
+      "pt": "substituição",
+      "ru": "подстановка",
+      "explanation_pt": "Troca de uma letra por um valor na expressão.",
+      "explanation_ru": "Замена буквы её числовым значением в выражении."
+    },
+    {
+      "id": "expressoes-equivalentes",
+      "pt": "expressões equivalentes",
+      "ru": "равносильные выражения",
+      "explanation_pt": "Expressões que têm o mesmo valor para todos os valores permitidos da variável.",
+      "explanation_ru": "Выражения, значения которых совпадают при всех допустимых значениях переменной."
+    },
+    {
+      "id": "valor-permitido-algebra",
+      "pt": "valor permitido",
+      "ru": "допустимое значение",
+      "explanation_pt": "Valor que a variável pode assumir no contexto do problema.",
+      "explanation_ru": "Значение, которое переменная может принимать по смыслу задачи."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que expressão conta os cartões por cores?",
+      "prompt_ru": "Какое выражение соответствует подсчёту карточек по цветам?",
+      "options": [
+        "2n + 3",
+        "2n + 6",
+        "n + 6"
+      ],
+      "answer": 1,
+      "explanation": "Há n verdes em cada tabuleiro e 3 azuis em cada um: 2n verdes e 6 azuis.",
+      "explanation_ru": "На каждом подносе n зелёных и 3 синие карточки. Всего 2n зелёных и 6 синих."
+    },
+    {
+      "prompt": "Qual é o valor de 2(n + 3) para n = 4?",
+      "prompt_ru": "Чему равно 2(n + 3) при n = 4?",
+      "options": [
+        "14",
+        "11",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "2 × (4 + 3) = 14.",
+      "explanation_ru": "2 × (4 + 3) = 14."
+    },
+    {
+      "prompt": "Que par está sempre de acordo com o mesmo total?",
+      "prompt_ru": "Какая пара всегда даёт одинаковый результат?",
+      "options": [
+        "3(n + 2) e 3n + 2",
+        "3(n + 2) e n + 6",
+        "3(n + 2) e 3n + 6"
+      ],
+      "answer": 2,
+      "explanation": "Há três grupos de n e três grupos de 2.",
+      "explanation_ru": "Здесь три группы по n и три группы по 2."
+    },
+    {
+      "prompt": "No exemplo dos cartões, que valor não pode representar a quantidade n?",
+      "prompt_ru": "Какое значение не может обозначать количество карточек n?",
+      "options": [
+        "0",
+        "−1",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Uma quantidade de cartões pode ser zero, mas não pode ser negativa.",
+      "explanation_ru": "Карточек может быть ноль, но их количество не может быть отрицательным."
+    }
+  ]
+}
