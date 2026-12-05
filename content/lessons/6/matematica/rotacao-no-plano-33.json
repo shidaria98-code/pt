@@ -97,5 +97,57 @@
         "Меняю длины сторон пропорционально углу."
       ]
     }
-  ]
+  ],
+  "practice": {
+    "title": "Constrói o triângulo rodado",
+    "title_ru": "Построй треугольник после поворота",
+    "steps": [
+      {
+        "pt": "Em papel quadriculado, desenha os eixos e marca O(0; 0), A(2; 1), B(4; 1) e C(2; 3). Une A, B e C.",
+        "ru": "На клетчатой бумаге начерти оси и отметь O(0; 0), A(2; 1), B(4; 1) и C(2; 3). Соедини A, B и C."
+      },
+      {
+        "pt": "Com um transferidor, roda cada raio com origem em O 90° no sentido contrário ao dos ponteiros do relógio. Marca cada imagem à mesma distância de O, usando o compasso. Liga A′, B′ e C′.",
+        "ru": "С транспортиром поверни каждый луч из O на 90° против часовой стрелки. Циркулем отложи то же расстояние от O и отметь образ каждой вершины. Соедини A′, B′ и C′."
+      },
+      {
+        "pt": "Lê as coordenadas do teu desenho e verifica se os comprimentos dos lados se conservaram.",
+        "ru": "Считай координаты со своего чертежа и проверь, сохранились ли длины сторон."
+      }
+    ],
+    "fields": [
+      {
+        "label": "A′: x",
+        "label_ru": "A′: x",
+        "value": -1
+      },
+      {
+        "label": "A′: y",
+        "label_ru": "A′: y",
+        "value": 2
+      },
+      {
+        "label": "B′: x",
+        "label_ru": "B′: x",
+        "value": -1
+      },
+      {
+        "label": "B′: y",
+        "label_ru": "B′: y",
+        "value": 4
+      },
+      {
+        "label": "C′: x",
+        "label_ru": "C′: x",
+        "value": -3
+      },
+      {
+        "label": "C′: y",
+        "label_ru": "C′: y",
+        "value": 2
+      }
+    ],
+    "answer": "A′(−1; 2), B′(−1; 4), C′(−3; 2). Neste quarto de volta, (x; y) passa a (−y; x).",
+    "answer_ru": "A′(−1; 2), B′(−1; 4), C′(−3; 2). При таком повороте (x; y) переходит в (−y; x)."
+  }
 }

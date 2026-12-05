@@ -3,8 +3,8 @@
   "year": 6,
   "subject": "matematica",
   "title": "Proporcionalidade direta: da tabela à fórmula",
-  "intro": "Uma papelaria vende cadernos a 2,50 € cada, sem cobrança fixa. Na tabela, as quantidades 1, 2 e 4 correspondem a 2,50 €, 5 € e 10 €. O preço por caderno mantém-se: dividindo o preço total pelo número de cadernos, obtemos sempre 2,50. A fórmula é y = 2,50x, com x igual ao número de cadernos e y ao preço em euros. Para 6 cadernos, podes calcular 6 × 2,50 ou triplicar o preço de 2 cadernos. Se houvesse uma taxa fixa de 3 €, o preço seria y = 3 + 2,50x e duplicar a quantidade não duplicaria o preço.",
-  "intro_ru": "Тетрадь стоит 2,50 €, дополнительных сборов нет. Для 1, 2 и 4 тетрадей цена составляет 2,50 €, 5 € и 10 €. Цена за одну тетрадь постоянна. Значит, y = 2,50x, где x — количество тетрадей, а y — общая цена. Если прибавить фиксированный сбор 3 €, зависимость уже не будет прямо пропорциональной.",
+  "intro": "Uma papelaria vende cadernos a 2,50 € cada, sem cobrança fixa. Na tabela, as quantidades 1, 2 e 4 correspondem a 2,50 €, 5 € e 10 €. O preço por caderno mantém-se: dividindo o preço total pelo número de cadernos, obtemos sempre 2,50. A fórmula é y = 2,50x, com x igual ao número de cadernos e y ao preço em euros. Para 6 cadernos, podes calcular 6 × 2,50 ou triplicar o preço de 2 cadernos. Se houvesse uma taxa fixa de 3 €, o preço seria y = 3 + 2,50x e duplicar a quantidade não duplicaria o preço. No gráfico, cada par (x; y) tem uma posição: primeiro lê a quantidade no eixo horizontal e depois o preço no vertical. A reta A passa pela origem (0; 0) e representa y = 2,50x. A reta B tem a mesma inclinação, mas começa em (0; 3), porque há uma taxa fixa. Neste contexto, só os pontos com quantidade inteira de cadernos correspondem a compras possíveis.",
+  "intro_ru": "Тетрадь стоит 2,50 €, дополнительных сборов нет. Для 1, 2 и 4 тетрадей цена составляет 2,50 €, 5 € и 10 €. Цена за одну тетрадь постоянна. Значит, y = 2,50x, где x — количество тетрадей, а y — общая цена. Если прибавить фиксированный сбор 3 €, зависимость уже не будет прямо пропорциональной. На графике координаты (x; y) показывают число тетрадей по горизонтали и цену по вертикали. Прямая A проходит через начало координат (0; 0) и соответствует формуле y = 2,50x. У прямой B такой же наклон, но она начинается в точке (0; 3) из-за фиксированного сбора. Купить можно только целое число тетрадей.",
   "vocabulary": [
     {
       "id": "constante-proporcionalidade",
@@ -88,6 +88,60 @@
         "Нет: из-за фиксированного сбора при удвоении времени цена не удваивается.",
         "Да, потому что есть формула."
       ]
+    },
+    {
+      "prompt": "No gráfico, a reta B é paralela à reta A. Porque é que B não representa proporcionalidade direta?",
+      "prompt_ru": "На графике прямая B параллельна прямой A. Почему B не показывает прямую пропорциональность?",
+      "options": [
+        "B tem menos pontos marcados.",
+        "B passa por (0; 3), devido à taxa fixa.",
+        "B sobe quando aumenta a quantidade."
+      ],
+      "answer": 1,
+      "explanation": "Uma taxa fixa dá um preço diferente de zero quando a quantidade é zero.",
+      "explanation_ru": "Из-за фиксированного сбора при нулевом количестве цена не равна нулю.",
+      "options_ru": [
+        "На B отмечено меньше точек.",
+        "B проходит через (0; 3) из-за фиксированного сбора.",
+        "B поднимается с ростом количества."
+      ]
     }
-  ]
+  ],
+  "figure": {
+    "image": "assets/math/proporcionalidade-graficos.svg",
+    "alt": "Gráfico com duas retas: A passa por (0; 0), (2; 5) e (4; 10). B passa por (0; 3), (2; 8) e (4; 13). O eixo horizontal indica a quantidade de cadernos e o vertical indica o preço em euros.",
+    "alt_ru": "На графике две прямые. A проходит через (0; 0), (2; 5) и (4; 10). B проходит через (0; 3), (2; 8) и (4; 13). По горизонтали число тетрадей, по вертикали цена в евро."
+  },
+  "practice": {
+    "title": "Da tabela ao gráfico",
+    "title_ru": "От таблицы к графику",
+    "steps": [
+      {
+        "pt": "Numa terceira papelaria, um caderno custa 3 € sem taxa fixa. Faz uma tabela com 0, 1, 2, 3 e 4 cadernos e os preços correspondentes.",
+        "ru": "В третьем магазине тетрадь стоит 3 € без фиксированного сбора. Составь таблицу цен для 0, 1, 2, 3 и 4 тетрадей."
+      },
+      {
+        "pt": "Em papel quadriculado, marca os pares da tabela, com a quantidade no eixo horizontal e o preço no vertical. Traça a reta que contém os pontos.",
+        "ru": "На клетчатой бумаге отметь пары из таблицы. По горизонтали отложи число тетрадей, по вертикали — цену. Проведи прямую через точки."
+      },
+      {
+        "pt": "Lê no teu gráfico o preço de 4 cadernos e quantos cadernos custam 9 €. Introduz os valores para confirmar a leitura.",
+        "ru": "По своему графику определи цену 4 тетрадей и число тетрадей за 9 €. Введи результаты для проверки."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Preço de 4 cadernos (€)",
+        "label_ru": "Цена 4 тетрадей (€)",
+        "value": 12
+      },
+      {
+        "label": "Quantidade por 9 €",
+        "label_ru": "Число тетрадей за 9 €",
+        "value": 3
+      }
+    ],
+    "answer": "A reta passa por (0; 0), (1; 3), (2; 6), (3; 9) e (4; 12). A constante é 3 €/caderno.",
+    "answer_ru": "Прямая проходит через (0; 0), (1; 3), (2; 6), (3; 9) и (4; 12). Коэффициент равен 3 € за тетрадь."
+  }
 }
