@@ -1,0 +1,102 @@
+{
+  "id": "MAT5.01.05",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Adicionar frações",
+  "intro": "Só podemos somar diretamente partes com a mesma medida. No mesmo denominador, soma os numeradores e mantém o denominador: 2/7 + 3/7 = 5/7. Se os denominadores forem diferentes e um for múltiplo do outro, usa o maior como denominador comum. Por exemplo, 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. Num problema com medidas, confirma que as frações se referem à mesma unidade.",
+  "intro_ru": "Складывать напрямую можно только доли одинакового размера. При одинаковых знаменателях сложи числители, а знаменатель оставь. Если один знаменатель кратен другому, приведи обе дроби к большему из них: 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2.",
+  "vocabulary": [
+    {
+      "id": "denominador-comum",
+      "pt": "denominador comum",
+      "ru": "общий знаменатель",
+      "explanation_pt": "Denominador igual usado para escrever duas ou mais frações equivalentes às originais.",
+      "explanation_ru": "Одинаковый знаменатель, к которому приводят несколько дробей, сохраняя их значения."
+    },
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "numerador",
+      "pt": "numerador",
+      "ru": "числитель",
+      "explanation_ru": "Верхнее число дроби: сколько равных частей рассматриваем.",
+      "explanation_pt": "Número que fica por cima do traço da fração e indica quantas partes iguais consideramos."
+    },
+    {
+      "id": "denominador",
+      "pt": "denominador",
+      "ru": "знаменатель",
+      "explanation_ru": "Нижнее число дроби: на сколько равных частей разделено целое.",
+      "explanation_pt": "Número que fica por baixo do traço da fração e indica em quantas partes iguais dividimos a unidade."
+    },
+    {
+      "id": "adicao-fracoes",
+      "pt": "adição de frações",
+      "ru": "сложение дробей",
+      "explanation_pt": "Operação que reúne quantidades fracionárias da mesma unidade.",
+      "explanation_ru": "Действие, при котором складывают дробные количества, выраженные в одной единице."
+    },
+    {
+      "id": "multiplo-denominador",
+      "pt": "múltiplo",
+      "ru": "кратное",
+      "explanation_pt": "Número que se obtém multiplicando outro número por um número natural.",
+      "explanation_ru": "Число, которое получается при умножении другого числа на натуральное число."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Calcula 2/7 + 3/7.",
+      "prompt_ru": "Вычисли 2/7 + 3/7.",
+      "options": [
+        "5/14",
+        "5/7",
+        "6/7"
+      ],
+      "answer": 1,
+      "explanation": "As partes são sétimos. Somam-se os numeradores e mantém-se o denominador 7.",
+      "explanation_ru": "Складываем седьмые доли, поэтому знаменатель остаётся 7."
+    },
+    {
+      "prompt": "Qual igualdade ajuda a calcular 1/4 + 1/8?",
+      "prompt_ru": "Какое равенство помогает вычислить 1/4 + 1/8?",
+      "options": [
+        "1/4 = 2/8",
+        "1/4 = 1/8",
+        "1/4 = 4/8"
+      ],
+      "answer": 0,
+      "explanation": "Multiplicando ambos os termos de 1/4 por 2 obtemos 2/8.",
+      "explanation_ru": "Умножаем числитель и знаменатель 1/4 на 2 и получаем 2/8."
+    },
+    {
+      "prompt": "Calcula 1/4 + 3/8.",
+      "prompt_ru": "Вычисли 1/4 + 3/8.",
+      "options": [
+        "4/12",
+        "4/8",
+        "5/8"
+      ],
+      "answer": 2,
+      "explanation": "1/4 = 2/8. Portanto, 2/8 + 3/8 = 5/8.",
+      "explanation_ru": "1/4 = 2/8. Значит, 2/8 + 3/8 = 5/8."
+    },
+    {
+      "prompt": "A Rita juntou 1/2 litro e 3/4 de litro de água. Quanto ficou no recipiente?",
+      "prompt_ru": "Рита налила в ёмкость 1/2 литра и ещё 3/4 литра воды. Сколько получилось?",
+      "options": [
+        "4/4 L",
+        "5/4 L",
+        "4/6 L"
+      ],
+      "answer": 1,
+      "explanation": "1/2 L equivale a 2/4 L. Com mais 3/4 L, são 5/4 L.",
+      "explanation_ru": "Половина литра — это 2/4 литра. Вместе с 3/4 получаем 5/4 литра."
+    }
+  ]
+}

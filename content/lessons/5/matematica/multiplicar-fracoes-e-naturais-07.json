@@ -1,0 +1,102 @@
+{
+  "id": "MAT5.01.07",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Multiplicar frações e números naturais",
+  "intro": "Se cada copo contém 1/4 L, quatro copos contêm 4 × 1/4 L: somamos quatro quartos e obtemos 1 L. A fração também pode indicar a parte de um conjunto: para calcular 3/4 de 20, divide 20 em quatro grupos iguais de 5 e toma três desses grupos. Assim, 3/4 × 20 = 15. O contexto ajuda a decidir se procuras várias porções iguais ou uma parte de um total.",
+  "intro_ru": "Четыре стакана по 1/4 л дают 4 × 1/4 = 1 л. Дробь также может показывать, какую часть количества нужно взять: для 3/4 от 20 раздели 20 на 4 равные группы по 5 и возьми 3 группы. Получится 15.",
+  "vocabulary": [
+    {
+      "id": "fracao",
+      "pt": "fração",
+      "ru": "дробь",
+      "explanation_ru": "Число, которое показывает часть целого, например 3/4.",
+      "explanation_pt": "Número que pode representar partes iguais de um todo. Por exemplo, 3/4 representa três quartos."
+    },
+    {
+      "id": "numerador",
+      "pt": "numerador",
+      "ru": "числитель",
+      "explanation_ru": "Верхнее число дроби: сколько равных частей рассматриваем.",
+      "explanation_pt": "Número que fica por cima do traço da fração e indica quantas partes iguais consideramos."
+    },
+    {
+      "id": "denominador",
+      "pt": "denominador",
+      "ru": "знаменатель",
+      "explanation_ru": "Нижнее число дроби: на сколько равных частей разделено целое.",
+      "explanation_pt": "Número que fica por baixo do traço da fração e indica em quantas partes iguais dividimos a unidade."
+    },
+    {
+      "id": "fracao-operador",
+      "pt": "fração como operador",
+      "ru": "дробь как оператор",
+      "explanation_pt": "Uso de uma fração para determinar uma parte de uma quantidade.",
+      "explanation_ru": "Дробь показывает, какую часть заданного количества нужно найти."
+    },
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "adicao-sucessiva",
+      "pt": "adição sucessiva",
+      "ru": "повторное сложение",
+      "explanation_pt": "Soma em que se repete a mesma parcela várias vezes.",
+      "explanation_ru": "Сложение, при котором одно и то же слагаемое повторяется несколько раз."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que soma representa 3 × 2/7?",
+      "prompt_ru": "Какая сумма соответствует 3 × 2/7?",
+      "options": [
+        "2/7 + 2/7",
+        "2/7 + 2/7 + 2/7",
+        "3/7 + 3/7 + 3/7"
+      ],
+      "answer": 1,
+      "explanation": "Multiplicar por 3 significa, neste caso, repetir a parcela 2/7 três vezes.",
+      "explanation_ru": "Здесь умножение на 3 означает, что слагаемое 2/7 повторяется три раза."
+    },
+    {
+      "prompt": "Quanto é 3/4 de 20?",
+      "prompt_ru": "Чему равны 3/4 от 20?",
+      "options": [
+        "5",
+        "20",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "20 ÷ 4 = 5. Três grupos de 5 dão 15.",
+      "explanation_ru": "20 ÷ 4 = 5. Три группы по 5 дают 15."
+    },
+    {
+      "prompt": "Cada garrafa tem 2/5 L. Quanto há em três garrafas iguais?",
+      "prompt_ru": "В каждой бутылке 2/5 л. Сколько в трёх таких бутылках?",
+      "options": [
+        "6/5 L",
+        "5/5 L",
+        "6/15 L"
+      ],
+      "answer": 0,
+      "explanation": "São três parcelas de 2/5 L, ou 6/5 L.",
+      "explanation_ru": "Складываем три раза по 2/5 л и получаем 6/5 л."
+    },
+    {
+      "prompt": "Há 18 cartões. Dois terços são azuis. Quantos cartões são azuis?",
+      "prompt_ru": "Всего 18 карточек. Две трети из них синие. Сколько синих карточек?",
+      "options": [
+        "6",
+        "12",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "Divide 18 em três grupos de 6 e toma dois: 2 × 6 = 12.",
+      "explanation_ru": "Раздели 18 на три группы по 6 и возьми две: 2 × 6 = 12."
+    }
+  ]
+}

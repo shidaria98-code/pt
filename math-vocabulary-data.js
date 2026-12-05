@@ -159,3 +159,116 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "adicionar-fracoes-05",
+    "title": "Adicionar frações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=39",
+      "target": "Adicionar frações quando um denominador é múltiplo do outro"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "subtrair-fracoes-06",
+    "title": "Subtrair frações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=39",
+      "target": "Subtrair frações e interpretar o resultado num problema"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "multiplicar-fracoes-e-naturais-07",
+    "title": "Multiplicar frações e números naturais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=39",
+      "target": "Interpretar a multiplicação como adição repetida e a fração como operador"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "adicao-fracoes": {
+    "pt": "adição de frações",
+    "ru": "сложение дробей",
+    "explanation_pt": "Operação que reúne quantidades fracionárias da mesma unidade.",
+    "explanation_ru": "Действие, при котором складывают дробные количества, выраженные в одной единице."
+  },
+  "multiplo-denominador": {
+    "pt": "múltiplo",
+    "ru": "кратное",
+    "explanation_pt": "Número que se obtém multiplicando outro número por um número natural.",
+    "explanation_ru": "Число, которое получается при умножении другого числа на натуральное число."
+  },
+  "subtracao-fracoes": {
+    "pt": "subtração de frações",
+    "ru": "вычитание дробей",
+    "explanation_pt": "Operação usada para retirar ou comparar quantidades representadas por frações.",
+    "explanation_ru": "Действие, которое показывает остаток или разницу между дробными количествами."
+  },
+  "diferenca": {
+    "pt": "diferença",
+    "ru": "разность",
+    "explanation_pt": "Resultado de uma subtração.",
+    "explanation_ru": "Результат вычитания."
+  },
+  "fracao-operador": {
+    "pt": "fração como operador",
+    "ru": "дробь как оператор",
+    "explanation_pt": "Uso de uma fração para determinar uma parte de uma quantidade.",
+    "explanation_ru": "Дробь показывает, какую часть заданного количества нужно найти."
+  },
+  "produto": {
+    "pt": "produto",
+    "ru": "произведение",
+    "explanation_pt": "Resultado de uma multiplicação.",
+    "explanation_ru": "Результат умножения."
+  },
+  "adicao-sucessiva": {
+    "pt": "adição sucessiva",
+    "ru": "повторное сложение",
+    "explanation_pt": "Soma em que se repete a mesma parcela várias vezes.",
+    "explanation_ru": "Сложение, при котором одно и то же слагаемое повторяется несколько раз."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.01.05": {
+    "title": "Adicionar frações",
+    "url": "#aula/5/matematica/adicionar-fracoes-05",
+    "terms": [
+      "denominador-comum",
+      "fracoes-equivalentes",
+      "numerador",
+      "denominador",
+      "adicao-fracoes",
+      "multiplo-denominador"
+    ]
+  },
+  "MAT5.01.06": {
+    "title": "Subtrair frações",
+    "url": "#aula/5/matematica/subtrair-fracoes-06",
+    "terms": [
+      "denominador-comum",
+      "fracoes-equivalentes",
+      "subtracao-fracoes",
+      "diferenca"
+    ]
+  },
+  "MAT5.01.07": {
+    "title": "Multiplicar frações e números naturais",
+    "url": "#aula/5/matematica/multiplicar-fracoes-e-naturais-07",
+    "terms": [
+      "fracao",
+      "numerador",
+      "denominador",
+      "fracao-operador",
+      "produto",
+      "adicao-sucessiva"
+    ]
+  }
+});
