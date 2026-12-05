@@ -1,0 +1,77 @@
+{
+  "id": "MAT6.04.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Questões estatísticas e recolha de dados",
+  "intro": "A turma quer saber quanto tempo os alunos demoram a chegar à escola. A pergunta «Quanto tempo demoram os alunos da turma a chegar à escola numa manhã de aulas?» admite respostas diferentes. O tempo é uma característica quantitativa contínua: entre 10 e 11 minutos há, por exemplo, 10,5 minutos. Para comparar percursos, todos medem desde a saída de casa até à entrada na escola, na mesma manhã, e registam o tempo em minutos com a mesma precisão. Para estudar a turma, recolhe-se uma medição por aluno.",
+  "intro_ru": "Класс хочет выяснить, сколько времени ученики тратят на дорогу до школы. У разных учеников будут разные ответы. Время — непрерывная величина: между 10 и 11 минутами есть, например, 10,5 минуты. Для сравнения каждый ученик в одно и то же учебное утро измеряет время от выхода из дома до входа в школу. Все записывают по одному результату в минутах с одинаковой точностью.",
+  "vocabulary": [
+    {
+      "id": "questao-estatistica-continua",
+      "pt": "questão estatística",
+      "ru": "статистический вопрос",
+      "explanation_pt": "Pergunta que se investiga recolhendo dados que podem variar entre observações.",
+      "explanation_ru": "Вопрос, на который отвечают, собирая данные. Результаты отдельных наблюдений могут различаться."
+    },
+    {
+      "id": "dados-continuos",
+      "pt": "dados quantitativos contínuos",
+      "ru": "непрерывные количественные данные",
+      "explanation_pt": "Valores de uma medição que podem assumir qualquer valor dentro de um intervalo, mesmo que sejam registados com arredondamento.",
+      "explanation_ru": "Результаты измерения, которые могут принимать любое значение внутри промежутка, даже если их записывают с округлением."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que pergunta permite estudar uma característica contínua na turma?",
+      "prompt_ru": "Какой вопрос поможет изучить непрерывную величину в классе?",
+      "options": [
+        "Quanto tempo demora cada aluno a chegar à escola?",
+        "Quantos irmãos tem cada aluno?",
+        "Qual é o meio de transporte de cada aluno?"
+      ],
+      "answer": 0,
+      "explanation": "O tempo mede-se e pode ter valores entre dois minutos inteiros.",
+      "explanation_ru": "Время измеряют. Его значение может лежать между двумя целыми числами минут.",
+      "options_ru": [
+        "Сколько времени каждый ученик добирается до школы?",
+        "Сколько у каждого ученика братьев и сестёр?",
+        "На чём каждый ученик добирается до школы?"
+      ]
+    },
+    {
+      "prompt": "Se queremos conhecer os tempos de toda a turma, a quem devemos pedir uma medição?",
+      "prompt_ru": "Если нужны данные всего класса, у кого следует попросить результат измерения?",
+      "options": [
+        "Só aos alunos que vão a pé",
+        "A todos os alunos da turma",
+        "Apenas a quem demora mais tempo"
+      ],
+      "answer": 1,
+      "explanation": "Incluir toda a turma permite recolher dados sobre o grupo definido na pergunta.",
+      "explanation_ru": "В вопросе речь обо всём классе, поэтому собираем данные у всех учеников.",
+      "options_ru": [
+        "Только у тех, кто ходит пешком",
+        "У всех учеников класса",
+        "Только у тех, кто добирается дольше всех"
+      ]
+    },
+    {
+      "prompt": "Que instrução torna as medições comparáveis?",
+      "prompt_ru": "Какая инструкция помогает сравнивать результаты измерений?",
+      "options": [
+        "Medir só uma parte do percurso, à escolha",
+        "Misturar segundos e minutos sem indicar a unidade",
+        "Medir desde a saída de casa até à entrada na escola e registar em minutos"
+      ],
+      "answer": 2,
+      "explanation": "Usa-se o mesmo início, o mesmo fim e a mesma unidade para cada medição.",
+      "explanation_ru": "У всех измерений одинаковые правила начала и конца и одна единица измерения.",
+      "options_ru": [
+        "Измерить любой отрезок пути",
+        "Смешать секунды и минуты без указания единиц",
+        "Измерить время от выхода из дома до входа в школу и записать его в минутах"
+      ]
+    }
+  ]
+}

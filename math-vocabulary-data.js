@@ -1430,3 +1430,102 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "questoes-estatisticas-e-recolha-17",
+    "title": "Questões estatísticas e recolha de dados",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=44",
+      "target": "Formular uma questão sobre uma característica contínua e planear a recolha de dados"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "dados-continuos-em-classes-18",
+    "title": "Dados contínuos em classes",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=45",
+      "target": "Organizar medições em intervalos de igual amplitude"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "tabelas-de-frequencias-por-classes-19",
+    "title": "Tabelas de frequências por classes",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=46",
+      "target": "Construir e verificar tabelas com frequências absolutas e relativas por classes"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "questao-estatistica-continua": {
+    "pt": "questão estatística",
+    "ru": "статистический вопрос",
+    "explanation_pt": "Pergunta que se investiga recolhendo dados que podem variar entre observações.",
+    "explanation_ru": "Вопрос, на который отвечают, собирая данные. Результаты отдельных наблюдений могут различаться."
+  },
+  "dados-continuos": {
+    "pt": "dados quantitativos contínuos",
+    "ru": "непрерывные количественные данные",
+    "explanation_pt": "Valores de uma medição que podem assumir qualquer valor dentro de um intervalo, mesmo que sejam registados com arredondamento.",
+    "explanation_ru": "Результаты измерения, которые могут принимать любое значение внутри промежутка, даже если их записывают с округлением."
+  },
+  "classe-dados": {
+    "pt": "classe de dados",
+    "ru": "интервал группировки",
+    "explanation_pt": "Intervalo que reúne valores para facilitar a leitura dos dados.",
+    "explanation_ru": "Промежуток, в который объединяют значения, чтобы данные было легче читать."
+  },
+  "amplitude-classe": {
+    "pt": "amplitude de uma classe",
+    "ru": "ширина интервала",
+    "explanation_pt": "Diferença entre o limite superior e o limite inferior de uma classe.",
+    "explanation_ru": "Разность между верхней и нижней границами интервала."
+  },
+  "frequencia-absoluta-classe": {
+    "pt": "frequência absoluta de uma classe",
+    "ru": "абсолютная частота интервала",
+    "explanation_pt": "Número de observações com valores que pertencem à classe.",
+    "explanation_ru": "Число наблюдений, значения которых попали в интервал."
+  },
+  "frequencia-relativa-classe": {
+    "pt": "frequência relativa de uma classe",
+    "ru": "относительная частота интервала",
+    "explanation_pt": "Frequência absoluta da classe dividida pelo número total de observações. Pode ser expressa como percentagem.",
+    "explanation_ru": "Доля наблюдений в интервале. Чтобы её найти, делим число наблюдений в интервале на общее число наблюдений."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.04.01": {
+    "title": "Questões estatísticas e recolha de dados",
+    "url": "#aula/6/matematica/questoes-estatisticas-e-recolha-17",
+    "terms": [
+      "questao-estatistica-continua",
+      "dados-continuos"
+    ]
+  },
+  "MAT6.04.02": {
+    "title": "Dados contínuos em classes",
+    "url": "#aula/6/matematica/dados-continuos-em-classes-18",
+    "terms": [
+      "dados-continuos",
+      "classe-dados",
+      "amplitude-classe"
+    ]
+  },
+  "MAT6.04.03": {
+    "title": "Tabelas de frequências por classes",
+    "url": "#aula/6/matematica/tabelas-de-frequencias-por-classes-19",
+    "terms": [
+      "frequencia-absoluta-classe",
+      "frequencia-relativa-classe",
+      "classe-dados"
+    ]
+  }
+});
