@@ -2989,3 +2989,131 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.07.01",
+    "slug": "biodiversidade-e-habitats-19",
+    "title": "Biodiversidade: quem vive onde?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Caracterizar a biodiversidade e relacionar flora e fauna em diferentes habitats"
+    }
+  },
+  {
+    "id": "CN5.07.02",
+    "slug": "especies-invasoras-20",
+    "title": "Espécies exóticas e invasoras",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Distinguir espécies autóctones, exóticas e invasoras e reconhecer efeitos locais"
+    }
+  },
+  {
+    "id": "CN5.07.03",
+    "slug": "areas-protegidas-e-geodiversidade-21",
+    "title": "Áreas protegidas: conservar seres vivos e paisagens",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Relacionar ações humanas e conservação da biodiversidade e da geodiversidade"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.flora": {
+    "pt": "Flora",
+    "ru": "Флора",
+    "explanation_pt": "Conjunto das plantas de uma área.",
+    "explanation_ru": "Все растения, которые встречаются на определённой территории."
+  },
+  "science.fauna": {
+    "pt": "Fauna",
+    "ru": "Фауна",
+    "explanation_pt": "Conjunto dos animais de uma área.",
+    "explanation_ru": "Все животные, которые встречаются на определённой территории."
+  },
+  "science.abrigo": {
+    "pt": "Abrigo",
+    "ru": "Укрытие",
+    "explanation_pt": "Local onde um organismo pode encontrar proteção.",
+    "explanation_ru": "Место, где организм может укрыться и найти защиту."
+  },
+  "science.especie-exotica": {
+    "pt": "Espécie exótica",
+    "ru": "Чужеродный вид",
+    "explanation_pt": "Espécie introduzida por ação humana numa área fora da sua distribuição natural.",
+    "explanation_ru": "Вид, который оказался за пределами естественной области распространения из-за действий человека."
+  },
+  "science.especie-invasora": {
+    "pt": "Espécie exótica invasora",
+    "ru": "Инвазивный чужеродный вид",
+    "explanation_pt": "Espécie exótica que se espalha e causa impactos negativos no ambiente.",
+    "explanation_ru": "Чужеродный вид, который распространяется и наносит вред окружающей среде."
+  },
+  "science.area-protegida": {
+    "pt": "Área protegida",
+    "ru": "Охраняемая природная территория",
+    "explanation_pt": "Espaço onde se aplicam medidas de conservação da natureza e dos seus valores naturais.",
+    "explanation_ru": "Территория, на которой действуют меры по охране природных объектов и живых организмов."
+  },
+  "science.geodiversidade": {
+    "pt": "Geodiversidade",
+    "ru": "Геологическое разнообразие",
+    "explanation_pt": "Variedade de rochas, minerais, solos e formas do relevo.",
+    "explanation_ru": "Разнообразие горных пород, минералов, почв и форм рельефа."
+  },
+  "science.calcario": {
+    "pt": "Calcário",
+    "ru": "Известняк",
+    "explanation_pt": "Rocha sedimentar em que predomina o carbonato de cálcio.",
+    "explanation_ru": "Осадочная горная порода, состоящая преимущественно из карбоната кальция."
+  },
+  "science.conservacao-natureza": {
+    "pt": "Conservação da natureza",
+    "ru": "Охрана природы",
+    "explanation_pt": "Ações que procuram manter ou recuperar espécies, habitats e outros valores naturais.",
+    "explanation_ru": "Действия, которые помогают сохранять или восстанавливать виды, места их обитания и другие природные объекты."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.07.01": {
+    "title": "Biodiversidade: quem vive onde?",
+    "url": "#aula/5/ciencias/biodiversidade-e-habitats-19",
+    "terms": [
+      "science.flora",
+      "science.fauna",
+      "science.abrigo",
+      "science.biodiversidade",
+      "science.polinizacao"
+    ]
+  },
+  "CN5.07.02": {
+    "title": "Espécies exóticas e invasoras",
+    "url": "#aula/5/ciencias/especies-invasoras-20",
+    "terms": [
+      "science.especie-exotica",
+      "science.especie-invasora",
+      "science.especie-autoctone",
+      "science.competicao",
+      "science.biodiversidade"
+    ]
+  },
+  "CN5.07.03": {
+    "title": "Áreas protegidas: conservar seres vivos e paisagens",
+    "url": "#aula/5/ciencias/areas-protegidas-e-geodiversidade-21",
+    "terms": [
+      "science.area-protegida",
+      "science.geodiversidade",
+      "science.calcario",
+      "science.conservacao-natureza",
+      "science.biodiversidade",
+      "science.abrigo"
+    ]
+  }
+});
