@@ -3833,3 +3833,11 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push({
+  "id": "CN7.01.15",
+  "slug": "revisao-final-ciencias-15",
+  "title": "Revisão final: Terra em transformação",
+  "year": "7",
+  "subject": "ciencias"
+});

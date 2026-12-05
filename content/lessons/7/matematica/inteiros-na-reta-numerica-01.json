@@ -1,0 +1,60 @@
+{
+  "id": "MAT7.01.01",
+  "title": "Números inteiros na reta numérica",
+  "year": 7,
+  "subject": "matematica",
+  "intro": "Num termómetro, −4 °C representa quatro graus abaixo de zero. Na reta numérica, os valores crescem da esquerda para a direita; por isso −4 < −1. ℤ inclui os inteiros negativos, zero e os inteiros positivos. Todos os números naturais pertencem a ℤ; −4 é inteiro mas não é natural. Marca os valores −4, −1, 0 e 3 numa reta com espaços iguais.",
+  "intro_ru": "На термометре −4 °C означает четыре градуса ниже нуля. На числовой прямой значения возрастают слева направо, поэтому −4 < −1. Множество ℤ включает отрицательные целые числа, ноль и положительные целые числа. Все натуральные числа принадлежат ℤ, а −4 — целое, но не натуральное число. Отметь −4, −1, 0 и 3 на прямой с равными делениями.",
+  "vocabulary": [
+    {
+      "id": "mat7-numero-inteiro",
+      "pt": "número inteiro",
+      "ru": "целое число",
+      "explanation_pt": "Número do conjunto ℤ, que inclui os negativos inteiros, o zero e os positivos inteiros.",
+      "explanation_ru": "Число из множества ℤ: отрицательное целое, ноль или положительное целое."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual número representa seis metros abaixo do nível de referência?",
+      "prompt_ru": "Какое число обозначает шесть метров ниже выбранного уровня?",
+      "options": [
+        "6",
+        "0",
+        "−6"
+      ],
+      "answer": 2,
+      "explanation": "Abaixo da referência usamos um número negativo.",
+      "explanation_ru": "Ниже выбранного уровня используем отрицательное число."
+    },
+    {
+      "prompt": "Qual é a ordem crescente?",
+      "prompt_ru": "Какой порядок соответствует возрастанию?",
+      "options": [
+        "−5, −2, 0, 3",
+        "−2, −5, 0, 3",
+        "3, 0, −2, −5"
+      ],
+      "answer": 0,
+      "explanation": "−5 fica mais à esquerda do que −2.",
+      "explanation_ru": "−5 расположено левее −2."
+    },
+    {
+      "prompt": "Qual número é inteiro mas não é natural?",
+      "prompt_ru": "Какое число целое, но не натуральное?",
+      "options": [
+        "4",
+        "−4",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "−4 pertence a ℤ e fica abaixo de zero.",
+      "explanation_ru": "−4 принадлежит ℤ и меньше нуля."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/inteiros-na-reta-numerica-01.svg",
+    "alt": "Reta numérica de −5 a 5. À esquerda de zero estão os negativos, à direita os positivos.",
+    "alt_ru": "Прямая от −5 до 5. Слева от нуля отрицательные числа, справа положительные."
+  }
+}

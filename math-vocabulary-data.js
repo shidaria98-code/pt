@@ -2583,3 +2583,63 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "inteiros-na-reta-numerica-01",
+    "title": "Números inteiros na reta numérica",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=35",
+      "target": "Números inteiros na reta numérica"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "simetrico-e-valor-absoluto-02",
+    "title": "Simétrico e valor absoluto",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=35",
+      "target": "Simétrico e valor absoluto"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat7-numero-inteiro": {
+    "pt": "número inteiro",
+    "ru": "целое число",
+    "explanation_pt": "Número do conjunto ℤ, que inclui os negativos inteiros, o zero e os positivos inteiros.",
+    "explanation_ru": "Число из множества ℤ: отрицательное целое, ноль или положительное целое."
+  },
+  "mat7-valor-absoluto-inteiro": {
+    "pt": "valor absoluto",
+    "ru": "модуль",
+    "explanation_pt": "Distância entre o ponto que representa um número e o zero na reta numérica.",
+    "explanation_ru": "Расстояние от точки, обозначающей число, до нуля на числовой прямой."
+  },
+  "mat7-simetrico-inteiro": {
+    "pt": "simétrico de um número",
+    "ru": "противоположное число",
+    "explanation_pt": "Número situado à mesma distância de zero, do outro lado da reta. O simétrico de zero é zero.",
+    "explanation_ru": "Число, расположенное на том же расстоянии от нуля с другой стороны. Противоположное нулю — ноль."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT7.01.01": {
+    "title": "Números inteiros na reta numérica",
+    "url": "#aula/7/matematica/inteiros-na-reta-numerica-01",
+    "terms": [
+      "mat7-numero-inteiro"
+    ]
+  },
+  "MAT7.01.02": {
+    "title": "Simétrico e valor absoluto",
+    "url": "#aula/7/matematica/simetrico-e-valor-absoluto-02",
+    "terms": [
+      "mat7-valor-absoluto-inteiro",
+      "mat7-simetrico-inteiro"
+    ]
+  }
+});
