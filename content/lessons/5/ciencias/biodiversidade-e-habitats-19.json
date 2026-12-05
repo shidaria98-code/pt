@@ -1,0 +1,129 @@
+{
+  "id": "CN5.07.01",
+  "title": "Biodiversidade: quem vive onde?",
+  "theory": [
+    {
+      "title": "Do recreio ao território português",
+      "blocks": [
+        "A biodiversidade inclui a variedade de seres vivos e de ambientes. A flora é o conjunto das plantas de uma área e a fauna é o conjunto dos animais. Podes observar relações entre ambos perto da escola: por exemplo, um inseto encontra alimento numa flor e pode transportar pólen entre flores."
+      ]
+    },
+    {
+      "title": "Compara habitats",
+      "blocks": [
+        "Num charco, as plantas da margem podem oferecer abrigo a pequenos animais. Num carvalhal, as bolotas podem servir de alimento a aves e mamíferos. Estes exemplos mostram relações de alimentação e abrigo. Observações feitas em diferentes localidades ajudam a conhecer a diversidade de uma região e, em conjunto, do país."
+      ]
+    },
+    {
+      "title": "Registo ilustrativo de duas visitas",
+      "blocks": [
+        "Durante dez minutos, no jardim A foram registados quatro tipos de plantas e três tipos de animais. No jardim B, com o mesmo tempo de observação, foram registados dois tipos de plantas e cinco tipos de animais. Os números referem-se apenas ao que se conseguiu distinguir durante a visita. Se desconheces o nome de um organismo, descreve-o e confirma a identificação antes de o registares como espécie."
+      ]
+    }
+  ],
+  "terms": [
+    "science.flora",
+    "science.fauna",
+    "science.abrigo",
+    "science.biodiversidade",
+    "science.polinizacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que termo designa o conjunto de plantas de uma área?",
+          "options": [
+            "Fauna",
+            "Flora",
+            "Geosfera"
+          ],
+          "answers": [
+            "Flora"
+          ],
+          "explanation": "A flora é o conjunto das plantas.",
+          "term": "science.flora"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é um exemplo de relação entre flora e fauna?",
+          "options": [
+            "Uma ave come uma bolota.",
+            "Duas rochas têm a mesma cor.",
+            "Chove durante a noite."
+          ],
+          "answers": [
+            "Uma ave come uma bolota."
+          ],
+          "explanation": "A ave é um animal e a bolota vem de uma planta."
+        },
+        {
+          "id": "p3",
+          "prompt": "Em que jardim foram registados mais tipos de animais?",
+          "options": [
+            "A",
+            "Nos dois o número foi igual.",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "No jardim B foram registados cinco tipos, enquanto no A foram registados três.",
+          "term": "science.fauna"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que condição tornou a comparação mais justa?",
+          "options": [
+            "Observar durante dez minutos em cada jardim.",
+            "Usar tempos de observação diferentes.",
+            "Registar apenas os seres vivos maiores."
+          ],
+          "answers": [
+            "Observar durante dez minutos em cada jardim."
+          ],
+          "explanation": "Usar o mesmo tempo reduz uma diferença entre as observações."
+        },
+        {
+          "id": "p2",
+          "prompt": "Um inseto visita flores e leva pólen de uma flor a outra. Que processo pode favorecer?",
+          "options": [
+            "Erosão",
+            "Polinização",
+            "Condensação"
+          ],
+          "answers": [
+            "Polinização"
+          ],
+          "explanation": "A transferência de pólen pode ocorrer quando o inseto visita as flores.",
+          "term": "science.polinizacao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que conclusão respeita o registo?",
+          "options": [
+            "O jardim A nunca tem mais de três tipos de animais.",
+            "Foram identificadas todas as espécies dos jardins.",
+            "Naquelas visitas, registaram-se mais tipos de animais no jardim B."
+          ],
+          "answers": [
+            "Naquelas visitas, registaram-se mais tipos de animais no jardim B."
+          ],
+          "explanation": "Os registos descrevem as visitas, sem mostrar todos os seres vivos presentes."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Флора — растения определённого места, фауна — животные. При сравнении двух мест записывай, сколько разных видов удалось заметить, и соблюдай одинаковое время наблюдения."
+}

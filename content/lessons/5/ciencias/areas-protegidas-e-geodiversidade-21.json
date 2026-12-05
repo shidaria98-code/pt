@@ -1,0 +1,130 @@
+{
+  "id": "CN5.07.03",
+  "title": "Áreas protegidas: conservar seres vivos e paisagens",
+  "theory": [
+    {
+      "title": "O que se protege?",
+      "blocks": [
+        "Uma área protegida é um território onde a conservação da natureza é um objetivo importante. Pode proteger espécies, habitats, rochas e formas do relevo. A geodiversidade inclui a variedade de rochas, minerais, solos e formas do relevo de uma região."
+      ]
+    },
+    {
+      "title": "Um exemplo nas Serras de Aire e Candeeiros",
+      "blocks": [
+        "No parque natural, a água foi dissolvendo parte do calcário ao longo do tempo e contribuiu para a formação de grutas e outras formas do relevo. Algumas cavidades oferecem abrigo a morcegos. Proteger uma gruta pode assim ajudar a conservar tanto o património geológico como um habitat."
+      ]
+    },
+    {
+      "title": "Decide com base no impacto",
+      "blocks": [
+        "Sair de percursos autorizados pode aumentar a perturbação da fauna ou danificar a vegetação. Em visitas, segue os percursos permitidos, respeita as indicações locais e evita perturbar animais ou recolher rochas. Num trabalho de turma sobre uma área protegida, identifica um valor natural, uma pressão humana e uma medida de conservação correspondente."
+      ]
+    }
+  ],
+  "terms": [
+    "science.area-protegida",
+    "science.geodiversidade",
+    "science.calcario",
+    "science.conservacao-natureza",
+    "science.biodiversidade",
+    "science.abrigo"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é um exemplo de geodiversidade?",
+          "options": [
+            "Uma colónia de morcegos",
+            "Uma variedade de rochas e grutas",
+            "Um grupo de insetos polinizadores"
+          ],
+          "answers": [
+            "Uma variedade de rochas e grutas"
+          ],
+          "explanation": "Rochas e grutas representam elementos geológicos e formas do relevo.",
+          "term": "science.geodiversidade"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual rocha está associada à formação das grutas no exemplo?",
+          "options": [
+            "Calcário",
+            "Granito",
+            "Mármore"
+          ],
+          "answers": [
+            "Calcário"
+          ],
+          "explanation": "A água dissolve lentamente parte do calcário, contribuindo para a formação de cavidades.",
+          "term": "science.calcario"
+        },
+        {
+          "id": "p3",
+          "prompt": "Porque pode proteger uma gruta ajudar a biodiversidade?",
+          "options": [
+            "Porque aumenta o número de tipos de rocha.",
+            "Porque elimina todos os seres vivos próximos.",
+            "Porque certas espécies utilizam a gruta como abrigo."
+          ],
+          "answers": [
+            "Porque certas espécies utilizam a gruta como abrigo."
+          ],
+          "explanation": "Alguns morcegos usam cavidades para se abrigar.",
+          "term": "science.abrigo"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que ação reduz a perturbação durante uma visita?",
+          "options": [
+            "Usar apenas os percursos autorizados.",
+            "Entrar em todas as grutas sem verificar as regras.",
+            "Levar rochas e plantas como recordação."
+          ],
+          "answers": [
+            "Usar apenas os percursos autorizados."
+          ],
+          "explanation": "Seguir as regras locais ajuda a evitar danos e perturbações."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que par liga uma pressão humana a uma medida adequada?",
+          "options": [
+            "Resíduos no trilho → aumentar a quantidade de resíduos.",
+            "Perturbação de animais → manter distância e respeitar indicações.",
+            "Pisoteio da vegetação → sair repetidamente do trilho."
+          ],
+          "answers": [
+            "Perturbação de animais → manter distância e respeitar indicações."
+          ],
+          "explanation": "Manter distância e respeitar as indicações ajuda a reduzir a perturbação."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que frase resume a proteção de uma gruta com morcegos?",
+          "options": [
+            "Apenas a rocha tem valor.",
+            "Apenas os animais têm valor.",
+            "Podem proteger-se em conjunto a geodiversidade e a biodiversidade."
+          ],
+          "answers": [
+            "Podem proteger-se em conjunto a geodiversidade e a biodiversidade."
+          ],
+          "explanation": "A gruta é um elemento geológico e também pode ser habitat."
+        }
+      ]
+    }
+  ],
+  "supportRu": "На охраняемой территории сохраняют и живую природу, и геологическое разнообразие: горные породы, пещеры и формы рельефа. Эти части природы связаны: например, пещеры служат укрытием для некоторых летучих мышей."
+}

@@ -1,0 +1,129 @@
+{
+  "id": "CN5.07.02",
+  "title": "Espécies exóticas e invasoras",
+  "theory": [
+    {
+      "title": "De onde vem a espécie?",
+      "blocks": [
+        "Uma espécie autóctone ocorre naturalmente numa região. Uma espécie exótica foi introduzida por ação humana, de forma intencional ou acidental, fora da sua área natural. Algumas espécies exóticas espalham-se e causam impactos no ambiente. Chamamos a estas espécies exóticas invasoras."
+      ]
+    },
+    {
+      "title": "Dois exemplos em Portugal",
+      "blocks": [
+        "A acácia-mimosa (Acacia dealbata) é uma planta exótica invasora. Pode formar manchas densas, ocupando espaço e reduzindo a luz disponível para outras plantas. O lagostim-vermelho-da-Luisiana (Procambarus clarkii) é um animal exótico invasor de água doce. Pode consumir plantas e pequenos animais aquáticos e alterar as relações entre espécies."
+      ]
+    },
+    {
+      "title": "O que podemos fazer?",
+      "blocks": [
+        "Evita libertar animais de aquário ou deixar restos de plantas ornamentais na natureza. Se pensas ter encontrado uma espécie invasora, regista o local e, se for possível em segurança, fotografa-a sem a recolher. Confirma a identificação com o professor ou com uma fonte especializada antes de tirar conclusões."
+      ]
+    }
+  ],
+  "terms": [
+    "science.especie-exotica",
+    "science.especie-invasora",
+    "science.especie-autoctone",
+    "science.competicao",
+    "science.biodiversidade"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como se classifica uma espécie introduzida por ação humana fora da sua área natural?",
+          "options": [
+            "Exótica",
+            "Autóctone nessa região",
+            "Geológica"
+          ],
+          "answers": [
+            "Exótica"
+          ],
+          "explanation": "A introdução fora da área natural define uma espécie exótica.",
+          "term": "science.especie-exotica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a diferença entre uma espécie exótica e uma exótica invasora?",
+          "options": [
+            "Todas as exóticas são invasoras.",
+            "A exótica invasora espalha-se e causa impactos negativos.",
+            "A invasora é sempre uma planta."
+          ],
+          "answers": [
+            "A exótica invasora espalha-se e causa impactos negativos."
+          ],
+          "explanation": "A origem exótica não basta. A espécie precisa de se espalhar e causar impactos.",
+          "term": "science.especie-invasora"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é o exemplo de animal exótico invasor apresentado?",
+          "options": [
+            "Carvalho-alvarinho",
+            "Acácia-mimosa",
+            "Lagostim-vermelho-da-Luisiana"
+          ],
+          "answers": [
+            "Lagostim-vermelho-da-Luisiana"
+          ],
+          "explanation": "O lagostim é um animal de água doce."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como pode uma mancha densa de acácias afetar outras plantas?",
+          "options": [
+            "Reduzindo a luz e o espaço disponíveis.",
+            "Aumentando sempre a luz ao nível do solo.",
+            "Transformando todas as outras plantas em acácias."
+          ],
+          "answers": [
+            "Reduzindo a luz e o espaço disponíveis."
+          ],
+          "explanation": "As plantas podem competir por recursos como luz e espaço.",
+          "term": "science.competicao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que ação ajuda a evitar novas introduções?",
+          "options": [
+            "Libertar animais de aquário num lago.",
+            "Nunca libertar animais de aquário na natureza.",
+            "Transportar plantas desconhecidas para outro habitat."
+          ],
+          "answers": [
+            "Nunca libertar animais de aquário na natureza."
+          ],
+          "explanation": "Soltar um animal fora de cativeiro pode introduzi-lo num novo ambiente."
+        },
+        {
+          "id": "p3",
+          "prompt": "Tens uma fotografia de uma possível invasora. Qual é o passo adequado?",
+          "options": [
+            "Concluir que é invasora apenas pela cor.",
+            "Recolher a planta e levá-la para outro local.",
+            "Registar o local e confirmar a identificação."
+          ],
+          "answers": [
+            "Registar o local e confirmar a identificação."
+          ],
+          "explanation": "A confirmação da espécie permite tirar conclusões mais rigorosas."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Чужеродный вид появился за пределами своего естественного ареала из-за деятельности человека. Инвазивным называют чужеродный вид, который распространяется и наносит вред местной природе."
+}
