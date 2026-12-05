@@ -1,0 +1,62 @@
+{
+  "id": "MAT7.01.02",
+  "title": "Simétrico e valor absoluto",
+  "year": 7,
+  "subject": "matematica",
+  "intro": "−5 e 5 ficam a cinco unidades de zero. São simétricos e têm o mesmo valor absoluto: |−5| = |5| = 5. Para comparar números, observa a posição na reta: −5 fica à esquerda de 2, embora |−5| seja maior do que |2|. O zero tem valor absoluto zero e é o seu próprio simétrico.",
+  "intro_ru": "Числа −5 и 5 находятся в пяти единицах от нуля. Они противоположные, а их модули равны: |−5| = |5| = 5. Числа сравнивают по положению на прямой: −5 левее 2, хотя модуль −5 больше модуля 2. Модуль нуля равен нулю, и ноль противоположен самому себе.",
+  "vocabulary": [
+    {
+      "id": "mat7-valor-absoluto-inteiro",
+      "pt": "valor absoluto",
+      "ru": "модуль",
+      "explanation_pt": "Distância entre o ponto que representa um número e o zero na reta numérica.",
+      "explanation_ru": "Расстояние от точки, обозначающей число, до нуля на числовой прямой."
+    },
+    {
+      "id": "mat7-simetrico-inteiro",
+      "pt": "simétrico de um número",
+      "ru": "противоположное число",
+      "explanation_pt": "Número situado à mesma distância de zero, do outro lado da reta. O simétrico de zero é zero.",
+      "explanation_ru": "Число, расположенное на том же расстоянии от нуля с другой стороны. Противоположное нулю — ноль."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale |−8|?",
+      "prompt_ru": "Чему равен |−8|?",
+      "options": [
+        "−8",
+        "8",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "A distância entre −8 e zero é oito unidades.",
+      "explanation_ru": "Расстояние от −8 до нуля равно восьми единицам."
+    },
+    {
+      "prompt": "Qual é o simétrico de −3?",
+      "prompt_ru": "Какое число противоположно −3?",
+      "options": [
+        "−3",
+        "0",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "3 fica à mesma distância de zero e do outro lado.",
+      "explanation_ru": "3 находится на таком же расстоянии от нуля с другой стороны."
+    },
+    {
+      "prompt": "Qual afirmação é correta?",
+      "prompt_ru": "Какое утверждение верно?",
+      "options": [
+        "−7 < −2 e |−7| > |−2|",
+        "−7 > −2 e |−7| > |−2|",
+        "−7 < −2 e |−7| < |−2|"
+      ],
+      "answer": 0,
+      "explanation": "−7 fica mais à esquerda, mas está mais longe de zero.",
+      "explanation_ru": "−7 левее, но дальше от нуля."
+    }
+  ]
+}

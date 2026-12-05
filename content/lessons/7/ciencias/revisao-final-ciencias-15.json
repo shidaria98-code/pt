@@ -1,0 +1,306 @@
+{
+  "id": "CN7.01.15",
+  "title": "Revisão final: Terra em transformação",
+  "theory": [
+    {
+      "title": "Revê o que aprendeste",
+      "blocks": [
+        "A revisão tem quatro blocos. Escolhe as respostas e verifica cada bloco para obter o resultado, a explicação e a ligação para rever cada tema. Podes voltar a tentar depois de rever as aulas."
+      ]
+    }
+  ],
+  "supportRu": "В работе четыре блока. Выбери ответы и проверь каждый блок: появятся результат, объяснение и ссылки на уроки. После повторения можно пройти задания ещё раз.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V01",
+      "prompt": "Dinâmica externa",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual observação ajuda a distinguir quartzo de feldspato?",
+          "prompt_ru": "Какое наблюдение помогает отличить кварц от полевого шпата?",
+          "options": [
+            "Planos regulares de clivagem no feldspato",
+            "Tamanho da amostra",
+            "Local da fotografia"
+          ],
+          "answers": [
+            "Planos regulares de clivagem no feldspato"
+          ],
+          "explanation": "O feldspato tem planos de clivagem; o quartzo não.",
+          "explanation_ru": "У полевого шпата есть плоскости спайности, у кварца их нет.",
+          "review": {
+            "url": "#aula/7/ciencias/geodiversidade-e-minerais-01",
+            "title": "Geodiversidade e identificação de minerais"
+          }
+        },
+        {
+          "id": "p2",
+          "prompt": "Num rio, a corrente perde velocidade. Que processo explica a acumulação de areia?",
+          "prompt_ru": "Течение реки замедляется. Какой процесс объясняет накопление песка?",
+          "options": [
+            "Fusão",
+            "Deposição",
+            "Metamorfismo"
+          ],
+          "answers": [
+            "Deposição"
+          ],
+          "explanation": "A corrente perde capacidade de transporte e parte do material deposita-se.",
+          "explanation_ru": "Поток переносит меньше материала, поэтому часть оседает.",
+          "review": {
+            "url": "#aula/7/ciencias/paisagens-erosao-e-rios-02",
+            "title": "Paisagens, erosão e dinâmica dos rios"
+          }
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a sequência adequada para a formação de um arenito?",
+          "prompt_ru": "Какова последовательность образования песчаника?",
+          "options": [
+            "Fusão, solidificação e erosão",
+            "Metamorfismo, transporte e fusão",
+            "Transporte, deposição e diagénese"
+          ],
+          "answers": [
+            "Transporte, deposição e diagénese"
+          ],
+          "explanation": "Os grãos transportados acumulam-se e podem compactar-se e cimentar-se.",
+          "explanation_ru": "Перенесённые зёрна оседают, затем уплотняются и цементируются.",
+          "review": {
+            "url": "#aula/7/ciencias/rochas-sedimentares-e-diagenese-03",
+            "title": "Rochas sedimentares e diagénese"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "prompt": "História da Terra",
+      "parts": [
+        {
+          "id": "p4",
+          "prompt": "Vários fósseis marinhos aparecem na mesma camada. Que interpretação é apoiada por esse conjunto?",
+          "prompt_ru": "В одном слое нашли несколько морских окаменелостей. Какой вывод они поддерживают?",
+          "options": [
+            "A camada pode ter-se formado no mar",
+            "A região é obrigatoriamente marinha hoje",
+            "A camada tem exatamente um milhão de anos"
+          ],
+          "answers": [
+            "A camada pode ter-se formado no mar"
+          ],
+          "explanation": "Os fósseis ajudam a reconstruir o ambiente em que se acumularam os sedimentos.",
+          "explanation_ru": "Окаменелости помогают восстановить среду, в которой накапливались осадки.",
+          "review": {
+            "url": "#aula/7/ciencias/fosseis-e-fossilizacao-04",
+            "title": "Fósseis e fossilização"
+          }
+        },
+        {
+          "id": "p5",
+          "prompt": "Uma intrusão corta duas camadas sedimentares. Qual é o acontecimento mais recente?",
+          "prompt_ru": "Магматическое тело пересекает два осадочных слоя. Какое событие моложе?",
+          "options": [
+            "Deposição da camada inferior",
+            "Formação da intrusão",
+            "Deposição de ambas as camadas ao mesmo tempo"
+          ],
+          "answers": [
+            "Formação da intrusão"
+          ],
+          "explanation": "A intrusão é posterior às duas camadas que corta.",
+          "explanation_ru": "Магма внедрилась после образования обоих слоёв.",
+          "review": {
+            "url": "#aula/7/ciencias/tempo-geologico-e-datacao-relativa-05",
+            "title": "Tempo geológico e datação relativa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "prompt": "Tectónica e vulcanismo",
+      "parts": [
+        {
+          "id": "p6",
+          "prompt": "Onde é normalmente mais jovem a crosta oceânica?",
+          "prompt_ru": "Где океаническая кора обычно моложе?",
+          "options": [
+            "Junto das fossas",
+            "A igual distância de qualquer costa",
+            "Junto ao eixo das dorsais"
+          ],
+          "answers": [
+            "Junto ao eixo das dorsais"
+          ],
+          "explanation": "Nova crosta forma-se nos riftes das dorsais.",
+          "explanation_ru": "Новая кора образуется в рифтовых зонах хребтов.",
+          "review": {
+            "url": "#aula/7/ciencias/deriva-continental-e-fundo-oceanico-06",
+            "title": "Deriva continental e fundo oceânico"
+          }
+        },
+        {
+          "id": "p7",
+          "prompt": "Qual processo compensa a formação de litosfera oceânica nas dorsais?",
+          "prompt_ru": "Какой процесс компенсирует образование литосферы у океанических хребтов?",
+          "options": [
+            "Subducção",
+            "Meteorização",
+            "Sedimentação fluvial"
+          ],
+          "answers": [
+            "Subducção"
+          ],
+          "explanation": "Nas zonas de subducção, litosfera oceânica mergulha no manto.",
+          "explanation_ru": "В зонах субдукции океаническая литосфера погружается в мантию.",
+          "review": {
+            "url": "#aula/7/ciencias/placas-tectonicas-e-limites-07",
+            "title": "Litosfera, placas e limites"
+          }
+        },
+        {
+          "id": "p8",
+          "prompt": "Camadas de rocha aparecem deslocadas de um lado para o outro de uma fratura. Que estrutura é esta?",
+          "prompt_ru": "Слои породы смещены по разные стороны трещины. Как называется эта структура?",
+          "options": [
+            "Dobra",
+            "Falha",
+            "Cratera"
+          ],
+          "answers": [
+            "Falha"
+          ],
+          "explanation": "Uma falha é uma fratura com deslocamento relativo.",
+          "explanation_ru": "Разлом — трещина со смещением блоков.",
+          "review": {
+            "url": "#aula/7/ciencias/dobras-falhas-e-montanhas-08",
+            "title": "Dobras, falhas e montanhas"
+          }
+        },
+        {
+          "id": "p9",
+          "prompt": "Que característica pode favorecer uma erupção explosiva?",
+          "prompt_ru": "Какое свойство может способствовать взрывному извержению?",
+          "options": [
+            "Magma que liberta gases com facilidade",
+            "Ausência de gases em todos os reservatórios",
+            "Magma viscoso que retém gases"
+          ],
+          "answers": [
+            "Magma viscoso que retém gases"
+          ],
+          "explanation": "A dificuldade de libertação dos gases pode aumentar a pressão.",
+          "explanation_ru": "Если газам трудно выйти, давление может расти.",
+          "review": {
+            "url": "#aula/7/ciencias/vulcanismo-magma-e-risco-09",
+            "title": "Vulcanismo, magma e risco"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "prompt": "Cartas, riscos e recursos",
+      "parts": [
+        {
+          "id": "p10",
+          "prompt": "Numa carta geológica 1:1 000 000, dois pontos estão separados por 3 cm. Qual é a distância real em linha reta?",
+          "prompt_ru": "На карте масштаба 1:1 000 000 расстояние между точками равно 3 см. Каково расстояние на местности по прямой?",
+          "options": [
+            "30 km",
+            "3 km",
+            "300 km"
+          ],
+          "answers": [
+            "30 km"
+          ],
+          "explanation": "Cada centímetro representa 10 km.",
+          "explanation_ru": "Каждый сантиметр соответствует 10 км.",
+          "review": {
+            "url": "#aula/7/ciencias/rochas-magmaticas-metamorficas-e-ciclo-10",
+            "title": "Rochas magmáticas, metamórficas e ciclo das rochas"
+          }
+        },
+        {
+          "id": "p11",
+          "prompt": "A mesma isossista liga duas localidades. O que têm em comum?",
+          "prompt_ru": "Одна изосейста соединяет два населённых пункта. Что у них общее?",
+          "options": [
+            "A distância exata ao epicentro",
+            "A intensidade atribuída",
+            "A altitude"
+          ],
+          "answers": [
+            "A intensidade atribuída"
+          ],
+          "explanation": "As isossistas ligam locais de igual intensidade sísmica.",
+          "explanation_ru": "Изосейсты соединяют места с одинаковой интенсивностью землетрясения.",
+          "review": {
+            "url": "#aula/7/ciencias/sismos-intensidade-e-isossistas-11",
+            "title": "Sismos, epicentro e cartas de isossistas"
+          }
+        },
+        {
+          "id": "p12",
+          "prompt": "Que fenómeno explica a formação de alguns tsunamis após sismos submarinos?",
+          "prompt_ru": "Что объясняет образование некоторых цунами после подводного землетрясения?",
+          "options": [
+            "Alteração da cor da água",
+            "Rotação da Terra durante o sismo",
+            "Deslocamento brusco do fundo que move a água"
+          ],
+          "answers": [
+            "Deslocamento brusco do fundo que move a água"
+          ],
+          "explanation": "O movimento do fundo pode deslocar uma grande massa de água.",
+          "explanation_ru": "Смещение дна может привести в движение большую массу воды.",
+          "review": {
+            "url": "#aula/7/ciencias/prevencao-e-risco-sismico-12",
+            "title": "Risco sísmico e preparação"
+          }
+        },
+        {
+          "id": "p13",
+          "prompt": "Qual combinação explica por que as ondas ajudam a identificar um núcleo externo líquido?",
+          "prompt_ru": "Почему сейсмические волны помогают определить, что внешнее ядро жидкое?",
+          "options": [
+            "As ondas P atravessam líquidos, mas as ondas S não",
+            "As ondas S atravessam líquidos, mas as P não",
+            "Todas as ondas atravessam os líquidos da mesma forma"
+          ],
+          "answers": [
+            "As ondas P atravessam líquidos, mas as ondas S não"
+          ],
+          "explanation": "A diferença entre as trajetórias das ondas P e S fornece evidência sobre o estado das camadas.",
+          "explanation_ru": "Различие путей P- и S-волн помогает определить состояние слоёв.",
+          "review": {
+            "url": "#aula/7/ciencias/estrutura-interna-da-terra-14",
+            "title": "Como conhecemos o interior da Terra?"
+          }
+        },
+        {
+          "id": "p14",
+          "prompt": "Qual medida reduz o consumo de novos recursos geológicos numa obra?",
+          "prompt_ru": "Какая мера уменьшает потребность в новом геологическом сырье на стройке?",
+          "options": [
+            "Descartar todos os materiais antigos",
+            "Reutilizar materiais adequados de demolição",
+            "Aumentar a quantidade de resíduos"
+          ],
+          "answers": [
+            "Reutilizar materiais adequados de demolição"
+          ],
+          "explanation": "A reutilização pode substituir parte da matéria-prima nova.",
+          "explanation_ru": "Повторное использование может заменить часть нового сырья.",
+          "review": {
+            "url": "#aula/7/ciencias/geologia-saude-e-sustentabilidade-13",
+            "title": "Geologia, saúde e sustentabilidade"
+          }
+        }
+      ]
+    }
+  ]
+}
