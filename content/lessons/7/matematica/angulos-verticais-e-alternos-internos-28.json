@@ -1,0 +1,91 @@
+{
+  "id": "MAT7.02.23",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Ângulos verticalmente opostos e alternos internos",
+  "intro": "Quando duas retas se cruzam, dois ângulos adjacentes que formam um ângulo raso somam 180°. Se dois ângulos opostos forem ambos suplementares do mesmo ângulo adjacente, têm amplitudes iguais. No esquema A, α e β são verticalmente opostos. No esquema B, r e s são paralelas e t é a secante. γ e δ ficam entre r e s, de lados opostos de t, e têm a mesma amplitude. A igualdade pode ser justificada deslizando uma das interseções ao longo da secante até à outra: um ângulo coincide com o verticalmente oposto do outro.",
+  "intro_ru": "При пересечении двух прямых сумма смежных углов равна 180°. Два вертикальных угла дополняют один и тот же смежный угол до 180°, поэтому равны. На схеме A углы α и β вертикальные. На схеме B прямые r и s параллельны, а t — секущая. Углы γ и δ лежат между r и s по разные стороны от t и равны. Это можно проверить переносом одной точки пересечения вдоль секущей к другой: один угол совместится с вертикальным углом второго.",
+  "figure": {
+    "image": "assets/math/mat7-angulos-verticais-e-alternos-internos-28.svg",
+    "alt": "A: duas retas cruzam-se com α no ângulo superior direito e β no inferior esquerdo. B: duas paralelas horizontais e uma secante oblíqua, com γ por baixo da paralela superior à esquerda da secante e δ por cima da inferior à direita da secante.",
+    "alt_ru": "A: две прямые пересекаются; α — верхний правый угол, β — нижний левый. B: две горизонтальные параллельные прямые и наклонная секущая. Угол γ находится под верхней прямой слева от секущей, δ — над нижней прямой справа от неё."
+  },
+  "vocabulary": [
+    {
+      "id": "mat7-angulos-verticalmente-opostos",
+      "pt": "ângulos verticalmente opostos",
+      "ru": "вертикальные углы",
+      "explanation_pt": "Ângulos situados um em frente do outro quando duas retas se cruzam. Têm a mesma amplitude.",
+      "explanation_ru": "Углы, расположенные напротив друг друга при пересечении двух прямых. Они равны."
+    },
+    {
+      "id": "mat7-angulos-alternos-internos",
+      "pt": "ângulos alternos internos",
+      "ru": "накрест лежащие углы",
+      "explanation_pt": "Ângulos situados entre duas retas, em lados opostos da secante. São iguais quando as duas retas são paralelas.",
+      "explanation_ru": "Углы между двумя прямыми по разные стороны от секущей. При параллельных прямых они равны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "No esquema A, se α = 42°, quanto mede β?",
+      "prompt_ru": "На схеме A α = 42°. Чему равен β?",
+      "options": [
+        "138°",
+        "42°",
+        "48°"
+      ],
+      "answer": 1,
+      "explanation": "α e β são verticalmente opostos e têm a mesma amplitude.",
+      "explanation_ru": "α и β — вертикальные углы, поэтому они равны."
+    },
+    {
+      "prompt": "Um ângulo adjacente a α forma com ele um ângulo raso. Se α = 42°, quanto mede esse adjacente?",
+      "prompt_ru": "Смежный с α угол вместе с ним образует развёрнутый угол. Чему он равен при α = 42°?",
+      "options": [
+        "42°",
+        "148°",
+        "138°"
+      ],
+      "answer": 2,
+      "explanation": "180° − 42° = 138°.",
+      "explanation_ru": "180° − 42° = 138°."
+    },
+    {
+      "prompt": "No esquema B, se γ = 115°, quanto mede δ?",
+      "prompt_ru": "На схеме B γ = 115°. Чему равен δ?",
+      "options": [
+        "115°",
+        "65°",
+        "180°"
+      ],
+      "answer": 0,
+      "explanation": "São alternos internos de duas retas paralelas cortadas por uma secante.",
+      "explanation_ru": "Это накрест лежащие углы при параллельных прямых и секущей."
+    }
+  ],
+  "practice": {
+    "title": "Desenha e verifica os ângulos",
+    "title_ru": "Начерти и проверь углы",
+    "steps": [
+      {
+        "pt": "Traça duas paralelas e uma secante que forme 60° com uma delas. Marca esse ângulo, o verticalmente oposto e um par de alternos internos que inclua o ângulo de 60°. Confirma com o transferidor.",
+        "ru": "Начерти две параллельные прямые и секущую под углом 60° к одной из них. Отметь этот угол, вертикальный к нему и пару накрест лежащих углов, в которую входит угол 60°. Проверь транспортиром."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Ângulo verticalmente oposto (°)",
+        "label_ru": "Вертикальный угол (°)",
+        "value": 60
+      },
+      {
+        "label": "Outro ângulo do par alterno interno (°)",
+        "label_ru": "Другой накрест лежащий угол (°)",
+        "value": 60
+      }
+    ],
+    "answer": "Os dois ângulos medem 60°. Um ângulo adjacente que forme uma linha reta com o dado mede 120°.",
+    "answer_ru": "Оба угла равны 60°. Смежный с исходным угол равен 120°."
+  }
+}
