@@ -854,7 +854,21 @@ function renderStudyStart(entry, questions, area) {
   const closed = questions.filter(question => question.options?.length > 1);
   const selected = Number(entry.year) <= 6 ? closed[0] : closed.find(question => /porquê|explica|relacion|interpreta|justifica|qual.*estrat/i.test(question.prompt)) || closed[0];
   const first = selected || questions[0];
-  const next = closed.find(question => question !== first);
+  const transfer = {
+    "comparar-e-ordenar-fracoes-03": {
+      prompt: "Sem calcular um denominador comum, qual é a maior: 3/8 ou 4/7?",
+      prompt_ru: "Не приводи к общему знаменателю. Какая дробь больше: 3/8 или 4/7?",
+      options: ["3/8", "4/7", "São iguais"], answer: 1,
+      explanation: "3/8 é menor do que 1/2 e 4/7 é maior do que 1/2."
+    },
+    "comparar-decimais-na-reta-09": {
+      prompt: "Qual fica mais à direita na reta: 0,307 ou 0,38?",
+      prompt_ru: "Какое число правее на прямой: 0,307 или 0,38?",
+      options: ["0,307", "0,38", "Ocupam o mesmo ponto"], answer: 1,
+      explanation: "0,38 = 0,380. Ambos têm três décimas; 0,380 tem oito centésimas e 0,307 tem zero."
+    }
+  };
+  const next = entry.year === "5" && transfer[entry.slug] || closed.find(question => question !== first);
   const label = Number(entry.year) <= 6 ? "Experimenta primeiro" : Number(entry.year) <= 9 ? "Desafio de entrada" : "Questão de diagnóstico";
   const panel = document.createElement("section");
   panel.className = "study-start";
