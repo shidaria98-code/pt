@@ -281,3 +281,16 @@ select:hover:not(:disabled), input[type="search"]:hover { border-color: #275dc1;
 .topic-step > h2 { scroll-margin-top: 6rem; }
 .study-map fieldset { display: flex; gap: .5rem 1rem; flex-wrap: wrap; }
 .study-map img, .study-map svg { width: min(100%, 33rem); display: block; }
+
+.topic-outline [aria-current="step"], .study-timeline [aria-current="step"] { font-weight: 700; color: #123b8e; }
+.topic-outline [data-current-step] { margin: .3rem 0; font-weight: 650; }
+.study-timeline { padding: 1rem; margin-block-end: 1rem; background: #edf4ff; border-radius: .6rem; }
+.study-timeline input, .study-timeline output { display: block; width: 100%; margin-block: .5rem; }
+@media (max-width: 640px) {
+  .topic-outline { position: sticky; top: 0; z-index: 1; padding: .3rem .6rem; background: #fff; border-block-end: 1px solid #c3d2e6; }
+  .topic .topic-outline ol { display: flex; list-style: none; overflow-x: auto; margin: 0; padding: 0; gap: .4rem; }
+  .topic .topic-outline li { flex: 0 0 auto; max-width: 75%; }
+  .topic .topic-outline button { padding-inline: .55rem; }
+}
+
+.study-summary { display: block; color: #405877; }
