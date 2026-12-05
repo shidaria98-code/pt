@@ -1,0 +1,132 @@
+{
+  "id": "CN5.08.03",
+  "title": "Observar células ao microscópio",
+  "theory": [
+    {
+      "title": "Da cortiça às células vivas",
+      "blocks": [
+        "Em 1665, Robert Hooke publicou observações de cortiça feitas com um microscópio. Viu pequenos compartimentos e chamou-lhes células. Na cortiça, via as paredes de células que já estavam mortas. Com melhores lentes e técnicas de iluminação, tornou-se possível observar outros tipos de célula e distinguir mais pormenores."
+      ]
+    },
+    {
+      "title": "Lê a ampliação",
+      "blocks": [
+        "A ocular é a lente por onde se olha; as objetivas ficam junto da preparação. Num microscópio ótico escolar, ocular de 10× e objetiva de 4× dão 40× de ampliação total. Se se trocar a objetiva por uma de 10×, a ampliação total passa a 100×. Uma imagem maior só é útil se continuar a permitir distinguir pormenores."
+      ]
+    },
+    {
+      "title": "Regista a observação",
+      "blocks": [
+        "Na aula, usa uma lâmina preparada indicada pelo professor, ou compara duas microfotografias fornecidas para a atividade. Anota o nome da amostra, a ampliação se a souberes e a data. Desenha o contorno de duas ou três células. Legenda apenas as estruturas que consegues distinguir. Se o núcleo não estiver visível, escreve «núcleo não observado» em vez de concluir que não existe."
+      ]
+    }
+  ],
+  "terms": [
+    "science.ocular-microscopio",
+    "science.objetiva-microscopio",
+    "science.preparacao-microscopica",
+    "science.microscopio-otico",
+    "science.ampliacao",
+    "science.resolucao-microscopio",
+    "science.registo-de-observacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que Hooke observou ao estudar cortiça?",
+          "options": [
+            "As paredes que delimitavam pequenos compartimentos",
+            "A circulação de sangue em animais",
+            "A entrada de ar nos pulmões"
+          ],
+          "answers": [
+            "As paredes que delimitavam pequenos compartimentos"
+          ],
+          "explanation": "As paredes das células mortas da cortiça delimitavam os compartimentos."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que ampliação resulta de uma ocular de 10× e uma objetiva de 4×?",
+          "options": [
+            "14×",
+            "40×",
+            "400×"
+          ],
+          "answers": [
+            "40×"
+          ],
+          "explanation": "Multiplica-se a ampliação da ocular pela da objetiva.",
+          "term": "science.ampliacao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Como se chama a lente por onde se olha?",
+          "options": [
+            "Objetiva",
+            "Lâmina",
+            "Ocular"
+          ],
+          "answers": [
+            "Ocular"
+          ],
+          "explanation": "A ocular é a parte do microscópio por onde se observa a imagem.",
+          "term": "science.ocular-microscopio"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que informação torna útil um registo microscópico?",
+          "options": [
+            "Nome da amostra, ampliação se conhecida e estruturas observadas",
+            "Apenas o dia da semana",
+            "Apenas a cor do microscópio"
+          ],
+          "answers": [
+            "Nome da amostra, ampliação se conhecida e estruturas observadas"
+          ],
+          "explanation": "Esses dados permitem perceber o que foi observado e comparar imagens.",
+          "term": "science.registo-de-observacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "O núcleo não se vê numa imagem. Que registo é mais rigoroso?",
+          "options": [
+            "A célula não possui núcleo.",
+            "Núcleo não observado.",
+            "Há dois núcleos."
+          ],
+          "answers": [
+            "Núcleo não observado."
+          ],
+          "explanation": "Uma estrutura pode existir sem estar visível na imagem."
+        },
+        {
+          "id": "p3",
+          "prompt": "Porque ajudaram melhores lentes e iluminação a estudar as células?",
+          "options": [
+            "Porque fizeram todas as células iguais.",
+            "Porque mudaram a composição da cortiça.",
+            "Porque permitiram distinguir mais pormenores."
+          ],
+          "answers": [
+            "Porque permitiram distinguir mais pormenores."
+          ],
+          "explanation": "Melhores condições de observação permitem distinguir estruturas que antes não se viam.",
+          "term": "science.resolucao-microscopio"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Микроскоп помогает увидеть то, что не различает глаз. При наблюдении запиши, какой образец рассматриваешь, при каком увеличении и какие детали действительно видны."
+}

@@ -1,0 +1,134 @@
+{
+  "id": "CN5.08.01",
+  "title": "A célula, unidade básica da vida",
+  "theory": [
+    {
+      "title": "Uma unidade comum aos seres vivos",
+      "blocks": [
+        "A célula é a unidade básica dos seres vivos. Um organismo unicelular, como uma levedura, é constituído por uma única célula. Essa célula realiza as funções necessárias ao organismo. Uma planta ou um animal é multicelular: tem muitas células que podem desempenhar funções diferentes."
+      ]
+    },
+    {
+      "title": "Quatro termos para ler um esquema",
+      "blocks": [
+        "A membrana celular delimita a célula e regula a passagem de substâncias. No interior encontra-se o citoplasma, onde ocorrem várias atividades celulares. Nas células animais e vegetais típicas, o núcleo contém a maior parte da informação hereditária. Nas células vegetais existe ainda uma parede celular por fora da membrana, que ajuda a dar suporte."
+      ]
+    },
+    {
+      "title": "O que a observação permite concluir?",
+      "blocks": [
+        "Uma célula da parte externa de uma folha pode ter uma forma diferente da de uma célula muscular. A forma ajuda a descrever o que vemos. Para identificar de que tipo de célula se trata, procuramos várias características e verificamos de onde veio a amostra."
+      ]
+    }
+  ],
+  "terms": [
+    "science.celula",
+    "science.unicelular",
+    "science.multicelular",
+    "science.membrana-celular",
+    "science.citoplasma",
+    "science.nucleo-celular",
+    "science.parede-celular",
+    "science.levedura"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a unidade básica dos seres vivos?",
+          "options": [
+            "O órgão",
+            "A célula",
+            "O habitat"
+          ],
+          "answers": [
+            "A célula"
+          ],
+          "explanation": "Os seres vivos são constituídos por células.",
+          "term": "science.celula"
+        },
+        {
+          "id": "p2",
+          "prompt": "Uma levedura constituída por uma só célula é que tipo de organismo?",
+          "options": [
+            "Unicelular",
+            "Multicelular",
+            "Um tecido"
+          ],
+          "answers": [
+            "Unicelular"
+          ],
+          "explanation": "Uma única célula constitui todo o organismo.",
+          "term": "science.unicelular"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que estrutura regula a passagem de substâncias entre a célula e o meio?",
+          "options": [
+            "Núcleo",
+            "Parede celular",
+            "Membrana celular"
+          ],
+          "answers": [
+            "Membrana celular"
+          ],
+          "explanation": "A membrana delimita a célula e regula as trocas.",
+          "term": "science.membrana-celular"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que distingue uma planta de uma levedura quanto ao número de células?",
+          "options": [
+            "A planta é multicelular e a levedura é unicelular.",
+            "Ambas são sempre unicelulares.",
+            "A planta não tem células."
+          ],
+          "answers": [
+            "A planta é multicelular e a levedura é unicelular."
+          ],
+          "explanation": "A planta tem muitas células e uma levedura típica é unicelular.",
+          "term": "science.multicelular"
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde se encontra a maior parte da informação hereditária numa célula vegetal típica?",
+          "options": [
+            "Na parede",
+            "No núcleo",
+            "Fora da célula"
+          ],
+          "answers": [
+            "No núcleo"
+          ],
+          "explanation": "O núcleo contém a maior parte da informação hereditária.",
+          "term": "science.nucleo-celular"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que dado ajudaria a identificar uma célula observada?",
+          "options": [
+            "Só a cor da mesa",
+            "Só o nome do observador",
+            "A origem da amostra e as estruturas visíveis"
+          ],
+          "answers": [
+            "A origem da amostra e as estruturas visíveis"
+          ],
+          "explanation": "A origem e várias características dão mais informação do que uma forma isolada."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Клетка — основная единица живого. Одноклеточный организм состоит из одной клетки, многоклеточный — из множества клеток. Форма клеток может различаться."
+}

@@ -1,0 +1,133 @@
+{
+  "id": "CN5.08.02",
+  "title": "Comparar células animais e vegetais",
+  "theory": [
+    {
+      "title": "Começa pelo que têm em comum",
+      "blocks": [
+        "Em modelos de uma célula animal e de uma célula vegetal típicas, procura a membrana celular, o citoplasma e o núcleo. Na célula vegetal a parede celular fica por fora da membrana. Por vezes não consegues distingui-las separadamente numa imagem obtida com o microscópio escolar."
+      ]
+    },
+    {
+      "title": "Nem todas as células de uma planta são iguais",
+      "blocks": [
+        "Numa folha verde, muitas células têm cloroplastos, estruturas onde ocorre a fotossíntese. As células de uma raiz, que geralmente se desenvolve no solo e recebe pouca luz, normalmente não têm cloroplastos. Continuam a ser células vegetais. Usa a origem da amostra e várias características para as reconhecer."
+      ]
+    },
+    {
+      "title": "Três descrições para comparar",
+      "blocks": [
+        "- A: célula do interior de uma folha verde com parede celular e cloroplastos.\n- B: célula de uma raiz com parede celular e sem cloroplastos registados.\n- C: célula de um tecido animal com membrana, citoplasma e núcleo, sem parede celular."
+      ]
+    }
+  ],
+  "terms": [
+    "science.celula-animal",
+    "science.celula-vegetal",
+    "science.membrana-celular",
+    "science.parede-celular",
+    "science.nucleo-celular",
+    "science.citoplasma",
+    "science.cloroplastos"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que estrutura encontras nas células animal e vegetal típicas?",
+          "options": [
+            "Membrana celular",
+            "Parede celular em ambas",
+            "Cloroplastos em ambas"
+          ],
+          "answers": [
+            "Membrana celular"
+          ],
+          "explanation": "A membrana delimita os dois tipos de célula.",
+          "term": "science.membrana-celular"
+        },
+        {
+          "id": "p2",
+          "prompt": "Na célula vegetal, onde se situa a parede em relação à membrana?",
+          "options": [
+            "Dentro do núcleo",
+            "Por fora da membrana",
+            "No centro do citoplasma"
+          ],
+          "answers": [
+            "Por fora da membrana"
+          ],
+          "explanation": "A parede celular fica pelo lado exterior da membrana.",
+          "term": "science.parede-celular"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que estruturas estão associadas à fotossíntese nas células da folha?",
+          "options": [
+            "Paredes celulares",
+            "Núcleos",
+            "Cloroplastos"
+          ],
+          "answers": [
+            "Cloroplastos"
+          ],
+          "explanation": "A fotossíntese ocorre nos cloroplastos.",
+          "term": "science.cloroplastos"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual das amostras mostra uma célula animal?",
+          "options": [
+            "C",
+            "A",
+            "B"
+          ],
+          "answers": [
+            "C"
+          ],
+          "explanation": "C vem de um tecido animal e não tem parede celular.",
+          "term": "science.celula-animal"
+        },
+        {
+          "id": "p2",
+          "prompt": "A célula B veio de uma raiz e não foram registados cloroplastos. O que se conclui?",
+          "options": [
+            "É sempre uma célula animal.",
+            "Pode ser vegetal, pois nem todas as células da planta têm cloroplastos.",
+            "As raízes não contêm células."
+          ],
+          "answers": [
+            "Pode ser vegetal, pois nem todas as células da planta têm cloroplastos."
+          ],
+          "explanation": "As raízes também são constituídas por células vegetais.",
+          "term": "science.celula-vegetal"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a comparação correta entre A e B?",
+          "options": [
+            "Só A tem exemplos de células.",
+            "Só B é vegetal.",
+            "As duas são vegetais, mas as estruturas registadas diferem."
+          ],
+          "answers": [
+            "As duas são vegetais, mas as estruturas registadas diferem."
+          ],
+          "explanation": "Uma folha e uma raiz têm funções diferentes e as suas células podem mostrar estruturas diferentes."
+        }
+      ]
+    }
+  ],
+  "supportRu": "У типичных животных и растительных клеток есть мембрана, цитоплазма и ядро. У растительной клетки снаружи мембраны есть клеточная стенка. Хлоропласты есть, например, в зелёных клетках листа, но их обычно нет в клетках корня."
+}
