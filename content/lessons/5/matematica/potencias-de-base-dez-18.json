@@ -1,0 +1,88 @@
+{
+  "id": "MAT5.02.05",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Potências de base 10",
+  "intro": "Uma potência de base 10 indica quantas vezes o 10 aparece como fator. Assim, 10¹ = 10, 10² = 100, 10³ = 1 000 e 10⁴ = 10 000. O resultado escreve-se com o algarismo 1 seguido de tantos zeros quantos indica o expoente. De 10² para 10³ multiplicas por 10 uma vez mais, por isso 1 000 é dez vezes 100. Num número como 4 000, podes reconhecer quatro milhares: 4 × 10³.",
+  "intro_ru": "10² = 100, 10³ = 1 000, 10⁴ = 10 000. В записи положительной целой степени числа 10 после единицы столько нулей, сколько показывает показатель степени. Например, 4 000 — это четыре тысячи, или 4 × 10³.",
+  "vocabulary": [
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "base-potencia",
+      "pt": "base de uma potência",
+      "ru": "основание степени",
+      "explanation_pt": "Número que se repete como fator.",
+      "explanation_ru": "Число, которое повторяется как множитель."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "potencia-base-dez",
+      "pt": "potência de base 10",
+      "ru": "степень числа 10",
+      "explanation_pt": "Potência em que o número que se repete como fator é 10.",
+      "explanation_ru": "Степень, в которой повторяющийся множитель равен 10."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Como se escreve 1 000 como potência de base 10?",
+      "prompt_ru": "Как записать 1 000 в виде степени числа 10?",
+      "options": [
+        "10²",
+        "10⁴",
+        "10³"
+      ],
+      "answer": 2,
+      "explanation": "1 000 = 10 × 10 × 10.",
+      "explanation_ru": "1 000 = 10 × 10 × 10."
+    },
+    {
+      "prompt": "Qual é o valor de 10⁴?",
+      "prompt_ru": "Чему равно 10⁴?",
+      "options": [
+        "10 000",
+        "1 000",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "O expoente 4 corresponde a quatro fatores iguais a 10.",
+      "explanation_ru": "Показатель 4 означает четыре множителя, равных 10."
+    },
+    {
+      "prompt": "De 10² para 10³, por quanto se multiplica?",
+      "prompt_ru": "На сколько нужно умножить 10², чтобы получить 10³?",
+      "options": [
+        "3",
+        "10",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "10³ é 10² × 10.",
+      "explanation_ru": "10³ = 10² × 10."
+    },
+    {
+      "prompt": "Que expressão representa 6 000?",
+      "prompt_ru": "Какое выражение равно 6 000?",
+      "options": [
+        "6 × 10²",
+        "6 × 10⁴",
+        "6 × 10³"
+      ],
+      "answer": 2,
+      "explanation": "Cada milhar é 10³. Seis milhares dão 6 × 10³.",
+      "explanation_ru": "Одна тысяча — это 10³. Шесть тысяч — 6 × 10³."
+    }
+  ]
+}

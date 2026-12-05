@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.02.06",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Crescimento em etapas e potências",
+  "intro": "Um desenho começa com uma peça no passo 0. Em cada passo, cada peça é substituída por duas. No passo 1 há 2 peças, no passo 2 há 4, e no passo 3 há 8. Como começámos com uma peça e duplicámos três vezes, escrevemos 2³ = 8. O expoente conta as duplicações, não o número de peças. Se em vez disso acrescentássemos sempre duas peças a partir de uma, teríamos 3, 5 e 7, pois somar 2 é diferente de multiplicar por 2.",
+  "intro_ru": "На шаге 0 есть одна деталь. На каждом следующем шаге каждую деталь заменяют двумя. Получаем 2, 4, 8. После трёх удвоений деталей 2³ = 8. Если бы мы каждый раз прибавляли две детали, получили бы 3, 5, 7.",
+  "vocabulary": [
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "fator-multiplicacao",
+      "pt": "fator",
+      "ru": "множитель",
+      "explanation_pt": "Cada um dos números que se multiplicam para obter um produto.",
+      "explanation_ru": "Каждое из чисел, которые перемножают."
+    },
+    {
+      "id": "duplicacao",
+      "pt": "duplicação",
+      "ru": "удвоение",
+      "explanation_pt": "Multiplicação de uma quantidade por 2.",
+      "explanation_ru": "Умножение количества на 2."
+    },
+    {
+      "id": "crescimento-multiplicativo",
+      "pt": "crescimento multiplicativo",
+      "ru": "рост с постоянным множителем",
+      "explanation_pt": "Crescimento em que, de passo para passo, a quantidade é multiplicada pelo mesmo fator maior do que 1.",
+      "explanation_ru": "Рост, при котором на каждом шаге количество умножают на одно и то же число больше 1."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Há uma peça inicial. Quantas há após quatro duplicações?",
+      "prompt_ru": "Изначально была одна деталь. Сколько деталей будет после четырёх удвоений?",
+      "options": [
+        "8",
+        "16",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "1 × 2 × 2 × 2 × 2 = 2⁴ = 16.",
+      "explanation_ru": "1 × 2 × 2 × 2 × 2 = 2⁴ = 16."
+    },
+    {
+      "prompt": "Há uma peça inicial e o total triplica em cada passo. Que expressão dá o total após dois passos?",
+      "prompt_ru": "Изначально была одна деталь. На каждом шаге число деталей утраивается. Какое выражение даёт результат после двух шагов?",
+      "options": [
+        "3²",
+        "2³",
+        "3 + 2"
+      ],
+      "answer": 0,
+      "explanation": "Multiplicar por 3 duas vezes dá 3².",
+      "explanation_ru": "Два раза умножаем на 3 и получаем 3²."
+    },
+    {
+      "prompt": "Que sequência duplica em cada passo?",
+      "prompt_ru": "В какой последовательности каждое следующее число вдвое больше?",
+      "options": [
+        "2, 4, 6, 8",
+        "2, 5, 8, 11",
+        "2, 4, 8, 16"
+      ],
+      "answer": 2,
+      "explanation": "Cada termo é o dobro do anterior.",
+      "explanation_ru": "Каждое число вдвое больше предыдущего."
+    },
+    {
+      "prompt": "Uma quantidade inicial de 3 duplica quatro vezes. Que expressão representa o total?",
+      "prompt_ru": "Изначально было 3 детали. Их количество удвоилось четыре раза. Какое выражение даёт итог?",
+      "options": [
+        "3 + 2⁴",
+        "3 × 2⁴",
+        "3⁴ × 2"
+      ],
+      "answer": 1,
+      "explanation": "Cada uma das três unidades iniciais dá origem a 2⁴ unidades ao fim das quatro duplicações.",
+      "explanation_ru": "Каждая из трёх исходных деталей после четырёх удвоений даёт 2⁴ деталей."
+    }
+  ]
+}

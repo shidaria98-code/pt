@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.02.04",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Potências: base e expoente",
+  "intro": "Na potência 3⁴, a base é 3 e o expoente é 4. Escrevemos quatro fatores iguais a 3: 3 × 3 × 3 × 3 = 81. Isto é diferente de 3 × 4, que dá 12. Lê-se «três elevado a quatro». Quando o expoente é 2, também se diz «ao quadrado»; quando é 3, «ao cubo». Por exemplo, 5² = 25 e 2³ = 8.",
+  "intro_ru": "В степени 3⁴ основание — 3, показатель — 4. Это произведение четырёх троек: 3 × 3 × 3 × 3 = 81. Показатель говорит, сколько раз записать основание как множитель. Степень с показателем 2 называют квадратом, с показателем 3 — кубом.",
+  "vocabulary": [
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "fator-multiplicacao",
+      "pt": "fator",
+      "ru": "множитель",
+      "explanation_pt": "Cada um dos números que se multiplicam para obter um produto.",
+      "explanation_ru": "Каждое из чисел, которые перемножают."
+    },
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "base-potencia",
+      "pt": "base de uma potência",
+      "ru": "основание степени",
+      "explanation_pt": "Número que se repete como fator.",
+      "explanation_ru": "Число, которое повторяется как множитель."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a base de 7³?",
+      "prompt_ru": "Какое основание у степени 7³?",
+      "options": [
+        "3",
+        "7",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "A base é o número que se repete: 7.",
+      "explanation_ru": "Повторяется множитель 7."
+    },
+    {
+      "prompt": "Que produto representa 2⁴?",
+      "prompt_ru": "Какое произведение соответствует 2⁴?",
+      "options": [
+        "2 × 2 × 2 × 2",
+        "2 × 4",
+        "4 × 4"
+      ],
+      "answer": 0,
+      "explanation": "O expoente 4 indica quatro fatores iguais à base 2.",
+      "explanation_ru": "Показатель 4 означает четыре множителя, каждый из которых равен 2."
+    },
+    {
+      "prompt": "Qual é o valor de 3³?",
+      "prompt_ru": "Чему равно 3³?",
+      "options": [
+        "9",
+        "18",
+        "27"
+      ],
+      "answer": 2,
+      "explanation": "3 × 3 × 3 = 27.",
+      "explanation_ru": "3 × 3 × 3 = 27."
+    },
+    {
+      "prompt": "Que igualdade é verdadeira?",
+      "prompt_ru": "Какое равенство верное?",
+      "options": [
+        "6² = 12",
+        "6² = 36",
+        "6² = 62"
+      ],
+      "answer": 1,
+      "explanation": "Seis ao quadrado é 6 × 6 = 36.",
+      "explanation_ru": "Шесть в квадрате — это 6 × 6 = 36."
+    }
+  ]
+}

@@ -612,3 +612,108 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "potencias-base-e-expoente-17",
+    "title": "Potências: base e expoente",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=35",
+      "target": "Interpretar uma potência como um produto de fatores iguais"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "potencias-de-base-dez-18",
+    "title": "Potências de base 10",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=36",
+      "target": "Passar entre potências de base 10 e a escrita dos números"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "crescimento-com-potencias-19",
+    "title": "Crescimento em etapas e potências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=35",
+      "target": "Modelar situações em que se multiplica repetidamente pelo mesmo número"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "potencia": {
+    "pt": "potência",
+    "ru": "степень",
+    "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+    "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+  },
+  "base-potencia": {
+    "pt": "base de uma potência",
+    "ru": "основание степени",
+    "explanation_pt": "Número que se repete como fator.",
+    "explanation_ru": "Число, которое повторяется как множитель."
+  },
+  "expoente": {
+    "pt": "expoente",
+    "ru": "показатель степени",
+    "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+    "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+  },
+  "potencia-base-dez": {
+    "pt": "potência de base 10",
+    "ru": "степень числа 10",
+    "explanation_pt": "Potência em que o número que se repete como fator é 10.",
+    "explanation_ru": "Степень, в которой повторяющийся множитель равен 10."
+  },
+  "duplicacao": {
+    "pt": "duplicação",
+    "ru": "удвоение",
+    "explanation_pt": "Multiplicação de uma quantidade por 2.",
+    "explanation_ru": "Умножение количества на 2."
+  },
+  "crescimento-multiplicativo": {
+    "pt": "crescimento multiplicativo",
+    "ru": "рост с постоянным множителем",
+    "explanation_pt": "Crescimento em que, de passo para passo, a quantidade é multiplicada pelo mesmo fator maior do que 1.",
+    "explanation_ru": "Рост, при котором на каждом шаге количество умножают на одно и то же число больше 1."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.02.04": {
+    "title": "Potências: base e expoente",
+    "url": "#aula/5/matematica/potencias-base-e-expoente-17",
+    "terms": [
+      "produto",
+      "fator-multiplicacao",
+      "potencia",
+      "base-potencia",
+      "expoente"
+    ]
+  },
+  "MAT5.02.05": {
+    "title": "Potências de base 10",
+    "url": "#aula/5/matematica/potencias-de-base-dez-18",
+    "terms": [
+      "potencia",
+      "base-potencia",
+      "expoente",
+      "potencia-base-dez"
+    ]
+  },
+  "MAT5.02.06": {
+    "title": "Crescimento em etapas e potências",
+    "url": "#aula/5/matematica/crescimento-com-potencias-19",
+    "terms": [
+      "potencia",
+      "expoente",
+      "fator-multiplicacao",
+      "duplicacao",
+      "crescimento-multiplicativo"
+    ]
+  }
+});
