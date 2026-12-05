@@ -57,3 +57,54 @@ if (readingLesson?.terms.length) {
   });
   update();
 }
+
+
+function addReadingStudyTools() {
+  const article = document.querySelector("main article");
+  const title = article?.querySelector("h1");
+  if (!title) return;
+  const sections = [...article.querySelectorAll("h2")].filter(heading => /^\d+[.)]\s/.test(heading.textContent.trim()));
+  if (!sections.length) return;
+
+  const intro = document.createElement("section");
+  intro.className = "reading-start";
+  const label = document.createElement("h2");
+  label.textContent = "Experimenta antes de ler";
+  const prompt = document.createElement("p");
+  prompt.textContent = "Escolhe um subtítulo. Pensa numa resposta ou numa pergunta sobre ele. Lê só essa secção e procura uma frase que confirme ou altere a tua ideia.";
+  const outline = document.createElement("nav");
+  outline.setAttribute("aria-label", "Nesta leitura");
+  const list = document.createElement("ul");
+  for (const [index, heading] of sections.entries()) {
+    if (!heading.id) heading.id = "leitura-seccao-" + (index + 1);
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = "#" + heading.id;
+    link.textContent = heading.textContent.trim().replace(/^\d+[.)]\s*/, "");
+    item.append(link);
+    list.append(item);
+  }
+  outline.append(list);
+  intro.append(label, prompt, outline);
+  if (document.querySelector('[lang="ru"]')) {
+    const support = document.createElement("details");
+    support.lang = "ru";
+    let useRussian = false;
+    try { useRussian = JSON.parse(localStorage.getItem("pt-mode")) === "ru"; } catch {}
+    support.hidden = !useRussian;
+    const summary = document.createElement("summary");
+    summary.textContent = "Подсказка к чтению";
+    const explanation = document.createElement("p");
+    explanation.textContent = "Выбери один подзаголовок и задай к нему вопрос. Прочитай только этот раздел. Найди предложение, которое отвечает на твой вопрос, и перескажи его своими словами.";
+    support.append(summary, explanation);
+    intro.append(support);
+  }
+  title.after(intro);
+  const review = document.createElement("p");
+  review.textContent = "Volta à tua primeira pergunta. Responde por palavras tuas e aponta a frase do texto que te ajudou. Para praticar de novo, escolhe outro subtítulo.";
+  const nextHeading = [...article.querySelectorAll("h2")].find(heading =>
+    !sections.includes(heading) && Boolean(sections.at(-1).compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING));
+  if (nextHeading) nextHeading.before(review);
+  else article.append(review);
+}
+addReadingStudyTools();
