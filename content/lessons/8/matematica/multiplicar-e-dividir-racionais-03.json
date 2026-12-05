@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.01.03",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Multiplicação e divisão de racionais",
+  "intro": "Multiplicar por −1 dá o simétrico. Em produtos e quocientes, sinais iguais dão um resultado positivo e sinais diferentes dão um negativo, quando os dois números são não nulos. Para dividir por uma fração não nula, multiplica pelo seu inverso. Por exemplo, (−3/4) ÷ (−1/2) = (−3/4) × (−2) = 3/2. A multiplicação é comutativa, a divisão não. Não se divide por zero.",
+  "intro_ru": "Умножение на −1 даёт противоположное число. При умножении и делении ненулевых чисел одинаковые знаки дают плюс, разные — минус. Чтобы разделить на ненулевую дробь, умножь на обратную: (−3/4) ÷ (−1/2) = (−3/4) × (−2) = 3/2. При умножении множители можно переставлять, при делении порядок важен. На ноль делить нельзя.",
+  "vocabulary": [
+    {
+      "id": "mat8-multiplicar-e-dividir-racionais-03-termo",
+      "pt": "Quociente de racionais",
+      "ru": "частное рациональных чисел",
+      "explanation_pt": "Resultado de dividir um racional por outro diferente de zero.",
+      "explanation_ru": "Результат деления одного рационального числа на другое ненулевое."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale (−2/3) × (9/4)?",
+      "prompt_ru": "Чему равно (−2/3) × (9/4)?",
+      "options": [
+        "−3/2",
+        "3/2",
+        "−1/6"
+      ],
+      "answer": 0,
+      "explanation": "Os sinais são diferentes e 18/12 simplifica para 3/2.",
+      "explanation_ru": "Знаки разные, а 18/12 сокращается до 3/2."
+    },
+    {
+      "prompt": "Quanto vale (−3/5) ÷ (−2/5)?",
+      "prompt_ru": "Чему равно (−3/5) ÷ (−2/5)?",
+      "options": [
+        "−3/2",
+        "3/2",
+        "6/25"
+      ],
+      "answer": 1,
+      "explanation": "Multiplica (−3/5) por (−5/2).",
+      "explanation_ru": "Умножаем (−3/5) на (−5/2)."
+    },
+    {
+      "prompt": "Qual operação não está definida?",
+      "prompt_ru": "Какая операция не определена?",
+      "options": [
+        "0 ÷ (−2)",
+        "(−2) × 0",
+        "(−2) ÷ 0"
+      ],
+      "answer": 2,
+      "explanation": "Zero não pode ser divisor.",
+      "explanation_ru": "Ноль не может быть делителем."
+    }
+  ]
+}
