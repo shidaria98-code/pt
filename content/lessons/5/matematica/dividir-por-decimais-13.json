@@ -1,0 +1,109 @@
+{
+  "id": "MAT5.01.13",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Dividir por números decimais",
+  "intro": "Em 1 metro cabem dez segmentos de 0,1 m, cem de 0,01 m e mil de 0,001 m. Por isso, dividir por 0,1, 0,01 e 0,001 equivale a multiplicar por 10, 100 e 1000, respetivamente. Para outro divisor decimal, podes converter os dois números para a mesma unidade menor. Por exemplo, 1,2 L ÷ 0,3 L é 12 décimas de litro ÷ 3 décimas de litro, que dá 4. O quociente mantém-se quando multiplicas o dividendo e o divisor pelo mesmo fator positivo.",
+  "intro_ru": "В одном метре десять отрезков по 0,1 м, сто по 0,01 м и тысяча по 0,001 м. Поэтому деление на 0,1, 0,01 и 0,001 равносильно умножению на 10, 100 и 1000. Пример с другим делителем: в 1,2 л содержится 12 десятых литра, а в 0,3 л — 3 десятых. Делим 12 на 3 и получаем 4.",
+  "vocabulary": [
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "dividendo",
+      "pt": "dividendo",
+      "ru": "делимое",
+      "explanation_pt": "Número que se divide.",
+      "explanation_ru": "Число, которое делят."
+    },
+    {
+      "id": "quociente",
+      "pt": "quociente",
+      "ru": "частное",
+      "explanation_pt": "Resultado de uma divisão.",
+      "explanation_ru": "Результат деления."
+    },
+    {
+      "id": "decima",
+      "pt": "décima",
+      "ru": "десятая доля",
+      "explanation_pt": "Uma de dez partes iguais da unidade.",
+      "explanation_ru": "Одна из десяти равных частей целого."
+    },
+    {
+      "id": "centesima",
+      "pt": "centésima",
+      "ru": "сотая доля",
+      "explanation_pt": "Uma de cem partes iguais da unidade.",
+      "explanation_ru": "Одна из ста равных частей целого."
+    },
+    {
+      "id": "milesima",
+      "pt": "milésima",
+      "ru": "тысячная доля",
+      "explanation_pt": "Uma de mil partes iguais da unidade.",
+      "explanation_ru": "Одна из тысячи равных частей целого."
+    },
+    {
+      "id": "quociente-invariante",
+      "pt": "conservação do quociente",
+      "ru": "сохранение частного",
+      "explanation_pt": "Ao multiplicar o dividendo e o divisor pelo mesmo número positivo, o resultado da divisão mantém-se.",
+      "explanation_ru": "Если умножить делимое и делитель на одно и то же положительное число, частное не изменится."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto é 7 ÷ 0,1?",
+      "prompt_ru": "Чему равно 7 ÷ 0,1?",
+      "options": [
+        "0,7",
+        "70",
+        "700"
+      ],
+      "answer": 1,
+      "explanation": "Há dez décimas em cada unidade. Sete unidades contêm 70 décimas.",
+      "explanation_ru": "В каждой единице десять десятых. В семи единицах 70 десятых."
+    },
+    {
+      "prompt": "Que par de resultados está correto?",
+      "prompt_ru": "Какая пара результатов верная?",
+      "options": [
+        "2 ÷ 0,01 = 200 e 2 ÷ 0,001 = 2000",
+        "2 ÷ 0,01 = 20 e 2 ÷ 0,001 = 200",
+        "2 ÷ 0,01 = 0,02 e 2 ÷ 0,001 = 0,002"
+      ],
+      "answer": 0,
+      "explanation": "Dividir por 0,01 equivale a multiplicar por 100; dividir por 0,001 equivale a multiplicar por 1000.",
+      "explanation_ru": "Деление на 0,01 равносильно умножению на 100, а деление на 0,001 — умножению на 1000."
+    },
+    {
+      "prompt": "Quantos copos de 0,15 L se enchem com 0,90 L?",
+      "prompt_ru": "Сколько стаканов по 0,15 л можно наполнить из 0,90 л?",
+      "options": [
+        "3",
+        "60",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Em centésimas de litro, 90 ÷ 15 = 6.",
+      "explanation_ru": "В сотых долях литра: 90 ÷ 15 = 6."
+    },
+    {
+      "prompt": "Que divisão inteira tem o mesmo quociente que 4,8 ÷ 0,6?",
+      "prompt_ru": "Какое деление целых чисел даёт то же частное, что и 4,8 ÷ 0,6?",
+      "options": [
+        "48 ÷ 60",
+        "48 ÷ 6",
+        "4 ÷ 6"
+      ],
+      "answer": 1,
+      "explanation": "Multiplica o dividendo e o divisor por 10 para obter 48 ÷ 6.",
+      "explanation_ru": "Умножь делимое и делитель на 10 и получишь 48 ÷ 6."
+    }
+  ]
+}
