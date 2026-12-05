@@ -1,0 +1,130 @@
+{
+  "id": "CN5.02.03",
+  "title": "Água potável e uso sustentável",
+  "theory": [
+    {
+      "title": "Pode beber-se?",
+      "blocks": [
+        "A água potável cumpre requisitos de qualidade para consumo humano. Uma água mineral natural engarrafada tem origem subterrânea e contém minerais dissolvidos. A água salobra contém mais sais do que a água doce e não deve ser considerada potável apenas pelo aspeto. A água contaminada pode conter microrganismos ou substâncias nocivas, mesmo quando está transparente. Para a água da rede, consulta os resultados de controlo publicados pela entidade gestora ou pela ERSAR."
+      ]
+    },
+    {
+      "title": "Compara dois rótulos fictícios",
+      "blocks": [
+        "Rótulo A: cálcio 24 mg/L e magnésio 8 mg/L. Rótulo B: cálcio 48 mg/L e magnésio 5 mg/L. A unidade mg/L indica miligramas por litro. A água pode dissolver minerais das rochas por onde circula; por isso, águas de origens diferentes podem ter composições diferentes. Uma diferença num mineral não basta para decidir qual água é mais segura."
+      ]
+    },
+    {
+      "title": "Poupar e proteger",
+      "blocks": [
+        "A captação recolhe água de uma origem superficial ou subterrânea. A gestão sustentável inclui proteger essa origem da poluição, controlar a quantidade captada e reduzir perdas na distribuição. Numa escola, comunicar uma fuga e fechar a torneira quando não é necessária ajudam a reduzir o desperdício."
+      ]
+    }
+  ],
+  "terms": [
+    "science.agua-potavel",
+    "science.agua-mineral",
+    "science.agua-salobra",
+    "science.agua-contaminada",
+    "science.captacao-agua",
+    "science.rotulo"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a informação que permite saber se a água da rede cumpre os requisitos?",
+          "options": [
+            "Resultados do controlo da qualidade",
+            "Aspeto transparente",
+            "Cor do copo"
+          ],
+          "answers": [
+            "Resultados do controlo da qualidade"
+          ],
+          "explanation": "As análises verificam requisitos que não podem ser avaliados só pela aparência.",
+          "term": "science.agua-potavel"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual dos rótulos fictícios indica mais cálcio por litro?",
+          "options": [
+            "Os dois indicam o mesmo",
+            "A",
+            "B"
+          ],
+          "answers": [
+            "B"
+          ],
+          "explanation": "B indica 48 mg/L e A indica 24 mg/L."
+        },
+        {
+          "id": "p3",
+          "prompt": "O que pode ajudar a explicar as diferenças de composição entre as águas?",
+          "options": [
+            "A letra do rótulo",
+            "As rochas por onde a água circulou",
+            "A forma dos copos"
+          ],
+          "answers": [
+            "As rochas por onde a água circulou"
+          ],
+          "explanation": "A água pode dissolver substâncias das rochas que atravessa."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Um recipiente tem água transparente de origem desconhecida. Que conclusão é adequada?",
+          "options": [
+            "É sempre potável.",
+            "Tem necessariamente mais cálcio que a água da rede.",
+            "A transparência não confirma que seja própria para beber."
+          ],
+          "answers": [
+            "A transparência não confirma que seja própria para beber."
+          ],
+          "explanation": "Contaminantes podem estar presentes mesmo quando a água parece limpa.",
+          "term": "science.agua-contaminada"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que ação ajuda a reduzir perdas na escola?",
+          "options": [
+            "Deixar uma torneira a pingar.",
+            "Comunicar uma fuga de água.",
+            "Abrir torneiras que ninguém usa."
+          ],
+          "answers": [
+            "Comunicar uma fuga de água."
+          ],
+          "explanation": "Identificar e reparar fugas reduz o desperdício."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que decisão protege a origem da água?",
+          "options": [
+            "Evitar descargas poluentes perto da captação.",
+            "Despejar resíduos perto da captação.",
+            "Aumentar sempre a captação."
+          ],
+          "answers": [
+            "Evitar descargas poluentes perto da captação."
+          ],
+          "explanation": "Proteger o local de captação reduz a probabilidade de contaminação.",
+          "term": "science.captacao-agua"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Прозрачная вода не обязательно безопасна. Питьевая вода проверяется. Состав минеральной воды указан на этикетке. Экономить воду важно, но также нужно защищать её источники от загрязнения."
+}

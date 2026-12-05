@@ -1,0 +1,137 @@
+{
+  "id": "CN5.02.02",
+  "title": "Propriedades da água e funções nos seres vivos",
+  "theory": [
+    {
+      "title": "O que se observa?",
+      "blocks": [
+        "A água pura, em pequenas quantidades, é transparente, sem cor, cheiro nem sabor percetíveis. A água que encontramos na natureza pode conter sais dissolvidos e outras substâncias. A transparência, por si só, não mostra o que está dissolvido."
+      ]
+    },
+    {
+      "title": "A água dissolve algumas substâncias",
+      "blocks": [
+        "Quando uma pequena quantidade de sal se dissolve, deixa de ser visível como cristais, mas continua na mistura. A areia, nas mesmas condições, fica em grande parte visível. Um líquido que dissolve uma substância é chamado solvente. A mistura homogénea obtida quando o sal se dissolve é uma solução."
+      ]
+    },
+    {
+      "title": "Da propriedade à função",
+      "blocks": [
+        "A água no sangue ajuda a transportar substâncias dissolvidas. Nas plantas, a água transporta sais minerais das raízes para outras partes. A evaporação do suor ajuda a arrefecer a pele. Beber água ajuda a repor parte da água que perdemos."
+      ]
+    },
+    {
+      "title": "Compara duas misturas",
+      "blocks": [
+        "Num copo com água, mexe uma pequena porção de sal de cozinha. Noutro copo, com a mesma quantidade de água, mexe uma pequena porção de areia limpa. Regista o que vês logo após mexer e depois de deixar repousar. Não proves as misturas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.solvente",
+    "science.solucao-aquosa",
+    "science.dissolucao",
+    "science.agua",
+    "science.hidratacao",
+    "science.evaporacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que substância forma uma solução quando uma pequena porção é misturada com água?",
+          "options": [
+            "Sal de cozinha",
+            "Areia",
+            "Pedras"
+          ],
+          "answers": [
+            "Sal de cozinha"
+          ],
+          "explanation": "O sal pode dissolver-se na água.",
+          "term": "science.dissolucao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que papel tem a água na solução de água e sal?",
+          "options": [
+            "É o sólido depositado.",
+            "É o recipiente.",
+            "É o solvente."
+          ],
+          "answers": [
+            "É o solvente."
+          ],
+          "explanation": "A água é o líquido que dissolve o sal.",
+          "term": "science.solvente"
+        },
+        {
+          "id": "p3",
+          "prompt": "Os cristais deixam de se ver. Onde está o sal?",
+          "options": [
+            "Desapareceu da mistura",
+            "Distribuído na solução",
+            "Todo no ar"
+          ],
+          "answers": [
+            "Distribuído na solução"
+          ],
+          "explanation": "O sal dissolvido continua presente.",
+          "term": "science.solucao-aquosa"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que propriedade ajuda a explicar o transporte de substâncias no sangue?",
+          "options": [
+            "A água dissolve qualquer material.",
+            "A água transforma todos os sais em gases.",
+            "A água pode dissolver várias substâncias."
+          ],
+          "answers": [
+            "A água pode dissolver várias substâncias."
+          ],
+          "explanation": "A água permite o transporte de várias substâncias dissolvidas."
+        },
+        {
+          "id": "p2",
+          "prompt": "Como o suor ajuda a arrefecer a pele?",
+          "options": [
+            "Congela sempre sobre a pele.",
+            "Parte da água do suor evapora.",
+            "Transforma-se em areia."
+          ],
+          "answers": [
+            "Parte da água do suor evapora."
+          ],
+          "explanation": "A evaporação retira calor da superfície.",
+          "term": "science.evaporacao"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que observação mostra que a areia não formou uma solução homogénea?",
+          "options": [
+            "Veem-se grãos depositados no fundo.",
+            "O copo é de vidro.",
+            "Usaram-se dois copos."
+          ],
+          "answers": [
+            "Veem-se grãos depositados no fundo."
+          ],
+          "explanation": "Os grãos visíveis depositados mostram que a mistura não é homogénea."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Вода растворяет некоторые вещества, например соль. В организме вода помогает переносить растворённые вещества. Испарение пота охлаждает кожу."
+}
