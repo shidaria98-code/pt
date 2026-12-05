@@ -3269,3 +3269,47 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push({
+  "id": "CN5.08.04",
+  "slug": "classificacao-e-chaves-dicotomicas-25",
+  "title": "Classificar seres vivos com uma chave dicotómica",
+  "year": "5",
+  "subject": "ciencias",
+  "curriculum": {
+    "url": "https://www.obichinhodosaber.com/ciencias-da-natureza-5%C2%BA-12-classificacao-dos-seres-vivos/",
+    "target": "Complemento · Classificação dos seres vivos",
+    "label": "O Bichinho do Saber"
+  }
+});
+Object.assign(HGP_WORDS, {
+  "science.classificacao": {
+    "pt": "Classificação",
+    "ru": "Классификация",
+    "explanation_pt": "Organização de seres vivos em grupos com base em características.",
+    "explanation_ru": "Распределение живых организмов по группам на основе их признаков."
+  },
+  "science.criterio-classificacao": {
+    "pt": "Critério de classificação",
+    "ru": "Критерий классификации",
+    "explanation_pt": "Característica usada para decidir em que grupo se coloca um organismo.",
+    "explanation_ru": "Признак, по которому определяют, к какой группе относится организм."
+  },
+  "science.chave-dicotomica": {
+    "pt": "Chave dicotómica",
+    "ru": "Дихотомический ключ",
+    "explanation_pt": "Sequência de passos em que se escolhe uma de duas opções para identificar um organismo ou grupo.",
+    "explanation_ru": "Последовательность шагов с выбором одного из двух признаков, которая помогает определить организм или его группу."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.08.04": {
+    "title": "Classificar seres vivos com uma chave dicotómica",
+    "url": "#aula/5/ciencias/classificacao-e-chaves-dicotomicas-25",
+    "terms": [
+      "science.classificacao",
+      "science.criterio-classificacao",
+      "science.chave-dicotomica"
+    ]
+  }
+});

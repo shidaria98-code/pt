@@ -1,0 +1,127 @@
+{
+  "id": "CN5.08.04",
+  "title": "Classificar seres vivos com uma chave dicotómica",
+  "supportRu": "Дихотомический ключ — это цепочка шагов. На каждом шаге выбери один из двух признаков и перейди к указанному номеру. Учебный ключ подходит только для показанных примеров. Если нужный признак плохо виден, запиши, что его не удалось определить.",
+  "terms": [
+    "science.classificacao",
+    "science.criterio-classificacao",
+    "science.chave-dicotomica"
+  ],
+  "theory": [
+    {
+      "title": "Porque usamos critérios?",
+      "blocks": [
+        "Classificar é organizar seres vivos em grupos de acordo com características. Numa chave dicotómica, cada passo apresenta duas opções. Escolhe a opção que corresponde ao que observas e segue a indicação até chegares a um resultado. Este é um exemplo complementar de identificação, limitado a quatro animais."
+      ]
+    },
+    {
+      "title": "Uma chave para quatro exemplos",
+      "blocks": [
+        "- 1a. Tem penas → pardal.\n- 1b. Não tem penas → vai ao passo 2.\n- 2a. Tem pelo → coelho.\n- 2b. Não tem pelo → vai ao passo 3.\n- 3a. Tem barbatanas → sardinha.\n- 3b. Tem seis patas articuladas → formiga.",
+        "No passo 3, escolhe apenas se uma das descrições se aplicar. Se nenhuma corresponder, o animal pode estar fora do conjunto desta chave."
+      ]
+    },
+    {
+      "title": "Experimenta e verifica",
+      "blocks": [
+        "Num cartão, o animal tem seis patas articuladas, mas não tem penas nem pelo. O percurso é 1b → 2b → 3b. Neste conjunto de exemplos, o resultado é formiga. O mesmo percurso não bastaria para identificar uma formiga entre todos os insetos existentes."
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que característica permite identificar o pardal no primeiro passo?",
+          "options": [
+            "Penas",
+            "Pelo",
+            "Barbatanas"
+          ],
+          "answers": [
+            "Penas"
+          ],
+          "explanation": "No passo 1a, a presença de penas leva ao pardal."
+        },
+        {
+          "id": "p2",
+          "prompt": "Se o animal não tem penas, qual é o próximo passo?",
+          "options": [
+            "Passo 3",
+            "Passo 2",
+            "O resultado é sempre coelho."
+          ],
+          "answers": [
+            "Passo 2"
+          ],
+          "explanation": "A opção 1b remete para o passo 2."
+        },
+        {
+          "id": "p3",
+          "prompt": "Por que se chama dicotómica à chave?",
+          "options": [
+            "Tem quatro resultados.",
+            "Usa apenas nomes latinos.",
+            "Cada passo oferece duas opções."
+          ],
+          "answers": [
+            "Cada passo oferece duas opções."
+          ],
+          "explanation": "Em cada passo, escolhe-se uma de duas opções.",
+          "term": "science.chave-dicotomica"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica a chave.",
+      "prompt_ru": "Примени ключ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o percurso de um animal sem penas nem pelo, mas com barbatanas?",
+          "options": [
+            "1b → 2b → 3a",
+            "1a → 2a → 3b",
+            "1b → 2a"
+          ],
+          "answers": [
+            "1b → 2b → 3a"
+          ],
+          "explanation": "Continua até ao passo 3 e escolhe a opção com barbatanas."
+        },
+        {
+          "id": "p2",
+          "prompt": "No passo 3, nenhuma descrição corresponde. O que fazes?",
+          "options": [
+            "Escolho ao acaso.",
+            "Registo que a chave não permite identificar o animal.",
+            "Assumo que é um pardal."
+          ],
+          "answers": [
+            "Registo que a chave não permite identificar o animal."
+          ],
+          "explanation": "Uma chave funciona para o conjunto de organismos para o qual foi criada."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual destes é um critério observável usado nesta chave?",
+          "options": [
+            "A preferência de quem observa",
+            "A ordem dos nomes no dicionário",
+            "A presença de pelo"
+          ],
+          "answers": [
+            "A presença de pelo"
+          ],
+          "explanation": "É possível verificar a presença ou ausência de pelo no animal ou numa imagem nítida.",
+          "term": "science.criterio-classificacao"
+        }
+      ]
+    }
+  ]
+}
