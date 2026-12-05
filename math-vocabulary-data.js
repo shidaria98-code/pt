@@ -501,3 +501,114 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "multiplos-e-divisores-14",
+    "title": "Múltiplos e divisores",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=34",
+      "target": "Identificar múltiplos e divisores e justificar as suas relações"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "criterios-de-divisibilidade-15",
+    "title": "Critérios de divisibilidade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=34",
+      "target": "Usar critérios de divisibilidade para identificar múltiplos e divisores"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "numeros-primos-e-compostos-16",
+    "title": "Números primos e compostos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=35",
+      "target": "Identificar números primos menores que 100 e aplicá-los em problemas"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "divisao-exata": {
+    "pt": "divisão exata",
+    "ru": "деление без остатка",
+    "explanation_pt": "Divisão inteira cujo resto é zero.",
+    "explanation_ru": "Деление, при котором остаток равен нулю."
+  },
+  "resto-divisao": {
+    "pt": "resto da divisão",
+    "ru": "остаток от деления",
+    "explanation_pt": "Quantidade que sobra numa divisão inteira.",
+    "explanation_ru": "То, что остаётся после деления на целые равные группы."
+  },
+  "criterio-divisibilidade": {
+    "pt": "critério de divisibilidade",
+    "ru": "признак делимости",
+    "explanation_pt": "Regra para reconhecer se um número é divisível por outro sem efetuar a divisão completa.",
+    "explanation_ru": "Правило, по которому можно проверить делимость без выполнения полного деления."
+  },
+  "algarismo-das-unidades": {
+    "pt": "algarismo das unidades",
+    "ru": "цифра единиц",
+    "explanation_pt": "Último algarismo de um número inteiro escrito na base dez.",
+    "explanation_ru": "Последняя цифра целого числа в десятичной записи."
+  },
+  "numero-primo": {
+    "pt": "número primo",
+    "ru": "простое число",
+    "explanation_pt": "Número natural com exatamente dois divisores positivos.",
+    "explanation_ru": "Натуральное число, у которого ровно два положительных делителя."
+  },
+  "numero-composto": {
+    "pt": "número composto",
+    "ru": "составное число",
+    "explanation_pt": "Número natural maior do que 1 que tem mais de dois divisores positivos.",
+    "explanation_ru": "Натуральное число больше 1, у которого больше двух положительных делителей."
+  },
+  "crivo": {
+    "pt": "crivo",
+    "ru": "решето",
+    "explanation_pt": "Método para encontrar primos, eliminando múltiplos numa lista de números.",
+    "explanation_ru": "Способ найти простые числа, вычёркивая кратные из списка."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.02.01": {
+    "title": "Múltiplos e divisores",
+    "url": "#aula/5/matematica/multiplos-e-divisores-14",
+    "terms": [
+      "multiplo-denominador",
+      "divisor",
+      "fator-multiplicacao",
+      "divisao-exata",
+      "resto-divisao"
+    ]
+  },
+  "MAT5.02.02": {
+    "title": "Critérios de divisibilidade",
+    "url": "#aula/5/matematica/criterios-de-divisibilidade-15",
+    "terms": [
+      "divisao-exata",
+      "multiplo-denominador",
+      "criterio-divisibilidade",
+      "algarismo-das-unidades"
+    ]
+  },
+  "MAT5.02.03": {
+    "title": "Números primos e compostos",
+    "url": "#aula/5/matematica/numeros-primos-e-compostos-16",
+    "terms": [
+      "divisor",
+      "criterio-divisibilidade",
+      "numero-primo",
+      "numero-composto",
+      "crivo"
+    ]
+  }
+});

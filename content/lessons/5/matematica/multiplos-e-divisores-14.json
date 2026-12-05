@@ -1,0 +1,110 @@
+{
+  "id": "MAT5.02.01",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Múltiplos e divisores",
+  "intro": "Como 24 = 6 × 4, dizemos que 24 é múltiplo de 6 e que 6 é divisor de 24. A divisão 24 ÷ 6 é exata: tem resto zero. Para listar os divisores positivos de 24, procura pares de fatores: 1 × 24, 2 × 12, 3 × 8 e 4 × 6. A lista termina, mas os múltiplos de 6 continuam: 0, 6, 12, 18, 24, … Como 12 = 6 × 2 e 36 = 12 × 3, 36 também é múltiplo de 6. Pelo mesmo raciocínio, se 3 divide 6 e 6 divide 24, então 3 divide 24.",
+  "intro_ru": "24 = 6 × 4, значит 24 кратно 6, а 6 — делитель 24. При делении 24 на 6 остаток равен нулю. Делители удобно искать парами множителей. У положительного числа конечное число делителей, а кратные можно перечислять бесконечно.",
+  "vocabulary": [
+    {
+      "id": "multiplo-denominador",
+      "pt": "múltiplo",
+      "ru": "кратное",
+      "explanation_pt": "Número que se obtém multiplicando outro número por um número natural.",
+      "explanation_ru": "Число, которое получается при умножении другого числа на натуральное число."
+    },
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "fator-multiplicacao",
+      "pt": "fator",
+      "ru": "множитель",
+      "explanation_pt": "Cada um dos números que se multiplicam para obter um produto.",
+      "explanation_ru": "Каждое из чисел, которые перемножают."
+    },
+    {
+      "id": "divisao-exata",
+      "pt": "divisão exata",
+      "ru": "деление без остатка",
+      "explanation_pt": "Divisão inteira cujo resto é zero.",
+      "explanation_ru": "Деление, при котором остаток равен нулю."
+    },
+    {
+      "id": "resto-divisao",
+      "pt": "resto da divisão",
+      "ru": "остаток от деления",
+      "explanation_pt": "Quantidade que sobra numa divisão inteira.",
+      "explanation_ru": "То, что остаётся после деления на целые равные группы."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Como 28 = 7 × 4, que frase é verdadeira?",
+      "prompt_ru": "Если 28 = 7 × 4, какое утверждение верное?",
+      "options": [
+        "28 é divisor de 7.",
+        "7 é divisor de 28.",
+        "28 não é múltiplo de 7."
+      ],
+      "answer": 1,
+      "explanation": "28 ÷ 7 = 4, com resto zero.",
+      "explanation_ru": "28 ÷ 7 = 4, остаток равен нулю.",
+      "options_ru": [
+        "28 — делитель 7.",
+        "7 — делитель 28.",
+        "28 не кратно 7."
+      ]
+    },
+    {
+      "prompt": "Qual é a lista de todos os divisores positivos de 18?",
+      "prompt_ru": "Где перечислены все положительные делители 18?",
+      "options": [
+        "1, 2, 3, 6, 9, 18",
+        "2, 3, 6, 9",
+        "1, 2, 3, 4, 6, 18"
+      ],
+      "answer": 0,
+      "explanation": "Os pares de fatores são 1 × 18, 2 × 9 e 3 × 6.",
+      "explanation_ru": "Пары множителей: 1 × 18, 2 × 9 и 3 × 6."
+    },
+    {
+      "prompt": "Sabes que 48 é múltiplo de 12 e que 12 é múltiplo de 4. Que conclusão podes tirar?",
+      "prompt_ru": "48 кратно 12, а 12 кратно 4. Что из этого следует?",
+      "options": [
+        "48 é divisor de 4.",
+        "4 é múltiplo de 48.",
+        "48 é múltiplo de 4."
+      ],
+      "answer": 2,
+      "explanation": "48 = 12 × 4 = (4 × 3) × 4, logo é um múltiplo de 4.",
+      "explanation_ru": "48 = 12 × 4 = (4 × 3) × 4, поэтому 48 кратно 4.",
+      "options_ru": [
+        "48 — делитель 4.",
+        "4 кратно 48.",
+        "48 кратно 4."
+      ]
+    },
+    {
+      "prompt": "Que afirmação é verdadeira sobre o número 8?",
+      "prompt_ru": "Что верно для числа 8?",
+      "options": [
+        "Só tem múltiplos até 80.",
+        "É divisor e múltiplo de si próprio.",
+        "Tem um número infinito de divisores positivos."
+      ],
+      "answer": 1,
+      "explanation": "8 = 8 × 1. Os múltiplos de 8 continuam indefinidamente, mas os divisores positivos são finitos.",
+      "explanation_ru": "8 = 8 × 1. Кратных восьми бесконечно много, а положительных делителей — конечное число.",
+      "options_ru": [
+        "У него есть кратные только до 80.",
+        "Оно является своим делителем и кратным.",
+        "У него бесконечно много положительных делителей."
+      ]
+    }
+  ]
+}
