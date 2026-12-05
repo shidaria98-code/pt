@@ -3484,3 +3484,10 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "8",
+  "subject": "matematica",
+  "slug": "revisao-final-matematica-30",
+  "title": "Revisão final de Matemática"
+});
