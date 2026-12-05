@@ -1,0 +1,154 @@
+{
+  "id": "MAT6.06.03",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Circunferência, π e área do círculo",
+  "intro": "Para cercar um canteiro redondo, calcula o comprimento da circunferência, o seu contorno. Para cobrir a terra, calcula a área do círculo. O diâmetro d é o dobro do raio r. Se medires com um fio o contorno de vários objetos circulares e dividires cada medida pelo respetivo diâmetro, obténs valores próximos de 3,14. A razão exata é sempre π, por isso o comprimento é C = π × d = 2 × π × r. A área é A = π × r². No canteiro do esquema, d = 4 m e r = 2 m. Com π ≈ 3,14, o comprimento é cerca de 12,56 m e a área é cerca de 12,56 m². Aqui os números coincidem, mas as unidades mostram que são medidas diferentes.",
+  "intro_ru": "Чтобы огородить круглую клумбу, найди длину окружности. Чтобы укрыть землю внутри, вычисли площадь круга. Диаметр d вдвое больше радиуса r. Если измерить ниткой длины окружностей нескольких круглых предметов и каждую разделить на её диаметр, получатся числа, близкие к 3,14. Точное отношение всегда равно π, поэтому длина окружности C = π × d = 2 × π × r. Площадь круга A = π × r². У клумбы на схеме d = 4 м и r = 2 м. При π ≈ 3,14 длина окружности — около 12,56 м, а площадь — около 12,56 м². Числа здесь совпали, а единицы измерения разные.",
+  "figure": {
+    "image": "assets/math/circunferencia-pi-e-area-do-circulo-28.svg",
+    "alt": "Canteiro circular com diâmetro de 4 m e raio de 2 m. A linha azul assinala a circunferência, e a região verde representa a área do círculo.",
+    "alt_ru": "Круглая клумба диаметром 4 м и радиусом 2 м. Синяя линия показывает окружность, закрашенная зелёная область — круг."
+  },
+  "vocabulary": [
+    {
+      "id": "circunferencia",
+      "pt": "circunferência",
+      "ru": "окружность",
+      "explanation_pt": "Linha fechada cujos pontos estão todos à mesma distância do centro.",
+      "explanation_ru": "Замкнутая линия, все точки которой равноудалены от центра."
+    },
+    {
+      "id": "circulo-geometria",
+      "pt": "círculo",
+      "ru": "круг",
+      "explanation_pt": "Região plana limitada por uma circunferência, incluindo o seu contorno.",
+      "explanation_ru": "Часть плоскости внутри окружности вместе с её границей."
+    },
+    {
+      "id": "raio-do-circulo",
+      "pt": "raio",
+      "ru": "радиус",
+      "explanation_pt": "Segmento que une o centro a um ponto da circunferência, ou o seu comprimento.",
+      "explanation_ru": "Отрезок от центра до точки окружности или длина этого отрезка."
+    },
+    {
+      "id": "diametro-do-circulo",
+      "pt": "diâmetro",
+      "ru": "диаметр",
+      "explanation_pt": "Segmento que une dois pontos da circunferência e passa pelo centro, ou o seu comprimento. Mede o dobro do raio.",
+      "explanation_ru": "Отрезок, который соединяет две точки окружности и проходит через центр, или его длина. Диаметр вдвое длиннее радиуса."
+    },
+    {
+      "id": "numero-pi",
+      "pt": "número π",
+      "ru": "число π",
+      "explanation_pt": "Razão constante entre o comprimento de uma circunferência e o seu diâmetro. É aproximadamente 3,14.",
+      "explanation_ru": "Постоянное отношение длины окружности к диаметру. Приблизительно равно 3,14."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "O diâmetro do canteiro do esquema mede 4 m. Quanto mede o raio?",
+      "prompt_ru": "Диаметр клумбы на схеме равен 4 м. Чему равен радиус?",
+      "options": [
+        "2 m",
+        "4 m",
+        "8 m"
+      ],
+      "options_ru": [
+        "2 м",
+        "4 м",
+        "8 м"
+      ],
+      "answer": 0,
+      "explanation": "O raio é metade do diâmetro: 4 ÷ 2 = 2 m.",
+      "explanation_ru": "Радиус равен половине диаметра: 4 ÷ 2 = 2 м."
+    },
+    {
+      "prompt": "Uma tampa de 10 cm de diâmetro tem cerca de 31,4 cm de contorno. Com π ≈ 3,14, quanto mede o contorno de uma tampa de 20 cm de diâmetro?",
+      "prompt_ru": "Длина окружности крышки диаметром 10 см — примерно 31,4 см. Чему равна длина окружности крышки диаметром 20 см при π ≈ 3,14?",
+      "options": [
+        "31,4 cm",
+        "62,8 cm",
+        "125,6 cm"
+      ],
+      "options_ru": [
+        "31,4 см",
+        "62,8 см",
+        "125,6 см"
+      ],
+      "answer": 1,
+      "explanation": "O diâmetro duplica, por isso o comprimento também duplica: 3,14 × 20 = 62,8 cm.",
+      "explanation_ru": "Диаметр удваивается, поэтому длина окружности тоже удваивается: 3,14 × 20 = 62,8 см."
+    },
+    {
+      "prompt": "Que cálculo dá a área do canteiro com diâmetro de 4 m?",
+      "prompt_ru": "Какое вычисление даёт площадь клумбы диаметром 4 м?",
+      "options": [
+        "3,14 × 4 m",
+        "3,14 × 4² m²",
+        "3,14 × 2² m²"
+      ],
+      "options_ru": [
+        "3,14 × 4 м",
+        "3,14 × 4² м²",
+        "3,14 × 2² м²"
+      ],
+      "answer": 2,
+      "explanation": "A fórmula da área usa o raio ao quadrado. Aqui o raio mede 2 m.",
+      "explanation_ru": "В формуле площади используется квадрат радиуса. Здесь радиус равен 2 м."
+    },
+    {
+      "prompt": "A escola quer pôr uma vedação à volta de um canteiro circular de raio 3 m. De quantos metros precisa, usando π ≈ 3,14?",
+      "prompt_ru": "Школа хочет поставить ограждение вокруг круглой клумбы радиусом 3 м. Сколько метров нужно при π ≈ 3,14?",
+      "options": [
+        "9,42 m",
+        "18,84 m",
+        "28,26 m"
+      ],
+      "options_ru": [
+        "9,42 м",
+        "18,84 м",
+        "28,26 м"
+      ],
+      "answer": 1,
+      "explanation": "A vedação segue o contorno. O diâmetro é 6 m, por isso 3,14 × 6 = 18,84 m.",
+      "explanation_ru": "Ограждение идёт по окружности. Диаметр равен 6 м, поэтому 3,14 × 6 = 18,84 м."
+    },
+    {
+      "prompt": "Quanto mede aproximadamente a superfície de uma mesa circular de raio 0,5 m? Usa π ≈ 3,14.",
+      "prompt_ru": "Чему примерно равна площадь поверхности круглого стола радиусом 0,5 м? Используй π ≈ 3,14.",
+      "options": [
+        "0,785 m²",
+        "1,57 m²",
+        "3,14 m²"
+      ],
+      "options_ru": [
+        "0,785 м²",
+        "1,57 м²",
+        "3,14 м²"
+      ],
+      "answer": 0,
+      "explanation": "O quadrado de 0,5 é 0,25. A área é aproximadamente 3,14 × 0,25 = 0,785 m².",
+      "explanation_ru": "Квадрат числа 0,5 равен 0,25. Площадь примерно равна 3,14 × 0,25 = 0,785 м²."
+    },
+    {
+      "prompt": "Se o raio de um círculo duplicar, o que acontece à área?",
+      "prompt_ru": "Что произойдёт с площадью круга, если радиус удвоится?",
+      "options": [
+        "Duplica.",
+        "Mantém-se.",
+        "Fica quatro vezes maior."
+      ],
+      "options_ru": [
+        "Удвоится.",
+        "Останется прежней.",
+        "Увеличится в четыре раза."
+      ],
+      "answer": 2,
+      "explanation": "O raio entra duas vezes no produto r × r. Duplicar cada fator multiplica a área por 2 × 2 = 4.",
+      "explanation_ru": "Радиус входит в произведение r × r дважды. При удвоении каждого множителя площадь увеличивается в 2 × 2 = 4 раза."
+    }
+  ]
+}

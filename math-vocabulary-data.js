@@ -1878,3 +1878,59 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "circunferencia-pi-e-area-do-circulo-28",
+  "title": "Circunferência, π e área do círculo",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=54",
+    "target": "Relacionar o comprimento da circunferência e o diâmetro através de π e resolver problemas de perímetro e área do círculo."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "circunferencia": {
+    "pt": "circunferência",
+    "ru": "окружность",
+    "explanation_pt": "Linha fechada cujos pontos estão todos à mesma distância do centro.",
+    "explanation_ru": "Замкнутая линия, все точки которой равноудалены от центра."
+  },
+  "circulo-geometria": {
+    "pt": "círculo",
+    "ru": "круг",
+    "explanation_pt": "Região plana limitada por uma circunferência, incluindo o seu contorno.",
+    "explanation_ru": "Часть плоскости внутри окружности вместе с её границей."
+  },
+  "raio-do-circulo": {
+    "pt": "raio",
+    "ru": "радиус",
+    "explanation_pt": "Segmento que une o centro a um ponto da circunferência, ou o seu comprimento.",
+    "explanation_ru": "Отрезок от центра до точки окружности или длина этого отрезка."
+  },
+  "diametro-do-circulo": {
+    "pt": "diâmetro",
+    "ru": "диаметр",
+    "explanation_pt": "Segmento que une dois pontos da circunferência e passa pelo centro, ou o seu comprimento. Mede o dobro do raio.",
+    "explanation_ru": "Отрезок, который соединяет две точки окружности и проходит через центр, или его длина. Диаметр вдвое длиннее радиуса."
+  },
+  "numero-pi": {
+    "pt": "número π",
+    "ru": "число π",
+    "explanation_pt": "Razão constante entre o comprimento de uma circunferência e o seu diâmetro. É aproximadamente 3,14.",
+    "explanation_ru": "Постоянное отношение длины окружности к диаметру. Приблизительно равно 3,14."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.06.03": {
+    "title": "Circunferência, π e área do círculo",
+    "url": "#aula/6/matematica/circunferencia-pi-e-area-do-circulo-28",
+    "terms": [
+      "circunferencia",
+      "circulo-geometria",
+      "raio-do-circulo",
+      "diametro-do-circulo",
+      "numero-pi"
+    ]
+  }
+});
