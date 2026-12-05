@@ -1,0 +1,122 @@
+{
+  "id": "GEO7.01.01",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Ler um mapa: legenda, orientação e escala",
+  "theory": [
+    {
+      "title": "Escolher uma representação",
+      "blocks": [
+        "Um globo representa toda a Terra numa superfície curva. Um mapa representa a superfície terrestre num plano. Num mapa do mundo, a passagem da superfície curva para o plano altera, em alguma medida, áreas, formas ou distâncias. Um mapa local pode mostrar ruas e edifícios que seriam invisíveis num mapa do mundo."
+      ]
+    },
+    {
+      "title": "Ler os elementos do mapa",
+      "blocks": [
+        "O título indica o tema e muitas vezes o território. A legenda explica cores e símbolos. A indicação do norte ajuda a orientar o mapa. A fonte identifica a origem dos dados. O mesmo ponto azul pode representar uma nascente ou uma paragem, conforme a legenda."
+      ]
+    },
+    {
+      "title": "Usar a escala",
+      "blocks": [
+        "Numa escala de 1:50 000, 1 cm no mapa corresponde a 50 000 cm no terreno, ou seja, 500 m. Se dois pontos estiverem a 4 cm no mapa, a distância em linha reta é 2 km. Para calcular a distância percorrida por uma estrada curva, é necessário medir o traçado da estrada."
+      ]
+    }
+  ],
+  "supportRu": "Глобус показывает Землю на изогнутой поверхности, а карта — на плоскости. Чтобы прочитать карту, проверь заголовок, условные обозначения, направление на север и источник данных. Масштаб 1:50 000 означает, что 1 см на карте соответствует 50 000 см на местности, то есть 500 м. Расстояние по прямой и путь по извилистой дороге измеряют отдельно.",
+  "terms": [
+    "geografia.legenda",
+    "geografia.orientacao",
+    "geografia.escala"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.01.01.E1",
+      "prompt": "Que elemento explica o significado de um triângulo vermelho?",
+      "prompt_ru": "Что объясняет значение красного треугольника на карте?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "A legenda",
+            "A fonte",
+            "A escala"
+          ],
+          "answers": [
+            "A legenda"
+          ],
+          "explanation": "A legenda indica o significado dos símbolos usados.",
+          "explanation_ru": "Легенда объясняет условные обозначения."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.01.E2",
+      "prompt": "Num mapa de escala 1:25 000, quanto corresponde a 1 cm?",
+      "prompt_ru": "Сколько метров на местности соответствует 1 см при масштабе 1:25 000?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "25 m",
+            "2 500 m",
+            "250 m"
+          ],
+          "answers": [
+            "250 m"
+          ],
+          "explanation": "25 000 cm ÷ 100 = 250 m.",
+          "explanation_ru": "В одном метре 100 см. Делим 25 000 на 100."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.01.V1",
+      "prompt": "Num mapa à escala 1:50 000, dois pontos distam 6 cm. Qual é a distância real em linha reta?",
+      "prompt_ru": "На карте масштаба 1:50 000 между двумя точками 6 см. Каково расстояние по прямой?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "300 m",
+            "3 km",
+            "30 km"
+          ],
+          "answers": [
+            "3 km"
+          ],
+          "explanation": "Cada centímetro representa 500 m. Logo, 6 × 500 m = 3 km.",
+          "explanation_ru": "Каждый сантиметр соответствует 500 м. Умножаем на 6 и получаем 3 км."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.01.V2",
+      "prompt": "Queres conhecer o comprimento de uma estrada sinuosa. Que distância deves medir no mapa?",
+      "prompt_ru": "Как измерить на карте длину извилистой дороги?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "A distância em linha reta entre as pontas",
+            "A distância até à margem do mapa",
+            "A distância ao longo da estrada"
+          ],
+          "answers": [
+            "A distância ao longo da estrada"
+          ],
+          "explanation": "O comprimento acompanha as curvas do percurso.",
+          "explanation_ru": "Чтобы узнать длину пути, измеряем линию с её поворотами."
+        }
+      ]
+    }
+  ]
+}

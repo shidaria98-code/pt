@@ -1,0 +1,122 @@
+{
+  "id": "HIS7.01.01",
+  "year": 7,
+  "subject": "historia",
+  "title": "As sociedades recoletoras do Paleolítico",
+  "theory": [
+    {
+      "title": "Como se obtinham alimentos",
+      "blocks": [
+        "Durante o Paleolítico, os grupos humanos obtinham alimentos pela caça, pela pesca e pela recoleção. A recoleção incluía apanhar frutos, sementes e raízes disponíveis na natureza. Os recursos variavam com as estações: num lugar podiam abundar frutos durante alguns meses e escassear no resto do ano."
+      ]
+    },
+    {
+      "title": "Mobilidade e técnicas",
+      "blocks": [
+        "Muitos grupos mudavam de acampamento para acompanhar os animais ou procurar água e plantas comestíveis. A este modo de vida chamamos nomadismo. Com técnicas de talhe, retiravam lascas de pedra para obter bordos cortantes. O fogo permitia aquecer, iluminar e cozinhar."
+      ]
+    },
+    {
+      "title": "Como sabemos o que aconteceu",
+      "blocks": [
+        "Imagina um local com lascas de pedra junto a ossos com marcas de corte. Este conjunto apoia a hipótese de que ali se processaram animais. Nenhum dos objetos, por si só, diz quanto tempo durou a ocupação. Os arqueólogos comparam vestígios e a sua posição para testar hipóteses."
+      ]
+    }
+  ],
+  "supportRu": "В палеолите люди добывали пищу охотой, рыболовством и собирательством. Многие группы меняли стоянки вслед за животными или в поисках воды и растений. Камень оббивали, чтобы получить острые края, а огонь давал тепло, свет и позволял готовить пищу. Археологи сравнивают находки и место, где их обнаружили: кость со следами надрезов помогает понять, что делали люди, но сама по себе не показывает, сколько времени они прожили на стоянке.",
+  "terms": [
+    "historia.recolecao",
+    "historia.nomadismo",
+    "historia.vestigio"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.01.01.E1",
+      "prompt": "Apanhar raízes silvestres é um exemplo de…",
+      "prompt_ru": "Сбор дикорастущих корней — пример чего?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "agricultura",
+            "recoleção",
+            "pesca"
+          ],
+          "answers": [
+            "recoleção"
+          ],
+          "explanation": "As raízes já cresciam na natureza. Foram recolhidas, sem cultivo.",
+          "explanation_ru": "Корни росли сами. Люди их собрали, а не вырастили."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.01.E2",
+      "prompt": "Que vestígio apoia mais diretamente a hipótese de que se cortou carne?",
+      "prompt_ru": "Какая находка лучше всего подтверждает, что здесь разделывали туши?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Ossos com marcas de corte",
+            "Uma camada de areia limpa",
+            "Pedras arredondadas pelo rio"
+          ],
+          "answers": [
+            "Ossos com marcas de corte"
+          ],
+          "explanation": "As marcas nos ossos são um indício direto de corte.",
+          "explanation_ru": "Надрезы на костях — прямой признак разделки."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.01.V1",
+      "prompt": "Porque podia um grupo mudar de acampamento no inverno?",
+      "prompt_ru": "Почему зимой группа могла сменить стоянку?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Para recolher uma colheita semeada na primavera",
+            "Porque todos os acampamentos tinham de ficar em cavernas",
+            "Para procurar recursos que escasseavam naquele local"
+          ],
+          "answers": [
+            "Para procurar recursos que escasseavam naquele local"
+          ],
+          "explanation": "A disponibilidade de alimentos e água influenciava a mobilidade.",
+          "explanation_ru": "Люди перемещались в зависимости от доступности пищи и воды."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.01.V2",
+      "prompt": "Há cinzas, pedras queimadas e carvão juntos no mesmo ponto. Qual é a conclusão mais prudente?",
+      "prompt_ru": "В одном месте обнаружены зола, обожжённые камни и уголь. Какой вывод осторожнее?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "O grupo viveu ali durante exatamente um ano",
+            "O conjunto apoia a hipótese de que houve fogo naquele ponto",
+            "O grupo cultivava cereais"
+          ],
+          "answers": [
+            "O conjunto apoia a hipótese de que houve fogo naquele ponto"
+          ],
+          "explanation": "O conjunto indica combustão, mas não estabelece a duração da ocupação nem a prática da agricultura.",
+          "explanation_ru": "Находки указывают на огонь. По ним нельзя определить длительность стоянки или наличие земледелия."
+        }
+      ]
+    }
+  ]
+}

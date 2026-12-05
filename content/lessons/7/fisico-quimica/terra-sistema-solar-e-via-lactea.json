@@ -1,0 +1,123 @@
+{
+  "id": "FQ7.01.01",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "A Terra, o Sistema Solar e a Via Láctea",
+  "theory": [
+    {
+      "title": "Estrelas, planetas e satélites",
+      "blocks": [
+        "O Sol é uma estrela e emite luz própria. A Terra é um planeta e descreve uma órbita em torno do Sol. A Lua é um satélite natural da Terra. Quando observamos a Lua iluminada, vemos luz do Sol refletida na sua superfície."
+      ]
+    },
+    {
+      "title": "O Sistema Solar",
+      "blocks": [
+        "O Sistema Solar inclui o Sol e os corpos que lhe estão ligados pela gravidade, como os oito planetas, os seus satélites, asteroides e cometas. Um planeta situado fora do Sistema Solar chama-se exoplaneta. Pode orbitar outra estrela, tal como a Terra orbita o Sol."
+      ]
+    },
+    {
+      "title": "Onde estamos no Universo",
+      "blocks": [
+        "A Via Láctea é a galáxia a que o Sistema Solar pertence. Contém muitas estrelas, incluindo o Sol. Uma forma de memorizar a ordem é escrever Terra → Sistema Solar → Via Láctea → Universo. A seta significa «faz parte de»."
+      ]
+    }
+  ],
+  "supportRu": "Солнце — звезда: оно излучает собственный свет. Земля — планета, которая движется вокруг Солнца. Луна — естественный спутник Земли, и мы видим отражённый ею солнечный свет. Солнечная система включает Солнце и связанные с ним тяготением тела. Она находится в галактике Млечный Путь. Запомни порядок: Земля → Солнечная система → Млечный Путь → Вселенная.",
+  "terms": [
+    "fisico-quimica.estrela",
+    "fisico-quimica.satelite-natural",
+    "fisico-quimica.galaxia",
+    "fisico-quimica.exoplaneta"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.01.01.E1",
+      "prompt": "Que corpo celeste é uma estrela?",
+      "prompt_ru": "Какое из этих небесных тел — звезда?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "A Lua",
+            "O Sol",
+            "A Terra"
+          ],
+          "answers": [
+            "O Sol"
+          ],
+          "explanation": "O Sol emite luz própria.",
+          "explanation_ru": "Солнце излучает собственный свет."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.01.E2",
+      "prompt": "Qual é a ordem correta, do mais pequeno para o maior?",
+      "prompt_ru": "Какой порядок верен, от меньшего к большему?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "Terra → Via Láctea → Sistema Solar",
+            "Sistema Solar → Terra → Via Láctea",
+            "Terra → Sistema Solar → Via Láctea"
+          ],
+          "answers": [
+            "Terra → Sistema Solar → Via Láctea"
+          ],
+          "explanation": "A Terra faz parte do Sistema Solar, que faz parte da Via Láctea.",
+          "explanation_ru": "Земля входит в Солнечную систему, а та — в Млечный Путь."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.01.V1",
+      "prompt": "Porque vemos a parte iluminada da Lua?",
+      "prompt_ru": "Почему мы видим освещённую часть Луны?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "A superfície da Lua reflete luz do Sol",
+            "A Lua produz luz como o Sol",
+            "A Lua funciona como um espelho da luz emitida pela Terra"
+          ],
+          "answers": [
+            "A superfície da Lua reflete luz do Sol"
+          ],
+          "explanation": "A fonte de luz é o Sol; parte dessa luz chega aos nossos olhos após ser refletida pela Lua.",
+          "explanation_ru": "Источник света — Солнце. Часть его света отражается от Луны и достигает наших глаз."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.01.V2",
+      "prompt": "Um planeta que orbita uma estrela fora do Sistema Solar é…",
+      "prompt_ru": "Как называется планета, которая обращается вокруг звезды за пределами Солнечной системы?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção correta.",
+          "prompt_ru": "Выбери верный вариант.",
+          "options": [
+            "um satélite natural da Terra",
+            "um exoplaneta",
+            "uma galáxia"
+          ],
+          "answers": [
+            "um exoplaneta"
+          ],
+          "explanation": "É um exoplaneta porque fica fora do Sistema Solar.",
+          "explanation_ru": "Это экзопланета, потому что она находится за пределами Солнечной системы."
+        }
+      ]
+    }
+  ]
+}

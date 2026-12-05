@@ -4,6 +4,9 @@ const SUBJECTS = [
   ["matematica-a", "Matemática A"],
   ["ciencias", "Ciências Naturais"],
   ["hgp", "História e Geografia de Portugal"],
+  ["historia", "História", 7],
+  ["geografia", "Geografia", 7],
+  ["fisico-quimica", "Físico-Química", 7],
   ["ingles", "Inglês"],
   ["visual", "Educação Visual"],
   ["tecnologica", "Educação Tecnológica"],
@@ -13,7 +16,7 @@ const SUBJECTS = [
   ["tic", "TIC"],
   ["emr", "Educação Moral e Religiosa (opcional)"]
 ];
-const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS];
+const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
 const YEARS = ["5", "6", "7", "8", "9", "10", "11", "12"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -110,7 +113,7 @@ function renderCatalog() {
   return `<a href="#anos">← Escolher outro ano</a>
     ${heading(`Disciplinas · ${yearLabel(year)}`)}
     ${Number(year) >= 7 ? "" : '<p class="muted">O catálogo está a ser preparado.</p>'}
-    <div class="grid">${SUBJECTS.filter(([id]) => (Number(year) < 7 && id !== "matematica-a") || LESSONS.some(entry => entry.year === year && entry.subject === id)).map(([id, name]) => {
+    <div class="grid">${SUBJECTS.filter(([id, , firstYear = 5]) => (Number(year) >= firstYear && Number(year) < 7 && id !== "matematica-a") || LESSONS.some(entry => entry.year === year && entry.subject === id)).map(([id, name]) => {
       const lessons = LESSONS.filter(entry => entry.year === year && entry.subject === id);
       return `<article class="subject">
         <h2>${safe(name)}</h2>
@@ -253,7 +256,7 @@ async function openLesson(entry, currentRender) {
       return response.json();
     };
     const isHgp = entry.subject === "hgp";
-    const structured = isHgp || ["ciencias", "portugues"].includes(entry.subject);
+    const structured = isHgp || ["ciencias", "portugues", "historia", "geografia", "fisico-quimica"].includes(entry.subject);
     const [lesson, dictionary] = await Promise.all([
       getJson(entry.slug),
       isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null
@@ -281,14 +284,14 @@ function renderRoute(focus = true) {
   if (hash === "inicio") {
     page.innerHTML = `<section class="hero">
       ${heading("Estuda, compreende, pratica.")}
-      <p>Materiais de apoio escolar para o 2.º ciclo. Escolhe o teu ano e a forma como preferes aprender.</p>
+      <p>Materiais de apoio escolar. Escolhe o teu ano e a forma como preferes aprender.</p>
       <a class="action" href="#anos">Escolher ano</a>
     </section>
     <section class="home-lessons" aria-label="Aulas disponíveis">
       ${lessonMenu("hgp", "História e Geografia · 5.º ano")}
       ${lessonMenu("matematica", "Matemática · 5.º ano")}
       <a class="action" href="#disciplinas/6">Ciências Naturais · 6.º ano</a>
-      <a class="action" href="#disciplinas/7">Ciências Naturais · 7.º ano</a>
+      <a class="action" href="#disciplinas/7">Disciplinas · 7.º ano</a>
     </section>`;
   } else if (hash === "anos") {
     page.innerHTML = `${heading("Escolhe o teu ano")}
