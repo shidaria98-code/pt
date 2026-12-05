@@ -3117,3 +3117,155 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.08.01",
+    "slug": "celula-unidade-da-vida-22",
+    "title": "A célula, unidade básica da vida",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Reconhecer a célula como unidade básica e distinguir organismos unicelulares e multicelulares"
+    }
+  },
+  {
+    "id": "CN5.08.02",
+    "slug": "celula-animal-e-vegetal-23",
+    "title": "Comparar células animais e vegetais",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Distinguir estruturas comuns e características das células vegetais"
+    }
+  },
+  {
+    "id": "CN5.08.03",
+    "slug": "observar-celulas-ao-microscopio-24",
+    "title": "Observar células ao microscópio",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=15",
+      "target": "Relacionar a evolução do microscópio com o conhecimento celular e registar observações"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.celula": {
+    "pt": "Célula",
+    "ru": "Клетка",
+    "explanation_pt": "Unidade básica dos seres vivos.",
+    "explanation_ru": "Основная единица строения и работы живого организма."
+  },
+  "science.unicelular": {
+    "pt": "Unicelular",
+    "ru": "Одноклеточный",
+    "explanation_pt": "Constituído por uma única célula.",
+    "explanation_ru": "Состоящий из одной клетки."
+  },
+  "science.multicelular": {
+    "pt": "Multicelular",
+    "ru": "Многоклеточный",
+    "explanation_pt": "Constituído por muitas células.",
+    "explanation_ru": "Состоящий из множества клеток."
+  },
+  "science.membrana-celular": {
+    "pt": "Membrana celular",
+    "ru": "Клеточная мембрана",
+    "explanation_pt": "Estrutura que delimita a célula e regula a passagem de substâncias.",
+    "explanation_ru": "Граница клетки, которая регулирует поступление и выход веществ."
+  },
+  "science.citoplasma": {
+    "pt": "Citoplasma",
+    "ru": "Цитоплазма",
+    "explanation_pt": "Conteúdo celular situado entre a membrana e o núcleo numa célula que possui núcleo.",
+    "explanation_ru": "Содержимое клетки между мембраной и ядром, если у клетки есть ядро."
+  },
+  "science.nucleo-celular": {
+    "pt": "Núcleo celular",
+    "ru": "Клеточное ядро",
+    "explanation_pt": "Estrutura que contém a maior parte da informação hereditária numa célula animal ou vegetal típica.",
+    "explanation_ru": "Часть типичной клетки растения или животного, где хранится основная часть наследственной информации."
+  },
+  "science.parede-celular": {
+    "pt": "Parede celular",
+    "ru": "Клеточная стенка",
+    "explanation_pt": "Estrutura exterior à membrana que ajuda a dar suporte à célula vegetal.",
+    "explanation_ru": "Слой снаружи мембраны, который поддерживает форму растительной клетки."
+  },
+  "science.celula-animal": {
+    "pt": "Célula animal",
+    "ru": "Животная клетка",
+    "explanation_pt": "Célula de um animal, delimitada por membrana e sem parede celular.",
+    "explanation_ru": "Клетка животного. У неё есть мембрана, но нет клеточной стенки."
+  },
+  "science.celula-vegetal": {
+    "pt": "Célula vegetal",
+    "ru": "Растительная клетка",
+    "explanation_pt": "Célula de uma planta, com parede celular para além da membrana.",
+    "explanation_ru": "Клетка растения, у которой снаружи мембраны есть клеточная стенка."
+  },
+  "science.ocular-microscopio": {
+    "pt": "Ocular",
+    "ru": "Окуляр",
+    "explanation_pt": "Lente ou conjunto de lentes do microscópio por onde se observa a imagem.",
+    "explanation_ru": "Часть микроскопа с линзами, в которую смотрят."
+  },
+  "science.objetiva-microscopio": {
+    "pt": "Objetiva",
+    "ru": "Объектив микроскопа",
+    "explanation_pt": "Conjunto de lentes próximo da preparação microscópica.",
+    "explanation_ru": "Линзы микроскопа, расположенные рядом с образцом."
+  },
+  "science.preparacao-microscopica": {
+    "pt": "Preparação microscópica",
+    "ru": "Микропрепарат",
+    "explanation_pt": "Amostra pronta para ser observada ao microscópio.",
+    "explanation_ru": "Образец, подготовленный для наблюдения под микроскопом."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.08.01": {
+    "title": "A célula, unidade básica da vida",
+    "url": "#aula/5/ciencias/celula-unidade-da-vida-22",
+    "terms": [
+      "science.celula",
+      "science.unicelular",
+      "science.multicelular",
+      "science.membrana-celular",
+      "science.citoplasma",
+      "science.nucleo-celular",
+      "science.parede-celular",
+      "science.levedura"
+    ]
+  },
+  "CN5.08.02": {
+    "title": "Comparar células animais e vegetais",
+    "url": "#aula/5/ciencias/celula-animal-e-vegetal-23",
+    "terms": [
+      "science.celula-animal",
+      "science.celula-vegetal",
+      "science.membrana-celular",
+      "science.parede-celular",
+      "science.nucleo-celular",
+      "science.citoplasma",
+      "science.cloroplastos"
+    ]
+  },
+  "CN5.08.03": {
+    "title": "Observar células ao microscópio",
+    "url": "#aula/5/ciencias/observar-celulas-ao-microscopio-24",
+    "terms": [
+      "science.ocular-microscopio",
+      "science.objetiva-microscopio",
+      "science.preparacao-microscopica",
+      "science.microscopio-otico",
+      "science.ampliacao",
+      "science.resolucao-microscopio",
+      "science.registo-de-observacao"
+    ]
+  }
+});
