@@ -3,8 +3,8 @@
   "year": 5,
   "subject": "matematica",
   "title": "Comparar e ordenar frações",
-  "intro": "Com o mesmo denominador, compara os numeradores: 3/8 > 1/8, porque as partes têm a mesma medida. Com o mesmo numerador e a mesma unidade, compara o tamanho das partes: 2/3 > 2/5, porque um terço é maior do que um quinto. Se os dois termos forem diferentes, podes usar frações equivalentes com o mesmo denominador. Por exemplo, 1/2 = 3/6 e 2/3 = 4/6, logo 1/2 < 2/3. Também podes usar 1/2 como referência: 2/5 fica abaixo de 1/2 e 3/5 acima de 1/2.",
-  "intro_ru": "Если знаменатели одинаковые, сравни числители. При одинаковых положительных числителях больше дробь с меньшим знаменателем: её доли крупнее. Если оба числа разные, можно привести дроби к общему знаменателю или сравнить их с половиной.",
+  "intro": "Com o mesmo denominador, compara os numeradores: 3/8 > 1/8, porque as partes têm a mesma medida. Com o mesmo numerador e a mesma unidade, compara o tamanho das partes: 2/3 > 2/5, porque um terço é maior do que um quinto. Se os dois termos forem diferentes, podes usar frações equivalentes com o mesmo denominador. Por exemplo, 1/2 = 3/6 e 2/3 = 4/6, logo 1/2 < 2/3. Também podes usar 1/2 como referência: 2/5 fica abaixo de 1/2 e 3/5 acima de 1/2. Com a mesma unidade, 3/8 e 5/8 têm partes do mesmo tamanho; 5/8 ocupa mais partes. Em 3/4 e 3/8, o número de partes escolhidas coincide, mas cada quarto é maior do que cada oitavo. Para comparar 2/3 e 3/4, usa doze partes: 2/3 = 8/12 e 3/4 = 9/12.",
+  "intro_ru": "Если знаменатели одинаковые, сравни числители. При одинаковых положительных числителях больше дробь с меньшим знаменателем: её доли крупнее. Если оба числа разные, можно привести дроби к общему знаменателю или сравнить их с половиной. Если знаменатели равны, сравни число взятых частей. Если числители равны, сравни размер одной части. Для 2/3 и 3/4 раздели одно и то же целое на 12 долей: получатся 8/12 и 9/12.",
   "vocabulary": [
     {
       "id": "fracoes-equivalentes",
@@ -103,5 +103,6 @@
       "explanation": "Em décimos, as frações são 4/10, 5/10 e 6/10.",
       "explanation_ru": "В десятых это 4/10, 5/10 и 6/10."
     }
-  ]
+  ],
+  "visual": "fractions"
 }

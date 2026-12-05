@@ -247,3 +247,28 @@ select:hover:not(:disabled), input[type="search"]:hover { border-color: #275dc1;
 @media (forced-colors: active) {
   select { appearance: auto; background-image: none; padding-inline-end: .75rem; }
 }
+
+.hero .year-choice {
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.25;
+  gap: .2rem;
+  font-weight: 700;
+}
+.hero .year-choice [data-russian] { font-size: .85em; font-weight: 500; }
+.lesson-sources { margin-block: 1rem; }
+.lesson-sources summary { cursor: pointer; color: #18468f; }
+.lesson-comparison { overflow-x: auto; margin-block: 1rem; }
+.lesson-comparison table { border-collapse: collapse; width: 100%; }
+.lesson-comparison th, .lesson-comparison td { padding: .55rem; border: 1px solid #cbd9ee; text-align: start; }
+.lesson-comparison thead { background: #edf3ff; }
+.fraction-model { border: 1px solid #cbd9ee; border-radius: 12px; padding: 1rem; margin-block: 1rem; }
+.fraction-model label { display: block; margin-block: .45rem; }
+.fraction-model input { display: block; width: min(100%, 24rem); accent-color: #18468f; }
+.fraction-bar { display: flex; gap: .25rem; height: 2.6rem; margin-block: .65rem; }
+.fraction-bar span { flex: 1; border: 1px solid #a9bcda; border-radius: .2rem; background: #edf3ff; }
+.fraction-bar [data-selected] { background: #2459b7; border-color: #18468f; }
+.fraction-line { position: relative; margin: 1.4rem .5rem 2.4rem; border-top: 2px solid #18468f; }
+.fraction-line span { position: absolute; width: 1.4rem; margin-left: -.7rem; text-align: center; font-size: .85rem; }
+.fraction-line span::before { content: ""; display: block; margin: -.35rem auto .25rem; height: .65rem; width: 1px; background: #18468f; }
+.fraction-line [data-selected]::before { width: .75rem; height: .75rem; border-radius: 50%; background: #2459b7; }

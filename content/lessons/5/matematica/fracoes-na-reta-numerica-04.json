@@ -3,8 +3,8 @@
   "year": 5,
   "subject": "matematica",
   "title": "Frações na reta numérica",
-  "intro": "Na reta numérica, a distância entre 0 e 1 é uma unidade. Para marcar 3/4, divide essa distância em quatro intervalos iguais e conta três intervalos a partir de 0. Mantém o mesmo tamanho do intervalo depois de 1: 4/4 = 1 e 5/4 fica um quarto à direita de 1. Dois nomes para o mesmo número, como 1/2 e 2/4, marcam o mesmo ponto.",
-  "intro_ru": "На числовой прямой отрезок от 0 до 1 — единица. Для 3/4 раздели этот отрезок на четыре равных промежутка и отсчитай три от нуля. После 1 продолжай тем же шагом: 5/4 находится на четверть правее 1. Равные дроби обозначают одну и ту же точку.",
+  "intro": "Na reta numérica, a distância entre 0 e 1 é uma unidade. Para marcar 3/4, divide essa distância em quatro intervalos iguais e conta três intervalos a partir de 0. Mantém o mesmo tamanho do intervalo depois de 1: 4/4 = 1 e 5/4 fica um quarto à direita de 1. Dois nomes para o mesmo número, como 1/2 e 2/4, marcam o mesmo ponto. Na reta, marca primeiro 0 e 1: a distância entre essas marcas é a unidade. Para marcar 3/4, divide essa distância em quatro intervalos iguais e conta três a partir de zero. Uma tira de quatro partes ajuda a ver por que motivo 4/4 coincide com 1. Para marcar 5/4, continua a contar com o mesmo comprimento de intervalo acima de 1.",
+  "intro_ru": "На числовой прямой отрезок от 0 до 1 — единица. Для 3/4 раздели этот отрезок на четыре равных промежутка и отсчитай три от нуля. После 1 продолжай тем же шагом: 5/4 находится на четверть правее 1. Равные дроби обозначают одну и ту же точку. На прямой сначала отметь 0 и 1. Раздели расстояние между ними на четыре равных отрезка. Третья отметка от нуля — 3/4, четвёртая — 1, а пятая — 5/4.",
   "vocabulary": [
     {
       "id": "fracao",
@@ -98,5 +98,6 @@
       "explanation": "1 = 3/3 e, somando mais 1/3, obtemos 4/3.",
       "explanation_ru": "1 = 3/3. Прибавляем ещё 1/3 и получаем 4/3."
     }
-  ]
+  ],
+  "visual": "fraction-line"
 }

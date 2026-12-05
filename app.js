@@ -16,7 +16,7 @@ const SUBJECTS = [
   ["tic", "TIC"],
   ["emr", "Educação Moral e Religiosa (opcional)"]
 ];
-const LESSONS = [...MATH_LESSONS, ...HGP5_CATALOG, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
+const LESSONS = [...MATH_LESSONS, ...HGP5_CATALOG, ...HGP5_GROUPS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
 const YEARS = ["5", "6", "7", "8", "9", "10", "11", "12"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const sessionStorageFallback = new Map();
@@ -552,12 +552,13 @@ const HGP6_TIMELINES = {
   "Os anos de ditadura": ["1926 · Golpe militar", "1933 · Constituição do Estado Novo", "1961 · Início da Guerra Colonial", "1968 · Marcelo Caetano sucede a Salazar"],
   "O 25 de Abril e a construção da democracia": ["1974 · Revolução de 25 de Abril", "1975 · Eleições para a Assembleia Constituinte", "1976 · Constituição", "1986 · Adesão às Comunidades Europeias"]
 };
-const CATALOG = [...LESSONS, ...HGP6_READING];
+const CATALOG = [...LESSONS.filter(entry => entry.year !== "5" || entry.subject !== "hgp"), ...HGP5_GROUPS, ...HGP6_READING];
 const subjectLabel = id => SUBJECTS.find(([key]) => key === id)?.[1] ?? id;
 const entryUrl = entry => entry.url ? "./" + entry.url : lessonLink(entry);
 
 function lessonTopic(entry) {
   if (entry.topic) return entry.topic;
+  if (entry.year === "7" && entry.subject === "historia") return "Das sociedades recoletoras às primeiras sociedades produtoras";
   if (entry.subject === "hgp") return entry.year === "5" ? HGP_TOPIC : "Portugal no século XVIII";
   const n = Number(entry.slug.match(/-(\d+)$/)?.[1]);
   const bands = {
@@ -587,7 +588,7 @@ function pickerOptions(values, selected, empty) {
 function renderCatalog(selectedYear, selectedSubject) {
   const entries = CATALOG.filter(entry => (!selectedYear || entry.year === selectedYear)
     && (!selectedSubject || entry.subject === selectedSubject));
-  const subjects = SUBJECTS.filter(([id]) => CATALOG.some(entry => entry.subject === id));
+  const subjects = SUBJECTS.filter(([id]) => CATALOG.some(entry => entry.subject === id && (!selectedYear || entry.year === selectedYear)));
   const groups = new Map();
   for (const entry of entries) {
     const key = `${entry.year}/${entry.subject}`;
@@ -603,7 +604,7 @@ function renderCatalog(selectedYear, selectedSubject) {
       const { year: groupYear, subject } = group[0];
       const topics = new Map();
       for (const entry of group) {
-        const topic = lessonTopic(entry) || "Aulas disponíveis";
+        const topic = lessonTopic(entry) || entry.title;
         if (!topics.has(topic)) topics.set(topic, []);
         topics.get(topic).push(entry);
       }
@@ -624,7 +625,8 @@ function connectCatalog() {
   for (const id of ["catalog-year", "catalog-subject"]) {
     $(`#${id}`).addEventListener("change", () => {
       const selectedYear = $("#catalog-year").value;
-      const subject = $("#catalog-subject").value;
+      const chosen = $("#catalog-subject").value;
+      const subject = CATALOG.some(entry => entry.subject === chosen && (!selectedYear || entry.year === selectedYear)) ? chosen : "";
       location.hash = "#disciplinas" + (subject ? `/${selectedYear || "todos"}/${subject}` : selectedYear ? `/${selectedYear}` : "");
     });
   }
@@ -685,6 +687,7 @@ function renderLesson(lesson, area, entry) {
   const previous = load("pt-progress", {})[lesson.id];
   area.innerHTML = `<p>${safe(lesson.intro)}</p>
     ${russian(lesson.intro_ru)}
+    ${lesson.visual ? fractionModel(lesson.visual === "fraction-line") : ""}
     ${lesson.figure ? `<figure style="max-width: 600px; margin: 1rem 0">
       <img src="./${safe(lesson.figure.image)}" alt="${safe(lesson.figure.alt)}" width="600" height="382" style="width: 100%; height: auto; display: block">
       ${russian(lesson.figure.alt_ru, "figcaption")}
@@ -717,6 +720,7 @@ function renderLesson(lesson, area, entry) {
     </form>`;
 
 
+  if (lesson.visual) connectFractionModel(area, lesson.visual === "fraction-line");
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
   $("#quiz").addEventListener("submit", event => {
@@ -752,8 +756,8 @@ async function openLesson(entry, currentRender) {
       const revisedMathLessons = ["proporcionalidade-direta-tabela-e-formula-16","dos-dados-ao-relatorio-24","rotacao-no-plano-33","simetria-das-rosaceas-34"];
       const revisedScienceLessons = ["placas-tectonicas-e-limites-07", "rochas-magmaticas-metamorficas-e-ciclo-10", "prevencao-e-risco-sismico-12"];
       const revisedMath7Lessons = ["poliedros-regulares-e-planificacoes-26", "revisao-final-matematica-27"];
-      const revised = new Set(["inteiros-na-reta-numerica-01", "geodiversidade-e-minerais-01", "tema-e-ideia-principal-01", "sociedades-recoletoras", "ler-mapas-e-escalas", "terra-sistema-solar-e-via-lactea", "hgp5-02-05"]);
-      const revision = revised.has(name) ? "?v=publico-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
+      const revised = new Set(["fracoes-introducao", "fracoes-equivalentes-02", "comparar-e-ordenar-fracoes-03", "fracoes-na-reta-numerica-04", "sociedades-recoletoras", "neolitico-e-sociedades-produtoras", "inteiros-na-reta-numerica-01", "geodiversidade-e-minerais-01", "tema-e-ideia-principal-01", "ler-mapas-e-escalas", "terra-sistema-solar-e-via-lactea", "hgp5-02-05"]);
+      const revision = revised.has(name) ? "?v=aulas-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
         ? "?v=mat7-completo-2"
         : entry.year === "7" && entry.subject === "ciencias" && revisedScienceLessons.includes(name)
         ? "?v=cn7-3"
@@ -806,7 +810,7 @@ function renderRoute(focus = true) {
           </button>
         </div>
       </fieldset>
-      <a class="action" href="#anos">Escolher ano ${russian("Выбрать год", "span")}</a>
+      <a class="action year-choice" href="#anos"><span>Escolher ano</span>${russian("Выбрать год", "span")}</a>
     </section>`;
     page.querySelectorAll("button[data-mode]").forEach(button =>
       button.addEventListener("click", () => setMode(button.dataset.mode)));
@@ -831,8 +835,10 @@ function renderRoute(focus = true) {
       <article class="panel">
         <p class="tag">${safe(subjectName)} · ${yearLabel(year)}</p>
         ${heading(entry.title)}
-        ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">${safe(entry.curriculum.label ?? "Aprendizagens Essenciais, DGE")}</a></p>` : ""}
         <div id="lesson"><p role="status">A carregar…</p></div>
+        ${entry.curriculum ? `<details class="lesson-sources"><summary>Referência curricular</summary>
+          <a href="${safe(entry.curriculum.url)}">${safe(entry.curriculum.label ?? "Aprendizagens Essenciais · DGE")}</a>
+        </details>` : ""}
       </article>`;
     openLesson(entry, currentRender);
   } else if (hash === "dicionario") {

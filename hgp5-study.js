@@ -115,3 +115,109 @@ const HGP5_CATALOG = HGP5_STUDY.map(([id, title, body, term, definition, transla
     }
   };
 });
+
+const HGP5_SEQUENCES = [
+  [
+    [1, 4, "Do globo ao mapa: localizar a Península Ibérica"],
+    [5, 10, "Relevo, rios, clima e paisagens da Península Ibérica"]
+  ],
+  [
+    [1, 4, "Das comunidades recoletoras às primeiras aldeias"],
+    [5, 7, "Povos peninsulares e contactos no Mediterrâneo"],
+    [8, 12, "A conquista romana e as mudanças na Península"],
+    [13, 16, "Al-Andalus, legados e expansão cristã"]
+  ],
+  [[1, 5, "Do Condado Portucalense à definição das fronteiras"]],
+  [
+    [1, 4, "Como se organizava a sociedade medieval"],
+    [5, 10, "Trabalho, comércio e vida nos concelhos"]
+  ],
+  [[1, 6, "Da crise de sucessão à consolidação da dinastia de Avis"]],
+  [
+    [1, 6, "Motivos, técnicas e rotas da expansão marítima"],
+    [7, 10, "Tratados, viagens e formação do império"],
+    [11, 16, "Escravização, comércio e contactos culturais"]
+  ],
+  [[1, 5, "Da crise de 1580 ao reconhecimento da independência"]]
+];
+
+const HGP5_EXPLORATIONS = {
+  "01-01": {
+    supportRu: "Глобус помогает понять форму Земли, а карта — найти нужное место. Экватор делит Землю на северное и южное полушария. Параллели помогают определить широту, а меридианы — долготу. По условным знакам узнаём, что показано на карте, по масштабу — как далеко один объект от другого.",
+    figure: { kind: "earth-grid", alt: "Esquema do globo com polos, equador, paralelos e meridiano de Greenwich.", alt_ru: "Схема глобуса с полюсами, экватором, параллелями и меридианом Гринвича." },
+    comparison: {
+      caption: "Escolher uma representação conforme a pergunta",
+      headers: ["Representação", "Quando a usar", "Exemplo"],
+      rows: [
+        ["Globo", "Para observar a forma da Terra e a rede de paralelos e meridianos.", "Localizar o equador e os polos."],
+        ["Planisfério", "Para ver continentes e oceanos numa só imagem.", "Localizar a Europa e o Atlântico."],
+        ["Mapa regional", "Para ver pormenores e calcular distâncias.", "Medir um trajeto na Península Ibérica."]
+      ]
+    },
+    extra: [
+      { title: "A rede de linhas no globo", blocks: ["Os polos marcam os extremos do eixo de rotação da Terra. O equador é o paralelo de referência: tem latitude 0°. Os restantes paralelos ajudam a medir a latitude a norte ou a sul. Os meridianos ligam os polos; a longitude mede-se a este ou a oeste do meridiano de Greenwich, que tem longitude 0°.", "Para localizar um ponto, é preciso combinar as duas coordenadas. Dois lugares podem estar à mesma latitude e ter longitudes diferentes, tal como duas casas podem estar na mesma rua em posições diferentes."] },
+      { title: "De um mapa do mundo a um percurso", blocks: ["Começa no planisfério: encontra a Europa e o Atlântico. Num mapa da Europa, procura a Península Ibérica a sudoeste. Num mapa regional, identifica Portugal continental a oeste de Espanha e localiza os Açores e a Madeira num mapa atlântico. Para descrever um percurso, usa orientação, legenda e escala.", "Exemplo: num mapa a 1:100 000, 1 cm equivale a 1 km. Se o percurso medido no mapa tem 4 cm, corresponde a 4 km. Mede o traçado do caminho quando queres saber a distância percorrida."] }
+    ],
+    apply: ["Tens de descobrir o comprimento de um percurso entre duas aldeias. Qual é a melhor escolha?", ["Um mapa regional com escala", "Um globo sem escala visível", "Um planisfério sem legenda"], "Um mapa regional com escala", "A escala permite converter a medida do percurso no mapa em distância real."]
+  },
+  "01-05": {
+    supportRu: "Рельеф влияет на направление рек и местный климат. На карте разные слои показывают разные признаки. Высота обозначается цветом или линиями, река — линией, а заповедник — границей территории. Сопоставь карты, прежде чем объяснять, почему ландшафты различаются.",
+    comparison: {
+      caption: "Como interpretar a geografia física num mapa",
+      headers: ["Elemento", "Representação possível", "Pergunta"],
+      rows: [
+        ["Relevo", "Cores por altitude", "Onde começa a descida para o litoral?"],
+        ["Hidrografia", "Linhas para rios e limites de bacia", "Para onde escoa a água?"],
+        ["Clima", "Áreas coloridas segundo a precipitação", "Que zonas recebem mais chuva?"],
+        ["Vegetação", "Manchas e símbolos na legenda", "Onde predominam espécies adaptadas a verões secos?"]
+      ]
+    },
+    extra: [{ title: "Cruzar informação e interpretar a paisagem", blocks: ["Compara uma carta de altitude com uma carta de rios. Na Península Ibérica, o Douro e o Tejo nascem em Espanha, atravessam Portugal e desaguam no Atlântico. Seguir a linha do rio permite relacionar o interior peninsular com o litoral. A cor de uma mancha varia conforme o tema do mapa: num mapa de relevo pode indicar altitude, num mapa climático pode indicar precipitação.", "Compara agora o noroeste atlântico, geralmente mais húmido, com áreas mediterrânicas de verão seco. A disponibilidade de água ajuda a explicar diferenças de vegetação, mas o solo, a altitude e os usos do território também contam. Por isso, vestígios de cultivo ou incêndio numa paisagem não se explicam apenas pelo clima."] }],
+    apply: ["Para saber se um vale reúne a água de vários afluentes, que informação precisas de cruzar?", ["Rios e relevo", "Fronteiras e nomes de cidades", "Apenas o título do mapa"], "Rios e relevo", "As linhas dos rios e as diferenças de altitude ajudam a reconhecer o escoamento e os limites da bacia."]
+  }
+};
+
+const HGP5_GROUPS = HGP5_SEQUENCES.flatMap((ranges, unitIndex) => ranges.map(([first, last, title]) => {
+  const unit = String(unitIndex + 1).padStart(2, "0");
+  const key = unit + "-" + String(first).padStart(2, "0");
+  const id = "HGP5.AULA." + key;
+  const selected = HGP5_STUDY.filter(([code]) => {
+    const [, group, number] = code.split(".");
+    return group === unit && Number(number) >= first && Number(number) <= last;
+  });
+  const linked = selected.map(([code]) => HGP5_CATALOG.find(entry => entry.id === code));
+  const terms = selected.map(([code, , , pt, definition, ru, explanation_ru], index) => {
+    const existing = linked[index].material?.terms[0];
+    if (existing) return existing;
+    const term = code.toLowerCase() + ".conceito";
+    HGP_WORDS[term] ??= { pt, explanation_pt: definition, ru, explanation_ru };
+    return term;
+  });
+  const exploration = HGP5_EXPLORATIONS[key] ?? {};
+  const practice = selected.slice(0, 2).map(([code, , , pt, definition, , explanation_ru], index) => {
+    const options = [...new Set([pt, ...selected.filter(row => row[0] !== code).map(row => row[3])])].slice(0, 3);
+    if (index === 0) options.push(options.shift());
+    return { id: id + ".E" + index, prompt: "Identifica o conceito.", parts: [
+      { id: "conceito", prompt: definition, options, answers: [pt], explanation: definition, explanation_ru, term: terms[index] }
+    ] };
+  });
+  const checks = [selected.at(-2), selected.at(-1)].map(([, , text, , , , , prompt, answer], index) => ({
+    id: id + ".V" + index, prompt: "Revê a matéria.", parts: [{ id: "resposta", prompt, answers: [answer], explanation: text }]
+  }));
+  if (exploration.apply) {
+    const [prompt, options, answer, explanation] = exploration.apply;
+    checks.push({ id: id + ".V2", prompt: "Aplica a um caso novo.", parts: [{ id: "resposta", prompt, options, answers: [answer], explanation }] });
+  }
+  return {
+    id, title, year: "5", subject: "hgp", slug: "aula-" + key, topic: HGP5_UNITS[unitIndex],
+    curriculum: { url: "https://dge.mec.pt/sites/default/files/5_hgp.pdf" },
+    material: {
+      id, title, terms: [...new Set(terms)], related: linked.filter(entry => !entry.material),
+      theory: [...selected.map(([, title, body]) => ({ title, blocks: [body] })), ...(exploration.extra ?? [])],
+      supportRu: exploration.supportRu,
+      figure: exploration.figure,
+      comparison: exploration.comparison,
+      activities: [...practice, ...checks]
+    }
+  };
+}));

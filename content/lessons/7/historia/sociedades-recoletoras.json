@@ -5,6 +5,12 @@
   "title": "As sociedades recoletoras do Paleolítico",
   "theory": [
     {
+      "title": "Como organizamos o tempo da Pré-História",
+      "blocks": [
+        "Um milénio corresponde a mil anos. Chamamos periodização à divisão do passado em etapas para facilitar o seu estudo. «Paleolítico» identifica um período longo em que a pedra talhada e a obtenção de alimentos pela caça, pesca e recoleção tiveram grande importância. As etapas não começaram ao mesmo tempo em todas as regiões."
+      ]
+    },
+    {
       "title": "Como se obtinham alimentos",
       "blocks": [
         "Durante o Paleolítico, os grupos humanos obtinham alimentos pela caça, pela pesca e pela recoleção. A recoleção incluía apanhar frutos, sementes e raízes disponíveis na natureza. Os recursos variavam com as estações: num lugar podiam abundar frutos durante alguns meses e escassear no resto do ano."
@@ -21,13 +27,34 @@
       "blocks": [
         "Imagina um local com lascas de pedra junto a ossos com marcas de corte. Este conjunto apoia a hipótese de que ali se processaram animais. Nenhum dos objetos, por si só, diz quanto tempo durou a ocupação. Os arqueólogos comparam vestígios e a sua posição para testar hipóteses."
       ]
+    },
+    {
+      "title": "Arqueologia: distinguir os dados das interpretações",
+      "blocks": [
+        "Uma fonte histórica é um vestígio, documento ou testemunho que permite investigar o passado. As fontes materiais, como instrumentos, ossos e pinturas, são particularmente importantes para períodos sem escrita. Em períodos posteriores também se podem comparar documentos escritos e testemunhos orais. Na arqueologia, a posição de cada objeto e a camada em que aparece ajudam a relacioná-lo com outros vestígios.",
+        "Compara duas interpretações: marcas de corte num osso apoiam a hipótese de que um animal foi desmanchado, enquanto a duração do acampamento exige outros dados. Em ambos os casos, a conclusão depende da evidência disponível."
+      ]
+    },
+    {
+      "title": "Arte rupestre e crenças",
+      "blocks": [
+        "Em grutas e superfícies rochosas ao ar livre encontram-se imagens pintadas ou gravadas. As gravuras do vale do Côa são um exemplo de arte rupestre. Os animais representados mostram temas que interessavam a quem os produziu.",
+        "Uma hipótese é que algumas imagens tenham participado em rituais mágicos ou em práticas simbólicas. Também há hipóteses ligadas à comunicação e à memória do grupo. Uma imagem isolada não permite provar a sua função. Numa sepultura, objetos depositados junto ao corpo podem indiciar um rito funerário; a arqueologia estuda o conjunto antes de interpretar."
+      ]
     }
   ],
-  "supportRu": "В палеолите люди добывали пищу охотой, рыболовством и собирательством. Многие группы меняли стоянки вслед за животными или в поисках воды и растений. Камень оббивали, чтобы получить острые края, а огонь давал тепло, свет и позволял готовить пищу. Археологи сравнивают находки и место, где их обнаружили: кость со следами надрезов помогает понять, что делали люди, но сама по себе не показывает, сколько времени они прожили на стоянке.",
+  "supportRu": "В палеолите люди добывали пищу охотой, рыболовством и собирательством. Многие группы меняли стоянки вслед за животными или в поисках воды и растений. Камень оббивали, чтобы получить острые края, а огонь давал тепло, свет и позволял готовить пищу. Археологи сравнивают находки и место, где их обнаружили: кость со следами надрезов помогает понять, что делали люди, но сама по себе не показывает, сколько времени они прожили на стоянке. Археологи различают находку и объяснение. Наскальное изображение могло быть частью обряда, но по одному рисунку его назначение установить нельзя. Периодизация делит прошлое на этапы, а тысячелетие длится тысячу лет.",
   "terms": [
     "historia.recolecao",
     "historia.nomadismo",
-    "historia.vestigio"
+    "historia.vestigio",
+    "historia.arqueologia",
+    "historia.fonte-historica",
+    "historia.paleolitico",
+    "historia.periodizacao",
+    "historia.milenio",
+    "historia.arte-rupestre",
+    "historia.ritos-magicos"
   ],
   "activities": [
     {
@@ -154,11 +181,55 @@
           "explanation_ru": "Чтобы узнать, сколько длилась стоянка, нужны другие находки или методы датировки."
         }
       ]
+    },
+    {
+      "id": "HIS7.01.01.V4",
+      "prompt": "Uma gravura de um animal prova que se realizou um rito mágico?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a interpretação fundamentada.",
+          "options": [
+            "Sim, todas as gravuras tinham essa função.",
+            "Não. A gravura permite levantar hipóteses, mas a função precisa de mais evidência.",
+            "Sim, desde que a gravura seja antiga."
+          ],
+          "answers": [
+            "Não. A gravura permite levantar hipóteses, mas a função precisa de mais evidência."
+          ],
+          "explanation": "A arte rupestre é uma fonte histórica. O que ela representa e a razão pela qual foi feita são perguntas diferentes."
+        }
+      ]
     }
   ],
   "figure": {
     "kind": "finds",
     "alt": "Esquema de um local com uma lasca de pedra e um osso com marcas de corte.",
     "alt_ru": "Схема находок: каменный отщеп и кость со следами надрезов."
+  },
+  "comparison": {
+    "caption": "O que podemos concluir a partir dos vestígios?",
+    "headers": [
+      "Vestígio",
+      "O que apoia",
+      "O que fica em aberto"
+    ],
+    "rows": [
+      [
+        "Osso com cortes",
+        "O animal foi desmanchado com um instrumento.",
+        "Quanto tempo o grupo ficou no local."
+      ],
+      [
+        "Gravura de um animal",
+        "As pessoas representavam animais.",
+        "A finalidade da gravura."
+      ],
+      [
+        "Objetos junto a uma sepultura",
+        "Pode ter havido deposição intencional.",
+        "O significado exato do ritual."
+      ]
+    ]
   }
 }

@@ -3,8 +3,8 @@
   "year": 5,
   "subject": "matematica",
   "title": "Frações equivalentes",
-  "intro": "Compara duas tiras de papel do mesmo comprimento. Numa, pinta 1 de 2 partes iguais. Na outra, pinta 2 de 4 partes iguais. A parte pintada tem o mesmo comprimento: 1/2 = 2/4. Para obter uma fração equivalente, multiplica o numerador e o denominador pelo mesmo número positivo. Também podes dividir ambos pelo mesmo divisor comum: 6/8 = 3/4, dividindo os dois por 2.",
-  "intro_ru": "Возьми две полоски одинаковой длины. Закрась 1 из 2 равных частей первой и 2 из 4 частей второй. Закрашенные участки равны. Чтобы получить равную дробь, можно умножить числитель и знаменатель на одно и то же положительное целое число или разделить их на общий делитель.",
+  "intro": "Compara duas tiras de papel do mesmo comprimento. Numa, pinta 1 de 2 partes iguais. Na outra, pinta 2 de 4 partes iguais. A parte pintada tem o mesmo comprimento: 1/2 = 2/4. Para obter uma fração equivalente, multiplica o numerador e o denominador pelo mesmo número positivo. Também podes dividir ambos pelo mesmo divisor comum: 6/8 = 3/4, dividindo os dois por 2. Ao dividir cada parte em duas, o número de partes escolhidas e o total duplicam. Na mesma tira, passa de 2 partes em 3 para 4 em 6 e compara o comprimento colorido. Para justificar a equivalência, indica o fator comum: multiplicaste ambos os números por 2.",
+  "intro_ru": "Возьми две полоски одинаковой длины. Закрась 1 из 2 равных частей первой и 2 из 4 частей второй. Закрашенные участки равны. Чтобы получить равную дробь, можно умножить числитель и знаменатель на одно и то же положительное целое число или разделить их на общий делитель. Раздели каждую часть пополам. Выбранных частей стало вдвое больше, но и общее число частей удвоилось. Сравни на полоске 2/3 и 4/6.",
   "vocabulary": [
     {
       "id": "fracao",
@@ -98,5 +98,6 @@
       "explanation": "Multiplicar ambos os termos por 2 mantém o valor da fração.",
       "explanation_ru": "Значение дроби сохраняется, если умножить числитель и знаменатель на 2."
     }
-  ]
+  ],
+  "visual": "fractions"
 }

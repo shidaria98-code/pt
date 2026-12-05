@@ -260,3 +260,62 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+Object.assign(HGP_WORDS, {
+  "historia.arqueologia": {
+    "pt": "Arqueologia",
+    "ru": "археология",
+    "explanation_pt": "Estudo das sociedades do passado através dos seus vestígios materiais.",
+    "explanation_ru": "Изучение обществ прошлого по их вещественным следам."
+  },
+  "historia.fonte-historica": {
+    "pt": "Fonte histórica",
+    "ru": "исторический источник",
+    "explanation_pt": "Vestígio, testemunho ou documento que permite formular perguntas sobre o passado.",
+    "explanation_ru": "Находка, свидетельство или документ, по которым можно изучать прошлое."
+  },
+  "historia.paleolitico": {
+    "pt": "Paleolítico",
+    "ru": "палеолит",
+    "explanation_pt": "Período da Pré-História associado ao uso de pedra talhada e ao modo de vida recoletor.",
+    "explanation_ru": "Древний период предыстории, когда люди пользовались оббитыми каменными орудиями и добывали пищу охотой, рыболовством и собирательством."
+  },
+  "historia.periodizacao": {
+    "pt": "Periodização",
+    "ru": "периодизация",
+    "explanation_pt": "Divisão do passado em períodos para facilitar o seu estudo.",
+    "explanation_ru": "Деление прошлого на периоды, чтобы было удобнее его изучать."
+  },
+  "historia.milenio": {
+    "pt": "Milénio",
+    "ru": "тысячелетие",
+    "explanation_pt": "Intervalo de mil anos.",
+    "explanation_ru": "Период в тысячу лет."
+  },
+  "historia.arte-rupestre": {
+    "pt": "Arte rupestre",
+    "ru": "наскальное искусство",
+    "explanation_pt": "Pinturas ou gravações realizadas em superfícies rochosas.",
+    "explanation_ru": "Рисунки или изображения, вырезанные на камне."
+  },
+  "historia.ritos-magicos": {
+    "pt": "Ritos mágicos",
+    "ru": "магические обряды",
+    "explanation_pt": "Práticas simbólicas associadas à crença de que se pode influenciar acontecimentos ou forças da natureza.",
+    "explanation_ru": "Символические действия, с помощью которых, по верованиям людей, можно повлиять на события или силы природы."
+  },
+  "historia.neolitico": {
+    "pt": "Neolítico",
+    "ru": "неолит",
+    "explanation_pt": "Período que, em várias regiões, se distingue pela adoção da agricultura e da criação de animais.",
+    "explanation_ru": "Период, в который в разных регионах появились земледелие и скотоводство."
+  },
+  "historia.megalitismo": {
+    "pt": "Megalitismo",
+    "ru": "мегалитизм",
+    "explanation_pt": "Construção de monumentos com grandes blocos de pedra, por exemplo antas e menires.",
+    "explanation_ru": "Возведение сооружений из крупных каменных блоков, например дольменов и менгиров."
+  }
+});
+HGP_WORD_LESSONS["HIS7.01.01"].terms = ["historia.recolecao","historia.nomadismo","historia.vestigio","historia.arqueologia","historia.fonte-historica","historia.paleolitico","historia.periodizacao","historia.milenio","historia.arte-rupestre","historia.ritos-magicos"];
+HGP_WORD_LESSONS["HIS7.01.02"].terms = ["historia.sociedade-produtora","historia.domesticacao","historia.sedentarizacao","historia.neolitico","historia.megalitismo","historia.fonte-historica"];

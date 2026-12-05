@@ -60,7 +60,7 @@ function renderHgpTopic() {
   const progress = load("pt-hgp-progress", {});
   return `<a href="${catalogLink("5")}">← Disciplinas · 5.º ano</a>
     ${heading(HGP_TOPIC)}
-    <ul class="word-grid">${HGP5_CATALOG.filter(entry => entry.topic === HGP_TOPIC).map(entry => {
+    <ul class="word-grid">${HGP5_GROUPS.filter(entry => entry.topic === HGP_TOPIC).map(entry => {
       const completed = Object.keys(progress[entry.id] ?? {}).length;
       return `<li class="word"><a href="${lessonLink(entry)}">${safe(entry.title)}</a>
         ${completed ? `<p class="muted">Atividades verificadas: ${completed}</p>` : ""}</li>`;
@@ -185,13 +185,17 @@ function renderHgpLesson(lesson, dictionary, area, entry) {
     : "";
 
   area.innerHTML = `<section aria-label="Teoria">${lesson.theory.map(item =>
-    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}${russian(lesson.supportRu)}${renderLessonFigure(lesson.figure)}</section>
+    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}${russian(lesson.supportRu)}${renderLessonFigure(lesson.figure)}
+    ${lesson.comparison ? lessonComparison(lesson.comparison) : ""}</section>
     ${terms.length ? `<section>
       <h2>O meu vocabulário</h2>
       <dl>${terms.map(term => `<div class="term"><dt><a href="${wordHash(term.id)}"><strong>${safe(term.pt)}</strong></a> ${russian(term.ru, "span")}</dt>
         <dd><p>${safe(term.explanation_pt)}</p>${russian(term.explanation_ru)}</dd></div>`).join("")}</dl>
       ${lessonWordTools(lessonKey(entry))}
     </section>` : ""}
+    ${lesson.related?.length ? `<details class="lesson-sources"><summary>Explorar em pormenor</summary>
+      <ul>${lesson.related.map(item => `<li><a href="${lessonLink(item)}">${safe(item.title)}</a></li>`).join("")}</ul>
+    </details>` : ""}
     ${renderHgpAtlas(lesson.atlas)}
     ${lesson.references?.length ? `<section><h2>Fontes para explorar</h2><ul>${lesson.references.map(reference =>
       `<li><a href="${safe(reference.url)}">${safe(reference.title)}</a></li>`).join("")}</ul></section>` : ""}

@@ -21,13 +21,30 @@
       "blocks": [
         "Imagina que numa escavação aparecem grãos carbonizados de trigo cultivado, silos e bases de casas. Os grãos e os silos sugerem produção e armazenamento de alimentos. As casas indicam que o local tinha estruturas de habitação. Para avaliar quanto tempo durou a ocupação, é preciso estudar também a sequência das camadas e outros vestígios."
       ]
+    },
+    {
+      "title": "O que mudou e o que continuou",
+      "blocks": [
+        "O Neolítico é associado, em várias regiões, ao desenvolvimento da agricultura e da criação de animais. A mudança teve ritmos diferentes. Uma aldeia podia cultivar cereais e continuar a caçar. Criar animais e semear permitia produzir alimentos, mas exigia trabalho ao longo do ano. As reservas guardadas ajudam a atravessar períodos de escassez.",
+        "Hoje, cultivar num terreno continua a exigir prever épocas de sementeira e de colheita. Armazenar alimentos continua a ser importante. Os instrumentos, a organização do trabalho e a escala de produção são muito diferentes."
+      ]
+    },
+    {
+      "title": "Megalitismo e ritos funerários",
+      "blocks": [
+        "Algumas comunidades construíram monumentos com grandes pedras. O megalitismo inclui antas ou dólmenes e menires. Algumas antas foram utilizadas para enterramentos coletivos. Mover e erguer as pedras exigia organização do trabalho.",
+        "A posição de restos humanos e de objetos numa anta pode ajudar a reconhecer práticas funerárias. Um menir é uma pedra erguida verticalmente. A sua finalidade depende do sítio e nem sempre pode ser determinada."
+      ]
     }
   ],
-  "supportRu": "В разных регионах и в разное время люди начали выращивать растения и разводить животных. Уход за полями и хранение урожая способствовали оседлости, то есть жизни на одном месте. Охота и собирательство могли сохраняться. Зёрна культурной пшеницы, хранилища и остатки домов дают разные сведения об одном поселении. Вместе эти находки помогают понять, как там жили.",
+  "supportRu": "В разных регионах и в разное время люди начали выращивать растения и разводить животных. Уход за полями и хранение урожая способствовали оседлости, то есть жизни на одном месте. Охота и собирательство могли сохраняться. Зёрна культурной пшеницы, хранилища и остатки домов дают разные сведения об одном поселении. Вместе эти находки помогают понять, как там жили. Мегалиты — сооружения из больших камней. Некоторые дольмены служили коллективными погребениями. Земледелие, оседлость и выращивание животных появлялись в разных местах в разное время.",
   "terms": [
     "historia.sociedade-produtora",
     "historia.domesticacao",
-    "historia.sedentarizacao"
+    "historia.sedentarizacao",
+    "historia.neolitico",
+    "historia.megalitismo",
+    "historia.fonte-historica"
   ],
   "activities": [
     {
@@ -117,6 +134,50 @@
           "explanation_ru": "Переход шёл постепенно и в разные сроки в разных регионах."
         }
       ]
+    },
+    {
+      "id": "HIS7.01.02.V4",
+      "prompt": "Encontram-se vários enterramentos numa anta. Que conclusão tem apoio direto?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a interpretação fundamentada.",
+          "options": [
+            "A anta foi usada para enterramentos.",
+            "Todos os menires eram sepulturas.",
+            "A comunidade deixou a caça imediatamente."
+          ],
+          "answers": [
+            "A anta foi usada para enterramentos."
+          ],
+          "explanation": "Os restos humanos apoiam a interpretação funerária daquela anta. Outros monumentos exigem análise própria."
+        }
+      ]
     }
-  ]
+  ],
+  "comparison": {
+    "caption": "Do modo de vida recoletor ao produtor",
+    "headers": [
+      "Aspeto",
+      "Recoletores",
+      "Produtores"
+    ],
+    "rows": [
+      [
+        "Alimentação",
+        "Caça, pesca e recolha de recursos silvestres.",
+        "Cultivo e criação de animais, por vezes juntamente com caça e recoleção."
+      ],
+      [
+        "Habitação",
+        "Acampamentos móveis ou permanências mais longas, conforme os recursos.",
+        "Aldeias e estruturas para guardar colheitas."
+      ],
+      [
+        "Vestígios",
+        "Pedra talhada, restos de animais e fogueiras.",
+        "Grãos cultivados, cerâmica, silos e bases de casas."
+      ]
+    ]
+  }
 }

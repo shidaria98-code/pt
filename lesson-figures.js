@@ -1,4 +1,11 @@
 const LESSON_FIGURES = {
+  "earth-grid": `<circle cx="182" cy="92" r="67" fill="#e4efff" stroke="#18468f" stroke-width="2"/>
+    <ellipse cx="182" cy="92" rx="28" ry="67" fill="none" stroke="#18468f"/>
+    <path d="M115 92h134M127 62q55 16 110 0M127 122q55-16 110 0" fill="none" stroke="#2459b7" stroke-width="2"/>
+    <path d="M182 25v134" stroke="#18468f" stroke-dasharray="4 3"/>
+    <text x="182" y="17">Polo Norte</text><text x="182" y="178">Polo Sul</text>
+    <text x="288" y="95">Equador</text><text x="327" y="135">Meridiano de Greenwich</text>
+    <path d="M245 132h-25l-38-14" fill="none" stroke="#18468f"/>`,
   finds: `<path d="M58 68 108 41 142 86 94 120Z" fill="#7e8993"/>
     <path d="M62 69 110 82 142 86M110 82 94 120" fill="none" stroke="#364552"/>
     <path d="M261 69q-24-18-28 4-5 15 18 20l83 18q13 18 25 6 16-14-7-27l-91-21Z" fill="#e0cc9d" stroke="#745c3b"/>
@@ -29,4 +36,52 @@ function renderLessonFigure(figure) {
   return `<figure class="lesson-figure"><svg viewBox="0 0 420 186" role="img" aria-label="${safe(figure.alt)}">
     <g text-anchor="middle" font-size="13" font-family="system-ui, sans-serif" fill="#18354a">${diagram}</g>
     </svg>${russian(figure.alt_ru, "figcaption")}</figure>`;
+}
+
+function lessonComparison({ caption, headers, rows }) {
+  return `<div class="lesson-comparison"><table>
+    <caption>${safe(caption)}</caption>
+    <thead><tr>${headers.map(text => `<th scope="col">${safe(text)}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(([label, ...values]) => `<tr><th scope="row">${safe(label)}</th>
+      ${values.map(text => `<td>${safe(text)}</td>`).join("")}</tr>`).join("")}</tbody>
+  </table></div>`;
+}
+
+function fractionModel(line) {
+  return `<section class="fraction-model" aria-labelledby="fraction-model-title">
+    <h2 id="fraction-model-title">${line ? "Marca uma fração na reta" : "Constrói uma fração"}</h2>
+    <label>Partes iguais da unidade ${russian("На сколько равных частей делим целое", "span")}
+      <input type="range" min="1" max="12" value="4" data-denominator>
+    </label>
+    <label>Partes escolhidas ${russian("Сколько частей выбираем", "span")}
+      <input type="range" min="0" max="4" value="3" data-numerator>
+    </label>
+    <div class="${line ? "fraction-line" : "fraction-bar"}" aria-hidden="true"></div>
+    <output aria-live="polite"></output>
+  </section>`;
+}
+
+function connectFractionModel(area, line) {
+  const panel = area.querySelector(".fraction-model");
+  const denominator = panel.querySelector("[data-denominator]");
+  const numerator = panel.querySelector("[data-numerator]");
+  function update() {
+    numerator.max = Number(denominator.value) * (line ? 2 : 1);
+    const total = Number(denominator.value);
+    const selected = Number(numerator.value);
+    if (line) {
+      panel.querySelector(".fraction-line").innerHTML = Array.from({ length: 2 * total + 1 }, (_, i) => {
+        const position = 50 * i / total;
+        return `<span style="left:${position}%"${i === selected ? " data-selected" : ""}>${i % total === 0 ? i / total : ""}</span>`;
+      }).join("");
+    } else {
+      panel.querySelector(".fraction-bar").innerHTML = Array.from({ length: total }, (_, i) =>
+        `<span${i < selected ? " data-selected" : ""}></span>`).join("");
+    }
+    panel.querySelector("output").textContent = line
+      ? `${selected}/${total} · ${selected} passos de 1/${total} a partir de 0`
+      : `${selected}/${total} · ${selected} de ${total} partes iguais`;
+  }
+  panel.addEventListener("input", update);
+  update();
 }

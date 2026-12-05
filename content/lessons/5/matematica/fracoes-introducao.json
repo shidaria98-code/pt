@@ -3,10 +3,8 @@
   "year": 5,
   "subject": "matematica",
   "title": "Frações: partes de um todo",
-  "status": "draft",
-  "curriculum_alignment": "pending_review",
-  "intro": "Imagina uma pizza dividida em quatro partes iguais. Uma parte representa 1/4. O denominador indica em quantas partes iguais dividimos a unidade; o numerador indica quantas partes consideramos.",
-  "intro_ru": "Представь пиццу, разделённую на четыре равные части. Одна часть — это 1/4. Знаменатель показывает, на сколько равных частей разделили целое, а числитель — сколько частей взяли.",
+  "intro": "Imagina uma pizza dividida em quatro partes iguais. Uma parte representa 1/4. O denominador indica em quantas partes iguais dividimos a unidade; o numerador indica quantas partes consideramos. Na tira abaixo, representa 3/4: divide a unidade em quatro partes iguais e escolhe três. Depois duplica o número de divisões e de partes escolhidas. Ao passar de 3/4 para 6/8, os números mudam e a porção colorida mantém-se. Experimenta também 0/4 e 4/4 para representar nenhuma parte e a unidade inteira.",
+  "intro_ru": "Представь пиццу, разделённую на четыре равные части. Одна часть — это 1/4. Знаменатель показывает, на сколько равных частей разделили целое, а числитель — сколько частей взяли. На схеме выбери три части из четырёх, а затем шесть из восьми. Закрашенная доля будет одинаковой: 3/4 = 6/8. Попробуй также оставить всё пустым и закрасить целое.",
   "vocabulary": [
     {
       "id": "fracao",
@@ -88,6 +86,19 @@
         "Да",
         "Нет"
       ]
+    },
+    {
+      "prompt": "Divides a mesma tira em oito partes iguais. Quantas precisas de escolher para representar três quartos?",
+      "prompt_ru": "Ты разделил ту же полоску на восемь равных частей. Сколько нужно выбрать, чтобы показать три четверти?",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Cada quarto passa a ter duas partes. Três quartos passam a ter seis partes de oito.",
+      "explanation_ru": "Каждая четверть делится на две части. Три четверти — шесть восьмых."
     }
-  ]
+  ],
+  "visual": "fractions"
 }
