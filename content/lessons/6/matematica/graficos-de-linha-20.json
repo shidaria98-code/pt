@@ -1,0 +1,103 @@
+{
+  "id": "MAT6.04.04",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Gráficos de linha: ler a evolução",
+  "intro": "De segunda a sexta, um aluno registou o tempo de viagem até à escola. Colocamos os dias por ordem no eixo horizontal e o tempo em minutos no eixo vertical. Marcamos o ponto de cada dia e ligamos os pontos consecutivos. De terça para quarta, a linha sobe de 10 para 18 minutos: um aumento de 8 minutos. O título diz o que se mede, a legenda explica a linha e a fonte indica de onde vieram os valores.",
+  "intro_ru": "С понедельника по пятницу ученик записывал время дороги до школы. На горизонтальной оси отмечаем дни по порядку, на вертикальной — время в минутах. Ставим по одной точке на каждый день и соединяем соседние точки. Со вторника по среду время выросло с 10 до 18 минут, то есть на 8 минут. Заголовок сообщает, что измеряли, легенда объясняет линию, а источник — откуда взяты данные.",
+  "figure": {
+    "image": "assets/math/graficos-de-linha-20.svg",
+    "alt": "Tempo até à escola: segunda 12, terça 10, quarta 18, quinta 14, sexta 14 minutos.",
+    "alt_ru": "Время пути до школы: понедельник 12, вторник 10, среда 18, четверг 14, пятница 14 минут."
+  },
+  "vocabulary": [
+    {
+      "id": "grafico-de-linha",
+      "pt": "gráfico de linha",
+      "ru": "линейный график",
+      "explanation_pt": "Gráfico com pontos ligados por segmentos que permite acompanhar a evolução de uma grandeza ao longo do tempo.",
+      "explanation_ru": "График, на котором точки соединены отрезками. Он помогает проследить, как величина меняется со временем."
+    },
+    {
+      "id": "escala-grafico",
+      "pt": "escala",
+      "ru": "шкала графика",
+      "explanation_pt": "Relação entre a distância no eixo e a diferença de valores que ela representa.",
+      "explanation_ru": "Правило, по которому расстояние на оси соответствует разности между значениями."
+    },
+    {
+      "id": "legenda-grafico",
+      "pt": "legenda",
+      "ru": "легенда графика",
+      "explanation_pt": "Chave que explica o significado das cores, linhas ou símbolos de um gráfico.",
+      "explanation_ru": "Подсказка, которая объясняет, что обозначают цвета, линии и символы графика."
+    },
+    {
+      "id": "fonte-dados-grafico",
+      "pt": "fonte dos dados",
+      "ru": "источник данных",
+      "explanation_pt": "Indicação de onde vieram os dados usados num gráfico ou numa tabela.",
+      "explanation_ru": "Указание, откуда взяты данные для графика или таблицы."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto tempo demorou a viagem na quarta-feira?",
+      "prompt_ru": "Сколько времени заняла дорога в среду?",
+      "options": [
+        "10 min",
+        "14 min",
+        "18 min"
+      ],
+      "answer": 2,
+      "explanation": "O ponto de quarta-feira está nos 18 minutos.",
+      "explanation_ru": "Точка среды соответствует 18 минутам."
+    },
+    {
+      "prompt": "Quanto diminuiu o tempo de quarta para quinta-feira?",
+      "prompt_ru": "На сколько минут сократилось время со среды по четверг?",
+      "options": [
+        "4 min",
+        "8 min",
+        "14 min"
+      ],
+      "answer": 0,
+      "explanation": "O tempo passou de 18 para 14 minutos: 18 − 14 = 4.",
+      "explanation_ru": "Время уменьшилось с 18 до 14 минут: 18 − 14 = 4."
+    },
+    {
+      "prompt": "Porque é horizontal o segmento de quinta para sexta-feira?",
+      "prompt_ru": "Почему отрезок с четверга по пятницу горизонтальный?",
+      "options": [
+        "O tempo aumentou.",
+        "Os dois dias tiveram o mesmo tempo.",
+        "Falta a medição de sexta-feira."
+      ],
+      "answer": 1,
+      "explanation": "Os pontos de quinta e sexta estão à mesma altura: 14 minutos.",
+      "explanation_ru": "Точки четверга и пятницы на одной высоте: 14 минут.",
+      "options_ru": [
+        "Время выросло.",
+        "Время в оба дня одинаковое.",
+        "Нет измерения за пятницу."
+      ]
+    },
+    {
+      "prompt": "Que informação explica o significado da linha azul?",
+      "prompt_ru": "Что объясняет значение синей линии?",
+      "options": [
+        "A legenda «Tempo registado»",
+        "A unidade «min»",
+        "A fonte «Dados simulados»"
+      ],
+      "answer": 0,
+      "explanation": "A legenda associa a linha azul à série de tempos registados.",
+      "explanation_ru": "Легенда показывает, что синяя линия обозначает записанное время.",
+      "options_ru": [
+        "Легенда «Записанное время»",
+        "Единица «мин»",
+        "Источник «Учебные данные»"
+      ]
+    }
+  ]
+}

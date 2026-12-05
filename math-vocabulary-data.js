@@ -1529,3 +1529,80 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "graficos-de-linha-20",
+    "title": "Gráficos de linha: ler a evolução",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=46",
+      "target": "Representar e interpretar a evolução temporal com título, legenda e fonte."
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "histogramas-21",
+    "title": "Histogramas: das classes aos retângulos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=47",
+      "target": "Construir e interpretar histogramas com classes de igual amplitude."
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "grafico-de-linha": {
+    "pt": "gráfico de linha",
+    "ru": "линейный график",
+    "explanation_pt": "Gráfico com pontos ligados por segmentos que permite acompanhar a evolução de uma grandeza ao longo do tempo.",
+    "explanation_ru": "График, на котором точки соединены отрезками. Он помогает проследить, как величина меняется со временем."
+  },
+  "escala-grafico": {
+    "pt": "escala",
+    "ru": "шкала графика",
+    "explanation_pt": "Relação entre a distância no eixo e a diferença de valores que ela representa.",
+    "explanation_ru": "Правило, по которому расстояние на оси соответствует разности между значениями."
+  },
+  "legenda-grafico": {
+    "pt": "legenda",
+    "ru": "легенда графика",
+    "explanation_pt": "Chave que explica o significado das cores, linhas ou símbolos de um gráfico.",
+    "explanation_ru": "Подсказка, которая объясняет, что обозначают цвета, линии и символы графика."
+  },
+  "histograma": {
+    "pt": "histograma",
+    "ru": "гистограмма",
+    "explanation_pt": "Gráfico que agrupa valores numéricos em intervalos. Com classes de igual largura, a altura de cada retângulo pode indicar a frequência da classe.",
+    "explanation_ru": "График, который группирует числа по интервалам. При одинаковой ширине интервалов высота каждого прямоугольника может показывать частоту."
+  },
+  "fonte-dados-grafico": {
+    "pt": "fonte dos dados",
+    "ru": "источник данных",
+    "explanation_pt": "Indicação de onde vieram os dados usados num gráfico ou numa tabela.",
+    "explanation_ru": "Указание, откуда взяты данные для графика или таблицы."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.04.04": {
+    "title": "Gráficos de linha: ler a evolução",
+    "url": "#aula/6/matematica/graficos-de-linha-20",
+    "terms": [
+      "grafico-de-linha",
+      "escala-grafico",
+      "legenda-grafico",
+      "fonte-dados-grafico"
+    ]
+  },
+  "MAT6.04.05": {
+    "title": "Histogramas: das classes aos retângulos",
+    "url": "#aula/6/matematica/histogramas-21",
+    "terms": [
+      "histograma",
+      "classe-dados",
+      "amplitude-classe",
+      "frequencia-absoluta-classe"
+    ]
+  }
+});

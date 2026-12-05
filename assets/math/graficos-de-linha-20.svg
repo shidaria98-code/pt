@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59">
+<text x="300" y="32" text-anchor="middle" font-size="23">Tempo de viagem ao longo da semana</text>
+<text x="92" y="60" text-anchor="start" font-size="17">Tempo (min)</text>
+<path d="M92 252H540" stroke="#cad8e3"/><text x="79" y="258" text-anchor="end" font-size="17">0</text>
+<path d="M92 207H540" stroke="#cad8e3"/><text x="79" y="213" text-anchor="end" font-size="17">5</text>
+<path d="M92 162H540" stroke="#cad8e3"/><text x="79" y="168" text-anchor="end" font-size="17">10</text>
+<path d="M92 117H540" stroke="#cad8e3"/><text x="79" y="123" text-anchor="end" font-size="17">15</text>
+<path d="M92 72H540" stroke="#cad8e3"/><text x="79" y="78" text-anchor="end" font-size="17">20</text>
+<polyline fill="none" stroke="#1462a0" stroke-width="4" points="92,144 204,162 316,90 428,126 540,126"/>
+<circle cx="92" cy="144" r="5" fill="#1462a0"/>
+<circle cx="204" cy="162" r="5" fill="#1462a0"/>
+<circle cx="316" cy="90" r="5" fill="#1462a0"/>
+<circle cx="428" cy="126" r="5" fill="#1462a0"/>
+<circle cx="540" cy="126" r="5" fill="#1462a0"/>
+<path d="M92 70V252H540" fill="none" stroke="#173e59" stroke-width="2"/>
+<text x="92" y="278" text-anchor="middle" font-size="20">Seg.</text>
+<text x="204" y="278" text-anchor="middle" font-size="20">Ter.</text>
+<text x="316" y="278" text-anchor="middle" font-size="20">Qua.</text>
+<text x="428" y="278" text-anchor="middle" font-size="20">Qui.</text>
+<text x="540" y="278" text-anchor="middle" font-size="20">Sex.</text>
+<text x="316" y="308" text-anchor="middle" font-size="17">Dia da semana</text>
+<path d="M92 330h28" stroke="#1462a0" stroke-width="4"/>
+<text x="132" y="336" text-anchor="start" font-size="17">Tempo registado</text>
+<text x="92" y="363" text-anchor="start" font-size="16">Fonte: dados simulados para a aula</text>
+</g>
+</svg>

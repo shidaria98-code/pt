@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59">
+<text x="300" y="32" text-anchor="middle" font-size="23">Distribuição dos tempos de viagem</text>
+<text x="92" y="60" text-anchor="start" font-size="17">Frequência absoluta</text>
+<path d="M92 252H540" stroke="#cad8e3"/><text x="79" y="258" text-anchor="end" font-size="17">0</text>
+<path d="M92 207H540" stroke="#cad8e3"/><text x="79" y="213" text-anchor="end" font-size="17">1</text>
+<path d="M92 162H540" stroke="#cad8e3"/><text x="79" y="168" text-anchor="end" font-size="17">2</text>
+<path d="M92 117H540" stroke="#cad8e3"/><text x="79" y="123" text-anchor="end" font-size="17">3</text>
+<path d="M92 72H540" stroke="#cad8e3"/><text x="79" y="78" text-anchor="end" font-size="17">4</text>
+<rect x="92" y="162" width="149" height="90" fill="#83d1bd" stroke="#194d49" stroke-width="2"/>
+<rect x="241" y="117" width="149" height="135" fill="#83d1bd" stroke="#194d49" stroke-width="2"/>
+<rect x="390" y="117" width="149" height="135" fill="#83d1bd" stroke="#194d49" stroke-width="2"/>
+<path d="M92 70V252H540" fill="none" stroke="#173e59" stroke-width="2"/>
+<text x="92" y="278" text-anchor="middle" font-size="20">5</text>
+<text x="241" y="278" text-anchor="middle" font-size="20">10</text>
+<text x="390" y="278" text-anchor="middle" font-size="20">15</text>
+<text x="539" y="278" text-anchor="middle" font-size="20">20</text>
+<text x="316" y="308" text-anchor="middle" font-size="17">Tempo de viagem (min)</text>
+<path d="M92 330h28" stroke="#194d49" stroke-width="4"/>
+<text x="132" y="336" text-anchor="start" font-size="17">Número de alunos por intervalo</text>
+<text x="92" y="363" text-anchor="start" font-size="16">Fonte: dados simulados para a aula</text>
+</g>
+</svg>
