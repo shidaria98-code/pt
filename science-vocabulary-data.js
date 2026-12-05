@@ -2138,3 +2138,166 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.01.01",
+    "slug": "terra-e-condicoes-para-a-vida-01",
+    "title": "A Terra e as condições para a vida",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=12",
+      "target": "Relacionar a vida com as condições da Terra e identificar os subsistemas terrestres"
+    }
+  },
+  {
+    "id": "CN5.01.02",
+    "slug": "solo-formacao-e-propriedades-02",
+    "title": "O solo: como se forma e para que serve?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=12",
+      "target": "Explicar a formação, os constituintes e as funções do solo"
+    }
+  },
+  {
+    "id": "CN5.01.03",
+    "slug": "rochas-e-minerais-03",
+    "title": "Rochas e minerais",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Distinguir mineral de rocha, classificar rochas pela origem e reconhecer usos"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.atmosfera": {
+    "pt": "Atmosfera",
+    "ru": "Атмосфера",
+    "explanation_pt": "Camada de gases que envolve a Terra.",
+    "explanation_ru": "Слой газов, который окружает Землю."
+  },
+  "science.hidrosfera": {
+    "pt": "Hidrosfera",
+    "ru": "Гидросфера",
+    "explanation_pt": "Conjunto da água presente na Terra nos seus diferentes estados.",
+    "explanation_ru": "Вся вода на Земле, включая лёд и водяной пар."
+  },
+  "science.geosfera": {
+    "pt": "Geosfera",
+    "ru": "Геосфера",
+    "explanation_pt": "Parte sólida da Terra, que inclui as rochas.",
+    "explanation_ru": "Твёрдая часть Земли, включая горные породы."
+  },
+  "science.biosfera": {
+    "pt": "Biosfera",
+    "ru": "Биосфера",
+    "explanation_pt": "Conjunto dos seres vivos e das zonas da Terra onde existe vida.",
+    "explanation_ru": "Все живые организмы и области Земли, где есть жизнь."
+  },
+  "science.ambiente-aquatico": {
+    "pt": "Ambiente aquático",
+    "ru": "Водная среда",
+    "explanation_pt": "Ambiente em que a água é o meio dominante para os seres vivos que nele habitam.",
+    "explanation_ru": "Среда, в которой организмы живут преимущественно в воде."
+  },
+  "science.ambiente-terrestre": {
+    "pt": "Ambiente terrestre",
+    "ru": "Наземная среда",
+    "explanation_pt": "Ambiente em terra firme, como um prado ou uma floresta.",
+    "explanation_ru": "Среда на суше, например луг или лес."
+  },
+  "science.solo": {
+    "pt": "Solo",
+    "ru": "Почва",
+    "explanation_pt": "Camada superficial que pode conter partículas minerais, matéria orgânica, água, ar e seres vivos.",
+    "explanation_ru": "Верхний слой земли, в котором могут быть минеральные частицы, органическое вещество, вода, воздух и живые организмы."
+  },
+  "science.materia-organica-solo": {
+    "pt": "Matéria orgânica do solo",
+    "ru": "Органическое вещество почвы",
+    "explanation_pt": "Material do solo que inclui restos de seres vivos em diferentes fases de decomposição.",
+    "explanation_ru": "Часть почвы, в которую входят остатки организмов на разных стадиях разложения."
+  },
+  "science.permeabilidade-solo": {
+    "pt": "Permeabilidade do solo",
+    "ru": "Водопроницаемость почвы",
+    "explanation_pt": "Facilidade com que a água atravessa o solo.",
+    "explanation_ru": "Показывает, насколько легко вода проходит сквозь почву."
+  },
+  "science.erosao-solo": {
+    "pt": "Erosão do solo",
+    "ru": "Эрозия почвы",
+    "explanation_pt": "Remoção e transporte de partículas do solo, por exemplo pela água ou pelo vento.",
+    "explanation_ru": "Разрушение и перенос частиц почвы, например дождевой водой или ветром."
+  },
+  "science.mineral": {
+    "pt": "Mineral",
+    "ru": "Минерал",
+    "explanation_pt": "Substância natural com composição e estrutura características.",
+    "explanation_ru": "Природное вещество с характерным составом и строением."
+  },
+  "science.rocha": {
+    "pt": "Rocha",
+    "ru": "Горная порода",
+    "explanation_pt": "Material natural constituído por um ou mais minerais.",
+    "explanation_ru": "Природный материал, состоящий из одного или нескольких минералов."
+  },
+  "science.rocha-magmatica": {
+    "pt": "Rocha magmática",
+    "ru": "Магматическая горная порода",
+    "explanation_pt": "Rocha formada pelo arrefecimento e solidificação de magma ou lava.",
+    "explanation_ru": "Порода, которая образуется, когда магма или лава остывает и затвердевает."
+  },
+  "science.rocha-sedimentar": {
+    "pt": "Rocha sedimentar",
+    "ru": "Осадочная горная порода",
+    "explanation_pt": "Rocha formada por processos à superfície, muitas vezes pela acumulação e consolidação de sedimentos.",
+    "explanation_ru": "Порода, которая часто образуется при накоплении и уплотнении осадков."
+  },
+  "science.rocha-metamorfica": {
+    "pt": "Rocha metamórfica",
+    "ru": "Метаморфическая горная порода",
+    "explanation_pt": "Rocha resultante da transformação de uma rocha anterior por pressão e/ou calor em estado sólido.",
+    "explanation_ru": "Порода, которая образуется, когда уже существующая порода меняется под действием давления или тепла."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.01.01": {
+    "title": "A Terra e as condições para a vida",
+    "url": "#aula/5/ciencias/terra-e-condicoes-para-a-vida-01",
+    "terms": [
+      "science.atmosfera",
+      "science.hidrosfera",
+      "science.geosfera",
+      "science.biosfera",
+      "science.ambiente-aquatico",
+      "science.ambiente-terrestre"
+    ]
+  },
+  "CN5.01.02": {
+    "title": "O solo: como se forma e para que serve?",
+    "url": "#aula/5/ciencias/solo-formacao-e-propriedades-02",
+    "terms": [
+      "science.solo",
+      "science.materia-organica-solo",
+      "science.permeabilidade-solo",
+      "science.erosao-solo"
+    ]
+  },
+  "CN5.01.03": {
+    "title": "Rochas e minerais",
+    "url": "#aula/5/ciencias/rochas-e-minerais-03",
+    "terms": [
+      "science.mineral",
+      "science.rocha",
+      "science.rocha-magmatica",
+      "science.rocha-sedimentar",
+      "science.rocha-metamorfica"
+    ]
+  }
+});
