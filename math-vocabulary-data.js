@@ -1643,3 +1643,40 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "classe-modal-e-interpretacao-dos-dados-23",
+  "title": "Classe modal e interpretação dos dados",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=49",
+    "target": "Identificar uma ou mais classes modais e interpretar o seu significado."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "classe-modal": {
+    "pt": "classe modal",
+    "ru": "модальный интервал",
+    "explanation_pt": "Intervalo cuja frequência é a mais alta da distribuição. Se várias classes tiverem a mesma frequência máxima, todas são modais.",
+    "explanation_ru": "Интервал с наибольшей частотой. Если несколько интервалов делят первое место, каждый из них модальный."
+  },
+  "distribuicao-de-dados": {
+    "pt": "distribuição dos dados",
+    "ru": "распределение данных",
+    "explanation_pt": "Forma como as observações se repartem pelos valores ou pelas classes.",
+    "explanation_ru": "То, как наблюдения распределены по отдельным значениям или интервалам."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.04.07": {
+    "title": "Classe modal e interpretação dos dados",
+    "url": "#aula/6/matematica/classe-modal-e-interpretacao-dos-dados-23",
+    "terms": [
+      "classe-modal",
+      "distribuicao-de-dados",
+      "frequencia-absoluta-classe",
+      "histograma"
+    ]
+  }
+});
