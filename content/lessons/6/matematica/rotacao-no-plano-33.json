@@ -1,0 +1,101 @@
+{
+  "id": "MAT6.06.08",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Rotação no plano: centro, ângulo e sentido",
+  "intro": "Para rodar o ponto A em torno de O, mede o ângulo pedido a partir do raio OA no sentido indicado. Com o compasso, marca A′ no novo raio à mesma distância de O. O centro fica fixo e as imagens de A para ângulos diferentes ficam na mesma circunferência de centro O. Para rodar um triângulo ou quadrilátero, repete a construção para cada vértice e liga as imagens pela ordem original. Os comprimentos e as amplitudes dos ângulos mantêm-se.",
+  "intro_ru": "Чтобы повернуть точку A вокруг O, отложи от луча OA нужный угол в заданном направлении. Циркулем отметь A′ на новом луче на том же расстоянии от O. Центр остаётся на месте, а образы точки A при разных углах лежат на одной окружности с центром O. Чтобы повернуть треугольник или четырёхугольник, повтори построение для каждой вершины и соедини образы в прежнем порядке. Длины и величины углов сохраняются.",
+  "figure": {
+    "image": "assets/math/rotacao-no-plano-33.svg",
+    "alt": "A roda 90 graus no sentido contrário ao dos ponteiros do relógio: de A à direita de O para A′ acima de O.",
+    "alt_ru": "Точка A поворачивается на 90° против часовой стрелки: из положения справа от O в положение A′ над O."
+  },
+  "vocabulary": [
+    {
+      "id": "rotacao-no-plano",
+      "pt": "rotação",
+      "ru": "поворот",
+      "explanation_pt": "Transformação que roda uma figura à volta de um ponto segundo um ângulo e um sentido.",
+      "explanation_ru": "Преобразование, при котором фигуру поворачивают вокруг точки на заданный угол в заданном направлении."
+    },
+    {
+      "id": "centro-de-rotacao",
+      "pt": "centro de rotação",
+      "ru": "центр поворота",
+      "explanation_pt": "Ponto fixo à volta do qual se faz a rotação.",
+      "explanation_ru": "Неподвижная точка, вокруг которой выполняют поворот."
+    },
+    {
+      "id": "sentido-da-rotacao",
+      "pt": "sentido da rotação",
+      "ru": "направление поворота",
+      "explanation_pt": "Indicação de que se roda no sentido dos ponteiros do relógio ou no sentido contrário.",
+      "explanation_ru": "Указание, выполняется ли поворот по часовой стрелке или против неё."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A está à direita de O. Para onde vai numa rotação de 90° no sentido contrário ao dos ponteiros do relógio?",
+      "prompt_ru": "A находится справа от O. Куда она перейдёт при повороте на 90° против часовой стрелки?",
+      "options": [
+        "Para cima de O",
+        "Para baixo de O",
+        "Para a esquerda de O"
+      ],
+      "answer": 0,
+      "explanation": "Um quarto de volta no sentido contrário ao dos ponteiros leva a direção direita para cima.",
+      "explanation_ru": "Четверть оборота против часовой стрелки переводит направление вправо в направление вверх.",
+      "options_ru": [
+        "Выше O",
+        "Ниже O",
+        "Левее O"
+      ]
+    },
+    {
+      "prompt": "Se OA = 4 cm, quanto mede OA′ depois de uma rotação de 120°?",
+      "prompt_ru": "Если OA = 4 см, чему равно OA′ после поворота на 120°?",
+      "options": [
+        "2 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "answer": 1,
+      "explanation": "A distância ao centro é conservada.",
+      "explanation_ru": "Расстояние до центра сохраняется."
+    },
+    {
+      "prompt": "Que figura contém as imagens de A para todas as amplitudes de rotação em torno de O, se A for diferente de O?",
+      "prompt_ru": "На какой фигуре лежат образы A при всех углах поворота вокруг O, если A и O различны?",
+      "options": [
+        "Uma reta que passa por O",
+        "Uma circunferência de centro A",
+        "Uma circunferência de centro O"
+      ],
+      "answer": 2,
+      "explanation": "Todas as imagens ficam à mesma distância de O.",
+      "explanation_ru": "Все образы находятся на одном расстоянии от O.",
+      "options_ru": [
+        "Прямая через O",
+        "Окружность с центром A",
+        "Окружность с центром O"
+      ]
+    },
+    {
+      "prompt": "Como constróis a imagem de um quadrilátero por rotação?",
+      "prompt_ru": "Как построить образ четырёхугольника при повороте?",
+      "options": [
+        "Rodo cada vértice e ligo as imagens pela ordem original.",
+        "Rodo apenas um vértice e deixo os outros fixos.",
+        "Mudo o comprimento dos lados na proporção do ângulo."
+      ],
+      "answer": 0,
+      "explanation": "Aplicar a mesma rotação aos quatro vértices conserva a forma e o tamanho.",
+      "explanation_ru": "Один и тот же поворот всех четырёх вершин сохраняет форму и размер.",
+      "options_ru": [
+        "Поворачиваю каждую вершину и соединяю образы в исходном порядке.",
+        "Поворачиваю одну вершину, а остальные оставляю на месте.",
+        "Меняю длины сторон пропорционально углу."
+      ]
+    }
+  ]
+}

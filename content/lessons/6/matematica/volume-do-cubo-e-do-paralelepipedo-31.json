@@ -1,0 +1,98 @@
+{
+  "id": "MAT6.06.06",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Volume, unidades, cubo e paralelepípedo",
+  "intro": "O volume mede o espaço ocupado. Uma caixa com 4 cm de comprimento, 3 cm de largura e 2 cm de altura leva 4 × 3 = 12 cubos de 1 cm³ por camada e tem 2 camadas. Assim, V = 4 × 3 × 2 = 24 cm³. Num cubo de aresta a, as três dimensões são iguais e V = a³. Um cubo com 1 dm de aresta tem volume de 1 dm³ e pode conter 1 litro. Como 1 dm = 10 cm, 1 dm³ = 1 000 cm³. Escolhe a unidade conforme o tamanho: cm³ para uma peça pequena e m³ para uma sala.",
+  "intro_ru": "Объём показывает, сколько места занимает тело. В коробке длиной 4 см, шириной 3 см и высотой 2 см помещается 4 × 3 = 12 кубиков по 1 см³ в каждом из двух слоёв. Поэтому V = 4 × 3 × 2 = 24 см³. У куба с ребром a все три измерения равны, поэтому V = a³. Куб с ребром 1 дм имеет объём 1 дм³, то есть 1 литр. Так как 1 дм = 10 см, 1 дм³ = 1 000 см³. Для маленькой детали удобны см³, а для комнаты — м³.",
+  "figure": {
+    "image": "assets/math/volume-do-cubo-e-do-paralelepipedo-31.svg",
+    "alt": "Um paralelepípedo com 4 cubos no comprimento, 3 na largura e 2 na altura.",
+    "alt_ru": "Параллелепипед из кубиков: 4 в длину, 3 в ширину, 2 в высоту."
+  },
+  "vocabulary": [
+    {
+      "id": "volume-geometria",
+      "pt": "volume",
+      "ru": "объём",
+      "explanation_pt": "Medida do espaço ocupado por um corpo.",
+      "explanation_ru": "Мера пространства, которое занимает тело."
+    },
+    {
+      "id": "cubo-unitario-volume",
+      "pt": "cubo unitário",
+      "ru": "единичный куб",
+      "explanation_pt": "Cubo usado como unidade de volume, com aresta de uma unidade de comprimento.",
+      "explanation_ru": "Куб с ребром длиной в одну единицу. Его используют как единицу объёма."
+    },
+    {
+      "id": "decimetro-cubico",
+      "pt": "decímetro cúbico",
+      "ru": "кубический дециметр",
+      "explanation_pt": "Volume de um cubo com 1 dm de aresta. Corresponde a 1 litro.",
+      "explanation_ru": "Объём куба с ребром 1 дм. Равен одному литру."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantos cubos de 1 cm³ há numa camada de 4 por 3?",
+      "prompt_ru": "Сколько кубиков по 1 см³ в одном слое 4 на 3?",
+      "options": [
+        "7",
+        "12",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "A camada tem 4 × 3 = 12 cubos.",
+      "explanation_ru": "В слое 4 × 3 = 12 кубиков."
+    },
+    {
+      "prompt": "Qual é o volume de um cubo de aresta 3 cm?",
+      "prompt_ru": "Чему равен объём куба с ребром 3 см?",
+      "options": [
+        "9 cm³",
+        "18 cm³",
+        "27 cm³"
+      ],
+      "answer": 2,
+      "explanation": "Multiplica as três dimensões: 3 × 3 × 3 = 27 cm³.",
+      "explanation_ru": "Перемножаем три измерения: 3 × 3 × 3 = 27 см³."
+    },
+    {
+      "prompt": "Uma caixa tem dimensões interiores de 5 dm, 2 dm e 3 dm. Quantos litros pode conter?",
+      "prompt_ru": "Внутренние размеры коробки — 5 дм, 2 дм и 3 дм. Сколько литров она вмещает?",
+      "options": [
+        "10 L",
+        "30 L",
+        "60 L"
+      ],
+      "answer": 1,
+      "explanation": "5 × 2 × 3 = 30 dm³, e cada dm³ corresponde a 1 L.",
+      "explanation_ru": "5 × 2 × 3 = 30 дм³. Каждый кубический дециметр равен литру."
+    },
+    {
+      "prompt": "A caixa de 4 cm × 3 cm × 2 cm tem o mesmo volume que uma caixa de que dimensões?",
+      "prompt_ru": "Какая коробка имеет такой же объём, как коробка 4 см × 3 см × 2 см?",
+      "options": [
+        "6 cm × 2 cm × 2 cm",
+        "5 cm × 3 cm × 2 cm",
+        "4 cm × 4 cm × 2 cm"
+      ],
+      "answer": 0,
+      "explanation": "Ambas têm 24 cm³, embora tenham dimensões diferentes.",
+      "explanation_ru": "Обе коробки имеют объём 24 см³ при разных размерах."
+    },
+    {
+      "prompt": "A quantos centímetros cúbicos correspondem 2 litros?",
+      "prompt_ru": "Сколько кубических сантиметров в двух литрах?",
+      "options": [
+        "20 cm³",
+        "200 cm³",
+        "2 000 cm³"
+      ],
+      "answer": 2,
+      "explanation": "2 L = 2 dm³ = 2 × 1 000 cm³.",
+      "explanation_ru": "2 л = 2 дм³ = 2 × 1 000 см³."
+    }
+  ]
+}

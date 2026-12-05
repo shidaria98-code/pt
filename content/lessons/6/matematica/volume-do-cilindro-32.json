@@ -1,0 +1,91 @@
+{
+  "id": "MAT6.06.07",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Volume do cilindro e de sólidos compostos",
+  "intro": "No cilindro, multiplica a área da base pela altura, tal como no paralelepípedo. Como a base é um círculo, V = π × r² × h. Se tiveres o diâmetro, divide-o por dois para encontrar r. Com r = 2 cm e h = 5 cm, V = 20π cm³, aproximadamente 62,8 cm³. Se um cilindro assentar sobre um bloco sem entrar nele, soma os dois volumes. Se retirares um cilindro de um bloco, subtrai o volume retirado.",
+  "intro_ru": "Объём цилиндра равен площади основания, умноженной на высоту, как у прямоугольного параллелепипеда. Основание цилиндра — круг, поэтому V = π × r² × h. Если дан диаметр, сначала раздели его пополам. При r = 2 см и h = 5 см объём равен 20π см³, или примерно 62,8 см³. Если цилиндр стоит на блоке и их внутренние части не пересекаются, объёмы складываются. Если из блока удалили цилиндр, его объём нужно вычесть.",
+  "figure": {
+    "image": "assets/math/volume-do-cilindro-32.svg",
+    "alt": "Cilindro com altura h e raio r assinalados.",
+    "alt_ru": "Цилиндр с отмеченными высотой h и радиусом r."
+  },
+  "vocabulary": [
+    {
+      "id": "base-do-cilindro",
+      "pt": "base do cilindro",
+      "ru": "основание цилиндра",
+      "explanation_pt": "Cada um dos dois círculos iguais e paralelos que limitam o cilindro.",
+      "explanation_ru": "Один из двух одинаковых кругов, лежащих в параллельных плоскостях на концах цилиндра."
+    },
+    {
+      "id": "altura-do-cilindro",
+      "pt": "altura do cilindro",
+      "ru": "высота цилиндра",
+      "explanation_pt": "Distância perpendicular entre os planos das duas bases.",
+      "explanation_ru": "Расстояние между плоскостями оснований, измеренное по перпендикуляру."
+    },
+    {
+      "id": "solido-composto",
+      "pt": "sólido composto",
+      "ru": "составное тело",
+      "explanation_pt": "Sólido que podes separar em partes mais simples para calcular o seu volume.",
+      "explanation_ru": "Тело, которое можно разделить на более простые части, чтобы вычислить объём."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a expressão para o volume de um cilindro de diâmetro 6 cm e altura 4 cm?",
+      "prompt_ru": "Как записать объём цилиндра диаметром 6 см и высотой 4 см?",
+      "options": [
+        "12π cm³",
+        "36π cm³",
+        "144π cm³"
+      ],
+      "answer": 1,
+      "explanation": "O raio é 3 cm. Logo, V = π × 3² × 4 = 36π cm³.",
+      "explanation_ru": "Радиус равен 3 см. Значит, V = π × 3² × 4 = 36π см³."
+    },
+    {
+      "prompt": "O que acontece ao volume se duplicares só a altura?",
+      "prompt_ru": "Что произойдёт с объёмом, если удвоить только высоту?",
+      "options": [
+        "Mantém-se",
+        "Duplica",
+        "Quadruplica"
+      ],
+      "answer": 1,
+      "explanation": "A área da base mantém-se e é multiplicada pelo dobro da altura.",
+      "explanation_ru": "Площадь основания та же, а высота удвоилась.",
+      "options_ru": [
+        "Останется прежним",
+        "Удвоится",
+        "Увеличится в четыре раза"
+      ]
+    },
+    {
+      "prompt": "Juntas um bloco de 80 cm³ e um cilindro de 20π cm³ sem sobreposição. Qual é o volume total?",
+      "prompt_ru": "Блок объёмом 80 см³ соединяют с цилиндром объёмом 20π см³ без перекрытия. Чему равен общий объём?",
+      "options": [
+        "(80 − 20π) cm³",
+        "100π cm³",
+        "(80 + 20π) cm³"
+      ],
+      "answer": 2,
+      "explanation": "As duas partes ocupam regiões distintas, por isso somamos.",
+      "explanation_ru": "Части занимают разные области пространства, поэтому складываем объёмы."
+    },
+    {
+      "prompt": "Retira-se de um bloco de 100 cm³ um cilindro de volume 31,4 cm³. Quanto resta?",
+      "prompt_ru": "Из блока объёмом 100 см³ удалили цилиндр объёмом 31,4 см³. Сколько осталось?",
+      "options": [
+        "68,6 cm³",
+        "78,6 cm³",
+        "131,4 cm³"
+      ],
+      "answer": 0,
+      "explanation": "Subtrai o volume retirado: 100 − 31,4 = 68,6 cm³.",
+      "explanation_ru": "Вычитаем объём удалённого цилиндра: 100 − 31,4 = 68,6 см³."
+    }
+  ]
+}
