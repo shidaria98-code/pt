@@ -834,3 +834,108 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "expressoes-equivalentes-23",
+    "title": "Expressões equivalentes",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=47",
+      "target": "Reconhecer expressões equivalentes num mesmo contexto"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "distributiva-e-formas-equivalentes-24",
+    "title": "Duas formas de contar: a distributiva",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=47",
+      "target": "Justificar equivalências usando a propriedade distributiva e decompondo quantidades"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "testar-equivalencia-e-contraexemplos-25",
+    "title": "Testar equivalências e encontrar contraexemplos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=47",
+      "target": "Distinguir a verificação de casos particulares de uma justificação geral"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "expressoes-equivalentes": {
+    "pt": "expressões equivalentes",
+    "ru": "равносильные выражения",
+    "explanation_pt": "Expressões que têm o mesmo valor para todos os valores permitidos da variável.",
+    "explanation_ru": "Выражения, значения которых совпадают при всех допустимых значениях переменной."
+  },
+  "valor-permitido-algebra": {
+    "pt": "valor permitido",
+    "ru": "допустимое значение",
+    "explanation_pt": "Valor que a variável pode assumir no contexto do problema.",
+    "explanation_ru": "Значение, которое переменная может принимать по смыслу задачи."
+  },
+  "propriedade-distributiva": {
+    "pt": "propriedade distributiva",
+    "ru": "распределительное свойство",
+    "explanation_pt": "Regra que permite multiplicar uma soma multiplicando cada parcela e somando os produtos.",
+    "explanation_ru": "При умножении суммы можно умножить каждое слагаемое отдельно и сложить результаты."
+  },
+  "parenteses": {
+    "pt": "parênteses",
+    "ru": "скобки",
+    "explanation_pt": "Sinais que agrupam uma parte da expressão.",
+    "explanation_ru": "Знаки, которые объединяют часть выражения."
+  },
+  "contraexemplo-algebra": {
+    "pt": "contraexemplo",
+    "ru": "контрпример",
+    "explanation_pt": "Caso que mostra que uma afirmação apresentada como geral é falsa.",
+    "explanation_ru": "Пример, который опровергает утверждение, заявленное как верное во всех случаях."
+  },
+  "justificacao-geral": {
+    "pt": "justificação geral",
+    "ru": "обоснование для всех случаев",
+    "explanation_pt": "Explicação que se aplica a todos os valores permitidos, não apenas aos que foram testados.",
+    "explanation_ru": "Объяснение, которое работает для всех допустимых значений, а не только для проверенных."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.03.04": {
+    "title": "Expressões equivalentes",
+    "url": "#aula/5/matematica/expressoes-equivalentes-23",
+    "terms": [
+      "expressao-algebrica",
+      "variavel-algebra",
+      "substituicao-algebra",
+      "expressoes-equivalentes",
+      "valor-permitido-algebra"
+    ]
+  },
+  "MAT5.03.05": {
+    "title": "Duas formas de contar: a distributiva",
+    "url": "#aula/5/matematica/distributiva-e-formas-equivalentes-24",
+    "terms": [
+      "expressoes-equivalentes",
+      "produto",
+      "propriedade-distributiva",
+      "parenteses"
+    ]
+  },
+  "MAT5.03.06": {
+    "title": "Testar equivalências e encontrar contraexemplos",
+    "url": "#aula/5/matematica/testar-equivalencia-e-contraexemplos-25",
+    "terms": [
+      "expressoes-equivalentes",
+      "substituicao-algebra",
+      "propriedade-distributiva",
+      "contraexemplo-algebra",
+      "justificacao-geral"
+    ]
+  }
+});

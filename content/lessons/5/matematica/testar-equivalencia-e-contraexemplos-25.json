@@ -1,0 +1,110 @@
+{
+  "id": "MAT5.03.06",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Testar equivalências e encontrar contraexemplos",
+  "intro": "Compara A = 2n + 4 e B = 3n + 2. Para n = 2, ambas valem 8. Mas para n = 1, A vale 6 e B vale 5. O valor n = 1 é um contraexemplo: mostra que a igualdade não vale sempre. Para justificar que duas expressões são equivalentes, usa uma explicação válida para qualquer valor permitido. Por exemplo, n + n + 4 = 2n + 4, porque somar n duas vezes dá 2n.",
+  "intro_ru": "При n = 2 выражения 2n + 4 и 3n + 2 дают 8. Но при n = 1 первое даёт 6, а второе 5. Это контрпример: одного такого случая достаточно, чтобы опровергнуть равносильность. Чтобы обосновать равносильность, объясни, почему значения совпадают при всех допустимых n.",
+  "vocabulary": [
+    {
+      "id": "expressoes-equivalentes",
+      "pt": "expressões equivalentes",
+      "ru": "равносильные выражения",
+      "explanation_pt": "Expressões que têm o mesmo valor para todos os valores permitidos da variável.",
+      "explanation_ru": "Выражения, значения которых совпадают при всех допустимых значениях переменной."
+    },
+    {
+      "id": "substituicao-algebra",
+      "pt": "substituição",
+      "ru": "подстановка",
+      "explanation_pt": "Troca de uma letra por um valor na expressão.",
+      "explanation_ru": "Замена буквы её числовым значением в выражении."
+    },
+    {
+      "id": "propriedade-distributiva",
+      "pt": "propriedade distributiva",
+      "ru": "распределительное свойство",
+      "explanation_pt": "Regra que permite multiplicar uma soma multiplicando cada parcela e somando os produtos.",
+      "explanation_ru": "При умножении суммы можно умножить каждое слагаемое отдельно и сложить результаты."
+    },
+    {
+      "id": "contraexemplo-algebra",
+      "pt": "contraexemplo",
+      "ru": "контрпример",
+      "explanation_pt": "Caso que mostra que uma afirmação apresentada como geral é falsa.",
+      "explanation_ru": "Пример, который опровергает утверждение, заявленное как верное во всех случаях."
+    },
+    {
+      "id": "justificacao-geral",
+      "pt": "justificação geral",
+      "ru": "обоснование для всех случаев",
+      "explanation_pt": "Explicação que se aplica a todos os valores permitidos, não apenas aos que foram testados.",
+      "explanation_ru": "Объяснение, которое работает для всех допустимых значений, а не только для проверенных."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Para n = 2, A = 2n + 4 e B = 3n + 2 dão ambas 8. O que isso permite concluir?",
+      "prompt_ru": "При n = 2 выражения 2n + 4 и 3n + 2 дают 8. Какой вывод можно сделать?",
+      "options": [
+        "São iguais para todos os valores.",
+        "São iguais no caso n = 2.",
+        "São diferentes para todos os valores."
+      ],
+      "answer": 1,
+      "explanation": "A substituição verifica apenas o valor escolhido.",
+      "explanation_ru": "Подстановка проверяет только выбранное значение.",
+      "options_ru": [
+        "Они равны при всех значениях.",
+        "Они равны при n = 2.",
+        "Они различаются при всех значениях."
+      ]
+    },
+    {
+      "prompt": "Qual é um contraexemplo para 2n + 4 = 3n + 2?",
+      "prompt_ru": "Какое значение служит контрпримером для 2n + 4 = 3n + 2?",
+      "options": [
+        "n = 1",
+        "n = 2",
+        "Nenhum destes valores"
+      ],
+      "answer": 0,
+      "explanation": "Para n = 1, os resultados são 6 e 5.",
+      "explanation_ru": "При n = 1 значения равны 6 и 5.",
+      "options_ru": [
+        "n = 1",
+        "n = 2",
+        "Ни одно из этих значений"
+      ]
+    },
+    {
+      "prompt": "Que justificação mostra que 2(n + 3) e 2n + 6 são sempre equivalentes?",
+      "prompt_ru": "Что обосновывает равносильность 2(n + 3) и 2n + 6 для всех допустимых n?",
+      "options": [
+        "As duas contêm a letra n.",
+        "A igualdade verificou-se para n = 1.",
+        "O 2 multiplica n e também 3, dando 2n + 6."
+      ],
+      "answer": 2,
+      "explanation": "A distributiva funciona para todos os valores permitidos.",
+      "explanation_ru": "Распределительное свойство применимо при любом допустимом n.",
+      "options_ru": [
+        "В обоих выражениях есть буква n.",
+        "Равенство проверили при n = 1.",
+        "Умножаем на 2 и n, и 3. Получаем 2n + 6."
+      ]
+    },
+    {
+      "prompt": "Qual igualdade podes justificar agrupando parcelas iguais?",
+      "prompt_ru": "Какое равенство можно обосновать, объединив одинаковые слагаемые?",
+      "options": [
+        "n + n + 5 = 2n + 5",
+        "n + n + 5 = 2n + 10",
+        "n + n + 5 = n + 7"
+      ],
+      "answer": 0,
+      "explanation": "n + n = 2n, e o 5 mantém-se.",
+      "explanation_ru": "n + n = 2n, а слагаемое 5 остаётся."
+    }
+  ]
+}
