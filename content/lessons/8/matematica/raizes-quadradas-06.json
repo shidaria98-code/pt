@@ -1,0 +1,84 @@
+{
+  "id": "MAT8.01.06",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Quadrados perfeitos e raízes quadradas",
+  "intro": "Um quadrado com 9 filas de 9 unidades tem área 81 e lado √81 = 9. Os quadrados dos inteiros de 0 a 12 vão de 0 a 144. Para estimar √50, compara 7² = 49 e 8² = 64; logo 7 < √50 < 8. Com uma calculadora, confirma que √50 ≈ 7,07. O símbolo √81 designa 9, embora x² = 81 tenha também solução −9.",
+  "intro_ru": "Квадрат из 9 рядов по 9 клеток имеет площадь 81 и сторону √81 = 9. Квадраты целых чисел от 0 до 12 лежат от 0 до 144. Поскольку 7² = 49 и 8² = 64, верно 7 < √50 < 8. На калькуляторе можно проверить, что √50 ≈ 7,07. Символ √81 означает 9, хотя у уравнения x² = 81 есть также решение −9.",
+  "vocabulary": [
+    {
+      "id": "mat8-raizes-quadradas-06-termo",
+      "pt": "Raiz quadrada",
+      "ru": "квадратный корень",
+      "explanation_pt": "Raiz quadrada de a ≥ 0 é o número não negativo cujo quadrado é a.",
+      "explanation_ru": "Квадратный корень из a ≥ 0 — неотрицательное число, квадрат которого равен a."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é √144?",
+      "prompt_ru": "Чему равно √144?",
+      "options": [
+        "−12",
+        "12",
+        "72"
+      ],
+      "answer": 1,
+      "explanation": "12² = 144 e a raiz quadrada é não negativa.",
+      "explanation_ru": "12² = 144, а квадратный корень неотрицателен."
+    },
+    {
+      "prompt": "Entre que inteiros consecutivos está √70?",
+      "prompt_ru": "Между какими соседними целыми числами находится √70?",
+      "options": [
+        "7 e 8",
+        "9 e 10",
+        "8 e 9"
+      ],
+      "answer": 2,
+      "explanation": "64 < 70 < 81.",
+      "explanation_ru": "64 < 70 < 81."
+    },
+    {
+      "prompt": "Um quadrado tem área 121 cm². Quanto mede o lado?",
+      "prompt_ru": "Площадь квадрата равна 121 см². Чему равна сторона?",
+      "options": [
+        "11 cm",
+        "12 cm",
+        "60,5 cm"
+      ],
+      "answer": 0,
+      "explanation": "O lado mede √121 = 11 cm.",
+      "explanation_ru": "Сторона равна √121 = 11 см."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/quadrados-perfeitos-8.svg",
+    "alt": "Dois quadrados quadriculados: 7 por 7 contém 49 células e 8 por 8 contém 64 células.",
+    "alt_ru": "Два квадрата по клеткам: 7 × 7 содержит 49 клеток, а 8 × 8 — 64."
+  },
+  "practice": {
+    "title": "Estima e confirma",
+    "title_ru": "Оцени и проверь",
+    "steps": [
+      {
+        "pt": "Sem calculadora, encontra dois quadrados perfeitos que enquadram 110. Depois verifica √110 na calculadora.",
+        "ru": "Без калькулятора найди два полных квадрата, между которыми лежит 110. Затем проверь √110 на калькуляторе."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Limite inferior da raiz",
+        "label_ru": "Нижняя граница для корня",
+        "value": 10
+      },
+      {
+        "label": "Limite superior da raiz",
+        "label_ru": "Верхняя граница для корня",
+        "value": 11
+      }
+    ],
+    "answer": "10² = 100 < 110 < 121 = 11². A raiz vale cerca de 10,49.",
+    "answer_ru": "10² = 100 < 110 < 121 = 11². Корень приблизительно равен 10,49."
+  }
+}

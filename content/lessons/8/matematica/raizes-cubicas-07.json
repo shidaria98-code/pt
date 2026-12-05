@@ -1,0 +1,79 @@
+{
+  "id": "MAT8.01.07",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Cubos perfeitos e raízes cúbicas",
+  "intro": "Os cubos de 0, 1, 2, 3, 4 e 5 são 0, 1, 8, 27, 64 e 125. Se o volume de um cubo é 64 cm³, a aresta mede ∛64 = 4 cm. Como 4³ < 90 < 5³, então 4 < ∛90 < 5; a calculadora dá cerca de 4,48. Para negativos, a raiz cúbica também existe: ∛(−27) = −3.",
+  "intro_ru": "Кубы чисел 0, 1, 2, 3, 4 и 5 равны 0, 1, 8, 27, 64 и 125. Если объём куба равен 64 см³, то его ребро равно ∛64 = 4 см. Поскольку 4³ < 90 < 5³, верно 4 < ∛90 < 5. Калькулятор даёт около 4,48. Из отрицательного числа тоже можно извлечь кубический корень: ∛(−27) = −3.",
+  "vocabulary": [
+    {
+      "id": "mat8-raizes-cubicas-07-termo",
+      "pt": "Raiz cúbica",
+      "ru": "кубический корень",
+      "explanation_pt": "Número cujo cubo é igual ao radicando.",
+      "explanation_ru": "Число, куб которого равен подкоренному числу."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale ∛125?",
+      "prompt_ru": "Чему равно ∛125?",
+      "options": [
+        "5",
+        "15",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "5³ = 125.",
+      "explanation_ru": "5³ = 125."
+    },
+    {
+      "prompt": "Entre que inteiros consecutivos está ∛45?",
+      "prompt_ru": "Между какими соседними целыми числами находится ∛45?",
+      "options": [
+        "2 e 3",
+        "3 e 4",
+        "4 e 5"
+      ],
+      "answer": 1,
+      "explanation": "27 < 45 < 64.",
+      "explanation_ru": "27 < 45 < 64."
+    },
+    {
+      "prompt": "Qual é a aresta de um cubo com 27 m³ de volume?",
+      "prompt_ru": "Чему равно ребро куба объёмом 27 м³?",
+      "options": [
+        "9 m",
+        "27 m",
+        "3 m"
+      ],
+      "answer": 2,
+      "explanation": "3 × 3 × 3 = 27, por isso a aresta mede 3 m.",
+      "explanation_ru": "3 × 3 × 3 = 27, значит ребро равно 3 м."
+    }
+  ],
+  "practice": {
+    "title": "Estima e confirma",
+    "title_ru": "Оцени и проверь",
+    "steps": [
+      {
+        "pt": "Sem calculadora, encontra dois cubos perfeitos que enquadram 100. Depois verifica ∛100 na calculadora.",
+        "ru": "Без калькулятора найди два полных куба, между которыми лежит 100. Затем проверь ∛100 на калькуляторе."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Limite inferior da raiz",
+        "label_ru": "Нижняя граница для корня",
+        "value": 4
+      },
+      {
+        "label": "Limite superior da raiz",
+        "label_ru": "Верхняя граница для корня",
+        "value": 5
+      }
+    ],
+    "answer": "4³ = 64 < 100 < 125 = 5³. A raiz vale cerca de 4,64.",
+    "answer_ru": "4³ = 64 < 100 < 125 = 5³. Корень приблизительно равен 4,64."
+  }
+}

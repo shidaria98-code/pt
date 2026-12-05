@@ -2811,3 +2811,148 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "numeros-racionais-e-dizimas-02",
+    "title": "Números racionais e dízimas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=35",
+      "target": "Números racionais e dízimas"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "multiplicar-e-dividir-racionais-03",
+    "title": "Multiplicação e divisão de racionais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=35",
+      "target": "Multiplicação e divisão de racionais"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "potencias-de-base-racional-04",
+    "title": "Potências de base racional e expoente inteiro",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=36",
+      "target": "Potências de base racional e expoente inteiro"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "expressoes-e-calculo-mental-05",
+    "title": "Expressões com racionais e cálculo mental",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=38",
+      "target": "Expressões com racionais e cálculo mental"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "raizes-quadradas-06",
+    "title": "Quadrados perfeitos e raízes quadradas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=38",
+      "target": "Quadrados perfeitos e raízes quadradas"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "raizes-cubicas-07",
+    "title": "Cubos perfeitos e raízes cúbicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=39",
+      "target": "Cubos perfeitos e raízes cúbicas"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat8-numeros-racionais-e-dizimas-02-termo": {
+    "pt": "Dízima periódica",
+    "ru": "периодическая десятичная дробь",
+    "explanation_pt": "Representação decimal infinita em que um bloco de algarismos se repete.",
+    "explanation_ru": "Бесконечная десятичная запись, в которой повторяется одна и та же группа цифр."
+  },
+  "mat8-multiplicar-e-dividir-racionais-03-termo": {
+    "pt": "Quociente de racionais",
+    "ru": "частное рациональных чисел",
+    "explanation_pt": "Resultado de dividir um racional por outro diferente de zero.",
+    "explanation_ru": "Результат деления одного рационального числа на другое ненулевое."
+  },
+  "mat8-potencias-de-base-racional-04-termo": {
+    "pt": "Expoente negativo",
+    "ru": "отрицательный показатель степени",
+    "explanation_pt": "Para uma base a diferente de zero, a⁻ⁿ é o inverso de aⁿ.",
+    "explanation_ru": "Для ненулевого основания a степень a⁻ⁿ обратна aⁿ."
+  },
+  "mat8-expressoes-e-calculo-mental-05-termo": {
+    "pt": "Propriedade distributiva",
+    "ru": "распределительное свойство",
+    "explanation_pt": "Multiplicar uma soma por um número equivale a multiplicar cada parcela e depois somar.",
+    "explanation_ru": "При умножении суммы на число можно умножить каждое слагаемое отдельно и сложить результаты."
+  },
+  "mat8-raizes-quadradas-06-termo": {
+    "pt": "Raiz quadrada",
+    "ru": "квадратный корень",
+    "explanation_pt": "Raiz quadrada de a ≥ 0 é o número não negativo cujo quadrado é a.",
+    "explanation_ru": "Квадратный корень из a ≥ 0 — неотрицательное число, квадрат которого равен a."
+  },
+  "mat8-raizes-cubicas-07-termo": {
+    "pt": "Raiz cúbica",
+    "ru": "кубический корень",
+    "explanation_pt": "Número cujo cubo é igual ao radicando.",
+    "explanation_ru": "Число, куб которого равен подкоренному числу."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT8.01.02": {
+    "title": "Números racionais e dízimas",
+    "url": "#aula/8/matematica/numeros-racionais-e-dizimas-02",
+    "terms": [
+      "mat8-numeros-racionais-e-dizimas-02-termo"
+    ]
+  },
+  "MAT8.01.03": {
+    "title": "Multiplicação e divisão de racionais",
+    "url": "#aula/8/matematica/multiplicar-e-dividir-racionais-03",
+    "terms": [
+      "mat8-multiplicar-e-dividir-racionais-03-termo"
+    ]
+  },
+  "MAT8.01.04": {
+    "title": "Potências de base racional e expoente inteiro",
+    "url": "#aula/8/matematica/potencias-de-base-racional-04",
+    "terms": [
+      "mat8-potencias-de-base-racional-04-termo"
+    ]
+  },
+  "MAT8.01.05": {
+    "title": "Expressões com racionais e cálculo mental",
+    "url": "#aula/8/matematica/expressoes-e-calculo-mental-05",
+    "terms": [
+      "mat8-expressoes-e-calculo-mental-05-termo"
+    ]
+  },
+  "MAT8.01.06": {
+    "title": "Quadrados perfeitos e raízes quadradas",
+    "url": "#aula/8/matematica/raizes-quadradas-06",
+    "terms": [
+      "mat8-raizes-quadradas-06-termo"
+    ]
+  },
+  "MAT8.01.07": {
+    "title": "Cubos perfeitos e raízes cúbicas",
+    "url": "#aula/8/matematica/raizes-cubicas-07",
+    "terms": [
+      "mat8-raizes-cubicas-07-termo"
+    ]
+  }
+});

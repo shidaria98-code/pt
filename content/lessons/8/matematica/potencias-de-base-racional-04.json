@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.01.04",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Potências de base racional e expoente inteiro",
+  "intro": "Para a ≠ 0, a⁰ = 1 e a⁻ⁿ = 1/aⁿ. Assim, (2/3)⁻² = (3/2)² = 9/4. Numa base negativa, o expoente par dá sinal positivo e o ímpar, negativo; os parênteses fazem parte da base. Ao multiplicar potências de mesma base somam-se os expoentes; ao dividir, subtraem-se. Em comparação, 2⁻³ < 2⁻², mas para base 1/2, (1/2)³ < (1/2)².",
+  "intro_ru": "Для a ≠ 0 верно a⁰ = 1 и a⁻ⁿ = 1/aⁿ. Например, (2/3)⁻² = (3/2)² = 9/4. У отрицательного основания чётная степень даёт плюс, нечётная — минус. Скобки показывают, что знак входит в основание. При умножении степеней с одинаковым основанием показатели складываются, при делении — вычитаются. Для основания 2 верно 2⁻³ < 2⁻², а для основания 1/2 увеличение показателя уменьшает значение.",
+  "vocabulary": [
+    {
+      "id": "mat8-potencias-de-base-racional-04-termo",
+      "pt": "Expoente negativo",
+      "ru": "отрицательный показатель степени",
+      "explanation_pt": "Para uma base a diferente de zero, a⁻ⁿ é o inverso de aⁿ.",
+      "explanation_ru": "Для ненулевого основания a степень a⁻ⁿ обратна aⁿ."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto é (−2)⁻³?",
+      "prompt_ru": "Чему равно (−2)⁻³?",
+      "options": [
+        "1/8",
+        "−8",
+        "−1/8"
+      ],
+      "answer": 2,
+      "explanation": "(−2)³ = −8; o seu inverso é −1/8.",
+      "explanation_ru": "(−2)³ = −8, обратное число равно −1/8."
+    },
+    {
+      "prompt": "Que potência equivale a 3⁻² × 3⁵?",
+      "prompt_ru": "Какая степень равна 3⁻² × 3⁵?",
+      "options": [
+        "3³",
+        "3⁻¹⁰",
+        "3⁷"
+      ],
+      "answer": 0,
+      "explanation": "Os expoentes somam-se: −2 + 5 = 3.",
+      "explanation_ru": "Складываем показатели: −2 + 5 = 3."
+    },
+    {
+      "prompt": "Qual destas potências tem o maior valor?",
+      "prompt_ru": "У какой степени наибольшее значение?",
+      "options": [
+        "(1/2)³",
+        "(1/2)²",
+        "(1/2)⁴"
+      ],
+      "answer": 1,
+      "explanation": "1/4 é maior do que 1/8 e 1/16.",
+      "explanation_ru": "1/4 больше 1/8 и 1/16."
+    }
+  ]
+}

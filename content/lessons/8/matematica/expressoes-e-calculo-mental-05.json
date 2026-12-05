@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.01.05",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Expressões com racionais e cálculo mental",
+  "intro": "Calcula primeiro o que está dentro dos parênteses, respeitando a prioridade das potências, produtos e quocientes. Produtos e quocientes com a mesma prioridade são calculados da esquerda para a direita, tal como somas e diferenças. Escolhe uma estratégia antes de calcular: 0,75 × 12 é 3/4 de 12, isto é, 9; 6 × (1/2 + 1/3) pode ser calculado por distribuição, 3 + 2 = 5. Numa situação real, decide se precisas do valor exato, de uma estimativa ou de arredondar ao inteiro adequado.",
+  "intro_ru": "Сначала вычисляй выражения в скобках, соблюдая порядок действий: степени, умножение и деление, затем сложение и вычитание. Действия одного уровня выполняй слева направо. Выбирай удобный способ: 0,75 × 12 — это три четверти от 12, то есть 9. Для 6 × (1/2 + 1/3) можно раскрыть скобки и получить 3 + 2 = 5. В задаче реши, нужен ли точный результат, оценка или округление до подходящего целого.",
+  "vocabulary": [
+    {
+      "id": "mat8-expressoes-e-calculo-mental-05-termo",
+      "pt": "Propriedade distributiva",
+      "ru": "распределительное свойство",
+      "explanation_pt": "Multiplicar uma soma por um número equivale a multiplicar cada parcela e depois somar.",
+      "explanation_ru": "При умножении суммы на число можно умножить каждое слагаемое отдельно и сложить результаты."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto é 2 − 3 × (−1/2)?",
+      "prompt_ru": "Чему равно 2 − 3 × (−1/2)?",
+      "options": [
+        "1/2",
+        "7/2",
+        "−1/2"
+      ],
+      "answer": 1,
+      "explanation": "Primeiro 3 × (−1/2) = −3/2; depois 2 − (−3/2) = 7/2.",
+      "explanation_ru": "Сначала 3 × (−1/2) = −3/2; затем 2 − (−3/2) = 7/2."
+    },
+    {
+      "prompt": "Que expressão usa corretamente a distributiva em 8 × (3/4 − 1/2)?",
+      "prompt_ru": "Как правильно раскрыть скобки в 8 × (3/4 − 1/2)?",
+      "options": [
+        "6 − 4",
+        "6 − 1/2",
+        "8 × 3/4 − 8"
+      ],
+      "answer": 0,
+      "explanation": "Multiplicamos ambas as parcelas por 8.",
+      "explanation_ru": "Умножаем на 8 оба числа в скобках."
+    },
+    {
+      "prompt": "Há 7,5 L de água. Quantas garrafas de 2 L enches completamente?",
+      "prompt_ru": "Есть 7,5 л воды. Сколько двухлитровых бутылок можно полностью наполнить?",
+      "options": [
+        "3",
+        "3,75",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "7,5 ÷ 2 = 3,75; enchem-se três garrafas completas e sobra água.",
+      "explanation_ru": "7,5 ÷ 2 = 3,75; полностью наполняются три бутылки."
+    }
+  ]
+}
