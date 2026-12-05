@@ -653,7 +653,7 @@ function renderTopic(title, entries, currentRender) {
     <article class="panel topic">
       ${heading(title)}
       ${savedIndex >= 0 ? `<p><button type="button" class="primary" data-resume>Continuar · ${safe(entries[savedIndex].title)}</button></p>` : ""}
-      <nav class="topic-outline" aria-label="Nesta aula"><p data-current-step aria-live="off"></p><ol>${entries.map((item, index) =>
+      <nav class="topic-outline" aria-label="Nesta aula"><p class="topic-entry-label">Escolhe a tua dúvida ou segue a ordem da aula</p><p data-current-step aria-live="off"></p><ol>${entries.map((item, index) =>
         `<li><button type="button" data-topic-step="${index}">${safe(item.title)}</button></li>`
       ).join("")}</ol></nav>
       ${topicBrief(first, title)}
@@ -815,6 +815,90 @@ function connectLessonPractice(practice, area) {
   });
 }
 
+
+function studyPromptHelp(prompt) {
+  const cues = [
+    [/\b(orden\w*|crescente|decrescente)\b/i, "Проверь направление: ordem crescente — от меньшего к большему, ordem decrescente — от большего к меньшему."],
+    [/\b(compar\w*|maior|menor)\b/i, "Сравни по признаку из вопроса. Maior — больше, menor — меньше."],
+    [/\b(relacion\w*|explic\w*|justific\w*)\b/i, "Свяжи факт с причиной или объяснением. Начать можно с «Isto aconteceu porque…»."],
+    [/\b(localiz\w*|mapa|legenda)\b/i, "Найди место или знак на карте. Проверь по легенде, что означает цвет или символ."],
+    [/\b(calcul\w*|quanto|quantos|quantas)\b/i, "Определи, что нужно найти. Проверь единицу измерения и выбери нужное действие."],
+    [/\b(identific\w*|selecion\w*|indic\w*|assinal\w*)\b/i, "Выбери или назови именно то, о чём спрашивают. Проверь ответ по условию."]
+  ];
+  return cues.find(([pattern]) => pattern.test(prompt))?.[1] || "";
+}
+
+function studySupport(prompt, translation, options = []) {
+  const cue = studyPromptHelp(prompt);
+  if (!cue && !translation && !options.some(Boolean)) return "";
+  return `<details class="study-support" data-russian lang="ru">
+    <summary>Подсказка к заданию</summary>
+    ${translation ? `<p>${safe(translation)}</p>` : ""}
+    ${cue ? `<p>${safe(cue)}</p>` : ""}
+    ${options.some(Boolean) ? `<ol>${options.map(option => `<li>${safe(option) || "—"}</li>`).join("")}</ol>` : ""}
+  </details>`;
+}
+
+function retryCue(prompt, entry) {
+  if (entry.slug === "comparar-e-ordenar-fracoes-03") return "Procura primeiro denominadores ou numeradores iguais. Se não os houver, decide se podes usar 1/2 como referência.";
+  if (entry.slug === "comparar-decimais-na-reta-09") return "Escreve os dois números com o mesmo número de casas decimais. Compara as unidades, depois as décimas, centésimas e milésimas.";
+  if (/cronologia|ordena|primeiro|anterior|posterior/i.test(prompt)) return "Identifica o ponto de partida e ordena as datas ou os valores antes de escolher.";
+  if (/mapa|legenda|rio|fronteira/i.test(prompt)) return "Localiza os elementos pedidos e confirma o significado do símbolo pela legenda.";
+  if (/causa|consequ|explica|justifica/i.test(prompt)) return "Distingue o que aconteceu antes, o que mudou e qual das opções explica essa mudança.";
+  if (/calcula|quant[oa]|resultado/i.test(prompt)) return "Escreve os dados com a mesma unidade e verifica o que tens de calcular.";
+  return "Volta à frase ou ao exemplo que contém a pista. Compara as opções com todos os dados da pergunta.";
+}
+
+function renderStudyStart(entry, questions, area) {
+  if (!questions.length) return;
+  const closed = questions.filter(question => question.options?.length > 1);
+  const selected = Number(entry.year) <= 6 ? closed[0] : closed.find(question => /porquê|explica|relacion|interpreta|justifica|qual.*estrat/i.test(question.prompt)) || closed[0];
+  const first = selected || questions[0];
+  const next = closed.find(question => question !== first);
+  const label = Number(entry.year) <= 6 ? "Experimenta primeiro" : Number(entry.year) <= 9 ? "Desafio de entrada" : "Questão de diagnóstico";
+  const panel = document.createElement("section");
+  panel.className = "study-start";
+  area.prepend(panel);
+  const mainTarget = area.children[1];
+  if (mainTarget) mainTarget.tabIndex = -1;
+  let stage = 0;
+  function show(question) {
+    panel.innerHTML = `<h3>${label}</h3><p>${safe(question.prompt)}</p>
+      ${studySupport(question.prompt, question.prompt_ru, question.options_ru)}
+      ${question.options?.length ? `<form>
+        <label>Escolhe uma resposta <select required>
+          <option value="">Seleciona</option>${question.options.map((option, index) => `<option value="${index}">${safe(option)}</option>`).join("")}
+        </select></label>
+        <button type="submit">Verificar</button>
+        <p role="status"></p>
+      </form>` : ""}
+      ${mainTarget ? '<button type="button" data-study-read>Ir à explicação</button>' : ""}
+      ${stage === 0 && next ? '<button type="button" data-study-next hidden>Experimentar outra pergunta</button>' : ""}`;
+    panel.querySelector("[data-study-read]")?.addEventListener("click", () => mainTarget.focus());
+    panel.querySelector("[data-study-next]")?.addEventListener("click", () => {
+      stage++;
+      show(next);
+      panel.querySelector("select")?.focus();
+    });
+    let mistakes = 0;
+    const form = panel.querySelector("form");
+    form?.addEventListener("submit", event => {
+      event.preventDefault();
+      const chosen = Number(form.querySelector("select").value);
+      const correct = chosen === question.answer;
+      const output = form.querySelector("[role=status]");
+      if (!correct && ++mistakes === 1) {
+        output.textContent = retryCue(question.prompt, entry) + " Tenta outra vez.";
+        return;
+      }
+      output.textContent = (correct ? "Correto. " : `Resposta: ${question.options[question.answer]}. `) + (question.explanation || "");
+      const transfer = panel.querySelector("[data-study-next]");
+      if (transfer) transfer.hidden = false;
+    });
+  }
+  show(first);
+}
+
 function renderLesson(lesson, area, entry) {
   const previous = load("pt-progress", {})[lesson.id];
   const fractionVisual = ["fractions", "fraction-line"].includes(lesson.visual);
@@ -837,13 +921,11 @@ function renderLesson(lesson, area, entry) {
     <form data-quiz>
       ${lesson.questions.map((question, index) =>
         `<fieldset class="question">
-          <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${lesson.revision ? "" : russian(question.prompt_ru, "span")}</legend>
-          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details data-russian><summary lang="ru">Подсказка к заданию</summary>
-            <p>${safe(question.prompt_ru)}</p>
-            ${question.options_ru ? `<ol>${question.options_ru.map(option => `<li>${safe(option)}</li>`).join("")}</ol>` : ""}</details>` : ""}
+          <legend><strong>${index + 1}. ${safe(question.prompt)}</strong></legend>
+          ${studySupport(question.prompt, question.prompt_ru, question.options_ru)}
           ${question.options.map((option, choice) =>
             `<label><input type="radio" name="q${index}" value="${choice}">
-              <span>${safe(option)} ${lesson.revision ? "" : russian(question.options_ru?.[choice], "span")}</span></label>`
+              <span>${safe(option)}</span></label>`
           ).join("")}
           <div data-quiz-feedback="${index}" class="feedback"></div>
         </fieldset>`
@@ -853,6 +935,8 @@ function renderLesson(lesson, area, entry) {
     </form>`;
 
 
+  renderStudyStart(entry, lesson.questions, area);
+  const attempted = new Set();
   if (fractionVisual) connectFractionModel(area, lesson.visual === "fraction-line");
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
@@ -864,7 +948,13 @@ function renderLesson(lesson, area, entry) {
       const answer = answers.get(`q${index}`);
       const ok = answer !== null && Number(answer) === question.answer;
       if (ok) correct++;
-      area.querySelector(`[data-quiz-feedback="${index}"]`).innerHTML =
+      const feedback = area.querySelector(`[data-quiz-feedback="${index}"]`);
+      if (answer !== null && !ok && !attempted.has(index)) {
+        attempted.add(index);
+        feedback.textContent = retryCue(question.prompt, entry) + " Tenta outra vez.";
+        return;
+      }
+      feedback.innerHTML =
         `<p>${ok ? "Correto." : answer === null ? "Sem resposta." : "Resposta incorreta."} ${safe(question.explanation)}</p>${russian(question.explanation_ru)}${question.review ?
           `<p><a href="#aula/${lesson.year}/${lesson.subject}/${safe(question.review.slug)}">Rever: ${safe(question.review.title)}</a></p>` : ""}`;
     });
