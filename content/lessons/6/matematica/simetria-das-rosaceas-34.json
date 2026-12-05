@@ -104,5 +104,41 @@
         "Число завитков удвоится."
       ]
     }
-  ]
+  ],
+  "practice": {
+    "title": "Constrói uma rosácea de oito pétalas",
+    "title_ru": "Построй розетку из восьми лепестков",
+    "steps": [
+      {
+        "pt": "Marca o centro O. Num papel quadriculado, desenha uma pétala simétrica acima de O, com o eixo de simetria a passar por O. Podes desenhá-la em papel vegetal para a copiar sem alterar a forma.",
+        "ru": "Отметь центр O. На клетчатой бумаге нарисуй над O симметричный лепесток, ось которого проходит через O. Можно скопировать его на кальку, чтобы сохранить форму."
+      },
+      {
+        "pt": "Divide a volta completa em oito passos iguais. Com o transferidor, marca as direções e copia o motivo por rotações sucessivas em torno de O. Conta a posição inicial como a primeira pétala.",
+        "ru": "Раздели полный оборот на восемь равных шагов. Транспортиром отметь направления и копируй мотив последовательными поворотами вокруг O. Начальный мотив считай первым лепестком."
+      },
+      {
+        "pt": "Sobrepõe a cópia rodada um passo ao desenho completo. Traça também um eixo que passa por duas pétalas opostas e outro que passa entre pétalas. Confirma por dobragem ou sobreposição que cada eixo funciona.",
+        "ru": "Наложи копию, повёрнутую на один шаг, на готовый узор. Проведи одну ось через противоположные лепестки, другую — между лепестками. Проверь обе оси сгибанием или наложением."
+      },
+      {
+        "pt": "Introduz o passo em graus e o número de imagens que acrescentaste à pétala inicial.",
+        "ru": "Введи шаг в градусах и число образов, которые ты добавил к первому лепестку."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Passo de rotação (°)",
+        "label_ru": "Шаг поворота (°)",
+        "value": 45
+      },
+      {
+        "label": "Imagens acrescentadas",
+        "label_ru": "Добавленные образы",
+        "value": 7
+      }
+    ],
+    "answer": "O passo é 360° ÷ 8 = 45°. São sete imagens além da pétala inicial. Com as pétalas simétricas descritas, há oito eixos: quatro de cada tipo.",
+    "answer_ru": "Шаг равен 360° ÷ 8 = 45°. К исходному лепестку добавляются семь образов. У описанного узора восемь осей: по четыре каждого типа."
+  }
 }

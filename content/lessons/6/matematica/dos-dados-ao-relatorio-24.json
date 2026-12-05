@@ -145,5 +145,45 @@
       "explanation": "Repetir a medição permite comparar manhãs diferentes e verificar se a diferença é habitual.",
       "explanation_ru": "Повторные измерения позволяют сравнить разные дни и проверить, сохраняется ли разница."
     }
-  ]
+  ],
+  "practice": {
+    "title": "Miniestudo: tempos de viagem",
+    "title_ru": "Мини-исследование времени в пути",
+    "steps": [
+      {
+        "pt": "Pergunta: «Que proporção dos percursos observados dura pelo menos 15 minutos?» Regista a duração em minutos em 5 a 10 percursos comparáveis, com a mesma regra de início e fim. Podes usar registos teus ao longo de vários dias ou medições anónimas de voluntários numa manhã. Anota a fonte e o período, sem nomes.",
+        "ru": "Вопрос: «Какая доля наблюдаемых поездок занимает не менее 15 минут?» Запиши время 5–10 сопоставимых поездок в минутах с общим правилом начала и конца. Можно взять свои поездки за несколько дней или анонимные замеры добровольцев за одно утро. Укажи источник и период без имён."
+      },
+      {
+        "pt": "Agrupa os tempos em intervalos consecutivos de 5 minutos, a partir de 0. Inclui o limite esquerdo e exclui o direito. Confirma que a soma das frequências coincide com o total de registos.",
+        "ru": "Разбей время на последовательные интервалы по 5 минут, начиная с нуля. Включай левую границу, правую исключай. Проверь, что сумма частот равна числу записей."
+      },
+      {
+        "pt": "Constrói um histograma com as classes no eixo horizontal e o número de percursos no vertical. Usa barras contíguas, título, unidades e fonte. Calcula a percentagem de tempos iguais ou superiores a 15 minutos.",
+        "ru": "Построй гистограмму: по горизонтали интервалы, по вертикали число поездок. Столбцы соприкасаются. Укажи заголовок, единицы и источник. Найди процент поездок длительностью от 15 минут."
+      },
+      {
+        "pt": "Prepara um pequeno relatório ou um infográfico com a pergunta, o método, o gráfico, a conclusão e uma nova pergunta. Limita a conclusão ao grupo e ao período observados.",
+        "ru": "Подготовь короткий отчёт или инфографику. Включи вопрос, способ сбора, график, вывод и следующий вопрос. Формулируй вывод только для наблюдаемой группы и периода."
+      },
+      {
+        "pt": "Confere o teu método com estes dados de exemplo, em minutos: 8, 11, 13, 15, 17, 19, 20, 22. Introduz o número de percursos de pelo menos 15 minutos e a percentagem correspondente.",
+        "ru": "Проверь способ расчёта на примере: 8, 11, 13, 15, 17, 19, 20, 22 минуты. Введи число поездок длительностью от 15 минут и соответствующий процент."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Percursos com pelo menos 15 min",
+        "label_ru": "Поездок длительностью от 15 мин",
+        "value": 5
+      },
+      {
+        "label": "Percentagem (%)",
+        "label_ru": "Доля (%)",
+        "value": 62.5
+      }
+    ],
+    "answer": "No exemplo, cinco dos oito percursos duraram pelo menos 15 minutos: 5 ÷ 8 = 62,5%. Um modelo de conclusão é «Nos oito percursos registados, cinco duraram pelo menos 15 minutos». A seguir, podes verificar se a proporção muda noutra semana.",
+    "answer_ru": "В примере пять из восьми поездок заняли не менее 15 минут: 5 ÷ 8 = 62,5%. Пример вывода: «Из восьми наблюдаемых поездок пять заняли не менее 15 минут». Дальше можно проверить, изменится ли доля на другой неделе."
+  }
 }

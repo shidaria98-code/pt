@@ -132,6 +132,45 @@ function saveWords(vocabulary, announce = true) {
   if (announce) $("#word-status").textContent = "Palavras guardadas.";
 }
 
+function renderLessonPractice(practice) {
+  const fields = practice.fields.map((field, index) =>
+    `<label for="practice-value-${index}">${safe(field.label)} ${russian(field.label_ru, "span")}</label>
+     <input id="practice-value-${index}" name="value-${index}" type="text" inputmode="decimal" required
+       style="display:block; max-width:12rem; margin-bottom:.75rem">`
+  ).join("");
+  return `<section aria-labelledby="lesson-practice-title">
+    <h2 id="lesson-practice-title">${safe(practice.title)} ${russian(practice.title_ru, "span")}</h2>
+    <ol>${practice.steps.map(step => `<li>${safe(step.pt)}${russian(step.ru)}</li>`).join("")}</ol>
+    <form id="lesson-practice">
+      ${fields}
+      <button class="primary" type="submit">Verificar valores</button>
+      <p role="status" id="lesson-practice-result"></p>
+    </form>
+    <details><summary>Consultar a resolução</summary>
+      <p>${safe(practice.answer)}</p>${russian(practice.answer_ru)}
+    </details>
+  </section>`;
+}
+
+function connectLessonPractice(practice, area) {
+  const form = area.querySelector("#lesson-practice");
+  const result = area.querySelector("#lesson-practice-result");
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const values = new FormData(form);
+    const incorrect = practice.fields.filter((field, index) => {
+      const raw = String(values.get(`value-${index}`) ?? "").trim().replace(/^−/, "-").replace(",", ".");
+      return !/^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(raw) ||
+        Math.abs(Number(raw) - field.value) > 1e-9;
+    });
+    const labels = incorrect.map(field => field.label).join(", ");
+    const labelsRu = incorrect.map(field => field.label_ru).join(", ");
+    result.innerHTML = incorrect.length
+      ? `Revê: ${safe(labels)}. ${russian(`Проверь: ${labelsRu}.`, "span")}`
+      : `Todos os valores estão corretos. ${russian("Все значения верны.", "span")}`;
+  });
+}
+
 function renderLesson(lesson, area) {
   const previous = load("pt-progress", {})[lesson.id];
   area.innerHTML = `<p>${safe(lesson.intro)}</p>
@@ -147,6 +186,7 @@ function renderLesson(lesson, area) {
     ).join("")}</dl>
     <button class="primary" id="add-words" type="button">Guardar palavras no dicionário</button>
     <p id="word-status" role="status"></p>
+    ${lesson.practice ? renderLessonPractice(lesson.practice) : ""}
     <h2>Praticar</h2>
     ${previous ? `<p class="muted" id="previous-result">Último resultado: ${safe(previous.correct)}/${safe(previous.total)}</p>` : ""}
     <form id="quiz">
@@ -165,6 +205,8 @@ function renderLesson(lesson, area) {
     </form>`;
 
   $("#add-words").addEventListener("click", () => saveWords(lesson.vocabulary));
+
+  if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
   $("#quiz").addEventListener("submit", event => {
     event.preventDefault();
@@ -190,7 +232,12 @@ async function openLesson(entry, currentRender) {
   try {
     const path = `./content/lessons/${entry.year}/${entry.subject}`;
     const getJson = async name => {
-      const response = await fetch(`${path}/${name}.json${entry.subject === "ciencias" && ["constituintes-do-sangue-12", "solo-formacao-e-propriedades-02"].includes(name) ? "?v=2" : ""}`);
+      const revisedMathLessons = ["proporcionalidade-direta-tabela-e-formula-16","dos-dados-ao-relatorio-24","rotacao-no-plano-33","simetria-das-rosaceas-34"];
+      const revision = entry.subject === "matematica" && revisedMathLessons.includes(name)
+        ? "?v=pratica-1"
+        : entry.subject === "ciencias" && ["constituintes-do-sangue-12", "solo-formacao-e-propriedades-02"].includes(name)
+          ? "?v=2" : "";
+      const response = await fetch(`${path}/${name}.json${revision}`);
       if (!response.ok) throw new Error("Ficheiro indisponível");
       return response.json();
     };
