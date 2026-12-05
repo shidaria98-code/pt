@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.03.02",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Mediana e quartis",
+  "intro": "Ordena os dados. Se houver dois valores centrais, a mediana é a sua média. Neste curso, Q₁ é a mediana da metade inferior e Q₃ a mediana da metade superior. Quando o total é ímpar, incluímos a mediana nas duas metades. Há programas que adotam convenções diferentes. Na turma A (1, 2, 2, 3, 3, 4, 4, 9), Q₁ = 2, Q₂ = 3 e Q₃ = 4.",
+  "intro_ru": "Упорядочь данные. Если центральных значений два, медиана равна их среднему. В этом курсе Q₁ — медиана нижней половины, Q₃ — медиана верхней. При нечётном количестве значений включаем общую медиану в обе половины. В программах могут использоваться другие правила. Для класса A (1, 2, 2, 3, 3, 4, 4, 9) получаем Q₁ = 2, Q₂ = 3 и Q₃ = 4.",
+  "vocabulary": [
+    {
+      "id": "mat8-mediana-e-quartis-15-termo",
+      "pt": "Quartil",
+      "ru": "квартиль",
+      "explanation_pt": "Valor que localiza uma divisão dos dados ordenados em partes; Q₂ é a mediana.",
+      "explanation_ru": "Значение, задающее границу части упорядоченных данных. Q₂ — медиана."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a mediana da turma A?",
+      "prompt_ru": "Чему равна медиана класса A?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "O quarto e o quinto valores são os dois iguais a 3.",
+      "explanation_ru": "Четвёртое и пятое значения равны 3."
+    },
+    {
+      "prompt": "Em 1, 2, 3, 7, 9, quanto vale Q₃ com a convenção desta aula?",
+      "prompt_ru": "Чему равен Q₃ для 1, 2, 3, 7, 9 по правилу этого урока?",
+      "options": [
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Inclui a mediana 3 na metade superior: 3, 7, 9. O centro é 7.",
+      "explanation_ru": "Включаем медиану 3 в верхнюю половину: 3, 7, 9. В центре 7."
+    },
+    {
+      "prompt": "Em 1, 2, 4 e 9, quanto vale Q₂?",
+      "prompt_ru": "Чему равен Q₂ для 1, 2, 4 и 9?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "A mediana é (2 + 4) ÷ 2.",
+      "explanation_ru": "Медиана равна (2 + 4) ÷ 2."
+    }
+  ]
+}

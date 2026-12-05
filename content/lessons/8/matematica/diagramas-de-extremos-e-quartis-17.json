@@ -1,0 +1,99 @@
+{
+  "id": "MAT8.03.04",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Diagramas de extremos e quartis",
+  "intro": "Marca mínimo, Q₁, mediana, Q₃ e máximo na mesma escala. A caixa vai de Q₁ a Q₃; o traço dentro da caixa é a mediana. Os segmentos exteriores vão aos extremos. No esquema, A tem uma caixa mais curta e um segmento maior até ao máximo; B tem uma caixa mais larga. O comprimento da caixa mede distância entre valores, não o número de alunos. Os diagramas não permitem recuperar todos os valores da lista.",
+  "intro_ru": "Отметь минимум, Q₁, медиану, Q₃ и максимум на общей шкале. Прямоугольник идёт от Q₁ до Q₃, линия внутри него — медиана. Наружные отрезки идут к минимуму и максимуму. На схеме у A прямоугольник уже, а отрезок до максимума длиннее. У B центральная часть шире. Ширина прямоугольника показывает расстояние между значениями, и по диаграмме нельзя восстановить весь исходный список.",
+  "figure": {
+    "image": "assets/math/mat8-extremos-e-quartis.svg",
+    "alt": "A: mínimo 1, Q₁ 2, mediana 3, Q₃ 4, máximo 9. B: mínimo 1, Q₁ 1,5, mediana 3, Q₃ 4,5, máximo 5.",
+    "alt_ru": "A: минимум 1, Q₁ 2, медиана 3, Q₃ 4, максимум 9. B: минимум 1, Q₁ 1,5, медиана 3, Q₃ 4,5, максимум 5."
+  },
+  "vocabulary": [
+    {
+      "id": "mat8-diagramas-de-extremos-e-quartis-17-termo",
+      "pt": "Diagrama de extremos e quartis",
+      "ru": "диаграмма размаха",
+      "explanation_pt": "Representação do mínimo, Q₁, mediana, Q₃ e máximo numa escala comum.",
+      "explanation_ru": "Изображение минимума, Q₁, медианы, Q₃ и максимума на общей шкале."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que valor tem a mesma posição nos dois diagramas?",
+      "prompt_ru": "Какой показатель у обеих диаграмм расположен в одной точке?",
+      "options": [
+        "Máximo",
+        "Mediana",
+        "Q₁"
+      ],
+      "answer": 1,
+      "explanation": "As duas medianas estão em 3.",
+      "explanation_ru": "Обе медианы равны 3.",
+      "options_ru": [
+        "Максимум",
+        "Медиана",
+        "Q₁"
+      ]
+    },
+    {
+      "prompt": "O que representa a largura da caixa?",
+      "prompt_ru": "Что показывает ширина прямоугольника?",
+      "options": [
+        "A amplitude interquartil",
+        "O número total de alunos",
+        "A amplitude total"
+      ],
+      "answer": 0,
+      "explanation": "A caixa estende-se de Q₁ a Q₃.",
+      "explanation_ru": "Прямоугольник тянется от Q₁ до Q₃.",
+      "options_ru": [
+        "Межквартильный размах",
+        "Число учеников",
+        "Полный размах"
+      ]
+    },
+    {
+      "prompt": "Qual é o máximo da turma A no gráfico?",
+      "prompt_ru": "Чему равен максимум класса A на графике?",
+      "options": [
+        "4",
+        "5",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "O extremo direito do segmento de A é 9.",
+      "explanation_ru": "Правый конец отрезка для A соответствует 9."
+    }
+  ],
+  "practice": {
+    "title": "Constrói um novo diagrama",
+    "title_ru": "Построй новую диаграмму",
+    "steps": [
+      {
+        "pt": "Ordena 2, 8, 4, 6, 3 e 5. Calcula os cinco valores do resumo e desenha o diagrama numa escala de 0 a 9. Confirma as três marcas da caixa.",
+        "ru": "Упорядочь 2, 8, 4, 6, 3 и 5. Найди пять показателей и построй диаграмму на шкале от 0 до 9. Проверь три отметки прямоугольника."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Q₁",
+        "label_ru": "Q₁",
+        "value": 3
+      },
+      {
+        "label": "Mediana",
+        "label_ru": "Медиана",
+        "value": 4.5
+      },
+      {
+        "label": "Q₃",
+        "label_ru": "Q₃",
+        "value": 6
+      }
+    ],
+    "answer": "Mínimo 2, Q₁ = 3, mediana 4,5, Q₃ = 6, máximo 8.",
+    "answer_ru": "Минимум 2, Q₁ = 3, медиана 4,5, Q₃ = 6, максимум 8."
+  }
+}

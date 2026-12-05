@@ -1,0 +1,60 @@
+{
+  "id": "MAT8.03.03",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Amplitude e amplitude interquartil",
+  "intro": "Na turma A, a amplitude total é 9 − 1 = 8 páginas e a amplitude interquartil é 4 − 2 = 2. Na turma B, os dados são 1, 1, 2, 3, 3, 4, 5, 5. A mediana também é 3, mas a amplitude total é 4 e a interquartil é 4,5 − 1,5 = 3. A turma A tem maior distância entre extremos, enquanto a B tem maior dispersão central. Se só substituíres 9 por 19 na turma A, os quartis mantêm-se neste exemplo, mas a amplitude total sobe.",
+  "intro_ru": "У класса A полный размах равен 9 − 1 = 8 страниц, межквартильный — 4 − 2 = 2. У класса B данные: 1, 1, 2, 3, 3, 4, 5, 5. Медиана тоже 3, но полный размах равен 4, а межквартильный — 4,5 − 1,5 = 3. У A шире диапазон между крайними значениями, у B — центральная часть. Если в A заменить только 9 на 19, здесь квартили сохранятся, а полный размах вырастет.",
+  "vocabulary": [
+    {
+      "id": "mat8-amplitude-e-amplitude-interquartil-16-termo",
+      "pt": "Amplitude interquartil",
+      "ru": "межквартильный размах",
+      "explanation_pt": "Diferença Q₃ − Q₁ que mede a largura da parte central da distribuição.",
+      "explanation_ru": "Разность Q₃ − Q₁, которая показывает ширину центральной части распределения."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a amplitude interquartil da turma B?",
+      "prompt_ru": "Чему равен межквартильный размах класса B?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Q₃ − Q₁ = 4,5 − 1,5 = 3.",
+      "explanation_ru": "Q₃ − Q₁ = 4,5 − 1,5 = 3."
+    },
+    {
+      "prompt": "Qual turma tem maior amplitude total?",
+      "prompt_ru": "У какого класса больше полный размах?",
+      "options": [
+        "A",
+        "B",
+        "São iguais"
+      ],
+      "answer": 0,
+      "explanation": "A tem amplitude 8 e B tem amplitude 4.",
+      "explanation_ru": "У A размах 8, у B — 4.",
+      "options_ru": [
+        "A",
+        "B",
+        "Размахи равны"
+      ]
+    },
+    {
+      "prompt": "Se 9 passar a 19 na turma A, qual é a nova amplitude total?",
+      "prompt_ru": "Если заменить 9 на 19 в классе A, каков новый полный размах?",
+      "options": [
+        "8",
+        "18",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "O mínimo continua 1, logo 19 − 1 = 18.",
+      "explanation_ru": "Минимум по-прежнему равен 1, значит 19 − 1 = 18."
+    }
+  ]
+}
