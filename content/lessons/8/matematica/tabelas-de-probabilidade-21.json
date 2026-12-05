@@ -1,0 +1,79 @@
+{
+  "id": "MAT8.04.03",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Tabelas de probabilidade",
+  "intro": "Num dado equilibrado de quatro faces, cada resultado tem probabilidade 1/4. A soma das probabilidades é 1 e P(par) = 1/4 + 1/4 = 1/2. Numa caixa com cinco papéis indistinguíveis ao tato, dois marcam 1, um marca 2 e dois marcam 3. Os papéis individuais são equiprováveis; os números têm probabilidades 2/5, 1/5 e 2/5. Conta primeiro resultados realmente equiprováveis; se a tabela já atribui probabilidades aos números, soma as dos resultados favoráveis.",
+  "intro_ru": "На правильном четырёхгранном кубике у каждого исхода вероятность 1/4. Сумма вероятностей равна 1, а P(чётное) = 1/4 + 1/4 = 1/2. В коробке пять одинаковых на ощупь бумажек: две с 1, одна с 2 и две с 3. Бумажки равновозможны, но вероятности чисел равны 2/5, 1/5 и 2/5. Сначала определи, какие исходы действительно равновозможны. Если вероятности уже даны в таблице, сложи вероятности благоприятных исходов.",
+  "vocabulary": [
+    {
+      "id": "mat8-tabelas-de-probabilidade-21-termo",
+      "pt": "Tabela de probabilidade",
+      "ru": "таблица вероятностей",
+      "explanation_pt": "Tabela que associa cada resultado elementar à sua probabilidade.",
+      "explanation_ru": "Таблица, которая сопоставляет каждому элементарному исходу его вероятность."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a probabilidade de retirar o número 2 da caixa descrita?",
+      "prompt_ru": "Какова вероятность вытянуть число 2 из описанной коробки?",
+      "options": [
+        "1/3",
+        "2/5",
+        "1/5"
+      ],
+      "answer": 2,
+      "explanation": "Só um dos cinco papéis tem o número 2.",
+      "explanation_ru": "Число 2 написано на одной из пяти бумажек."
+    },
+    {
+      "prompt": "Uma tabela atribui 0,2 e 0,5 a dois dos três resultados possíveis. Quanto falta para o terceiro?",
+      "prompt_ru": "Двум из трёх исходов назначены вероятности 0,2 и 0,5. Чему равна третья?",
+      "options": [
+        "0,3",
+        "0,7",
+        "0,2"
+      ],
+      "answer": 0,
+      "explanation": "A soma tem de ser 1: 1 − 0,2 − 0,5 = 0,3.",
+      "explanation_ru": "Сумма должна равняться 1: 1 − 0,2 − 0,5 = 0,3."
+    },
+    {
+      "prompt": "Na caixa, qual é P(sair 1 ou 3)?",
+      "prompt_ru": "Какова вероятность вытянуть 1 или 3?",
+      "options": [
+        "1/5",
+        "4/5",
+        "2/5"
+      ],
+      "answer": 1,
+      "explanation": "P(1 ou 3) = 2/5 + 2/5 = 4/5.",
+      "explanation_ru": "P(1 или 3) = 2/5 + 2/5 = 4/5."
+    }
+  ],
+  "practice": {
+    "title": "Constrói uma tabela de probabilidade",
+    "title_ru": "Составь таблицу вероятностей",
+    "steps": [
+      {
+        "pt": "Desenha uma tabela para uma caixa com oito papéis indistinguíveis ao tato: três com A, quatro com B e um com C. Escreve a probabilidade de cada letra e confirma que a soma é 1.",
+        "ru": "Составь таблицу для коробки с восемью одинаковыми на ощупь бумажками: три с A, четыре с B и одна с C. Запиши вероятность каждой буквы и проверь, что сумма равна 1."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Probabilidade de A (%)",
+        "label_ru": "Вероятность A (%)",
+        "value": 37.5
+      },
+      {
+        "label": "Probabilidade de C (%)",
+        "label_ru": "Вероятность C (%)",
+        "value": 12.5
+      }
+    ],
+    "answer": "P(A) = 3/8 = 37,5%, P(B) = 4/8 = 50% e P(C) = 1/8 = 12,5%.",
+    "answer_ru": "P(A) = 3/8 = 37,5%, P(B) = 4/8 = 50%, P(C) = 1/8 = 12,5%."
+  }
+}

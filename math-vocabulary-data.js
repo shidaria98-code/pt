@@ -3223,3 +3223,96 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "experiencia-aleatoria-e-espaco-amostral-19",
+    "title": "Experiência aleatória e espaço amostral",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=52",
+      "target": "Experiência aleatória e espaço amostral"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "acontecimentos-e-resultados-favoraveis-20",
+    "title": "Acontecimentos e resultados favoráveis",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=52",
+      "target": "Acontecimentos e resultados favoráveis"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "tabelas-de-probabilidade-21",
+    "title": "Tabelas de probabilidade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=53",
+      "target": "Tabelas de probabilidade"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "frequencia-relativa-e-simulacao-22",
+    "title": "Frequência relativa e simulação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=53",
+      "target": "Frequência relativa e simulação"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat8-acontecimentos-e-resultados-favoraveis-20-termo": {
+    "pt": "Acontecimento elementar",
+    "ru": "элементарное событие",
+    "explanation_pt": "Acontecimento que contém exatamente um resultado possível.",
+    "explanation_ru": "Событие, которому соответствует ровно один исход."
+  },
+  "mat8-tabelas-de-probabilidade-21-termo": {
+    "pt": "Tabela de probabilidade",
+    "ru": "таблица вероятностей",
+    "explanation_pt": "Tabela que associa cada resultado elementar à sua probabilidade.",
+    "explanation_ru": "Таблица, которая сопоставляет каждому элементарному исходу его вероятность."
+  },
+  "mat8-frequencia-relativa-e-simulacao-22-termo": {
+    "pt": "Probabilidade frequencista",
+    "ru": "частотная оценка вероятности",
+    "explanation_pt": "Estimativa da probabilidade obtida pela frequência relativa em experiências repetidas nas mesmas condições.",
+    "explanation_ru": "Оценка вероятности по относительной частоте при повторениях в одинаковых условиях."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT8.04.01": {
+    "title": "Experiência aleatória e espaço amostral",
+    "url": "#aula/8/matematica/experiencia-aleatoria-e-espaco-amostral-19",
+    "terms": [
+      "mat12-probabilidade-espaco-amostral-01-termo"
+    ]
+  },
+  "MAT8.04.02": {
+    "title": "Acontecimentos e resultados favoráveis",
+    "url": "#aula/8/matematica/acontecimentos-e-resultados-favoraveis-20",
+    "terms": [
+      "mat8-acontecimentos-e-resultados-favoraveis-20-termo"
+    ]
+  },
+  "MAT8.04.03": {
+    "title": "Tabelas de probabilidade",
+    "url": "#aula/8/matematica/tabelas-de-probabilidade-21",
+    "terms": [
+      "mat8-tabelas-de-probabilidade-21-termo"
+    ]
+  },
+  "MAT8.04.04": {
+    "title": "Frequência relativa e simulação",
+    "url": "#aula/8/matematica/frequencia-relativa-e-simulacao-22",
+    "terms": [
+      "mat8-frequencia-relativa-e-simulacao-22-termo"
+    ]
+  }
+});
