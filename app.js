@@ -47,6 +47,7 @@ let mode = load("pt-mode", null);
 if (mode !== "pt" && mode !== "ru") mode = null;
 let renderId = 0;
 let dictionaryView = new AbortController();
+let studyView = new AbortController();
 
 const page = $("#page");
 const dialog = $("#mode-dialog");
@@ -614,27 +615,102 @@ function topicBrief(entry, title) {
   return "";
 }
 
+const MATH5_TARGETS = {
+  "fracoes-introducao": "Representar partes iguais de uma unidade usando frações",
+  "adicionar-fracoes-05": "Somar frações quando um denominador é múltiplo do outro",
+  "subtrair-fracoes-06": "Subtrair frações quando um denominador é múltiplo do outro",
+  "multiplicar-fracoes-e-naturais-07": "Calcular uma fração de uma quantidade",
+  "fracoes-decimais-percentagens-08": "Relacionar frações, decimais e percentagens",
+  "comparar-decimais-na-reta-09": "Comparar e ordenar decimais na reta numérica",
+  "aproximar-e-arredondar-decimais-10": "Arredondar um número decimal",
+  "multiplicar-decimais-11": "Multiplicar decimais e interpretar o produto",
+  "dividir-decimais-por-naturais-12": "Dividir decimais por números naturais",
+  "dividir-por-decimais-13": "Interpretar e calcular divisões por decimais"
+};
+const HGP5_TARGETS = {
+  "aula-01-01": "Localizar a Península Ibérica e Portugal continental e insular em mapas a escalas diferentes",
+  "aula-01-05": "Interpretar mapas de relevo, rios, clima e vegetação usando a legenda",
+  "aula-02-01": "Usar vestígios para distinguir comunidades recoletoras de comunidades produtoras",
+  "aula-02-05": "Localizar povos peninsulares e interpretar indícios de comércio no Mediterrâneo",
+  "aula-02-08": "Distinguir a conquista romana das mudanças no quotidiano e identificar vestígios da romanização",
+  "aula-02-13": "Relacionar a presença muçulmana com os seus legados e com a expansão dos reinos cristãos",
+  "aula-03-01": "Ordenar acontecimentos da formação do reino e explicar como se definiu a fronteira terrestre"
+};
+function studyTarget(entry) {
+  if (entry.curriculum?.target) return entry.curriculum.target;
+  if (entry.year === "5" && entry.subject === "matematica") return MATH5_TARGETS[entry.slug];
+  if (entry.year === "5" && entry.subject === "hgp") return HGP5_TARGETS[entry.slug];
+}
 function renderTopic(title, entries, currentRender) {
   const first = entries[0];
   const timeline = HGP6_TIMELINES[title];
+  const route = topicUrl(first);
+  const saved = load("pt-study-position", {});
+  const savedIndex = entries.findIndex(item => saved[route] === item.slug);
+  const goals = entries.map(studyTarget).filter(Boolean);
+  const references = [...new Map(entries.filter(item => item.curriculum?.url).map(item => [item.curriculum.url, item.curriculum])).values()];
   page.innerHTML = `<a href="${catalogLink(first.year)}/${first.subject}">← ${safe(subjectLabel(first.subject))} · ${yearLabel(first.year)}</a>
     <article class="panel topic">
       ${heading(title)}
-      <nav aria-label="Nesta aula"><ol>${entries.map((item, index) =>
+      ${savedIndex >= 0 ? `<p><button type="button" class="primary" data-resume>Continuar · ${safe(entries[savedIndex].title)}</button></p>` : ""}
+      <nav class="topic-outline" aria-label="Nesta aula"><p data-current-step aria-live="off"></p><ol>${entries.map((item, index) =>
         `<li><button type="button" data-topic-step="${index}">${safe(item.title)}</button></li>`
       ).join("")}</ol></nav>
       ${topicBrief(first, title)}
+      ${goals.length ? `<section><h2>O que vais aprender</h2><ul>${goals.map(goal => `<li>${safe(goal)}</li>`).join("")}</ul></section>` : ""}
       ${timeline ? `<section><h2>Cronologia</h2><ol>${timeline.map(event => `<li>${safe(event)}</li>`).join("")}</ol></section>` : ""}
       ${entries.map((item, index) => `<section class="topic-step">
         <h2 tabindex="-1" data-step-title>${safe(item.title)}</h2>
         <div data-step-content>${item.url ? `<a href="${safe(entryUrl(item))}">Abrir a leitura</a>` : '<p role="status">A carregar…</p>'}</div>
       </section>`).join("")}
+      ${references.length ? `<details class="lesson-sources"><summary>Aprendizagens Essenciais · DGE</summary><ul>${references.map((source, index) => `<li><a href="${safe(source.url)}">${safe(source.label || "Documento curricular " + (index + 1))}</a></li>`).join("")}</ul></details>` : ""}
     </article>`;
   const steps = [...page.querySelectorAll("[data-step-content]")];
-  page.querySelector("[aria-label='Nesta aula']").addEventListener("click", event => {
+  const outline = page.querySelector(".topic-outline");
+  const buttons = [...outline.querySelectorAll("[data-topic-step]")];
+  const current = outline.querySelector("[data-current-step]");
+  let activeStep = -1;
+  const mark = (index, persist = true) => {
+    if (index === activeStep && (!persist || load("pt-study-position", {})[route] === entries[index].slug)) return;
+    buttons[activeStep]?.removeAttribute("aria-current");
+    buttons[index].setAttribute("aria-current", "step");
+    current.textContent = `${index + 1}/${entries.length} · ${entries[index].title}`;
+    activeStep = index;
+    if (persist) {
+      save("pt-study-position", { ...load("pt-study-position", {}), [route]: entries[index].slug });
+      save("pt-last-topic", { route, title, year: first.year, subject: first.subject });
+    }
+  };
+  const jump = index => {
+    mark(index);
+    steps[index].previousElementSibling.focus();
+  };
+  mark(savedIndex >= 0 ? savedIndex : 0, false);
+  outline.addEventListener("click", event => {
     const button = event.target.closest("[data-topic-step]");
-    if (button) steps[Number(button.dataset.topicStep)].previousElementSibling.focus();
+    if (button) jump(Number(button.dataset.topicStep));
   });
+  page.querySelector("[data-resume]")?.addEventListener("click", () => jump(savedIndex));
+  const observer = new IntersectionObserver(changes => {
+    if (currentRender !== renderId) return;
+    for (const change of changes) {
+      if (change.isIntersecting && window.scrollY > 32) {
+        const index = steps.findIndex(step => step.previousElementSibling === change.target);
+        if (index >= 0) mark(index);
+      }
+    }
+  }, { rootMargin: "-15% 0px -65% 0px" });
+  studyView.signal.addEventListener("abort", () => observer.disconnect(), { once: true });
+  steps.forEach(step => observer.observe(step.previousElementSibling));
+  steps.forEach((step, index) => {
+    step.addEventListener("focusin", () => mark(index));
+    step.addEventListener("studygraded", event => {
+      const summary = load("pt-study-summary", {});
+      summary[route] = { title: studyTarget(entries[index]) || entries[index].title, ...event.detail };
+      save("pt-study-summary", summary);
+    });
+  });
+  save("pt-last-topic", { route, title, year: first.year, subject: first.subject });
   entries.forEach((item, index) => {
     if (!item.url) openLesson(item, currentRender, steps[index], true);
   });
@@ -650,7 +726,13 @@ function renderCatalog(selectedYear, selectedSubject) {
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(entry);
   }
-  return `${heading(selectedYear ? `Disciplinas · ${yearLabel(selectedYear)}` : "Disciplinas")}
+  const last = load("pt-last-topic", null);
+  const summaries = load("pt-study-summary", {});
+  const resume = last && (!selectedYear || last.year === selectedYear) && (!selectedSubject || last.subject === selectedSubject);
+  return `${heading(selectedSubject ? `${subjectLabel(selectedSubject)}${selectedYear ? ` · ${yearLabel(selectedYear)}` : ""}` : selectedYear ? `Disciplinas · ${yearLabel(selectedYear)}` : "Disciplinas")}
+    ${selectedYear ? `<p><a href="#anos">Escolher ano</a>${selectedSubject ? ` · <a href="${catalogLink(selectedYear)}">Todas as disciplinas do ${yearLabel(selectedYear)}</a>` : ""}</p>` : ""}
+    ${resume ? `<p><a class="action" href="${safe(last.route)}">Continuar · ${safe(last.title)}</a></p>` : ""}
+    ${selectedYear ? `<p>${groups.size} ${groups.size === 1 ? "disciplina com materiais" : "disciplinas com materiais"} nesta seleção. Escolhe uma aula para ler a explicação e praticar.</p>` : ""}
     <div class="filter-row">
       <label>Ano <select id="catalog-year">${pickerOptions(YEARS.map(value => [value, yearLabel(value)]), selectedYear, "Todos os anos")}</select></label>
       <label>Disciplina <select id="catalog-subject">${pickerOptions(subjects, selectedSubject, "Todas as disciplinas")}</select></label>
@@ -660,10 +742,12 @@ function renderCatalog(selectedYear, selectedSubject) {
       const topics = subjectTopics(group);
       return `<article class="subject">
         <h2><a href="#disciplinas/${groupYear}/${subject}">${safe(subjectLabel(subject))} · ${yearLabel(groupYear)}</a></h2>
+        <p class="muted">${topics.size} ${topics.size === 1 ? "aula disponível" : "aulas disponíveis"}</p>
         <ul class="topic-list">${[...topics].map(([topic, entries]) => {
           const first = entries[0];
           const url = entries.length === 1 ? entryUrl(first) : topicUrl(first);
-          return `<li><a href="${safe(url)}">${safe(topic)}</a></li>`;
+          const result = summaries[url];
+          return `<li><a href="${safe(url)}">${safe(topic)}</a>${result ? `<small class="study-summary">Última atividade: ${safe(result.title)} · ${result.correct}/${result.total}${result.correct < result.total ? " · Para rever" : ""}</small>` : ""}</li>`;
         }).join("")}</ul>
       </article>`;
     }).join("") || "<p>Não há materiais publicados para esta seleção.</p>"}</div>`;
@@ -754,7 +838,7 @@ function renderLesson(lesson, area, entry) {
       ${lesson.questions.map((question, index) =>
         `<fieldset class="question">
           <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${lesson.revision ? "" : russian(question.prompt_ru, "span")}</legend>
-          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details data-russian><summary>Apoio em russo</summary>
+          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details data-russian><summary lang="ru">Подсказка к заданию</summary>
             <p>${safe(question.prompt_ru)}</p>
             ${question.options_ru ? `<ol>${question.options_ru.map(option => `<li>${safe(option)}</li>`).join("")}</ol>` : ""}</details>` : ""}
           ${question.options.map((option, choice) =>
@@ -785,10 +869,14 @@ function renderLesson(lesson, area, entry) {
           `<p><a href="#aula/${lesson.year}/${lesson.subject}/${safe(question.review.slug)}">Rever: ${safe(question.review.title)}</a></p>` : ""}`;
     });
     area.querySelector("[data-previous-result]")?.remove();
-    area.querySelector("[data-quiz-result]").textContent = `Resultado: ${correct}/${lesson.questions.length}`;
+    const target = studyTarget(entry) || entry.title;
+    const count = lesson.questions.length;
+    const guidance = correct === count ? `Objetivo praticado: ${target}.` : `Para rever: ${target}. Lê as explicações junto das respostas e tenta de novo.`;
+    area.querySelector("[data-quiz-result]").textContent = `Resultado: ${correct}/${count}. ${guidance}`;
     const progress = load("pt-progress", {});
     progress[lesson.id] = { correct, total: lesson.questions.length, updatedAt: new Date().toISOString() };
     save("pt-progress", progress);
+    area.dispatchEvent(new CustomEvent("studygraded", { bubbles: true, detail: { correct, total: count } }));
   });
 }
 
@@ -859,6 +947,8 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
 
 function renderRoute(focus = true) {
   const currentRender = ++renderId;
+  studyView.abort();
+  studyView = new AbortController();
   dictionaryView.abort();
   dictionaryView = new AbortController();
   const hash = location.hash.slice(1) || "inicio";
@@ -871,6 +961,7 @@ function renderRoute(focus = true) {
   )].find(([, items]) => items[0].slug === slug && items.length > 1);
   let active = route;
   if (hash === "inicio") {
+    const last = load("pt-last-topic", null);
     page.innerHTML = `<section class="hero">
       ${heading("Estuda, compreende, pratica.")}
       <p>Materiais de apoio escolar. Escolhe o teu ano e a forma como preferes aprender.</p>
@@ -883,6 +974,7 @@ function renderRoute(focus = true) {
           </button>
         </div>
       </fieldset>
+      ${last ? `<p><a class="action" href="${safe(last.route)}">Continuar a estudar · ${safe(last.title)}</a></p>` : ""}
       <a class="action year-choice" href="#anos"><span>Escolher ano</span>${russian("Выбрать год", "span")}</a>
     </section>`;
     page.querySelectorAll("button[data-mode]").forEach(button =>
