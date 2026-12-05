@@ -7,12 +7,25 @@
       "blocks": [
         "O granito solidifica em profundidade e costuma ter cristais visíveis; o basalto arrefece rapidamente à superfície e tende a ter grão fino. Xisto, mármore e quartzito são metamórficos: o mármore pode derivar de calcário e o quartzito de arenito rico em quartzo. O ciclo liga meteorização, deposição e diagénese a metamorfismo, fusão e solidificação. Uma rocha pode seguir percursos diferentes. Em Portugal, o granito é comum no Norte, há calcários na região centro-ocidental e basalto nas ilhas vulcânicas; verifica a distribuição numa carta geológica antes de identificar uma amostra."
       ]
+    },
+    {
+      "title": "Lê a Carta Geológica de Portugal",
+      "blocks": [
+        "Abre a carta do LNEG à escala 1:1 000 000 e consulta a legenda. Seleciona uma área no Norte continental, uma na região centro-ocidental e uma nos Açores. Para cada uma, regista a unidade indicada, o tipo de rocha e a evidência usada. Uma unidade cartografada pode conter mais do que uma rocha. À escala 1:1 000 000, 1 cm no mapa representa 10 km no terreno."
+      ]
+    },
+    {
+      "title": "Da carta à observação local",
+      "blocks": [
+        "Escolhe uma construção, calçada ou muro e regista duas propriedades visíveis da rocha. Compara com a carta e confirma com uma fonte local se o material foi obtido na região. Os geólogos combinam observações no terreno, análises de amostras, cartografia e imagens aéreas para produzir a carta."
+      ]
     }
   ],
-  "supportRu": "Гранит застывает в глубине и обычно имеет видимые кристаллы. Базальт быстро остывает на поверхности и чаще мелкозернистый. Сланец, мрамор и кварцит метаморфические. Мрамор может образоваться из известняка, кварцит — из богатого кварцем песчаника. Круговорот связывает выветривание, отложение и диагенез с метаморфизмом, плавлением и застыванием. В Португалии граниты распространены на севере, известняки — на западе центральной части, а базальты — на вулканических островах. Сверяйся с геологической картой.",
+  "supportRu": "Гранит застывает в глубине и обычно имеет видимые кристаллы. Базальт быстро остывает на поверхности и чаще мелкозернистый. Сланец, мрамор и кварцит метаморфические. Мрамор может образоваться из известняка, кварцит — из богатого кварцем песчаника. Круговорот связывает выветривание, отложение и диагенез с метаморфизмом, плавлением и застыванием. В Португалии граниты распространены на севере, известняки — на западе центральной части, а базальты — на вулканических островах. Сверяйся с геологической картой.\n\nОткрой геологическую карту Португалии LNEG масштаба 1:1 000 000. По легенде сравни участок на севере материка, участок на западе его центральной части и участок на Азорах. Запиши, какое образование отмечено и какие породы с ним связаны. Один сантиметр на карте соответствует 10 км на местности. Затем выбери покрытие, стену или здание, запиши два видимых свойства породы и проверь по местному источнику, добывали ли её поблизости.",
   "terms": [
     "science.cn7-10-1",
-    "science.cn7-10-2"
+    "science.cn7-10-2",
+    "science.cn7-carta-geologica"
   ],
   "activities": [
     {
@@ -60,12 +73,55 @@
           "term": "science.cn7-10-2"
         }
       ]
+    },
+    {
+      "id": "V02",
+      "prompt": "Interpreta as evidências e escolhe a resposta.",
+      "prompt_ru": "Изучи данные и выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como descobres o significado de uma cor na carta?",
+          "prompt_ru": "Как узнать, что обозначает цвет на карте?",
+          "options": [
+            "Consulto a legenda.",
+            "Presumo que é a cor real da rocha.",
+            "Meço a largura da mancha."
+          ],
+          "answers": [
+            "Consulto a legenda."
+          ],
+          "explanation": "Uma cor representa uma unidade definida na legenda.",
+          "explanation_ru": "Цвет обозначает геологическое образование, указанное в легенде.",
+          "term": "science.cn7-carta-geologica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Na escala 1:1 000 000, a quantos quilómetros correspondem 2 cm?",
+          "prompt_ru": "Скольким километрам соответствуют 2 см на карте 1:1 000 000?",
+          "options": [
+            "2 km",
+            "10 km",
+            "20 km"
+          ],
+          "answers": [
+            "20 km"
+          ],
+          "explanation": "Cada centímetro representa 10 km, logo 2 cm representam 20 km.",
+          "explanation_ru": "Каждый сантиметр соответствует 10 км, значит 2 см — 20 км.",
+          "term": "science.cn7-carta-geologica"
+        }
+      ]
     }
   ],
   "references": [
     {
       "title": "GeoPortal do LNEG",
       "url": "https://www.lneg.pt/area/geologia-e-recursos-geologicos/geoinformacao/geoportal/"
+    },
+    {
+      "title": "LNEG · Carta Geológica de Portugal 1:1 000 000",
+      "url": "https://geoportal.lneg.pt/pt/dados_abertos/cartografia_geologica/cgp1m"
     }
   ]
 }

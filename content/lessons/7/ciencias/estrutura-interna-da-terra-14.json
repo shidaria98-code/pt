@@ -1,0 +1,127 @@
+{
+  "id": "CN7.01.14",
+  "title": "Como conhecemos o interior da Terra?",
+  "theory": [
+    {
+      "title": "O que os sismómetros registam",
+      "blocks": [
+        "As ondas P atravessam sólidos e líquidos, enquanto as ondas S não se propagam em líquidos. Em sismos bem registados, há estações onde as ondas P diretas chegam e as ondas S diretas não chegam. As mudanças de velocidade e de trajetória das ondas, medidas em muitas estações, permitem inferir limites entre camadas. Este padrão de propagação é uma das evidências de que o núcleo externo é líquido."
+      ]
+    },
+    {
+      "title": "Dois modos de descrever as camadas",
+      "blocks": [
+        "Em termos de composição, distinguimos crosta, manto e núcleo. Em termos de comportamento, a litosfera é rígida e inclui a crosta e a parte superior rígida do manto. A astenosfera, abaixo, é predominantemente sólida e deforma-se lentamente. O núcleo externo é líquido; o núcleo interno é sólido."
+      ]
+    },
+    {
+      "title": "Amostras trazidas pelo vulcanismo",
+      "blocks": [
+        "Por vezes, o magma transporta xenólitos. Alguns fragmentos ricos em olivina dão informação sobre a parte superior do manto. São amostras de certos locais e profundidades; para investigar o núcleo, os geólogos recorrem sobretudo a evidências indiretas, como os registos sísmicos."
+      ]
+    }
+  ],
+  "supportRu": "Сейсмометры регистрируют волны от землетрясений. P-волны проходят через твёрдые тела и жидкости, S-волны — через твёрдые тела. Картина прихода волн на разные станции показывает, что внешнее ядро жидкое. По составу выделяют кору, мантию и ядро. Литосфера — жёсткая оболочка из коры и верхней части мантии. Под ней находится преимущественно твёрдая астеносфера, которая медленно деформируется. Внутреннее ядро твёрдое. Магма иногда выносит ксенолиты — обломки, по которым можно изучать верхнюю мантию.",
+  "terms": [
+    "science.cn7-14-1",
+    "science.cn7-14-2",
+    "science.cn7-14-3",
+    "science.cn7-14-4"
+  ],
+  "atlas": [
+    {
+      "image": "./assets/science/estrutura-interna-da-terra-14.svg",
+      "source": "./assets/science/estrutura-interna-da-terra-14.svg",
+      "license": "./assets/science/estrutura-interna-da-terra-14.svg",
+      "credit": "Esquema original",
+      "title": "Camadas da Terra",
+      "caption": "Esquema sem escala. As ondas P atravessam sólidos e líquidos; as ondas S não atravessam líquidos."
+    }
+  ],
+  "references": [
+    {
+      "title": "Trajetórias das ondas P e S · USGS",
+      "url": "https://www.usgs.gov/media/images/p-wave-and-s-wave-paths-through-earth"
+    }
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Interpreta as evidências e escolhe a resposta.",
+      "prompt_ru": "Изучи данные и выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual destas ondas atravessa um meio líquido?",
+          "prompt_ru": "Какая из этих волн проходит через жидкость?",
+          "options": [
+            "Onda S",
+            "Onda P",
+            "Nenhuma"
+          ],
+          "answers": [
+            "Onda P"
+          ],
+          "explanation": "As ondas P propagam-se em sólidos e líquidos.",
+          "explanation_ru": "P-волны распространяются и в твёрдых телах, и в жидкостях.",
+          "term": "science.cn7-14-1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que camada líquida ajuda a explicar a ausência de ondas S diretas em parte do globo?",
+          "prompt_ru": "Какой жидкий слой помогает объяснить отсутствие прямых S-волн на части поверхности Земли?",
+          "options": [
+            "Crosta",
+            "Núcleo interno",
+            "Núcleo externo"
+          ],
+          "answers": [
+            "Núcleo externo"
+          ],
+          "explanation": "As ondas S diretas não atravessam o núcleo externo líquido.",
+          "explanation_ru": "Прямые S-волны не проходят через жидкое внешнее ядро.",
+          "term": "science.cn7-14-3"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Interpreta as evidências e escolhe a resposta.",
+      "prompt_ru": "Изучи данные и выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que parte da Terra pode ser estudada a partir de alguns xenólitos ricos em olivina?",
+          "prompt_ru": "Какую часть Земли помогают изучать некоторые ксенолиты, богатые оливином?",
+          "options": [
+            "Manto superior",
+            "Núcleo externo",
+            "Núcleo interno"
+          ],
+          "answers": [
+            "Manto superior"
+          ],
+          "explanation": "Esses fragmentos podem ter origem no manto superior.",
+          "explanation_ru": "Эти обломки могут происходить из верхней мантии.",
+          "term": "science.cn7-14-4"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual descrição da astenosfera é mais rigorosa?",
+          "prompt_ru": "Какое описание астеносферы точнее?",
+          "options": [
+            "É totalmente líquida.",
+            "É predominantemente sólida e pode deformar-se lentamente.",
+            "É a parte mais rígida da crosta."
+          ],
+          "answers": [
+            "É predominantemente sólida e pode deformar-se lentamente."
+          ],
+          "explanation": "Em escalas geológicas, a astenosfera sólida pode deformar-se e fluir lentamente.",
+          "explanation_ru": "В геологическом масштабе времени твёрдая астеносфера способна медленно деформироваться и течь.",
+          "term": "science.cn7-14-2"
+        }
+      ]
+    }
+  ]
+}

@@ -237,7 +237,10 @@ async function openLesson(entry, currentRender) {
     const path = `./content/lessons/${entry.year}/${entry.subject}`;
     const getJson = async name => {
       const revisedMathLessons = ["proporcionalidade-direta-tabela-e-formula-16","dos-dados-ao-relatorio-24","rotacao-no-plano-33","simetria-das-rosaceas-34"];
-      const revision = entry.subject === "matematica" && revisedMathLessons.includes(name)
+      const revisedScienceLessons = ["placas-tectonicas-e-limites-07", "rochas-magmaticas-metamorficas-e-ciclo-10", "prevencao-e-risco-sismico-12"];
+      const revision = entry.year === "7" && entry.subject === "ciencias" && revisedScienceLessons.includes(name)
+        ? "?v=cn7-3"
+        : entry.subject === "matematica" && revisedMathLessons.includes(name)
         ? "?v=pratica-1"
         : entry.subject === "ciencias" && ["constituintes-do-sangue-12", "solo-formacao-e-propriedades-02"].includes(name)
           ? "?v=2" : "";

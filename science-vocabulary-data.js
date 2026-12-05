@@ -3737,3 +3737,99 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push({
+  "id": "CN7.01.14",
+  "slug": "estrutura-interna-da-terra-14",
+  "title": "Como conhecemos o interior da Terra?",
+  "year": "7",
+  "subject": "ciencias",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=15",
+    "target": "Relacionar evidências sísmicas e vulcânicas com a estrutura interna da Terra."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "science.cn7-14-1": {
+    "pt": "onda P",
+    "ru": "P-волна",
+    "explanation_pt": "Onda sísmica que se propaga em sólidos e líquidos.",
+    "explanation_ru": "Сейсмическая волна, которая распространяется в твёрдых телах и жидкостях."
+  },
+  "science.cn7-14-2": {
+    "pt": "onda S",
+    "ru": "S-волна",
+    "explanation_pt": "Onda sísmica de corte que se propaga em sólidos e não atravessa líquidos.",
+    "explanation_ru": "Поперечная сейсмическая волна, которая распространяется в твёрдых телах и не проходит через жидкости."
+  },
+  "science.cn7-14-3": {
+    "pt": "núcleo externo",
+    "ru": "внешнее ядро",
+    "explanation_pt": "Camada líquida entre o manto e o núcleo interno.",
+    "explanation_ru": "Жидкий слой между мантией и внутренним ядром."
+  },
+  "science.cn7-14-4": {
+    "pt": "xenólito",
+    "ru": "ксенолит",
+    "explanation_pt": "Fragmento de rocha incorporado e transportado pelo magma sem se fundir por completo.",
+    "explanation_ru": "Обломок горной породы, захваченный магмой и не расплавившийся полностью."
+  },
+  "science.cn7-conveccao-manto": {
+    "pt": "convecção no manto",
+    "ru": "конвекция в мантии",
+    "explanation_pt": "Movimento lento de material do manto relacionado com diferenças de temperatura e densidade.",
+    "explanation_ru": "Медленное движение вещества мантии, связанное с различиями температуры и плотности."
+  },
+  "science.cn7-tsunami": {
+    "pt": "tsunami",
+    "ru": "цунами",
+    "explanation_pt": "Série de ondas geradas por um deslocamento brusco de água, por exemplo devido à deformação do fundo marinho durante um sismo.",
+    "explanation_ru": "Серия волн, возникающих при резком перемещении воды, например при смещении морского дна во время землетрясения."
+  },
+  "science.cn7-carta-geologica": {
+    "pt": "carta geológica",
+    "ru": "геологическая карта",
+    "explanation_pt": "Mapa que representa as unidades geológicas e a sua distribuição por meio de cores e símbolos explicados na legenda.",
+    "explanation_ru": "Карта, которая показывает распространение геологических образований цветами и значками, объяснёнными в легенде."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN7.01.07": {
+    "title": "Litosfera, placas e limites",
+    "url": "#aula/7/ciencias/placas-tectonicas-e-limites-07",
+    "terms": [
+      "science.cn7-07-1",
+      "science.cn7-07-2",
+      "science.cn7-07-3",
+      "science.cn7-conveccao-manto"
+    ]
+  },
+  "CN7.01.12": {
+    "title": "Risco sísmico e preparação",
+    "url": "#aula/7/ciencias/prevencao-e-risco-sismico-12",
+    "terms": [
+      "science.cn7-12-1",
+      "science.cn7-12-2",
+      "science.cn7-tsunami"
+    ]
+  },
+  "CN7.01.10": {
+    "title": "Rochas magmáticas, metamórficas e ciclo das rochas",
+    "url": "#aula/7/ciencias/rochas-magmaticas-metamorficas-e-ciclo-10",
+    "terms": [
+      "science.cn7-10-1",
+      "science.cn7-10-2",
+      "science.cn7-carta-geologica"
+    ]
+  },
+  "CN7.01.14": {
+    "title": "Como conhecemos o interior da Terra?",
+    "url": "#aula/7/ciencias/estrutura-interna-da-terra-14",
+    "terms": [
+      "science.cn7-14-1",
+      "science.cn7-14-2",
+      "science.cn7-14-3",
+      "science.cn7-14-4"
+    ]
+  }
+});
