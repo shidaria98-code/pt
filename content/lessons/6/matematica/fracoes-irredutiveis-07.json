@@ -1,0 +1,88 @@
+{
+  "id": "MAT6.02.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Frações irredutíveis",
+  "intro": "Uma fração é irredutível quando o único divisor positivo comum ao numerador e ao denominador é 1. Podemos simplificar em etapas: 18/24 = 9/12 = 3/4. Para simplificar de uma vez, dividimos os dois termos pelo m.d.c. de 18 e 24, que é 6.",
+  "intro_ru": "У несократимой дроби нет общего делителя числителя и знаменателя больше 1. Можно сокращать по шагам: 18/24 = 9/12 = 3/4. Можно сразу разделить оба числа на их НОД, то есть на 6.",
+  "vocabulary": [
+    {
+      "id": "simplificar-fracao",
+      "pt": "simplificar uma fração",
+      "ru": "сократить дробь",
+      "explanation_pt": "Dividir o numerador e o denominador pelo mesmo divisor comum maior do que 1.",
+      "explanation_ru": "Разделить числитель и знаменатель на одно и то же число больше 1 без остатка."
+    },
+    {
+      "id": "maximo-divisor-comum",
+      "pt": "máximo divisor comum",
+      "ru": "наибольший общий делитель",
+      "explanation_pt": "Maior divisor positivo comum a dois ou mais números.",
+      "explanation_ru": "Наибольшее число, которое является делителем каждого из данных чисел."
+    },
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "fracao-irredutivel",
+      "pt": "fração irredutível",
+      "ru": "несократимая дробь",
+      "explanation_pt": "Fração cujo numerador e denominador têm máximo divisor comum igual a 1.",
+      "explanation_ru": "Дробь, у числителя и знаменателя которой НОД равен 1."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a fração irredutível equivalente a 18/24?",
+      "prompt_ru": "Какая несократимая дробь равна 18/24?",
+      "options": [
+        "9/12",
+        "3/4",
+        "2/3"
+      ],
+      "answer": 1,
+      "explanation": "Divide os dois termos por 6.",
+      "explanation_ru": "Делим числитель и знаменатель на 6."
+    },
+    {
+      "prompt": "Por que número se dividem os termos de 42/56 para simplificar numa só etapa?",
+      "prompt_ru": "На какое число надо разделить числитель и знаменатель 42/56, чтобы сократить дробь за один шаг?",
+      "options": [
+        "14",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "O m.d.c.(42, 56) é 14. Obténs 3/4.",
+      "explanation_ru": "НОД(42, 56) = 14. Получаем 3/4."
+    },
+    {
+      "prompt": "Qual das frações é irredutível?",
+      "prompt_ru": "Какая дробь несократима?",
+      "options": [
+        "8/12",
+        "9/15",
+        "7/12"
+      ],
+      "answer": 2,
+      "explanation": "O único divisor positivo comum a 7 e 12 é 1.",
+      "explanation_ru": "Единственный общий положительный делитель 7 и 12 — это 1."
+    },
+    {
+      "prompt": "O Rui obteve 6/9 ao simplificar 30/45. Qual é a fração irredutível?",
+      "prompt_ru": "Руй сократил 30/45 и получил 6/9. Какая дробь получится после полного сокращения?",
+      "options": [
+        "6/9",
+        "2/3",
+        "2/9"
+      ],
+      "answer": 1,
+      "explanation": "Divide 6 e 9 por 3 para obter 2/3.",
+      "explanation_ru": "Раздели 6 и 9 на 3 и получи 2/3."
+    }
+  ]
+}

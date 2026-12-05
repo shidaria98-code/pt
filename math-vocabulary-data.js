@@ -1127,3 +1127,110 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "fracoes-irredutiveis-07",
+    "title": "Frações irredutíveis",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=36",
+      "target": "Determinar a fração irredutível equivalente"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "somar-e-subtrair-fracoes-08",
+    "title": "Somar e subtrair frações com denominadores diferentes",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=36",
+      "target": "Adicionar e subtrair frações usando um denominador comum"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "multiplicar-fracoes-e-inversos-09",
+    "title": "Multiplicar frações e reconhecer inversos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=36",
+      "target": "Multiplicar frações, interpretar um modelo de área e reconhecer inversos"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "dividir-fracoes-10",
+    "title": "Dividir frações: quantas vezes cabe?",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=37",
+      "target": "Interpretar a divisão de frações e multiplicar pelo inverso do divisor"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "fracao-irredutivel": {
+    "pt": "fração irredutível",
+    "ru": "несократимая дробь",
+    "explanation_pt": "Fração cujo numerador e denominador têm máximo divisor comum igual a 1.",
+    "explanation_ru": "Дробь, у числителя и знаменателя которой НОД равен 1."
+  },
+  "inverso-multiplicativo": {
+    "pt": "inverso de um número",
+    "ru": "обратное число",
+    "explanation_pt": "Número que, multiplicado pelo número original, dá 1. O zero não tem inverso.",
+    "explanation_ru": "Число, которое при умножении на исходное даёт 1. У нуля обратного числа нет."
+  },
+  "divisao-fracoes": {
+    "pt": "divisão de frações",
+    "ru": "деление дробей",
+    "explanation_pt": "Operação em que se pode multiplicar o dividendo pelo inverso do divisor não nulo.",
+    "explanation_ru": "Действие, которое можно выполнить, умножив делимое на число, обратное ненулевому делителю."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.02.01": {
+    "title": "Frações irredutíveis",
+    "url": "#aula/6/matematica/fracoes-irredutiveis-07",
+    "terms": [
+      "simplificar-fracao",
+      "maximo-divisor-comum",
+      "fracoes-equivalentes",
+      "fracao-irredutivel"
+    ]
+  },
+  "MAT6.02.02": {
+    "title": "Somar e subtrair frações com denominadores diferentes",
+    "url": "#aula/6/matematica/somar-e-subtrair-fracoes-08",
+    "terms": [
+      "denominador-comum",
+      "minimo-multiplo-comum",
+      "adicao-fracoes",
+      "subtracao-fracoes"
+    ]
+  },
+  "MAT6.02.03": {
+    "title": "Multiplicar frações e reconhecer inversos",
+    "url": "#aula/6/matematica/multiplicar-fracoes-e-inversos-09",
+    "terms": [
+      "numerador",
+      "denominador",
+      "produto",
+      "fracao-irredutivel",
+      "inverso-multiplicativo"
+    ]
+  },
+  "MAT6.02.04": {
+    "title": "Dividir frações: quantas vezes cabe?",
+    "url": "#aula/6/matematica/dividir-fracoes-10",
+    "terms": [
+      "inverso-multiplicativo",
+      "dividendo",
+      "divisor",
+      "quociente",
+      "divisao-fracoes"
+    ]
+  }
+});
