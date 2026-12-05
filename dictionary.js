@@ -17,7 +17,7 @@ function renderDictionary() {
   page.innerHTML = heading("O meu dicionário") + `
     <div class="panel">
       <label>Pesquisar <input id="dictionary-search" type="search"></label>
-      <label>Ano <select id="dictionary-year"><option value="">Todos</option><option value="5">5.º</option><option value="6">6.º</option></select></label>
+      <label>Ano <select id="dictionary-year"><option value="">Todos</option><option value="5">5.º</option><option value="6">6.º</option><option value="7">7.º</option></select></label>
       <label><input id="dictionary-saved" type="checkbox"> Só palavras guardadas</label>
       <p><a href="#dicionario/treinar">Treinar palavras guardadas</a> · <a href="#dicionario/treinar/todas">Treinar todo o vocabulário</a></p>
       <p id="dictionary-count" role="status"></p>
@@ -27,7 +27,7 @@ function renderDictionary() {
   const words = new Map(saved.map(word => [word.id, word]));
   for (const word of hgpDictionaryWords()) words.set(word.id, word);
   const savedIds = new Set(saved.map(word => word.id));
-  const lessonYears = new Map(["5", "6"].map(value => [value, new Set(Object.entries(HGP_WORD_LESSONS)
+  const lessonYears = new Map(["5", "6", "7"].map(value => [value, new Set(Object.entries(HGP_WORD_LESSONS)
     .filter(([id]) => id.split(".")[0].endsWith(value)).flatMap(([, lesson]) => lesson.terms))]));
   const sorted = [...words.values()].sort((a, b) => a.pt.localeCompare(b.pt, "pt-PT"));
   function update() {
