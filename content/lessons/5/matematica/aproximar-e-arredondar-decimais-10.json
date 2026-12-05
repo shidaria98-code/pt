@@ -1,0 +1,95 @@
+{
+  "id": "MAT5.01.10",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Aproximar e arredondar decimais",
+  "intro": "Pensa em 3,476. Às centésimas, fica entre 3,47 e 3,48. O valor por defeito é 3,47 e o valor por excesso é 3,48. Para arredondar às centésimas, escolhe a centésima mais próxima. Se a terceira casa decimal tem 0 a 4, mantém a segunda casa; se tem 5 a 9, avança uma centésima. Assim, 3,476 arredonda para 3,48. Se for preciso indicar um limite que não fique abaixo da medida, usa a aproximação por excesso.",
+  "intro_ru": "До сотых число 3,476 лежит между 3,47 и 3,48. Первое — приближение снизу, второе — сверху. Для округления до ближайшей сотой смотри на тысячные: при цифре от 0 до 4 оставь сотые без изменения, при цифре от 5 до 9 добавь одну сотую.",
+  "vocabulary": [
+    {
+      "id": "centesima",
+      "pt": "centésima",
+      "ru": "сотая доля",
+      "explanation_pt": "Uma de cem partes iguais da unidade.",
+      "explanation_ru": "Одна из ста равных частей целого."
+    },
+    {
+      "id": "milesima",
+      "pt": "milésima",
+      "ru": "тысячная доля",
+      "explanation_pt": "Uma de mil partes iguais da unidade.",
+      "explanation_ru": "Одна из тысячи равных частей целого."
+    },
+    {
+      "id": "aproximacao-por-defeito",
+      "pt": "aproximação por defeito",
+      "ru": "приближение снизу",
+      "explanation_pt": "Maior valor, com a precisão pedida, que não ultrapassa o número dado.",
+      "explanation_ru": "Наибольшее число с нужной точностью, которое не превышает исходное."
+    },
+    {
+      "id": "aproximacao-por-excesso",
+      "pt": "aproximação por excesso",
+      "ru": "приближение сверху",
+      "explanation_pt": "Menor valor, com a precisão pedida, que não fica abaixo do número dado.",
+      "explanation_ru": "Наименьшее число с нужной точностью, которое не меньше исходного."
+    },
+    {
+      "id": "arredondamento",
+      "pt": "arredondamento",
+      "ru": "округление",
+      "explanation_pt": "Escolha do valor mais próximo com a precisão pedida, seguindo uma regra nos casos de empate.",
+      "explanation_ru": "Выбор ближайшего числа с нужной точностью. Если расстояния равны, применяется правило округления."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a aproximação por defeito de 2,638 às centésimas?",
+      "prompt_ru": "Какое приближение снизу до сотых у 2,638?",
+      "options": [
+        "2,64",
+        "2,63",
+        "2,60"
+      ],
+      "answer": 1,
+      "explanation": "2,63 é a maior centésima inferior a 2,638.",
+      "explanation_ru": "2,63 — ближайшее число с сотыми, которое меньше 2,638."
+    },
+    {
+      "prompt": "Qual é a aproximação por excesso de 2,638 às centésimas?",
+      "prompt_ru": "Какое приближение сверху до сотых у 2,638?",
+      "options": [
+        "2,64",
+        "2,63",
+        "2,65"
+      ],
+      "answer": 0,
+      "explanation": "2,64 é a menor centésima superior a 2,638.",
+      "explanation_ru": "2,64 — ближайшее число с сотыми, которое больше 2,638."
+    },
+    {
+      "prompt": "Arredonda 4,995 às centésimas.",
+      "prompt_ru": "Округли 4,995 до сотых.",
+      "options": [
+        "4,99",
+        "4,90",
+        "5,00"
+      ],
+      "answer": 2,
+      "explanation": "Fica a meio entre 4,99 e 5,00. Pela regra, escolhe-se 5,00.",
+      "explanation_ru": "Число посередине между 4,99 и 5,00. По правилу округляем вверх до 5,00."
+    },
+    {
+      "prompt": "Para cortar uma fita que tenha pelo menos 1,232 m, só podes marcar centésimas. Qual é a menor medida suficiente?",
+      "prompt_ru": "Для ленты нужна длина не меньше 1,232 м. Разметка только до сотых. Какая длина подойдёт с наименьшим запасом?",
+      "options": [
+        "1,23 m",
+        "1,24 m",
+        "1,30 m"
+      ],
+      "answer": 1,
+      "explanation": "1,23 m fica abaixo da medida mínima. 1,24 m é a primeira marca suficiente.",
+      "explanation_ru": "1,23 м меньше минимума. 1,24 м — первая подходящая отметка."
+    }
+  ]
+}

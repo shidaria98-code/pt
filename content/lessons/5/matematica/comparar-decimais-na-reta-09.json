@@ -1,0 +1,109 @@
+{
+  "id": "MAT5.01.09",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Comparar decimais na reta numérica",
+  "intro": "Compara primeiro as unidades, depois as décimas, as centésimas e as milésimas. Podes escrever zeros à direita da parte decimal sem alterar o número: 0,7 = 0,70. Assim, 0,7 > 0,65. Na reta numérica, quanto maior for o número, mais à direita fica. Se dividires a distância de 0,6 a 0,7 em dez intervalos iguais, cada um vale 0,01. O ponto 0,64 fica quatro intervalos à direita de 0,6.",
+  "intro_ru": "Сравни целые части, затем десятые, сотые и тысячные. Нули справа после запятой не меняют значение: 0,7 = 0,70, поэтому 0,7 > 0,65. От 0,6 до 0,7 десять шагов по 0,01. Число 0,64 — на четвёртом шаге от 0,6.",
+  "vocabulary": [
+    {
+      "id": "decimal",
+      "pt": "número decimal",
+      "ru": "десятичная дробь",
+      "explanation_pt": "Número que pode ser escrito com vírgula e um número finito de algarismos depois dela.",
+      "explanation_ru": "Число, которое можно записать с конечным количеством цифр после запятой."
+    },
+    {
+      "id": "centesima",
+      "pt": "centésima",
+      "ru": "сотая доля",
+      "explanation_pt": "Uma de cem partes iguais da unidade.",
+      "explanation_ru": "Одна из ста равных частей целого."
+    },
+    {
+      "id": "reta-numerica",
+      "pt": "reta numérica",
+      "ru": "числовая прямая",
+      "explanation_pt": "Reta em que cada número é representado por um ponto.",
+      "explanation_ru": "Прямая, на которой каждому числу соответствует точка."
+    },
+    {
+      "id": "ordem-crescente",
+      "pt": "ordem crescente",
+      "ru": "порядок возрастания",
+      "explanation_pt": "Ordem do menor para o maior.",
+      "explanation_ru": "Порядок от меньшего числа к большему."
+    },
+    {
+      "id": "decima",
+      "pt": "décima",
+      "ru": "десятая доля",
+      "explanation_pt": "Uma de dez partes iguais da unidade.",
+      "explanation_ru": "Одна из десяти равных частей целого."
+    },
+    {
+      "id": "milesima",
+      "pt": "milésima",
+      "ru": "тысячная доля",
+      "explanation_pt": "Uma de mil partes iguais da unidade.",
+      "explanation_ru": "Одна из тысячи равных частей целого."
+    },
+    {
+      "id": "parte-decimal",
+      "pt": "parte decimal",
+      "ru": "дробная часть",
+      "explanation_pt": "Parte de um número correspondente às décimas, centésimas e outras subdivisões da unidade.",
+      "explanation_ru": "Часть числа меньше единицы, которую записывают цифрами после запятой."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a relação correta?",
+      "prompt_ru": "Какое сравнение верное?",
+      "options": [
+        "0,7 > 0,65",
+        "0,7 < 0,65",
+        "0,7 = 0,65"
+      ],
+      "answer": 0,
+      "explanation": "0,7 = 0,70 e 70 centésimas são mais do que 65 centésimas.",
+      "explanation_ru": "0,7 = 0,70, а 70 сотых больше 65 сотых."
+    },
+    {
+      "prompt": "Qual é a ordem crescente?",
+      "prompt_ru": "Какой порядок возрастания верный?",
+      "options": [
+        "0,9 < 0,19 < 0,109",
+        "0,19 < 0,109 < 0,9",
+        "0,109 < 0,19 < 0,9"
+      ],
+      "answer": 2,
+      "explanation": "Em milésimas: 109 < 190 < 900.",
+      "explanation_ru": "В тысячных долях: 109 < 190 < 900."
+    },
+    {
+      "prompt": "Qual é a primeira marca depois de 0,6, se cada intervalo vale 0,01?",
+      "prompt_ru": "Какая отметка первая после 0,6, если каждый шаг равен 0,01?",
+      "options": [
+        "0,7",
+        "0,61",
+        "0,601"
+      ],
+      "answer": 1,
+      "explanation": "0,60 + 0,01 = 0,61.",
+      "explanation_ru": "0,60 + 0,01 = 0,61."
+    },
+    {
+      "prompt": "Que números marcam o mesmo ponto na reta?",
+      "prompt_ru": "Какие числа обозначают одну и ту же точку на прямой?",
+      "options": [
+        "0,56 e 0,506",
+        "0,5 e 0,05",
+        "0,56 e 0,560"
+      ],
+      "answer": 2,
+      "explanation": "Os zeros à direita da parte decimal não mudam o valor.",
+      "explanation_ru": "Нули справа после запятой не меняют значение."
+    }
+  ]
+}

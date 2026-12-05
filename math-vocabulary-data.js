@@ -272,3 +272,130 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "fracoes-decimais-percentagens-08",
+    "title": "Frações, decimais e percentagens",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=37",
+      "target": "Relacionar frações, decimais e percentagens"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "comparar-decimais-na-reta-09",
+    "title": "Comparar decimais na reta numérica",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=37",
+      "target": "Comparar, ordenar e representar decimais na reta numérica"
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "aproximar-e-arredondar-decimais-10",
+    "title": "Aproximar e arredondar decimais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=38",
+      "target": "Determinar aproximações por defeito e por excesso e arredondar até às centésimas"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "decimal": {
+    "pt": "número decimal",
+    "ru": "десятичная дробь",
+    "explanation_pt": "Número que pode ser escrito com vírgula e um número finito de algarismos depois dela.",
+    "explanation_ru": "Число, которое можно записать с конечным количеством цифр после запятой."
+  },
+  "percentagem": {
+    "pt": "percentagem",
+    "ru": "процент",
+    "explanation_pt": "Forma de exprimir uma quantidade em relação a cem.",
+    "explanation_ru": "Способ записать, сколько частей приходится на сто."
+  },
+  "centesima": {
+    "pt": "centésima",
+    "ru": "сотая доля",
+    "explanation_pt": "Uma de cem partes iguais da unidade.",
+    "explanation_ru": "Одна из ста равных частей целого."
+  },
+  "decima": {
+    "pt": "décima",
+    "ru": "десятая доля",
+    "explanation_pt": "Uma de dez partes iguais da unidade.",
+    "explanation_ru": "Одна из десяти равных частей целого."
+  },
+  "milesima": {
+    "pt": "milésima",
+    "ru": "тысячная доля",
+    "explanation_pt": "Uma de mil partes iguais da unidade.",
+    "explanation_ru": "Одна из тысячи равных частей целого."
+  },
+  "parte-decimal": {
+    "pt": "parte decimal",
+    "ru": "дробная часть",
+    "explanation_pt": "Parte de um número correspondente às décimas, centésimas e outras subdivisões da unidade.",
+    "explanation_ru": "Часть числа меньше единицы, которую записывают цифрами после запятой."
+  },
+  "aproximacao-por-defeito": {
+    "pt": "aproximação por defeito",
+    "ru": "приближение снизу",
+    "explanation_pt": "Maior valor, com a precisão pedida, que não ultrapassa o número dado.",
+    "explanation_ru": "Наибольшее число с нужной точностью, которое не превышает исходное."
+  },
+  "aproximacao-por-excesso": {
+    "pt": "aproximação por excesso",
+    "ru": "приближение сверху",
+    "explanation_pt": "Menor valor, com a precisão pedida, que não fica abaixo do número dado.",
+    "explanation_ru": "Наименьшее число с нужной точностью, которое не меньше исходного."
+  },
+  "arredondamento": {
+    "pt": "arredondamento",
+    "ru": "округление",
+    "explanation_pt": "Escolha do valor mais próximo com a precisão pedida, seguindo uma regra nos casos de empate.",
+    "explanation_ru": "Выбор ближайшего числа с нужной точностью. Если расстояния равны, применяется правило округления."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.01.08": {
+    "title": "Frações, decimais e percentagens",
+    "url": "#aula/5/matematica/fracoes-decimais-percentagens-08",
+    "terms": [
+      "fracao",
+      "metade",
+      "fracoes-equivalentes",
+      "decimal",
+      "percentagem",
+      "centesima"
+    ]
+  },
+  "MAT5.01.09": {
+    "title": "Comparar decimais na reta numérica",
+    "url": "#aula/5/matematica/comparar-decimais-na-reta-09",
+    "terms": [
+      "decimal",
+      "centesima",
+      "reta-numerica",
+      "ordem-crescente",
+      "decima",
+      "milesima",
+      "parte-decimal"
+    ]
+  },
+  "MAT5.01.10": {
+    "title": "Aproximar e arredondar decimais",
+    "url": "#aula/5/matematica/aproximar-e-arredondar-decimais-10",
+    "terms": [
+      "centesima",
+      "milesima",
+      "aproximacao-por-defeito",
+      "aproximacao-por-excesso",
+      "arredondamento"
+    ]
+  }
+});
