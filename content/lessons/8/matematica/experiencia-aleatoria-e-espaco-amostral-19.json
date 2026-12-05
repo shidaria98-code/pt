@@ -1,0 +1,60 @@
+{
+  "id": "MAT8.04.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Experiência aleatória e espaço amostral",
+  "intro": "Antes de lançar um dado, não sabemos a face que sairá, mas conhecemos os resultados possíveis. Se o dado equilibrado tiver quatro faces numeradas de 1 a 4, o espaço amostral é Ω = {1, 2, 3, 4}. Se registarmos apenas a paridade, passamos a usar {par, ímpar}. A escolha do espaço amostral depende do que registamos. Ao lançar uma moeda e esse dado, podemos listar oito pares: quatro com cara e quatro com coroa.",
+  "intro_ru": "До броска кубика результат неизвестен, но можно перечислить возможные исходы. Для правильного четырёхгранного кубика Ω = {1, 2, 3, 4}. Если записывать только чётность, пространство исходов будет {чётное, нечётное}. Оно зависит от того, что мы фиксируем. При броске монеты и этого кубика есть восемь пар: четыре с орлом и четыре с решкой.",
+  "vocabulary": [
+    {
+      "id": "mat12-probabilidade-espaco-amostral-01-termo",
+      "pt": "Espaço amostral",
+      "ru": "пространство элементарных исходов",
+      "explanation_pt": "Conjunto de todos os resultados possíveis de uma experiência aleatória.",
+      "explanation_ru": "Множество всех возможных исходов случайного эксперимента."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que experiência é aleatória?",
+      "prompt_ru": "Какой эксперимент случайный?",
+      "options": [
+        "Calcular 2 + 3",
+        "Contar os lados de um quadrado",
+        "Lançar uma moeda e registar a face de cima"
+      ],
+      "answer": 2,
+      "explanation": "Antes do lançamento não sabemos qual das faces sairá.",
+      "explanation_ru": "До броска неизвестно, какая сторона выпадет.",
+      "options_ru": [
+        "Вычислить 2 + 3",
+        "Посчитать стороны квадрата",
+        "Бросить монету и записать, какая сторона выпала"
+      ]
+    },
+    {
+      "prompt": "Qual é Ω ao lançar um dado de quatro faces e registar o número?",
+      "prompt_ru": "Каково Ω при броске четырёхгранного кубика, если записываем число?",
+      "options": [
+        "{1, 2, 3, 4}",
+        "{0, 1, 2, 3}",
+        "{1, 2, 3, 4, 5, 6}"
+      ],
+      "answer": 0,
+      "explanation": "A lista contém os quatro números das faces dadas.",
+      "explanation_ru": "Список содержит четыре числа с граней."
+    },
+    {
+      "prompt": "Quantos pares há ao lançar uma moeda e um dado de quatro faces?",
+      "prompt_ru": "Сколько пар исходов при броске монеты и четырёхгранного кубика?",
+      "options": [
+        "4",
+        "8",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Cada uma das duas faces da moeda pode aparecer com qualquer um dos quatro números.",
+      "explanation_ru": "С каждой из двух сторон монеты может выпасть любое из четырёх чисел."
+    }
+  ]
+}

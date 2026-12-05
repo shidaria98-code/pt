@@ -1,0 +1,93 @@
+{
+  "id": "MAT8.04.04",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Frequência relativa e simulação",
+  "intro": "Retira um papel da caixa, regista o número e volta a colocá-lo antes de repetir. Se 12 de 20 extrações derem 1, a frequência observada é 60%. O modelo de cinco papéis dá P(1) = 40%, mas em séries curtas pode haver diferenças grandes. Ao repetir muitas vezes nas mesmas condições, a frequência relativa tende a estabilizar perto da probabilidade. Em folha de cálculo, sorteia inteiros de 1 a 5, contando 1 e 2 como papéis marcados com o número 1.",
+  "intro_ru": "Вытащи бумажку, запиши число и верни её перед новым вытягиванием. Если число 1 появилось 12 раз из 20, наблюдаемая частота равна 60%. По модели пяти бумажек P(1) = 40%, но в короткой серии отклонение может быть большим. При большом числе повторений в одинаковых условиях относительная частота обычно стабилизируется вблизи вероятности. В электронной таблице генерируй целые числа от 1 до 5; номера 1 и 2 считай бумажками с цифрой 1.",
+  "vocabulary": [
+    {
+      "id": "mat8-frequencia-relativa-e-simulacao-22-termo",
+      "pt": "Probabilidade frequencista",
+      "ru": "частотная оценка вероятности",
+      "explanation_pt": "Estimativa da probabilidade obtida pela frequência relativa em experiências repetidas nas mesmas condições.",
+      "explanation_ru": "Оценка вероятности по относительной частоте при повторениях в одинаковых условиях."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em 100 extrações, o resultado 1 apareceu 43 vezes. Qual é a frequência relativa?",
+      "prompt_ru": "В 100 вытягиваниях число 1 выпало 43 раза. Какова относительная частота?",
+      "options": [
+        "4,3%",
+        "43%",
+        "57%"
+      ],
+      "answer": 1,
+      "explanation": "43 ÷ 100 = 43%.",
+      "explanation_ru": "43 ÷ 100 = 43%."
+    },
+    {
+      "prompt": "Por que se repõe o papel antes de repetir?",
+      "prompt_ru": "Почему бумажку возвращают перед повторением?",
+      "options": [
+        "Para garantir o mesmo resultado",
+        "Para aumentar sempre a probabilidade de 1",
+        "Para manter a composição da caixa"
+      ],
+      "answer": 2,
+      "explanation": "A reposição mantém as mesmas condições de cada extração.",
+      "explanation_ru": "Возврат сохраняет одинаковые условия вытягивания.",
+      "options_ru": [
+        "Чтобы всегда получать тот же результат",
+        "Чтобы всегда увеличивать вероятность 1",
+        "Чтобы сохранять состав коробки"
+      ]
+    },
+    {
+      "prompt": "Uma série de 20 ensaios deu 60%, embora o modelo dê 40%. Que conclusão é adequada?",
+      "prompt_ru": "Серия из 20 попыток дала 60%, а модель даёт 40%. Какой вывод уместен?",
+      "options": [
+        "Uma série curta pode afastar-se do modelo.",
+        "O próximo resultado é necessariamente 1.",
+        "A probabilidade verdadeira é sempre a frequência da primeira série."
+      ],
+      "answer": 0,
+      "explanation": "A frequência varia entre séries e é apenas uma estimativa.",
+      "explanation_ru": "Частота меняется от серии к серии и служит оценкой.",
+      "options_ru": [
+        "Короткая серия может отклониться от модели.",
+        "Следующий исход обязательно 1.",
+        "Истинная вероятность всегда равна частоте первой серии."
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Simula e compara",
+    "title_ru": "Смоделируй и сравни",
+    "steps": [
+      {
+        "pt": "Numa folha de cálculo, gera 200 inteiros aleatórios entre 1 e 5 com a função ALEATÓRIOENTRE (RANDBETWEEN em inglês). Cola os valores como dados fixos para não mudarem a cada cálculo.",
+        "ru": "В электронной таблице сгенерируй 200 случайных целых чисел от 1 до 5 функцией ALEATÓRIOENTRE (RANDBETWEEN в английском интерфейсе). Вставь их как значения, чтобы они не менялись при пересчёте."
+      },
+      {
+        "pt": "Conta os números 1 e 2 nos primeiros 20 valores e depois nos 200. Divide cada contagem pelo total correspondente. Compara com 40% e repete a simulação. Para a autocorreção usa este exemplo: 84 resultados favoráveis em 200 ensaios.",
+        "ru": "Посчитай, сколько раз встретились числа 1 и 2 в первых 20 значениях и во всех 200. Раздели каждый результат на соответствующее число попыток. Сравни с 40% и повтори опыт. Для автопроверки используй пример: 84 благоприятных исхода в 200 попытках."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Frequência observada (%)",
+        "label_ru": "Наблюдаемая частота (%)",
+        "value": 42
+      },
+      {
+        "label": "Probabilidade teórica (%)",
+        "label_ru": "Теоретическая вероятность (%)",
+        "value": 40
+      }
+    ],
+    "answer": "84 ÷ 200 = 42%. O modelo dá 2 ÷ 5 = 40%. A diferença no exemplo é de 2 pontos percentuais.",
+    "answer_ru": "84 ÷ 200 = 42%. По модели 2 ÷ 5 = 40%. Разница в примере — 2 процентных пункта."
+  }
+}
