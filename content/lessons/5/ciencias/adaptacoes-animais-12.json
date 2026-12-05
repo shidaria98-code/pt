@@ -1,0 +1,127 @@
+{
+  "id": "CN5.04.03",
+  "title": "Como os animais respondem ao ambiente",
+  "theory": [
+    {
+      "title": "Duas maneiras de responder ao meio",
+      "blocks": [
+        "Uma adaptação morfológica está relacionada com a forma ou com uma estrutura do corpo. O pelo espesso de alguns mamíferos de regiões frias ajuda a reduzir a perda de calor. Uma adaptação comportamental envolve uma maneira de agir, como procurar sombra nas horas de mais calor."
+      ]
+    },
+    {
+      "title": "Água, luz e temperatura",
+      "blocks": [
+        "Em dias secos, um caracol terrestre pode abrigar-se em locais húmidos ou recolher-se na concha, o que ajuda a limitar a perda de água. Em ambientes muito quentes, alguns animais são mais ativos à noite, quando a luz é menor e a temperatura costuma ser mais baixa. O comportamento pode responder a mais de um fator."
+      ]
+    },
+    {
+      "title": "Observa sem tirar conclusões apressadas",
+      "blocks": [
+        "Num registo inventado, foram vistos dois caracóis em atividade num dia seco e oito depois de chover. O resultado sugere uma associação com a humidade, mas uma comparação mais forte teria várias observações com duração, local e hora semelhantes."
+      ]
+    }
+  ],
+  "terms": [
+    "science.adaptacao-morfologica",
+    "science.adaptacao-comportamental",
+    "science.fator-abiotico"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O pelo espesso é exemplo de que tipo de adaptação?",
+          "options": [
+            "Comportamental",
+            "Morfológica",
+            "Mudança na precipitação"
+          ],
+          "answers": [
+            "Morfológica"
+          ],
+          "explanation": "O pelo é uma característica do revestimento do corpo.",
+          "term": "science.adaptacao-morfologica"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é um exemplo de comportamento que ajuda a lidar com o calor?",
+          "options": [
+            "Procurar sombra.",
+            "Ter pelos.",
+            "Ter uma concha."
+          ],
+          "answers": [
+            "Procurar sombra."
+          ],
+          "explanation": "Procurar sombra é uma ação do animal.",
+          "term": "science.adaptacao-comportamental"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual destes exemplos é um fator abiótico?",
+          "options": [
+            "Caracol",
+            "Planta",
+            "Humidade do ar"
+          ],
+          "answers": [
+            "Humidade do ar"
+          ],
+          "explanation": "A humidade é uma condição física do meio.",
+          "term": "science.fator-abiotico"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que vantagem pode ter abrigar-se num local húmido durante um dia seco?",
+          "options": [
+            "Ajudar a limitar a perda de água.",
+            "Aumentar sempre a necessidade de luz.",
+            "Transformar o caracol num animal aquático."
+          ],
+          "answers": [
+            "Ajudar a limitar a perda de água."
+          ],
+          "explanation": "Um abrigo húmido pode ajudar a evitar a dessecação."
+        },
+        {
+          "id": "p2",
+          "prompt": "Com base no registo, quando foram observados mais caracóis ativos?",
+          "options": [
+            "No dia seco.",
+            "Depois de chover.",
+            "Os números foram iguais."
+          ],
+          "answers": [
+            "Depois de chover."
+          ],
+          "explanation": "Foram observados oito depois de chover e dois no dia seco."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que mudança melhoraria a comparação?",
+          "options": [
+            "Mudar o local e a duração em cada visita.",
+            "Fazer só uma observação.",
+            "Repetir observações no mesmo local e com a mesma duração."
+          ],
+          "answers": [
+            "Repetir observações no mesmo local e com a mesma duração."
+          ],
+          "explanation": "Manter critérios iguais torna os registos mais comparáveis."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Морфологическая адаптация связана со строением тела, а поведенческая — с действиями животного. Например, густой мех удерживает тепло, а поиск тени помогает избегать жары."
+}

@@ -2590,3 +2590,134 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.04.01",
+    "slug": "corpo-e-locomocao-dos-animais-10",
+    "title": "Como os animais se deslocam no seu meio",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Relacionar forma do corpo, revestimento e locomoção com o habitat"
+    }
+  },
+  {
+    "id": "CN5.04.02",
+    "slug": "regimes-alimentares-e-habitats-11",
+    "title": "O que comem os animais?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Relacionar regimes alimentares com alimentos disponíveis no habitat"
+    }
+  },
+  {
+    "id": "CN5.04.03",
+    "slug": "adaptacoes-animais-12",
+    "title": "Como os animais respondem ao ambiente",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Distinguir adaptações morfológicas e comportamentais e relacioná-las com água, luz e temperatura"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.locomocao": {
+    "pt": "Locomoção",
+    "ru": "Передвижение",
+    "explanation_pt": "Deslocação de um animal de um lugar para outro.",
+    "explanation_ru": "Перемещение животного с одного места на другое."
+  },
+  "science.revestimento-corporal": {
+    "pt": "Revestimento corporal",
+    "ru": "Покров тела",
+    "explanation_pt": "Estruturas que cobrem o corpo, como pelos, penas ou escamas.",
+    "explanation_ru": "То, что покрывает тело животного, например шерсть, перья или чешуя."
+  },
+  "science.barbatana-caudal": {
+    "pt": "Barbatana caudal",
+    "ru": "Хвостовой плавник",
+    "explanation_pt": "Barbatana situada na cauda de muitos peixes, importante na propulsão.",
+    "explanation_ru": "Плавник на хвосте многих рыб, который помогает двигаться вперёд."
+  },
+  "science.membrana-interdigital": {
+    "pt": "Membrana interdigital",
+    "ru": "Перепонка между пальцами",
+    "explanation_pt": "Membrana que une parte dos dedos e pode ajudar na natação.",
+    "explanation_ru": "Перепонка соединяет пальцы и у некоторых животных помогает плавать."
+  },
+  "science.herbivoro": {
+    "pt": "Herbívoro",
+    "ru": "Растительноядное животное",
+    "explanation_pt": "Animal cuja alimentação é predominantemente de origem vegetal.",
+    "explanation_ru": "Животное, которое питается преимущественно растительной пищей."
+  },
+  "science.carnivoro": {
+    "pt": "Carnívoro",
+    "ru": "Плотоядное животное",
+    "explanation_pt": "Animal que se alimenta predominantemente de outros animais.",
+    "explanation_ru": "Животное, которое питается преимущественно другими животными."
+  },
+  "science.regime-alimentar": {
+    "pt": "Regime alimentar",
+    "ru": "Тип питания",
+    "explanation_pt": "Conjunto de alimentos que um animal consome habitualmente.",
+    "explanation_ru": "То, чем животное обычно питается."
+  },
+  "science.adaptacao-morfologica": {
+    "pt": "Adaptação morfológica",
+    "ru": "Морфологическая адаптация",
+    "explanation_pt": "Característica da forma ou da estrutura corporal que favorece a vida num determinado meio.",
+    "explanation_ru": "Особенность формы или строения тела, которая помогает жить в определённой среде."
+  },
+  "science.adaptacao-comportamental": {
+    "pt": "Adaptação comportamental",
+    "ru": "Поведенческая адаптация",
+    "explanation_pt": "Comportamento que favorece a vida num determinado meio.",
+    "explanation_ru": "Особенность поведения, которая помогает животному жить в определённой среде."
+  },
+  "science.fator-abiotico": {
+    "pt": "Fator abiótico",
+    "ru": "Фактор неживой природы",
+    "explanation_pt": "Aspeto não vivo do meio, como a luz, a água ou a temperatura.",
+    "explanation_ru": "Условие неживой среды, например свет, вода или температура."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.04.01": {
+    "title": "Como os animais se deslocam no seu meio",
+    "url": "#aula/5/ciencias/corpo-e-locomocao-dos-animais-10",
+    "terms": [
+      "science.locomocao",
+      "science.revestimento-corporal",
+      "science.barbatana-caudal",
+      "science.membrana-interdigital",
+      "science.ambiente-aquatico",
+      "science.ambiente-terrestre"
+    ]
+  },
+  "CN5.04.02": {
+    "title": "O que comem os animais?",
+    "url": "#aula/5/ciencias/regimes-alimentares-e-habitats-11",
+    "terms": [
+      "science.herbivoro",
+      "science.carnivoro",
+      "science.regime-alimentar",
+      "science.omnivoro"
+    ]
+  },
+  "CN5.04.03": {
+    "title": "Como os animais respondem ao ambiente",
+    "url": "#aula/5/ciencias/adaptacoes-animais-12",
+    "terms": [
+      "science.adaptacao-morfologica",
+      "science.adaptacao-comportamental",
+      "science.fator-abiotico"
+    ]
+  }
+});

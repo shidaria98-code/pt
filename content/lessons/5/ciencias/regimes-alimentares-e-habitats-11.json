@@ -1,0 +1,129 @@
+{
+  "id": "CN5.04.02",
+  "title": "O que comem os animais?",
+  "theory": [
+    {
+      "title": "Três regimes alimentares",
+      "blocks": [
+        "Um herbívoro alimenta-se sobretudo de materiais de origem vegetal. Um carnívoro alimenta-se sobretudo de outros animais. Um omnívoro inclui alimentos de origem vegetal e animal na sua dieta. Para classificar o regime, importa saber o que o animal come habitualmente."
+      ]
+    },
+    {
+      "title": "Os alimentos dependem do habitat",
+      "blocks": [
+        "Num prado, o coelho pode encontrar ervas e outras plantas. Numa zona húmida, uma garça pode capturar peixes e outros pequenos animais em águas pouco profundas. Um javali pode procurar frutos, raízes e invertebrados no solo de uma zona arborizada."
+      ]
+    },
+    {
+      "title": "Lê um registo de campo fictício",
+      "blocks": [
+        "Em várias observações, foram registados estes alimentos: coelho — ervas e folhas; garça — peixes e insetos; javali — bolotas, raízes e larvas. Um único alimento nem sempre é suficiente para classificar a dieta."
+      ]
+    }
+  ],
+  "terms": [
+    "science.herbivoro",
+    "science.carnivoro",
+    "science.regime-alimentar",
+    "science.omnivoro"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que animal do registo comeu ervas e folhas?",
+          "options": [
+            "Garça",
+            "Coelho",
+            "Javali"
+          ],
+          "answers": [
+            "Coelho"
+          ],
+          "explanation": "Os dois alimentos registados para o coelho são vegetais.",
+          "term": "science.herbivoro"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é um exemplo de alimento de origem animal?",
+          "options": [
+            "Uma larva",
+            "Uma bolota",
+            "Uma raiz"
+          ],
+          "answers": [
+            "Uma larva"
+          ],
+          "explanation": "Uma larva é uma fase do desenvolvimento de um animal."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que regime é compatível com a dieta registada para a garça?",
+          "options": [
+            "Herbívoro",
+            "Alimentação apenas à base de frutos",
+            "Carnívoro"
+          ],
+          "answers": [
+            "Carnívoro"
+          ],
+          "explanation": "Os peixes e os insetos são animais.",
+          "term": "science.carnivoro"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que observação sustenta a classificação do javali como omnívoro?",
+          "options": [
+            "Comeu bolotas e larvas.",
+            "Apenas caminhou no bosque.",
+            "Apenas foi visto a comer uma raiz."
+          ],
+          "answers": [
+            "Comeu bolotas e larvas."
+          ],
+          "explanation": "As bolotas são de origem vegetal e as larvas de origem animal.",
+          "term": "science.omnivoro"
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque é importante o habitat para a alimentação de uma garça?",
+          "options": [
+            "O local determina a cor de todos os peixes.",
+            "Pode oferecer presas em águas pouco profundas.",
+            "Todos os habitats têm os mesmos alimentos."
+          ],
+          "answers": [
+            "Pode oferecer presas em águas pouco profundas."
+          ],
+          "explanation": "A disponibilidade de alimento e as condições para o capturar variam com o local."
+        },
+        {
+          "id": "p3",
+          "prompt": "Vês um animal desconhecido a comer um fruto. Que dado ajudaria a classificar a dieta?",
+          "options": [
+            "A hora em que foi tirada uma única fotografia.",
+            "Só o tamanho do fruto.",
+            "Registos de outros alimentos consumidos em vários momentos."
+          ],
+          "answers": [
+            "Registos de outros alimentos consumidos em vários momentos."
+          ],
+          "explanation": "As observações repetidas ajudam a identificar o padrão habitual.",
+          "term": "science.regime-alimentar"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Травоядные питаются растительной пищей, плотоядные — другими животными, всеядные — и растительной, и животной пищей. Чтобы определить тип питания, полезно наблюдать животное несколько раз."
+}
