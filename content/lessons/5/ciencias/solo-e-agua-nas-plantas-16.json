@@ -1,0 +1,132 @@
+{
+  "id": "CN5.06.01",
+  "title": "Solo e água: o que precisam as raízes?",
+  "theory": [
+    {
+      "title": "O que as raízes encontram no solo",
+      "blocks": [
+        "O solo pode dar suporte às raízes. Entre as suas partículas há espaços com ar e água. As raízes absorvem água e sais minerais dissolvidos. As células das raízes também precisam de oxigénio para a respiração celular."
+      ]
+    },
+    {
+      "title": "Pouca água, água suficiente e água em excesso",
+      "blocks": [
+        "Quando a planta perde mais água do que absorve, as folhas podem murchar. Se a água ficar acumulada durante muito tempo, pode ocupar espaços antes preenchidos por ar, dificultando a chegada de oxigénio às raízes. Num vaso, orifícios na base permitem a saída de parte da água em excesso."
+      ]
+    },
+    {
+      "title": "Interpreta o que observas",
+      "blocks": [
+        "Dois vasos contêm o mesmo tipo de solo e plantas semelhantes. Um tem orifícios e o outro não. Após receberem a mesma quantidade de água, só no segundo fica água acumulada à superfície ao fim de algum tempo. A observação é compatível com uma diferença de drenagem. Sozinha, não mostra quanto irão crescer as plantas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.raiz",
+    "science.drenagem-solo",
+    "science.encharcamento",
+    "science.solo",
+    "science.agua",
+    "science.minerais",
+    "science.oxigenio"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que órgão absorve água e sais minerais do solo?",
+          "options": [
+            "Folha",
+            "Raiz",
+            "Flor"
+          ],
+          "answers": [
+            "Raiz"
+          ],
+          "explanation": "As raízes absorvem água e sais minerais dissolvidos.",
+          "term": "science.raiz"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que função têm os orifícios na base de um vaso?",
+          "options": [
+            "Permitir a drenagem do excesso de água.",
+            "Substituir a luz.",
+            "Impedir a saída de toda a água."
+          ],
+          "answers": [
+            "Permitir a drenagem do excesso de água."
+          ],
+          "explanation": "Os orifícios permitem que parte da água em excesso escoe.",
+          "term": "science.drenagem-solo"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que gás pode chegar com mais dificuldade às raízes num solo encharcado?",
+          "options": [
+            "Azoto",
+            "Vapor de água",
+            "Oxigénio"
+          ],
+          "answers": [
+            "Oxigénio"
+          ],
+          "explanation": "A água ocupa espaços que podiam conter ar, dificultando a chegada de oxigénio.",
+          "term": "science.oxigenio"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual foi a diferença alterada no exemplo dos vasos?",
+          "options": [
+            "A existência de orifícios na base.",
+            "A quantidade de água fornecida.",
+            "O tipo de solo."
+          ],
+          "answers": [
+            "A existência de orifícios na base."
+          ],
+          "explanation": "Os vasos receberam a mesma quantidade de água e tinham o mesmo tipo de solo."
+        },
+        {
+          "id": "p2",
+          "prompt": "O que foi observado diretamente?",
+          "options": [
+            "O crescimento ao fim de um mês.",
+            "A acumulação de água num dos vasos.",
+            "A quantidade de oxigénio absorvida."
+          ],
+          "answers": [
+            "A acumulação de água num dos vasos."
+          ],
+          "explanation": "O registo descreve água acumulada, não medições de crescimento ou oxigénio."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que conclusão é adequada?",
+          "options": [
+            "Todos os solos precisam da mesma rega.",
+            "Quanto mais água, melhor em todos os casos.",
+            "O solo fornece suporte e as condições à volta das raízes influenciam o desenvolvimento."
+          ],
+          "answers": [
+            "O solo fornece suporte e as condições à volta das raízes influenciam o desenvolvimento."
+          ],
+          "explanation": "O solo sustenta a planta e as raízes precisam de acesso a água e oxigénio.",
+          "term": "science.solo"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Корни закрепляют растение и поглощают воду с растворёнными минеральными веществами. В почве между частицами должны быть и вода, и воздух. Если все промежутки заполнены водой надолго, до корней доходит меньше кислорода."
+}

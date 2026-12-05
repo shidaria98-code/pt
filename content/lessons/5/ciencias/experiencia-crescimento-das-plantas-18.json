@@ -1,0 +1,129 @@
+{
+  "id": "CN5.06.03",
+  "title": "Como comparar o crescimento das plantas?",
+  "theory": [
+    {
+      "title": "Uma pergunta de cada vez",
+      "blocks": [
+        "A luz muda o desenvolvimento das plântulas de feijão? Compara três plântulas com luz indireta adequada e três com menos luz. Usa plantas da mesma espécie com tamanhos iniciais semelhantes. Mantém comparáveis o solo, a rega e a temperatura. Evita cobrir um grupo com uma caixa fechada, pois isso pode alterar também a temperatura ou a circulação do ar."
+      ]
+    },
+    {
+      "title": "Faz um registo",
+      "blocks": [
+        "Mede a altura desde a superfície do solo até ao ponto mais alto do caule, sempre da mesma maneira. Anota o número de folhas abertas e a cor. No dia 0, todos os exemplares medem cerca de 4 cm. Depois de sete dias, os dados fictícios são os seguintes.",
+        "- Mais luz: alturas de 8, 9 e 10 cm. Folhas abertas por planta: 4, 4 e 4. Folhas verdes.\n- Menos luz: alturas de 10, 11 e 12 cm. Folhas abertas por planta: 2, 2 e 3. Folhas mais pálidas."
+      ]
+    },
+    {
+      "title": "Lê os dados antes de concluir",
+      "blocks": [
+        "A média da altura foi de 9 cm no grupo com mais luz e de 11 cm no grupo com menos luz. Neste exemplo, as plantas mais altas tinham menos folhas abertas e mais pálidas. Repetir a comparação com mais plantas ajuda a perceber se o padrão se mantém."
+      ]
+    }
+  ],
+  "terms": [
+    "science.controlo-de-condicoes",
+    "science.registo-de-observacao",
+    "science.variavel-experimental",
+    "science.condicoes-de-luz"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fator é alterado de propósito?",
+          "options": [
+            "Tipo de solo",
+            "Condições de luz",
+            "Quantidade de água"
+          ],
+          "answers": [
+            "Condições de luz"
+          ],
+          "explanation": "Os grupos são comparados sob duas condições de luz.",
+          "term": "science.condicoes-de-luz"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a média de 8, 9 e 10 cm?",
+          "options": [
+            "9 cm",
+            "10 cm",
+            "27 cm"
+          ],
+          "answers": [
+            "9 cm"
+          ],
+          "explanation": "A soma é 27 cm. Dividindo por três, obtêm-se 9 cm."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que grupo teve mais folhas abertas por planta?",
+          "options": [
+            "Os grupos tiveram sempre o mesmo número.",
+            "O de menos luz.",
+            "O de mais luz."
+          ],
+          "answers": [
+            "O de mais luz."
+          ],
+          "explanation": "O grupo de mais luz tinha quatro folhas em cada planta."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Porque se deve medir a altura sempre da mesma forma?",
+          "options": [
+            "Para tornar os valores comparáveis.",
+            "Para garantir que todos os resultados são iguais.",
+            "Para deixar de registar as folhas."
+          ],
+          "answers": [
+            "Para tornar os valores comparáveis."
+          ],
+          "explanation": "O mesmo critério de medição permite comparar os valores.",
+          "term": "science.registo-de-observacao"
+        },
+        {
+          "id": "p2",
+          "prompt": "Porque é inadequado fechar um dos grupos numa caixa se isso também o aquecer?",
+          "options": [
+            "Porque o feijão deixa de ser uma planta.",
+            "Porque mudam a luz e a temperatura ao mesmo tempo.",
+            "Porque a altura passa a ser igual em todos os vasos."
+          ],
+          "answers": [
+            "Porque mudam a luz e a temperatura ao mesmo tempo."
+          ],
+          "explanation": "Quando dois fatores mudam, é mais difícil interpretar qual explica o resultado.",
+          "term": "science.controlo-de-condicoes"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a conclusão que respeita os dados?",
+          "options": [
+            "Menos luz melhora sempre o crescimento de todas as plantas.",
+            "Com mais luz houve maior altura e menos folhas.",
+            "Neste exemplo, houve maior altura com menos luz, mas também menos folhas abertas."
+          ],
+          "answers": [
+            "Neste exemplo, houve maior altura com menos luz, mas também menos folhas abertas."
+          ],
+          "explanation": "A altura e o número de folhas variaram de maneiras diferentes."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Чтобы проверить влияние света, меняй только освещение. Подбери похожие растения и измеряй их одинаково. Результаты показывают, что произошло в этом опыте, а не у всех растений."
+}
