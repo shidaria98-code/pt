@@ -1,0 +1,67 @@
+{
+  "id": "MAT5.06.05",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Áreas: figuras equivalentes, paralelogramos e triângulos",
+  "intro": "Se cortares o triângulo de um lado de um paralelogramo e o deslocares para o outro, podes obter um retângulo da mesma área. Assim, A = base × altura. Dois triângulos congruentes podem formar um paralelogramo com a mesma base e altura de cada triângulo, por isso A = base × altura ÷ 2 para o triângulo. A altura é perpendicular à base e pode cair no seu prolongamento num triângulo obtusângulo.",
+  "intro_ru": "Если отрезать треугольник с одного края параллелограмма и перенести на другой, получится прямоугольник той же площади. Поэтому A = основание × высота. Два равных треугольника можно сложить в параллелограмм с теми же основанием и высотой, что у каждого из них. Поэтому площадь треугольника равна половине произведения основания и высоты. Высота перпендикулярна основанию и у тупоугольного треугольника может попасть на его продолжение.",
+  "vocabulary": [
+    {
+      "id": "mat5-36-termo-1",
+      "pt": "figuras equivalentes em área",
+      "ru": "равновеликие фигуры",
+      "explanation_pt": "Figuras que têm a mesma área, mesmo que tenham formas diferentes.",
+      "explanation_ru": "Фигуры одинаковой площади, даже если их формы различаются."
+    },
+    {
+      "id": "mat5-36-termo-2",
+      "pt": "altura relativa à base",
+      "ru": "высота к основанию",
+      "explanation_pt": "Distância perpendicular entre a base e o vértice ou lado oposto.",
+      "explanation_ru": "Расстояние по перпендикуляру от основания до противоположной вершины или стороны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a área do paralelogramo com base 8 cm e altura 3 cm?",
+      "prompt_ru": "Чему равна площадь параллелограмма с основанием 8 см и высотой 3 см?",
+      "options": [
+        "11 cm²",
+        "12 cm²",
+        "24 cm²"
+      ],
+      "answer": 2,
+      "explanation": "8 × 3 = 24 cm².",
+      "explanation_ru": "8 × 3 = 24 см²."
+    },
+    {
+      "prompt": "Qual é a área de um triângulo com a mesma base e a mesma altura?",
+      "prompt_ru": "Чему равна площадь треугольника с тем же основанием и высотой?",
+      "options": [
+        "12 cm²",
+        "24 cm²",
+        "48 cm²"
+      ],
+      "answer": 0,
+      "explanation": "8 × 3 ÷ 2 = 12 cm².",
+      "explanation_ru": "8 × 3 ÷ 2 = 12 см²."
+    },
+    {
+      "prompt": "Um triângulo tem base 6 cm e altura 4 cm. Que retângulo tem área igual?",
+      "prompt_ru": "У треугольника основание 6 см и высота 4 см. Какой прямоугольник равновелик ему?",
+      "options": [
+        "6 cm × 4 cm",
+        "6 cm × 2 cm",
+        "3 cm × 2 cm"
+      ],
+      "answer": 1,
+      "explanation": "As duas áreas são 12 cm².",
+      "explanation_ru": "Обе площади равны 12 см²."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/areas-de-paralelogramos-e-triangulos-36.svg",
+    "alt": "A parte triangular do lado esquerdo do paralelogramo pode ser transladada para a direita para completar um retângulo da mesma base e altura.",
+    "alt_ru": "Треугольник слева у параллелограмма можно перенести направо и получить прямоугольник с тем же основанием и высотой."
+  }
+}

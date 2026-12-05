@@ -1,0 +1,105 @@
+{
+  "id": "MAT5.04.05",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Do inquérito ao póster digital",
+  "intro": "Prepara um póster sobre a deslocação para a escola. Faz uma pergunta fechada, recolhe respostas anónimas e constrói uma tabela. Escolhe um gráfico que ajude o leitor a ver a resposta. Os números do inquérito de exemplo descrevem apenas os 20 alunos observados, naquele dia. Uma conclusão clara indica o grupo, o resultado e uma pergunta para explorar depois.",
+  "intro_ru": "Подготовь плакат о дороге до школы. Задай вопрос с вариантами ответов, собери анонимные ответы и составь таблицу. Выбери диаграмму, на которой заметен результат. Данные примера описывают только 20 опрошенных учеников в тот день. Укажи группу, вывод и вопрос для следующего исследования.",
+  "vocabulary": [
+    {
+      "id": "mat5-30-termo-1",
+      "pt": "póster digital",
+      "ru": "цифровой плакат",
+      "explanation_pt": "Apresentação breve que junta a pergunta, os dados, um gráfico e a conclusão de um estudo.",
+      "explanation_ru": "Короткое представление исследования с вопросом, данными, диаграммой и выводом."
+    },
+    {
+      "id": "fonte-dados-grafico",
+      "pt": "fonte dos dados",
+      "ru": "источник данных",
+      "explanation_pt": "Indicação de onde vieram os dados usados num gráfico ou numa tabela.",
+      "explanation_ru": "Указание, откуда взяты данные для графика или таблицы."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual conclusão é sustentada pelo inquérito de 20 respostas?",
+      "prompt_ru": "Какой вывод подтверждают данные 20 ответов?",
+      "options": [
+        "Todos os alunos do país vão a pé.",
+        "Nesse dia, 8 dos 20 alunos inquiridos foram a pé.",
+        "Ninguém irá de bicicleta amanhã."
+      ],
+      "answer": 1,
+      "explanation": "A frase identifica o grupo, o período e a contagem observada.",
+      "explanation_ru": "Фраза называет группу, период и число наблюдений.",
+      "options_ru": [
+        "Все ученики страны ходят пешком.",
+        "В тот день 8 из 20 опрошенных пришли пешком.",
+        "Завтра никто не поедет на велосипеде."
+      ]
+    },
+    {
+      "prompt": "Que informação permite perceber de onde vieram os números?",
+      "prompt_ru": "Какая информация позволяет понять, откуда взялись числа?",
+      "options": [
+        "A cor do fundo",
+        "A fonte e a data da recolha",
+        "O tamanho do título"
+      ],
+      "answer": 1,
+      "explanation": "A fonte e a data tornam o resultado verificável.",
+      "explanation_ru": "Источник и дата помогают проверить результат.",
+      "options_ru": [
+        "Цвет фона",
+        "Источник и дата сбора",
+        "Размер заголовка"
+      ]
+    },
+    {
+      "prompt": "Que pergunta vale a pena investigar depois?",
+      "prompt_ru": "Какой вопрос стоит исследовать дальше?",
+      "options": [
+        "O padrão mantém-se quando chove?",
+        "A tabela tem um título?",
+        "Qual é a cor da letra?"
+      ],
+      "answer": 0,
+      "explanation": "Repetir o inquérito num dia de chuva permite comparar situações.",
+      "explanation_ru": "Можно повторить опрос в дождливый день и сравнить результаты.",
+      "options_ru": [
+        "Сохраняется ли распределение в дождливый день?",
+        "Есть ли у таблицы заголовок?",
+        "Какого цвета буквы?"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Faz e apresenta um pequeno estudo",
+    "title_ru": "Проведи и представь мини-исследование",
+    "steps": [
+      {
+        "pt": "Escolhe uma pergunta sobre os meios de transporte. Recolhe respostas anónimas de 5 a 10 voluntários, regista quando e como recolheste os dados.",
+        "ru": "Выбери вопрос о способах передвижения. Собери анонимные ответы 5–10 добровольцев и запиши, когда и как ты это сделал."
+      },
+      {
+        "pt": "Constrói uma tabela e um gráfico, e prepara um póster digital com título, fonte e conclusão. Apresenta-o em dois minutos. Confere as tuas contas com os dados do exemplo: 8, 6, 4 e 2.",
+        "ru": "Составь таблицу, построй диаграмму и подготовь цифровой плакат с заголовком, источником и выводом. Представь его за две минуты. Для проверки способа подсчёта используй данные примера: 8, 6, 4 и 2."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Respostas no exemplo",
+        "label_ru": "Число ответов в примере",
+        "value": 20
+      },
+      {
+        "label": "Percentagem da categoria com 2 respostas",
+        "label_ru": "Процент категории с 2 ответами",
+        "value": 10
+      }
+    ],
+    "answer": "O exemplo tem 20 respostas e a menor categoria representa 2 ÷ 20 = 10%.",
+    "answer_ru": "В примере 20 ответов, а самая маленькая категория составляет 2 ÷ 20 = 10%."
+  }
+}

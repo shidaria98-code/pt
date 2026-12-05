@@ -2168,3 +2168,418 @@ MATH_LESSONS.push({
   "slug": "revisao-final-35",
   "title": "Revisão final"
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "perguntas-recolha-e-frequencias-26",
+    "title": "Perguntas, recolha e tabelas de frequências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=50",
+      "target": "Formular perguntas estatísticas, selecionar métodos de recolha e calcular frequências."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "graficos-circulares-e-de-barras-27",
+    "title": "Gráficos circulares e de barras",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=52",
+      "target": "Representar frequências relativas em gráficos circulares e de barras."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "barras-justapostas-e-leitura-critica-28",
+    "title": "Barras justapostas e leitura crítica",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=53",
+      "target": "Construir gráficos de barras justapostas e avaliar escalas e conclusões."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "media-moda-e-conclusoes-29",
+    "title": "Média, moda e conclusões",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=55",
+      "target": "Calcular e interpretar a média, escolher medidas e retirar conclusões."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "poster-de-um-estudo-estatistico-30",
+    "title": "Do inquérito ao póster digital",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=57",
+      "target": "Organizar um estudo e comunicar dados e conclusões num póster."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "linha-de-probabilidade-31",
+    "title": "Probabilidade: da frequência à estimativa",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=58",
+      "target": "Estimar e interpretar probabilidades numa escala de 0% a 100%."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "retas-semirretas-e-segmentos-32",
+    "title": "Retas, semirretas e segmentos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=60",
+      "target": "Distinguir representações e identificar posições relativas de retas."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "medir-e-construir-angulos-33",
+    "title": "Medir, estimar e construir ângulos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=61",
+      "target": "Estimar, medir e construir ângulos com transferidor."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "classificar-e-construir-triangulos-34",
+    "title": "Classificar e construir triângulos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=61",
+      "target": "Classificar triângulos e verificar quando três comprimentos permitem construí-los."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "congruencia-de-triangulos-35",
+    "title": "Congruência de triângulos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=62",
+      "target": "Aplicar critérios de congruência e identificar os elementos correspondentes."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "areas-de-paralelogramos-e-triangulos-36",
+    "title": "Áreas: figuras equivalentes, paralelogramos e triângulos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=63",
+      "target": "Justificar as fórmulas das áreas e distinguir a altura do lado inclinado."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "poliedros-prismas-e-cubos-37",
+    "title": "Poliedros, prismas e cubos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=63",
+      "target": "Identificar faces, arestas e vértices e relacionar classes de prismas."
+    }
+  },
+  {
+    "year": "5",
+    "subject": "matematica",
+    "slug": "planificacoes-de-poliedros-38",
+    "title": "Planificações de poliedros",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_matematica.pdf#page=64",
+      "target": "Reconhecer, testar e construir planificações de poliedros."
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat5-26-termo-1": {
+    "pt": "pergunta estatística",
+    "ru": "статистический вопрос",
+    "explanation_pt": "Pergunta cuja resposta exige recolher e analisar dados que podem variar.",
+    "explanation_ru": "Вопрос, для ответа на который нужно собрать и изучить данные."
+  },
+  "mat5-26-termo-2": {
+    "pt": "frequência absoluta",
+    "ru": "абсолютная частота",
+    "explanation_pt": "Número de vezes que uma categoria ou valor aparece.",
+    "explanation_ru": "Сколько раз встречается значение или категория."
+  },
+  "mat5-26-termo-3": {
+    "pt": "frequência relativa",
+    "ru": "относительная частота",
+    "explanation_pt": "Frequência absoluta dividida pelo total de observações.",
+    "explanation_ru": "Число наблюдений категории, делённое на общее число наблюдений."
+  },
+  "mat5-27-termo-1": {
+    "pt": "gráfico circular",
+    "ru": "круговая диаграмма",
+    "explanation_pt": "Gráfico em que os setores representam partes de um total.",
+    "explanation_ru": "Диаграмма, на которой секторы показывают доли целого."
+  },
+  "mat5-27-termo-2": {
+    "pt": "escala vertical",
+    "ru": "шкала вертикальной оси",
+    "explanation_pt": "Marcas que indicam os valores no eixo vertical.",
+    "explanation_ru": "Отметки, показывающие значения на вертикальной оси."
+  },
+  "mat5-28-termo-1": {
+    "pt": "barras justapostas",
+    "ru": "сгруппированные столбцы",
+    "explanation_pt": "Barras lado a lado para comparar grupos na mesma categoria.",
+    "explanation_ru": "Столбцы рядом друг с другом для сравнения групп в одной категории."
+  },
+  "mat5-28-termo-2": {
+    "pt": "ponto percentual",
+    "ru": "процентный пункт",
+    "explanation_pt": "Unidade usada para indicar a diferença entre duas percentagens.",
+    "explanation_ru": "Единица разницы между двумя процентами."
+  },
+  "mat5-29-termo-1": {
+    "pt": "média aritmética",
+    "ru": "среднее арифметическое",
+    "explanation_pt": "Soma dos valores dividida pelo número de valores.",
+    "explanation_ru": "Сумма значений, делённая на их количество."
+  },
+  "mat5-29-termo-2": {
+    "pt": "moda estatística",
+    "ru": "мода",
+    "explanation_pt": "Valor ou categoria que aparece com maior frequência.",
+    "explanation_ru": "Значение или категория, которые встречаются чаще всего."
+  },
+  "mat5-30-termo-1": {
+    "pt": "póster digital",
+    "ru": "цифровой плакат",
+    "explanation_pt": "Apresentação breve que junta a pergunta, os dados, um gráfico e a conclusão de um estudo.",
+    "explanation_ru": "Короткое представление исследования с вопросом, данными, диаграммой и выводом."
+  },
+  "mat5-31-termo-1": {
+    "pt": "estimativa de probabilidade",
+    "ru": "оценка вероятности",
+    "explanation_pt": "Valor aproximado que indica quão provável é um acontecimento.",
+    "explanation_ru": "Приблизительное число, показывающее, насколько вероятно событие."
+  },
+  "mat5-31-termo-2": {
+    "pt": "escala de probabilidade",
+    "ru": "шкала вероятности",
+    "explanation_pt": "Escala de 0% (impossível) a 100% (certo), com 50% a meio.",
+    "explanation_ru": "Шкала от 0% для невозможного события до 100% для достоверного. 50% находится посередине."
+  },
+  "mat5-32-termo-1": {
+    "pt": "reta",
+    "ru": "прямая",
+    "explanation_pt": "Linha que se prolonga sem fim nos dois sentidos.",
+    "explanation_ru": "Линия, бесконечная в обоих направлениях."
+  },
+  "mat5-32-termo-2": {
+    "pt": "semirreta",
+    "ru": "луч",
+    "explanation_pt": "Parte de uma reta com origem e sem fim num sentido.",
+    "explanation_ru": "Часть прямой с начальной точкой, продолжающаяся бесконечно в одном направлении."
+  },
+  "mat5-32-termo-3": {
+    "pt": "retas perpendiculares",
+    "ru": "перпендикулярные прямые",
+    "explanation_pt": "Retas que se cruzam formando ângulos de 90°.",
+    "explanation_ru": "Прямые, пересекающиеся под углом 90°."
+  },
+  "mat5-33-termo-1": {
+    "pt": "transferidor",
+    "ru": "транспортир",
+    "explanation_pt": "Instrumento para medir ou construir ângulos em graus.",
+    "explanation_ru": "Инструмент для измерения и построения углов в градусах."
+  },
+  "mat5-33-termo-2": {
+    "pt": "grau de angulo",
+    "ru": "градус",
+    "explanation_pt": "Unidade de amplitude angular. Uma volta completa tem 360 graus.",
+    "explanation_ru": "Единица величины угла. В полном обороте 360 градусов."
+  },
+  "mat5-34-termo-1": {
+    "pt": "triângulo isósceles",
+    "ru": "равнобедренный треугольник",
+    "explanation_pt": "Triângulo com pelo menos dois lados de igual comprimento.",
+    "explanation_ru": "Треугольник, у которого как минимум две стороны равны."
+  },
+  "mat5-34-termo-2": {
+    "pt": "desigualdade triangular",
+    "ru": "неравенство треугольника",
+    "explanation_pt": "O comprimento do maior lado tem de ser menor do que a soma dos outros dois.",
+    "explanation_ru": "Длина самой длинной стороны должна быть меньше суммы двух других."
+  },
+  "mat5-35-termo-1": {
+    "pt": "triângulos congruentes",
+    "ru": "равные треугольники",
+    "explanation_pt": "Triângulos que se sobrepõem exatamente, mesmo que seja preciso rodar ou virar um deles.",
+    "explanation_ru": "Треугольники, которые можно точно совместить перемещением, поворотом или отражением."
+  },
+  "mat5-35-termo-2": {
+    "pt": "ângulo compreendido",
+    "ru": "угол между сторонами",
+    "explanation_pt": "Ângulo formado pelos dois lados indicados.",
+    "explanation_ru": "Угол, который образуют две указанные стороны."
+  },
+  "mat5-36-termo-1": {
+    "pt": "figuras equivalentes em área",
+    "ru": "равновеликие фигуры",
+    "explanation_pt": "Figuras que têm a mesma área, mesmo que tenham formas diferentes.",
+    "explanation_ru": "Фигуры одинаковой площади, даже если их формы различаются."
+  },
+  "mat5-36-termo-2": {
+    "pt": "altura relativa à base",
+    "ru": "высота к основанию",
+    "explanation_pt": "Distância perpendicular entre a base e o vértice ou lado oposto.",
+    "explanation_ru": "Расстояние по перпендикуляру от основания до противоположной вершины или стороны."
+  },
+  "mat5-37-termo-1": {
+    "pt": "poliedro",
+    "ru": "многогранник",
+    "explanation_pt": "Sólido limitado por faces poligonais.",
+    "explanation_ru": "Тело, ограниченное гранями-многоугольниками."
+  },
+  "mat5-37-termo-2": {
+    "pt": "prisma",
+    "ru": "призма",
+    "explanation_pt": "Poliedro com duas bases poligonais iguais e paralelas, ligadas por faces laterais.",
+    "explanation_ru": "Многогранник с двумя равными параллельными основаниями и соединяющими их боковыми гранями."
+  },
+  "mat5-37-termo-3": {
+    "pt": "aresta de poliedro",
+    "ru": "ребро многогранника",
+    "explanation_pt": "Segmento comum a duas faces de um poliedro.",
+    "explanation_ru": "Отрезок, общий для двух граней многогранника."
+  },
+  "mat5-38-termo-1": {
+    "pt": "planificação de poliedro",
+    "ru": "развёртка многогранника",
+    "explanation_pt": "Disposição plana das faces que permite montar o sólido por dobragem.",
+    "explanation_ru": "Плоское расположение граней, которое складывается в многогранник."
+  },
+  "mat5-38-termo-2": {
+    "pt": "faces opostas",
+    "ru": "противоположные грани",
+    "explanation_pt": "No cubo, pares de faces paralelas que não partilham arestas."
+  },
+  "mat5-38-termo-3": {
+    "pt": "У куба это параллельные грани без общего ребра."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT5.04.01": {
+    "title": "Perguntas, recolha e tabelas de frequências",
+    "url": "#aula/5/matematica/perguntas-recolha-e-frequencias-26",
+    "terms": [
+      "mat5-26-termo-1",
+      "mat5-26-termo-2",
+      "mat5-26-termo-3"
+    ]
+  },
+  "MAT5.04.02": {
+    "title": "Gráficos circulares e de barras",
+    "url": "#aula/5/matematica/graficos-circulares-e-de-barras-27",
+    "terms": [
+      "mat5-27-termo-1",
+      "mat5-27-termo-2"
+    ]
+  },
+  "MAT5.04.03": {
+    "title": "Barras justapostas e leitura crítica",
+    "url": "#aula/5/matematica/barras-justapostas-e-leitura-critica-28",
+    "terms": [
+      "mat5-28-termo-1",
+      "mat5-28-termo-2"
+    ]
+  },
+  "MAT5.04.04": {
+    "title": "Média, moda e conclusões",
+    "url": "#aula/5/matematica/media-moda-e-conclusoes-29",
+    "terms": [
+      "mat5-29-termo-1",
+      "mat5-29-termo-2"
+    ]
+  },
+  "MAT5.04.05": {
+    "title": "Do inquérito ao póster digital",
+    "url": "#aula/5/matematica/poster-de-um-estudo-estatistico-30",
+    "terms": [
+      "mat5-30-termo-1",
+      "fonte-dados-grafico"
+    ]
+  },
+  "MAT5.05.01": {
+    "title": "Probabilidade: da frequência à estimativa",
+    "url": "#aula/5/matematica/linha-de-probabilidade-31",
+    "terms": [
+      "mat5-31-termo-1",
+      "mat5-31-termo-2"
+    ]
+  },
+  "MAT5.06.01": {
+    "title": "Retas, semirretas e segmentos",
+    "url": "#aula/5/matematica/retas-semirretas-e-segmentos-32",
+    "terms": [
+      "mat5-32-termo-1",
+      "mat5-32-termo-2",
+      "mat5-32-termo-3"
+    ]
+  },
+  "MAT5.06.02": {
+    "title": "Medir, estimar e construir ângulos",
+    "url": "#aula/5/matematica/medir-e-construir-angulos-33",
+    "terms": [
+      "mat5-33-termo-1",
+      "mat5-33-termo-2"
+    ]
+  },
+  "MAT5.06.03": {
+    "title": "Classificar e construir triângulos",
+    "url": "#aula/5/matematica/classificar-e-construir-triangulos-34",
+    "terms": [
+      "mat5-34-termo-1",
+      "mat5-34-termo-2"
+    ]
+  },
+  "MAT5.06.04": {
+    "title": "Congruência de triângulos",
+    "url": "#aula/5/matematica/congruencia-de-triangulos-35",
+    "terms": [
+      "mat5-35-termo-1",
+      "mat5-35-termo-2"
+    ]
+  },
+  "MAT5.06.05": {
+    "title": "Áreas: figuras equivalentes, paralelogramos e triângulos",
+    "url": "#aula/5/matematica/areas-de-paralelogramos-e-triangulos-36",
+    "terms": [
+      "mat5-36-termo-1",
+      "mat5-36-termo-2"
+    ]
+  },
+  "MAT5.06.06": {
+    "title": "Poliedros, prismas e cubos",
+    "url": "#aula/5/matematica/poliedros-prismas-e-cubos-37",
+    "terms": [
+      "mat5-37-termo-1",
+      "mat5-37-termo-2",
+      "mat5-37-termo-3"
+    ]
+  },
+  "MAT5.06.07": {
+    "title": "Planificações de poliedros",
+    "url": "#aula/5/matematica/planificacoes-de-poliedros-38",
+    "terms": [
+      "mat5-38-termo-1",
+      "mat5-38-termo-2",
+      "mat5-38-termo-3"
+    ]
+  }
+});

@@ -1,0 +1,96 @@
+{
+  "id": "MAT5.04.02",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Gráficos circulares e de barras",
+  "intro": "No inquérito dos percursos, as percentagens foram 40%, 30%, 20% e 10%. No gráfico circular, os setores ocupam essas partes de 360°: 144°, 108°, 72° e 36°. No gráfico de barras, cada categoria tem uma barra separada cuja altura é a percentagem. Usa zero como base, intervalos iguais na escala, título e fonte. Uma legenda ajuda quando a cor distingue categorias.",
+  "intro_ru": "В опросе о пути до школы доли равны 40%, 30%, 20% и 10%. На круговой диаграмме это секторы в 144°, 108°, 72° и 36°. На столбчатой диаграмме высота отдельного столбца показывает процент. Начинай шкалу с нуля, делай равные деления, укажи заголовок и источник. Если категории различаются цветом, добавь легенду.",
+  "vocabulary": [
+    {
+      "id": "mat5-27-termo-1",
+      "pt": "gráfico circular",
+      "ru": "круговая диаграмма",
+      "explanation_pt": "Gráfico em que os setores representam partes de um total.",
+      "explanation_ru": "Диаграмма, на которой секторы показывают доли целого."
+    },
+    {
+      "id": "mat5-27-termo-2",
+      "pt": "escala vertical",
+      "ru": "шкала вертикальной оси",
+      "explanation_pt": "Marcas que indicam os valores no eixo vertical.",
+      "explanation_ru": "Отметки, показывающие значения на вертикальной оси."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que ângulo corresponde a 10%?",
+      "prompt_ru": "Какой угол соответствует 10%?",
+      "options": [
+        "10°",
+        "36°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "0,10 × 360° = 36°.",
+      "explanation_ru": "0,10 × 360° = 36°."
+    },
+    {
+      "prompt": "Qual é a diferença entre as barras de 40% e 30%?",
+      "prompt_ru": "Какова разница между столбцами 40% и 30%?",
+      "options": [
+        "10 pontos percentuais",
+        "30 pontos percentuais",
+        "70 pontos percentuais"
+      ],
+      "answer": 0,
+      "explanation": "40% − 30% são 10 pontos percentuais.",
+      "explanation_ru": "40% − 30% = 10 процентных пунктов.",
+      "options_ru": [
+        "10 процентных пунктов",
+        "30 процентных пунктов",
+        "70 процентных пунктов"
+      ]
+    },
+    {
+      "prompt": "Que soma devem ter todos os setores?",
+      "prompt_ru": "Какова сумма углов всех секторов?",
+      "options": [
+        "90°",
+        "180°",
+        "360°"
+      ],
+      "answer": 2,
+      "explanation": "Os setores preenchem uma volta completa.",
+      "explanation_ru": "Секторы заполняют полный круг."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/graficos-circulares-e-de-barras-27.svg",
+    "alt": "Gráfico circular dos meios de transporte: a pé 40%, autocarro 30%, carro 20%, bicicleta 10%.",
+    "alt_ru": "Круговая диаграмма: пешком 40%, автобус 30%, машина 20%, велосипед 10%."
+  },
+  "practice": {
+    "title": "Constrói dois gráficos",
+    "title_ru": "Построй две диаграммы",
+    "steps": [
+      {
+        "pt": "Usa as quatro categorias do inquérito. Num círculo, marca os ângulos com o transferidor. Num gráfico de barras, usa uma escala que vá de 0% a 50%. Escreve título e fonte nos dois.",
+        "ru": "Используй четыре категории опроса. На круге отложи углы транспортиром. Для столбцов используй шкалу от 0% до 50%. Укажи заголовок и источник на обеих диаграммах."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Setor de autocarro (°)",
+        "label_ru": "Угол сектора «автобус» (°)",
+        "value": 108
+      },
+      {
+        "label": "Barra de carro (%)",
+        "label_ru": "Высота столбца «машина» (%)",
+        "value": 20
+      }
+    ],
+    "answer": "Autocarro: 30% × 360° = 108°. Carro: 4 ÷ 20 = 20%.",
+    "answer_ru": "Автобус: 30% × 360° = 108°. Машина: 4 ÷ 20 = 20%."
+  }
+}

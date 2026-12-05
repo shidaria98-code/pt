@@ -1,0 +1,99 @@
+{
+  "id": "MAT5.06.07",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Planificações de poliedros",
+  "intro": "Uma planificação mantém as faces ligadas por arestas que funcionam como dobras. Para fazer um cubo, desenha quatro quadrados em fila e acrescenta um quadrado acima e outro abaixo do segundo. Recorta e dobra. Os quatro da fila formam a faixa lateral; os dois acrescentados fecham o cubo. Podes mudar de lugar um dos quadrados que fecha o cubo e testar outra planificação. Se duas faces se sobrepuserem ou ficar uma abertura, a disposição não fecha o sólido.",
+  "intro_ru": "На развёртке грани соединены рёбрами, по которым их сгибают. Для куба нарисуй четыре квадрата в ряд и добавь по одному сверху и снизу второго квадрата. Вырежи и сложи. Четыре квадрата ряда образуют боковую полосу, а два добавленных закрывают куб. Переставь один добавленный квадрат и проверь другую развёртку. Если грани наложились или осталась щель, расположение не подходит.",
+  "vocabulary": [
+    {
+      "id": "mat5-38-termo-1",
+      "pt": "planificação de poliedro",
+      "ru": "развёртка многогранника",
+      "explanation_pt": "Disposição plana das faces que permite montar o sólido por dobragem.",
+      "explanation_ru": "Плоское расположение граней, которое складывается в многогранник."
+    },
+    {
+      "id": "mat5-38-termo-2",
+      "pt": "faces opostas",
+      "ru": "противоположные грани",
+      "explanation_pt": "No cubo, pares de faces paralelas que não partilham arestas."
+    },
+    {
+      "id": "mat5-38-termo-3",
+      "pt": "У куба это параллельные грани без общего ребра."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantas faces deve ter uma planificação de um cubo?",
+      "prompt_ru": "Сколько граней должно быть у развёртки куба?",
+      "options": [
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Um cubo tem seis faces quadradas.",
+      "explanation_ru": "У куба шесть квадратных граней."
+    },
+    {
+      "prompt": "Na planificação descrita, que relação têm as duas faces acrescentadas depois de dobrar?",
+      "prompt_ru": "Как расположены две добавленные грани после сгибания описанной развёртки?",
+      "options": [
+        "São opostas.",
+        "Ficam sobrepostas.",
+        "Formam uma única face."
+      ],
+      "answer": 0,
+      "explanation": "São as duas tampas do cubo e ficam em lados opostos.",
+      "explanation_ru": "Они закрывают куб с противоположных сторон.",
+      "options_ru": [
+        "Они противоположные.",
+        "Они накладываются.",
+        "Они образуют одну грань."
+      ]
+    },
+    {
+      "prompt": "Se duas faces ocupam o mesmo lugar depois de dobrar, o que concluis?",
+      "prompt_ru": "Какой вывод сделать, если после сгибания две грани накладываются?",
+      "options": [
+        "O cubo está completo.",
+        "Basta mudar a cor das faces.",
+        "A disposição não é uma planificação do cubo."
+      ],
+      "answer": 2,
+      "explanation": "A sobreposição deixa outra posição de face por preencher.",
+      "explanation_ru": "Из-за наложения место другой грани остаётся пустым.",
+      "options_ru": [
+        "Куб собран.",
+        "Достаточно поменять цвет граней.",
+        "Расположение не является развёрткой куба."
+      ]
+    }
+  ],
+  "figure": {
+    "image": "assets/math/planificacoes-de-poliedros-38.svg",
+    "alt": "Planificação de cubo: quatro quadrados em fila e um quadrado em cada lado do segundo, acima e abaixo.",
+    "alt_ru": "Развёртка куба: четыре квадрата в ряд, ещё один над вторым и один под вторым."
+  },
+  "practice": {
+    "title": "Dobra e testa duas planificações",
+    "title_ru": "Сложи и проверь две развёртки",
+    "steps": [
+      {
+        "pt": "Copia a planificação, recorta e dobra. Numa segunda versão, passa o quadrado de cima para cima do terceiro quadrado da fila. Volta a dobrar. Observa que as duas versões fecham o cubo.",
+        "ru": "Перенеси развёртку на бумагу, вырежи и сложи. Во второй версии переставь верхний квадрат над третьим квадратом ряда. Сложи снова. Обе версии образуют куб."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Faces em cada versão",
+        "label_ru": "Граней в каждой версии",
+        "value": 6
+      }
+    ],
+    "answer": "As quatro faces da fila fecham a faixa lateral. As restantes fecham lados opostos em ambas as versões.",
+    "answer_ru": "Четыре грани ряда образуют боковую полосу, две оставшиеся закрывают противоположные стороны в обеих версиях."
+  }
+}

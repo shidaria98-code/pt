@@ -1,0 +1,79 @@
+{
+  "id": "MAT5.06.06",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Poliedros, prismas e cubos",
+  "intro": "Um prisma de base com n lados tem duas bases, n faces laterais, 2n vértices e 3n arestas. Num prisma reto, as faces laterais são retângulos e são perpendiculares às bases. Um paralelepípedo retângulo é um prisma reto com bases retangulares; um cubo é um caso particular com seis faces quadradas. No cubo, as faces opostas são paralelas e as faces vizinhas são perpendiculares.",
+  "intro_ru": "У призмы с n-угольным основанием два основания, n боковых граней, 2n вершин и 3n рёбер. У прямой призмы боковые грани — прямоугольники, перпендикулярные основаниям. Прямоугольный параллелепипед — прямая призма с прямоугольными основаниями. Куб — её частный случай с шестью квадратными гранями. Противоположные грани куба параллельны, соседние — перпендикулярны.",
+  "vocabulary": [
+    {
+      "id": "mat5-37-termo-1",
+      "pt": "poliedro",
+      "ru": "многогранник",
+      "explanation_pt": "Sólido limitado por faces poligonais.",
+      "explanation_ru": "Тело, ограниченное гранями-многоугольниками."
+    },
+    {
+      "id": "mat5-37-termo-2",
+      "pt": "prisma",
+      "ru": "призма",
+      "explanation_pt": "Poliedro com duas bases poligonais iguais e paralelas, ligadas por faces laterais.",
+      "explanation_ru": "Многогранник с двумя равными параллельными основаниями и соединяющими их боковыми гранями."
+    },
+    {
+      "id": "mat5-37-termo-3",
+      "pt": "aresta de poliedro",
+      "ru": "ребро многогранника",
+      "explanation_pt": "Segmento comum a duas faces de um poliedro.",
+      "explanation_ru": "Отрезок, общий для двух граней многогранника."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantas arestas tem um prisma pentagonal?",
+      "prompt_ru": "Сколько рёбер у пятиугольной призмы?",
+      "options": [
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "São 5 + 5 nas bases e 5 laterais.",
+      "explanation_ru": "По 5 рёбер в двух основаниях и ещё 5 боковых."
+    },
+    {
+      "prompt": "Que relação têm as faces opostas de um cubo?",
+      "prompt_ru": "Как расположены противоположные грани куба?",
+      "options": [
+        "São paralelas.",
+        "São perpendiculares.",
+        "Têm uma aresta em comum."
+      ],
+      "answer": 0,
+      "explanation": "Estão em planos paralelos.",
+      "explanation_ru": "Они лежат в параллельных плоскостях.",
+      "options_ru": [
+        "Они параллельны.",
+        "Они перпендикулярны.",
+        "У них есть общее ребро."
+      ]
+    },
+    {
+      "prompt": "Qual afirmação está correta?",
+      "prompt_ru": "Какое утверждение верно?",
+      "options": [
+        "Todo o prisma reto é um cubo.",
+        "Todo o paralelepípedo retângulo é um cubo.",
+        "Todo o cubo é um prisma reto."
+      ],
+      "answer": 2,
+      "explanation": "O cubo tem bases quadradas paralelas e as faces laterais são perpendiculares às bases.",
+      "explanation_ru": "У куба параллельные квадратные основания, а боковые грани перпендикулярны основаниям.",
+      "options_ru": [
+        "Любая прямая призма — куб.",
+        "Любой прямоугольный параллелепипед — куб.",
+        "Любой куб — прямая призма."
+      ]
+    }
+  ]
+}

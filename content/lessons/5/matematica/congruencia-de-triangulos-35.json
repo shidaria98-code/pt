@@ -1,0 +1,91 @@
+{
+  "id": "MAT5.06.04",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Congruência de triângulos",
+  "intro": "Triângulos congruentes coincidem ao sobrepô-los. Basta comparar três lados correspondentes (LLL); dois lados e o ângulo entre eles (LAL); ou um lado e os dois ângulos junto dele (ALA). Para construir pelo critério LAL, traça um lado, marca num extremo o ângulo dado, mede o segundo lado sobre o novo raio e liga os vértices. Ter os mesmos três ângulos deixa o tamanho em aberto.",
+  "intro_ru": "Равные треугольники точно совмещаются. Достаточно сравнить три соответствующие стороны (LLL), две стороны и угол между ними (LAL) или одну сторону и два прилежащих к ней угла (ALA). Для построения по LAL начерти сторону, отложи от её конца нужный угол, отмерь на луче вторую сторону и соедини вершины. По трём углам размер определить нельзя.",
+  "vocabulary": [
+    {
+      "id": "mat5-35-termo-1",
+      "pt": "triângulos congruentes",
+      "ru": "равные треугольники",
+      "explanation_pt": "Triângulos que se sobrepõem exatamente, mesmo que seja preciso rodar ou virar um deles.",
+      "explanation_ru": "Треугольники, которые можно точно совместить перемещением, поворотом или отражением."
+    },
+    {
+      "id": "mat5-35-termo-2",
+      "pt": "ângulo compreendido",
+      "ru": "угол между сторонами",
+      "explanation_pt": "Ângulo formado pelos dois lados indicados.",
+      "explanation_ru": "Угол, который образуют две указанные стороны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Dois triângulos têm lados correspondentes 4, 5 e 6 cm. Qual é o critério?",
+      "prompt_ru": "У двух треугольников соответствующие стороны 4, 5 и 6 см. Какой признак применим?",
+      "options": [
+        "ALA",
+        "LAL",
+        "LLL"
+      ],
+      "answer": 2,
+      "explanation": "Conhecemos os três lados de cada triângulo.",
+      "explanation_ru": "Известны три стороны каждого треугольника."
+    },
+    {
+      "prompt": "Que dados permitem aplicar LAL?",
+      "prompt_ru": "Какие данные позволяют применить LAL?",
+      "options": [
+        "Dois lados e o ângulo entre eles",
+        "Três ângulos",
+        "Um lado e um ângulo"
+      ],
+      "answer": 0,
+      "explanation": "O ângulo tem de ficar entre os lados dados.",
+      "explanation_ru": "Угол должен лежать между указанными сторонами.",
+      "options_ru": [
+        "Две стороны и угол между ними",
+        "Три угла",
+        "Сторона и угол"
+      ]
+    },
+    {
+      "prompt": "Dois triângulos equiláteros de lados 3 cm e 6 cm são congruentes?",
+      "prompt_ru": "Равны ли два равносторонних треугольника со сторонами 3 и 6 см?",
+      "options": [
+        "Sim, os ângulos são iguais.",
+        "Não, os lados correspondentes têm comprimentos diferentes.",
+        "Sim, ambos têm três lados."
+      ],
+      "answer": 1,
+      "explanation": "Os ângulos iguais correspondem à mesma forma, mas os comprimentos são diferentes.",
+      "explanation_ru": "У треугольников одна форма, но разные размеры.",
+      "options_ru": [
+        "Да, углы равны.",
+        "Нет, длины соответствующих сторон различаются.",
+        "Да, у обоих три стороны."
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Testa o critério LAL",
+    "title_ru": "Проверь признак LAL",
+    "steps": [
+      {
+        "pt": "Com régua e transferidor, constrói dois triângulos com lados de 4 cm e 5 cm que formam entre si um ângulo de 90°. Recorta um e sobrepõe-no ao outro.",
+        "ru": "Линейкой и транспортиром построй два треугольника со сторонами 4 и 5 см и углом 90° между ними. Вырежи один и наложи на другой."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Ângulo entre os lados (°)",
+        "label_ru": "Угол между сторонами (°)",
+        "value": 90
+      }
+    ],
+    "answer": "Os triângulos coincidem por LAL: dois lados e o ângulo compreendido são iguais.",
+    "answer_ru": "Треугольники совпадают по LAL: равны две стороны и угол между ними."
+  }
+}
