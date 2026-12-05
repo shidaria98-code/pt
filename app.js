@@ -136,6 +136,10 @@ function renderLesson(lesson, area) {
   const previous = load("pt-progress", {})[lesson.id];
   area.innerHTML = `<p>${safe(lesson.intro)}</p>
     ${russian(lesson.intro_ru)}
+    ${lesson.figure ? `<figure style="max-width: 600px; margin: 1rem 0">
+      <img src="./${safe(lesson.figure.image)}" alt="${safe(lesson.figure.alt)}" width="600" height="382" style="width: 100%; height: auto; display: block">
+      ${russian(lesson.figure.alt_ru, "figcaption")}
+    </figure>` : ""}
     <h2>O meu vocabulário</h2>
     <dl>${lesson.vocabulary.map(word =>
       `<div class="term"><dt><a href="${wordHash(word.id)}"><strong>${safe(word.pt)}</strong></a> ${russian(word.ru, "span")}</dt>

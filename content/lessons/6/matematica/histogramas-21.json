@@ -1,0 +1,103 @@
+{
+  "id": "MAT6.04.05",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Histogramas: das classes aos retângulos",
+  "intro": "Retomamos os tempos de oito alunos. Marcamos no eixo horizontal os limites 5, 10, 15 e 20 minutos. Desenhamos um retângulo para cada intervalo. Como as classes têm todas 5 minutos de largura, podemos usar as frequências absolutas 2, 3 e 3 como alturas. Os retângulos tocam-se porque os intervalos são consecutivos. O gráfico permite comparar as contagens por intervalo. Para recuperar o tempo exato de cada aluno é preciso consultar os registos.",
+  "intro_ru": "Вернёмся к времени пути восьми учеников. На горизонтальной оси отметим границы 5, 10, 15 и 20 минут. Для каждого интервала рисуем прямоугольник. Ширина всех интервалов равна 5 минутам, поэтому высотой прямоугольников могут служить абсолютные частоты 2, 3 и 3. Прямоугольники соприкасаются, потому что интервалы идут подряд. По гистограмме можно сравнить частоты. Точное время каждого ученика нужно смотреть в исходных данных.",
+  "figure": {
+    "image": "assets/math/histogramas-21.svg",
+    "alt": "Tempos até à escola: [5, 10[ tem 2 alunos, [10, 15[ tem 3 e [15, 20[ tem 3.",
+    "alt_ru": "Время пути до школы: в интервале [5, 10[ два ученика, в [10, 15[ три, в [15, 20[ три."
+  },
+  "vocabulary": [
+    {
+      "id": "histograma",
+      "pt": "histograma",
+      "ru": "гистограмма",
+      "explanation_pt": "Gráfico que agrupa valores numéricos em intervalos. Com classes de igual largura, a altura de cada retângulo pode indicar a frequência da classe.",
+      "explanation_ru": "График, который группирует числа по интервалам. При одинаковой ширине интервалов высота каждого прямоугольника может показывать частоту."
+    },
+    {
+      "id": "classe-dados",
+      "pt": "classe de dados",
+      "ru": "интервал группировки",
+      "explanation_pt": "Intervalo que reúne valores para facilitar a leitura dos dados.",
+      "explanation_ru": "Промежуток, в который объединяют значения, чтобы данные было легче читать."
+    },
+    {
+      "id": "amplitude-classe",
+      "pt": "amplitude de uma classe",
+      "ru": "ширина интервала",
+      "explanation_pt": "Diferença entre o limite superior e o limite inferior de uma classe.",
+      "explanation_ru": "Разность между верхней и нижней границами интервала."
+    },
+    {
+      "id": "frequencia-absoluta-classe",
+      "pt": "frequência absoluta de uma classe",
+      "ru": "абсолютная частота интервала",
+      "explanation_pt": "Número de observações com valores que pertencem à classe.",
+      "explanation_ru": "Число наблюдений, значения которых попали в интервал."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantos alunos demoraram pelo menos 10 e menos de 15 minutos?",
+      "prompt_ru": "Сколько учеников добирались не менее 10, но меньше 15 минут?",
+      "options": [
+        "2",
+        "3",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "A altura do retângulo de [10, 15[ é 3.",
+      "explanation_ru": "Высота прямоугольника над интервалом [10, 15[ равна 3."
+    },
+    {
+      "prompt": "Qual é a contagem representada pelo histograma inteiro?",
+      "prompt_ru": "Сколько всего учеников представлено на гистограмме?",
+      "options": [
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Somamos as três frequências absolutas: 2 + 3 + 3 = 8.",
+      "explanation_ru": "Складываем три абсолютные частоты: 2 + 3 + 3 = 8."
+    },
+    {
+      "prompt": "Podemos concluir que algum aluno demorou exatamente 12 minutos?",
+      "prompt_ru": "Можно ли определить, что кто-то добирался ровно 12 минут?",
+      "options": [
+        "Não, sabemos apenas quantos tempos caem em cada intervalo.",
+        "Sim, pois 12 pertence ao intervalo [10, 15[.",
+        "Sim, porque o retângulo tem altura 3."
+      ],
+      "answer": 0,
+      "explanation": "O histograma agrupa os dados. O intervalo [10, 15[ contém vários valores possíveis.",
+      "explanation_ru": "Гистограмма объединяет данные в группы. В интервале [10, 15[ есть много возможных значений.",
+      "options_ru": [
+        "Нет, известно только количество результатов в каждом интервале.",
+        "Да, потому что 12 входит в интервал [10, 15[.",
+        "Да, потому что высота прямоугольника равна 3."
+      ]
+    },
+    {
+      "prompt": "Que gráfico escolherias para comparar as frequências dos intervalos de tempo de viagem?",
+      "prompt_ru": "Какой график подойдёт для сравнения частот интервалов времени пути?",
+      "options": [
+        "Gráfico de linha com os dias no eixo horizontal",
+        "Histograma com os intervalos no eixo horizontal",
+        "Gráfico de barras com os meios de transporte"
+      ],
+      "answer": 1,
+      "explanation": "O histograma mostra quantas medições pertencem a cada intervalo.",
+      "explanation_ru": "Гистограмма показывает, сколько измерений попало в каждый интервал.",
+      "options_ru": [
+        "Линейный график с днями на горизонтальной оси",
+        "Гистограмма с интервалами на горизонтальной оси",
+        "Столбчатая диаграмма с видами транспорта"
+      ]
+    }
+  ]
+}
