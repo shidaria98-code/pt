@@ -12,12 +12,7 @@ const SUBJECTS = [
   ["tic", "TIC"],
   ["emr", "Educação Moral e Religiosa (opcional)"]
 ];
-const LESSONS = [{
-  year: "5",
-  subject: "matematica",
-  slug: "fracoes-introducao",
-  title: "Frações: partes de um todo"
-}, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS];
+const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS];
 const YEARS = ["5", "6"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
@@ -143,7 +138,7 @@ function renderLesson(lesson, area) {
     ${russian(lesson.intro_ru)}
     <h2>O meu vocabulário</h2>
     <dl>${lesson.vocabulary.map(word =>
-      `<div class="term"><dt><strong>${safe(word.pt)}</strong> ${russian(word.ru, "span")}</dt>
+      `<div class="term"><dt><a href="${wordHash(word.id)}"><strong>${safe(word.pt)}</strong></a> ${russian(word.ru, "span")}</dt>
         <dd>${word.explanation_pt ? `<p>${safe(word.explanation_pt)}</p>` : ""}${russian(word.explanation_ru)}</dd></div>`
     ).join("")}</dl>
     <button class="primary" id="add-words" type="button">Guardar palavras no dicionário</button>

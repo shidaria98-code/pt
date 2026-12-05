@@ -1,0 +1,107 @@
+{
+  "id": "MAT5.01.03",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Comparar e ordenar frações",
+  "intro": "Com o mesmo denominador, compara os numeradores: 3/8 > 1/8, porque as partes têm a mesma medida. Com o mesmo numerador e a mesma unidade, compara o tamanho das partes: 2/3 > 2/5, porque um terço é maior do que um quinto. Se os dois termos forem diferentes, podes usar frações equivalentes com o mesmo denominador. Por exemplo, 1/2 = 3/6 e 2/3 = 4/6, logo 1/2 < 2/3. Também podes usar 1/2 como referência: 2/5 fica abaixo de 1/2 e 3/5 acima de 1/2.",
+  "intro_ru": "Если знаменатели одинаковые, сравни числители. При одинаковых положительных числителях больше дробь с меньшим знаменателем: её доли крупнее. Если оба числа разные, можно привести дроби к общему знаменателю или сравнить их с половиной.",
+  "vocabulary": [
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "metade",
+      "pt": "metade",
+      "ru": "половина",
+      "explanation_ru": "Одна из двух равных частей целого.",
+      "explanation_pt": "Uma das duas partes iguais de um todo."
+    },
+    {
+      "id": "numerador",
+      "pt": "numerador",
+      "ru": "числитель",
+      "explanation_ru": "Верхнее число дроби: сколько равных частей рассматриваем.",
+      "explanation_pt": "Número que fica por cima do traço da fração e indica quantas partes iguais consideramos."
+    },
+    {
+      "id": "denominador",
+      "pt": "denominador",
+      "ru": "знаменатель",
+      "explanation_ru": "Нижнее число дроби: на сколько равных частей разделено целое.",
+      "explanation_pt": "Número que fica por baixo do traço da fração e indica em quantas partes iguais dividimos a unidade."
+    },
+    {
+      "id": "denominador-comum",
+      "pt": "denominador comum",
+      "ru": "общий знаменатель",
+      "explanation_pt": "Denominador igual usado para escrever duas ou mais frações equivalentes às originais.",
+      "explanation_ru": "Одинаковый знаменатель, к которому приводят несколько дробей, сохраняя их значения."
+    },
+    {
+      "id": "ordem-crescente",
+      "pt": "ordem crescente",
+      "ru": "порядок возрастания",
+      "explanation_pt": "Ordem do menor para o maior.",
+      "explanation_ru": "Порядок от меньшего числа к большему."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que fração é maior: 2/7 ou 5/7?",
+      "prompt_ru": "Какая дробь больше: 2/7 или 5/7?",
+      "options": [
+        "5/7",
+        "2/7",
+        "São iguais"
+      ],
+      "answer": 0,
+      "explanation": "As partes têm a mesma medida e cinco partes são mais do que duas.",
+      "explanation_ru": "Доли одинакового размера, а пять таких долей больше двух.",
+      "options_ru": [
+        "5/7",
+        "2/7",
+        "Дроби равны"
+      ]
+    },
+    {
+      "prompt": "Que relação é verdadeira?",
+      "prompt_ru": "Какое сравнение верное?",
+      "options": [
+        "2/3 < 2/5",
+        "2/3 > 2/5",
+        "2/3 = 2/5"
+      ],
+      "answer": 1,
+      "explanation": "O número de partes é igual e um terço é maior do que um quinto.",
+      "explanation_ru": "Количество долей одинаковое, но треть больше пятой части."
+    },
+    {
+      "prompt": "Qual é a ordem crescente?",
+      "prompt_ru": "Какой порядок возрастания верный?",
+      "options": [
+        "3/4 < 1/2 < 1/4",
+        "1/2 < 1/4 < 3/4",
+        "1/4 < 1/2 < 3/4"
+      ],
+      "answer": 2,
+      "explanation": "1/2 equivale a 2/4 e 1 < 2 < 3.",
+      "explanation_ru": "Половина равна 2/4, а 1 < 2 < 3."
+    },
+    {
+      "prompt": "Qual fica abaixo de 1/2 e qual fica acima?",
+      "prompt_ru": "Какая дробь меньше половины, а какая больше?",
+      "options": [
+        "2/5 < 1/2 < 3/5",
+        "3/5 < 1/2 < 2/5",
+        "2/5 = 1/2 = 3/5"
+      ],
+      "answer": 0,
+      "explanation": "Em décimos, as frações são 4/10, 5/10 e 6/10.",
+      "explanation_ru": "В десятых это 4/10, 5/10 и 6/10."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "MAT5.01.02",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Frações equivalentes",
+  "intro": "Compara duas tiras de papel do mesmo comprimento. Numa, pinta 1 de 2 partes iguais. Na outra, pinta 2 de 4 partes iguais. A parte pintada tem o mesmo comprimento: 1/2 = 2/4. Para obter uma fração equivalente, multiplica o numerador e o denominador pelo mesmo número positivo. Também podes dividir ambos pelo mesmo divisor comum: 6/8 = 3/4, dividindo os dois por 2.",
+  "intro_ru": "Возьми две полоски одинаковой длины. Закрась 1 из 2 равных частей первой и 2 из 4 частей второй. Закрашенные участки равны. Чтобы получить равную дробь, можно умножить числитель и знаменатель на одно и то же положительное целое число или разделить их на общий делитель.",
+  "vocabulary": [
+    {
+      "id": "fracao",
+      "pt": "fração",
+      "ru": "дробь",
+      "explanation_ru": "Число, которое показывает часть целого, например 3/4.",
+      "explanation_pt": "Número que pode representar partes iguais de um todo. Por exemplo, 3/4 representa três quartos."
+    },
+    {
+      "id": "numerador",
+      "pt": "numerador",
+      "ru": "числитель",
+      "explanation_ru": "Верхнее число дроби: сколько равных частей рассматриваем.",
+      "explanation_pt": "Número que fica por cima do traço da fração e indica quantas partes iguais consideramos."
+    },
+    {
+      "id": "denominador",
+      "pt": "denominador",
+      "ru": "знаменатель",
+      "explanation_ru": "Нижнее число дроби: на сколько равных частей разделено целое.",
+      "explanation_pt": "Número que fica por baixo do traço da fração e indica em quantas partes iguais dividimos a unidade."
+    },
+    {
+      "id": "partes-iguais",
+      "pt": "partes iguais",
+      "ru": "равные части",
+      "explanation_ru": "Части одинакового размера; для плоской фигуры — одинаковой площади.",
+      "explanation_pt": "Partes com a mesma medida. Numa figura plana, têm a mesma área."
+    },
+    {
+      "id": "fracoes-equivalentes",
+      "pt": "frações equivalentes",
+      "ru": "равные дроби",
+      "explanation_pt": "Frações que representam o mesmo número.",
+      "explanation_ru": "Дроби с одинаковым значением, например 1/2 и 2/4."
+    },
+    {
+      "id": "simplificar-fracao",
+      "pt": "simplificar uma fração",
+      "ru": "сократить дробь",
+      "explanation_pt": "Dividir o numerador e o denominador pelo mesmo divisor comum maior do que 1.",
+      "explanation_ru": "Разделить числитель и знаменатель на одно и то же число больше 1 без остатка."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é equivalente a 1/2?",
+      "prompt_ru": "Какая дробь равна 1/2?",
+      "options": [
+        "1/4",
+        "2/4",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "Duas de quatro partes iguais ocupam metade da mesma unidade.",
+      "explanation_ru": "Две из четырёх равных частей составляют половину целого."
+    },
+    {
+      "prompt": "Multiplica os dois termos de 2/3 por 3. Qual é o resultado?",
+      "prompt_ru": "Умножь числитель и знаменатель дроби 2/3 на 3. Что получится?",
+      "options": [
+        "6/3",
+        "2/9",
+        "6/9"
+      ],
+      "answer": 2,
+      "explanation": "2 × 3 = 6 e 3 × 3 = 9.",
+      "explanation_ru": "2 × 3 = 6, а 3 × 3 = 9."
+    },
+    {
+      "prompt": "Simplifica 6/8 dividindo os dois termos por 2.",
+      "prompt_ru": "Сократи 6/8, разделив числитель и знаменатель на 2.",
+      "options": [
+        "3/4",
+        "3/8",
+        "6/4"
+      ],
+      "answer": 0,
+      "explanation": "6 ÷ 2 = 3 e 8 ÷ 2 = 4.",
+      "explanation_ru": "6 ÷ 2 = 3, а 8 ÷ 2 = 4."
+    },
+    {
+      "prompt": "Seleciona a igualdade verdadeira.",
+      "prompt_ru": "Выбери верное равенство.",
+      "options": [
+        "3/5 = 6/5",
+        "3/5 = 3/10",
+        "3/5 = 6/10"
+      ],
+      "answer": 2,
+      "explanation": "Multiplicar ambos os termos por 2 mantém o valor da fração.",
+      "explanation_ru": "Значение дроби сохраняется, если умножить числитель и знаменатель на 2."
+    }
+  ]
+}
