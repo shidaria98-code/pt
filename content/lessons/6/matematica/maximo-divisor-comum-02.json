@@ -1,0 +1,95 @@
+{
+  "id": "MAT6.01.02",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Máximo divisor comum",
+  "intro": "O máximo divisor comum, ou m.d.c., é o maior divisor positivo de dois números ao mesmo tempo. Para 12 e 18, os divisores comuns são 1, 2, 3 e 6. Logo, m.d.c.(12, 18) = 6. Pela decomposição, 12 = 2² × 3 e 18 = 2 × 3². Usamos apenas os fatores primos comuns e, em cada um, o menor expoente: 2 × 3 = 6. Se um número divide o outro, o menor é o m.d.c. Se um deles é primo, o m.d.c. é esse primo quando divide o outro número, e é 1 nos restantes casos.",
+  "intro_ru": "Наибольший общий делитель (НОД) делит оба числа без остатка и больше всех остальных общих делителей. Для 12 и 18 общие делители — 1, 2, 3 и 6, поэтому НОД равен 6. При разложении на простые множители бери только общие множители с меньшими показателями.",
+  "vocabulary": [
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "decomposicao-fatores-primos",
+      "pt": "decomposição em fatores primos",
+      "ru": "разложение на простые множители",
+      "explanation_pt": "Escrita de um número natural maior do que 1 como produto de números primos.",
+      "explanation_ru": "Запись натурального числа больше 1 в виде произведения простых чисел."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "divisor-comum",
+      "pt": "divisor comum",
+      "ru": "общий делитель",
+      "explanation_pt": "Divisor positivo de dois ou mais números ao mesmo tempo.",
+      "explanation_ru": "Положительное число, на которое без остатка делится каждое из данных чисел."
+    },
+    {
+      "id": "maximo-divisor-comum",
+      "pt": "máximo divisor comum",
+      "ru": "наибольший общий делитель",
+      "explanation_pt": "Maior divisor positivo comum a dois ou mais números.",
+      "explanation_ru": "Наибольшее число, которое является делителем каждого из данных чисел."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o m.d.c.(12, 18)?",
+      "prompt_ru": "Чему равен НОД(12, 18)?",
+      "options": [
+        "3",
+        "6",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "6 divide 12 e 18 e é o maior divisor comum.",
+      "explanation_ru": "6 делит и 12, и 18. Это наибольший общий делитель."
+    },
+    {
+      "prompt": "Qual é o m.d.c.(8, 24)?",
+      "prompt_ru": "Чему равен НОД(8, 24)?",
+      "options": [
+        "24",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Como 8 divide 24, o m.d.c. é 8.",
+      "explanation_ru": "24 делится на 8, поэтому НОД равен 8."
+    },
+    {
+      "prompt": "Qual é o m.d.c.(7, 20)?",
+      "prompt_ru": "Чему равен НОД(7, 20)?",
+      "options": [
+        "1",
+        "7",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "7 é primo e não divide 20. O único divisor comum é 1.",
+      "explanation_ru": "7 — простое число и не делит 20. Единственный общий делитель — 1."
+    },
+    {
+      "prompt": "Há 24 lápis e 36 canetas. Qual é o maior número de conjuntos iguais que se pode fazer sem sobras?",
+      "prompt_ru": "Есть 24 карандаша и 36 ручек. Сколько одинаковых наборов можно сделать максимум, чтобы ничего не осталось?",
+      "options": [
+        "6",
+        "12",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "m.d.c.(24, 36) = 12. Cada conjunto tem dois lápis e três canetas.",
+      "explanation_ru": "НОД(24, 36) = 12. В каждом наборе два карандаша и три ручки."
+    }
+  ]
+}

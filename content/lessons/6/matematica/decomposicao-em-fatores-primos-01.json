@@ -1,0 +1,100 @@
+{
+  "id": "MAT6.01.01",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Decomposição em fatores primos",
+  "intro": "Um fator primo é um número primo que aparece num produto. Para decompor 60, podes começar por 60 = 6 × 10. Depois, 6 = 2 × 3 e 10 = 2 × 5. Assim, 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Também podes fazer divisões sucessivas por números primos: 60 ÷ 2 = 30, 30 ÷ 2 = 15, 15 ÷ 3 = 5 e 5 ÷ 5 = 1. Qualquer número natural maior do que 1 tem uma única decomposição em fatores primos, sem contar a ordem em que aparecem.",
+  "intro_ru": "Простой множитель — простое число в произведении. Чтобы разложить 60, можно начать с 6 × 10, а потом разложить 6 и 10: 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Можно и последовательно делить число на простые делители, пока не получится 1. Разные способы дают одинаковые простые множители с точностью до порядка.",
+  "vocabulary": [
+    {
+      "id": "numero-primo",
+      "pt": "número primo",
+      "ru": "простое число",
+      "explanation_pt": "Número natural com exatamente dois divisores positivos.",
+      "explanation_ru": "Натуральное число, у которого ровно два положительных делителя."
+    },
+    {
+      "id": "numero-composto",
+      "pt": "número composto",
+      "ru": "составное число",
+      "explanation_pt": "Número natural maior do que 1 que tem mais de dois divisores positivos.",
+      "explanation_ru": "Натуральное число больше 1, у которого больше двух положительных делителей."
+    },
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "fator-primo",
+      "pt": "fator primo",
+      "ru": "простой множитель",
+      "explanation_pt": "Número primo que aparece na decomposição de um número em produto.",
+      "explanation_ru": "Простое число, которое входит в разложение числа на множители."
+    },
+    {
+      "id": "decomposicao-fatores-primos",
+      "pt": "decomposição em fatores primos",
+      "ru": "разложение на простые множители",
+      "explanation_pt": "Escrita de um número natural maior do que 1 como produto de números primos.",
+      "explanation_ru": "Запись натурального числа больше 1 в виде произведения простых чисел."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a decomposição de 36 em fatores primos?",
+      "prompt_ru": "Каково разложение числа 36 на простые множители?",
+      "options": [
+        "4 × 9",
+        "2² × 3²",
+        "2 × 3 × 6"
+      ],
+      "answer": 1,
+      "explanation": "36 = 2 × 2 × 3 × 3. Nas outras opções há fatores compostos.",
+      "explanation_ru": "36 = 2 × 2 × 3 × 3. В других вариантах есть составные множители."
+    },
+    {
+      "prompt": "Depois de dividir 42 por 2, obténs 21. Qual dos números a seguir é um divisor primo de 21?",
+      "prompt_ru": "После деления 42 на 2 получается 21. Какое число — простой делитель 21?",
+      "options": [
+        "3",
+        "9",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "21 = 3 × 7 e 3 é primo.",
+      "explanation_ru": "21 = 3 × 7, а 3 — простое число."
+    },
+    {
+      "prompt": "Qual produto é igual a 72 e tem apenas fatores primos?",
+      "prompt_ru": "Какое произведение равно 72 и содержит только простые множители?",
+      "options": [
+        "2² × 3³",
+        "8 × 9",
+        "2³ × 3²"
+      ],
+      "answer": 2,
+      "explanation": "2³ × 3² = 8 × 9 = 72 e as bases 2 e 3 são primas.",
+      "explanation_ru": "2³ × 3² = 8 × 9 = 72, а 2 и 3 — простые числа."
+    },
+    {
+      "prompt": "A Ana começa com 24 = 4 × 6 e o Rui com 24 = 3 × 8. Que resultado final devem obter?",
+      "prompt_ru": "Ана начинает с 24 = 4 × 6, а Руй — с 24 = 3 × 8. Какой результат они должны получить?",
+      "options": [
+        "Ambos obtêm 2³ × 3.",
+        "Obtêm necessariamente fatores primos diferentes.",
+        "Ambos obtêm 2² × 3."
+      ],
+      "answer": 0,
+      "explanation": "A decomposição é única, independentemente da ordem pela qual encontras os fatores.",
+      "explanation_ru": "Разложение единственно с точностью до порядка множителей.",
+      "options_ru": [
+        "Оба получат 2³ × 3.",
+        "Они обязательно получат разные простые множители.",
+        "Оба получат 2² × 3."
+      ]
+    }
+  ]
+}

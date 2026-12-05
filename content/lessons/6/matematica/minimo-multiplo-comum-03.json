@@ -1,0 +1,100 @@
+{
+  "id": "MAT6.01.03",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Mínimo múltiplo comum",
+  "intro": "O mínimo múltiplo comum, ou m.m.c., é o menor múltiplo positivo comum. Os múltiplos positivos de 4 começam em 4, 8, 12, 16, 20, 24; os de 6 em 6, 12, 18, 24. O primeiro valor comum é 12. Pela decomposição de 12 e 18, usamos todos os fatores primos que aparecem, com o maior expoente de cada um: 2² × 3² = 36. Se um número é múltiplo do outro, o maior é o m.m.c. Se um dos números é primo e não divide o outro, o m.m.c. é o produto. Usa o m.m.c. para encontrar a primeira coincidência de ciclos, e o m.d.c. para formar o maior número de grupos iguais sem sobras.",
+  "intro_ru": "Наименьшее общее кратное (НОК) — самое маленькое положительное число, кратное обоим числам. У 4 и 6 это 12. В разложении возьми все простые множители с наибольшими показателями: для 12 и 18 получается 2² × 3² = 36. НОК помогает найти первое совпадение циклов, а НОД — наибольшее число одинаковых групп без остатка.",
+  "vocabulary": [
+    {
+      "id": "multiplo-denominador",
+      "pt": "múltiplo",
+      "ru": "кратное",
+      "explanation_pt": "Número que se obtém multiplicando outro número por um número natural.",
+      "explanation_ru": "Число, которое получается при умножении другого числа на натуральное число."
+    },
+    {
+      "id": "maximo-divisor-comum",
+      "pt": "máximo divisor comum",
+      "ru": "наибольший общий делитель",
+      "explanation_pt": "Maior divisor positivo comum a dois ou mais números.",
+      "explanation_ru": "Наибольшее число, которое является делителем каждого из данных чисел."
+    },
+    {
+      "id": "decomposicao-fatores-primos",
+      "pt": "decomposição em fatores primos",
+      "ru": "разложение на простые множители",
+      "explanation_pt": "Escrita de um número natural maior do que 1 como produto de números primos.",
+      "explanation_ru": "Запись натурального числа больше 1 в виде произведения простых чисел."
+    },
+    {
+      "id": "multiplo-comum",
+      "pt": "múltiplo comum",
+      "ru": "общее кратное",
+      "explanation_pt": "Número que é múltiplo de dois ou mais números ao mesmo tempo.",
+      "explanation_ru": "Число, которое кратно каждому из данных чисел."
+    },
+    {
+      "id": "minimo-multiplo-comum",
+      "pt": "mínimo múltiplo comum",
+      "ru": "наименьшее общее кратное",
+      "explanation_pt": "Menor múltiplo positivo comum a dois ou mais números.",
+      "explanation_ru": "Самое маленькое положительное число, которое кратно каждому из данных чисел."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o m.m.c.(8, 12)?",
+      "prompt_ru": "Чему равно НОК(8, 12)?",
+      "options": [
+        "4",
+        "24",
+        "96"
+      ],
+      "answer": 1,
+      "explanation": "24 é o primeiro múltiplo positivo de 8 que também é múltiplo de 12.",
+      "explanation_ru": "24 — первое положительное кратное 8, которое также кратно 12."
+    },
+    {
+      "prompt": "Qual é o m.m.c.(5, 12)?",
+      "prompt_ru": "Чему равно НОК(5, 12)?",
+      "options": [
+        "1",
+        "12",
+        "60"
+      ],
+      "answer": 2,
+      "explanation": "5 é primo e não divide 12, por isso o m.m.c. é 5 × 12 = 60.",
+      "explanation_ru": "5 — простое число и не делит 12, поэтому НОК равен 5 × 12 = 60."
+    },
+    {
+      "prompt": "Dois autocarros partem juntos. Um parte de 6 em 6 minutos e o outro de 8 em 8. Ao fim de quantos minutos voltam a partir juntos pela primeira vez?",
+      "prompt_ru": "Два автобуса отправились одновременно. Один отправляется каждые 6 минут, другой — каждые 8. Через сколько минут они снова впервые отправятся вместе?",
+      "options": [
+        "24",
+        "14",
+        "48"
+      ],
+      "answer": 0,
+      "explanation": "A primeira coincidência ocorre no m.m.c.(6, 8) = 24.",
+      "explanation_ru": "Первое совпадение происходит через НОК(6, 8) = 24 минуты."
+    },
+    {
+      "prompt": "Queres o maior número de sacos iguais para repartir 15 maçãs e 20 peras sem sobras. Que método deves usar?",
+      "prompt_ru": "Нужно разложить 15 яблок и 20 груш без остатка в как можно больше одинаковых пакетов. Какой метод подойдёт?",
+      "options": [
+        "Calcular o m.m.c.",
+        "Calcular o m.d.c.",
+        "Somar 15 e 20."
+      ],
+      "answer": 1,
+      "explanation": "O número de sacos tem de dividir as duas quantidades. O maior é m.d.c.(15, 20) = 5.",
+      "explanation_ru": "Число пакетов должно делить оба количества без остатка. Наибольшее такое число — НОД(15, 20) = 5.",
+      "options_ru": [
+        "Найти НОК.",
+        "Найти НОД.",
+        "Сложить 15 и 20."
+      ]
+    }
+  ]
+}
