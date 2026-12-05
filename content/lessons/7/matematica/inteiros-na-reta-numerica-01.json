@@ -3,8 +3,8 @@
   "title": "Números inteiros na reta numérica",
   "year": 7,
   "subject": "matematica",
-  "intro": "Num termómetro, −4 °C representa quatro graus abaixo de zero. Na reta numérica, os valores crescem da esquerda para a direita; por isso −4 < −1. ℤ inclui os inteiros negativos, zero e os inteiros positivos. Todos os números naturais pertencem a ℤ; −4 é inteiro mas não é natural. Marca os valores −4, −1, 0 e 3 numa reta com espaços iguais.",
-  "intro_ru": "На термометре −4 °C означает четыре градуса ниже нуля. На числовой прямой значения возрастают слева направо, поэтому −4 < −1. Множество ℤ включает отрицательные целые числа, ноль и положительные целые числа. Все натуральные числа принадлежат ℤ, а −4 — целое, но не натуральное число. Отметь −4, −1, 0 и 3 на прямой с равными делениями.",
+  "intro": "Num termómetro, −4 °C representa quatro graus abaixo de zero. Na reta numérica, os valores crescem da esquerda para a direita; por isso −4 < −1. ℤ inclui os inteiros negativos, zero e os inteiros positivos. Todos os números naturais pertencem a ℤ; −4 é inteiro mas não é natural. Marca os valores −4, −1, 0 e 3 numa reta com espaços iguais. Exemplo: para comparar −4 com −1, localiza os dois valores na reta. −4 está três unidades à esquerda de −1, por isso −4 é menor.",
+  "intro_ru": "На термометре −4 °C означает четыре градуса ниже нуля. На числовой прямой значения возрастают слева направо, поэтому −4 < −1. Множество ℤ включает отрицательные целые числа, ноль и положительные целые числа. Все натуральные числа принадлежат ℤ, а −4 — целое, но не натуральное число. Отметь −4, −1, 0 и 3 на прямой с равными делениями. Пример: −4 находится на три деления левее −1, поэтому −4 меньше −1.",
   "vocabulary": [
     {
       "id": "mat7-numero-inteiro",
@@ -50,6 +50,23 @@
       "answer": 1,
       "explanation": "−4 pertence a ℤ e fica abaixo de zero.",
       "explanation_ru": "−4 принадлежит ℤ и меньше нуля."
+    },
+    {
+      "prompt": "Porque é que −4 é menor do que −1?",
+      "prompt_ru": "Почему −4 меньше −1?",
+      "options": [
+        "−4 fica à esquerda de −1 na reta.",
+        "4 é menor do que 1.",
+        "Os dois números estão à direita de zero."
+      ],
+      "options_ru": [
+        "−4 левее −1 на прямой.",
+        "4 меньше 1.",
+        "Оба числа правее нуля."
+      ],
+      "answer": 0,
+      "explanation": "Na reta, quanto mais à esquerda está um número, menor é o seu valor.",
+      "explanation_ru": "На числовой прямой число, расположенное левее, меньше."
     }
   ],
   "figure": {

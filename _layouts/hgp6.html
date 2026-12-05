@@ -6,25 +6,25 @@
   <title>{{ page.title | escape }} · A Minha Escola</title>
   <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/hgp6/reading.css' | relative_url }}">
-  <script src="{{ '/hgp-vocabulary-data.js' | relative_url }}?v=hgp-dictionary-1" defer></script>
-  <script src="{{ '/hgp-reading-vocabulary.js' | relative_url }}?v=hgp-dictionary-1" defer></script>
+  <script src="{{ '/hgp-vocabulary-data.js' | relative_url }}?v=publico-1" defer></script>
+  <script src="{{ '/hgp-reading-vocabulary.js' | relative_url }}?v=publico-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#page-heading">Saltar para o conteúdo</a>
   <header class="top">
-    <a class="brand" href="{{ '/' | relative_url }}#inicio"><span class="school-mark" aria-hidden="true"><span></span></span><span>A Minha Escola <small>5.º e 6.º anos</small></span></a>
+    <a class="brand" href="{{ '/' | relative_url }}#inicio"><span class="school-mark" aria-hidden="true"><span></span></span><span>A Minha Escola <small>5.º ao 12.º ano</small></span></a>
     <nav aria-label="Navegação principal">
       <a href="{{ '/' | relative_url }}#inicio">Início</a>
       <a href="{{ '/' | relative_url }}#anos">Escolher ano</a>
-      <a href="{{ '/' | relative_url }}#disciplinas/6">Disciplinas · 6.º ano</a>
-      <a href="{{ '/' | relative_url }}#dicionario">O meu dicionário</a>
+      <a href="{{ '/' | relative_url }}#disciplinas/6/hgp">Disciplinas · 6.º ano</a>
+      <a href="{{ '/' | relative_url }}#dicionario">Dicionário</a>
     </nav>
   </header>
   <main>
     {% if page.topic %}
-    <a href="{{ '/hgp6/' | relative_url }}?v=aulas#{{ page.topic }}">← Temas e aulas</a>
+    <a href="{{ '/' | relative_url }}#disciplinas/6/hgp">← Temas e aulas</a>
     {% else %}
-    <a href="{{ '/' | relative_url }}#disciplinas/6">← Disciplinas · 6.º ano</a>
+    <a href="{{ '/' | relative_url }}#disciplinas/6/hgp">← Disciplinas · 6.º ano</a>
     {% endif %}
     <article class="panel hgp-reading">
       {% if page.lesson_id %}<p class="tag">{{ page.lesson_id | escape }}</p>{% endif %}

@@ -118,6 +118,63 @@
           "explanation_ru": "Это экзопланета, потому что она находится за пределами Солнечной системы."
         }
       ]
+    },
+    {
+      "id": "FQ7.01.01.V3",
+      "prompt": "Reconstrói a sequência sem olhar para o esquema.",
+      "prompt_ru": "Восстанови последовательность по памяти.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "A Terra faz parte de que sistema?",
+          "prompt_ru": "В какую систему входит Земля?",
+          "options": [
+            "Sistema Solar",
+            "Via Láctea",
+            "Universo"
+          ],
+          "answers": [
+            "Sistema Solar"
+          ],
+          "explanation": "A Terra é um planeta do Sistema Solar.",
+          "explanation_ru": "Земля — планета Солнечной системы."
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que galáxia fica esse sistema?",
+          "prompt_ru": "В какой галактике находится эта система?",
+          "options": [
+            "Andrómeda",
+            "Via Láctea",
+            "Nuvem de Magalhães"
+          ],
+          "answers": [
+            "Via Láctea"
+          ],
+          "explanation": "O Sistema Solar encontra-se na Via Láctea.",
+          "explanation_ru": "Солнечная система находится в Млечном Пути."
+        },
+        {
+          "id": "p3",
+          "prompt": "A Via Láctea e as outras galáxias fazem parte de quê?",
+          "prompt_ru": "Частью чего являются Млечный Путь и другие галактики?",
+          "options": [
+            "Da Terra",
+            "Do Sistema Solar",
+            "Do Universo"
+          ],
+          "answers": [
+            "Do Universo"
+          ],
+          "explanation": "O Universo inclui a Via Láctea e as outras galáxias.",
+          "explanation_ru": "Во Вселенную входят Млечный Путь и другие галактики."
+        }
+      ]
     }
-  ]
+  ],
+  "figure": {
+    "kind": "universe",
+    "alt": "A Terra faz parte do Sistema Solar, que faz parte da Via Láctea, que faz parte do Universo.",
+    "alt_ru": "Земля входит в Солнечную систему, та — в Млечный Путь, а он — во Вселенную."
+  }
 }

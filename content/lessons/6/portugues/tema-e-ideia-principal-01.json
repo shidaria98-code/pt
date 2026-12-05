@@ -64,35 +64,38 @@
     },
     {
       "id": "V01",
-      "prompt": "Aplica o que aprendeste.",
-      "prompt_ru": "Примени то, что ты узнал(а).",
+      "prompt": "Lê um texto novo. A escola colocou recipientes para recolher água da chuva junto à horta. Depois de chover, os alunos usam essa água para regar. Assim, a turma precisa de menos água da torneira. Os recipientes ficam ao lado do portão verde.",
+      "prompt_ru": "Прочитай новый текст о школьном огороде. Найди главную мысль и предложение, которое её подтверждает.",
       "parts": [
         {
           "id": "p1",
-          "prompt": "Qual frase apresenta melhor a ideia principal?",
+          "prompt": "Qual é a ideia principal?",
+          "prompt_ru": "Какова главная мысль?",
           "options": [
-            "Os bancos do recreio são usados para descansar.",
-            "O armário aproxima os livros dos alunos durante o intervalo.",
-            "A biblioteca fica no primeiro andar."
+            "Os recipientes estão junto a um portão verde.",
+            "A turma aproveita a água da chuva para regar a horta.",
+            "A escola quer mudar a cor do portão."
           ],
           "answers": [
-            "O armário aproxima os livros dos alunos durante o intervalo."
+            "A turma aproveita a água da chuva para regar a horta."
           ],
-          "explanation": "A frase reúne o essencial: o armário resolve uma dificuldade de acesso.",
-          "term": "portugues.ideia-principal"
+          "explanation": "O texto explica como a turma aproveita a água da chuva.",
+          "explanation_ru": "В тексте объясняется, как класс использует дождевую воду."
         },
         {
           "id": "p2",
-          "prompt": "Se pudesses guardar apenas duas informações num resumo curto, que par escolherias?",
+          "prompt": "Qual frase do texto confirma essa ideia?",
+          "prompt_ru": "Какое предложение это подтверждает?",
           "options": [
-            "O primeiro andar e o dia da semana.",
-            "A cor dos livros e o toque.",
-            "O acesso aos livros no intervalo e o funcionamento do armário."
+            "Os recipientes ficam ao lado do portão verde.",
+            "Depois de chover, os alunos usam essa água para regar.",
+            "A escola colocou recipientes junto à horta."
           ],
           "answers": [
-            "O acesso aos livros no intervalo e o funcionamento do armário."
+            "Depois de chover, os alunos usam essa água para regar."
           ],
-          "explanation": "Um resumo conserva a ideia central e a informação necessária para a perceber."
+          "explanation": "A frase liga diretamente a água recolhida à rega da horta.",
+          "explanation_ru": "В этом предложении прямо сказано, для чего используют дождевую воду."
         }
       ]
     }

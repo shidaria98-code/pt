@@ -39,9 +39,6 @@ function queueVocabularyErrors(parts, answers, dictionary) {
   save(VOCABULARY_REVIEW_KEY, review);
 }
 
-const VOCABULARY_ROUND_SIZE = 6;
-const VOCABULARY_FORMATS = ["term", "meaning", "pair", "term", "letter", "pair"];
-
 function shuffleVocabulary(values) {
   const result = [...values];
   for (let i = result.length - 1; i > 0; i--) {
@@ -51,147 +48,118 @@ function shuffleVocabulary(values) {
   return result;
 }
 
-function vocabularyRound(words, pending, seen) {
-  const fresh = words.filter(word => !seen.has(word.id));
-  const available = fresh.length ? fresh : words;
-  if (!fresh.length) seen.clear();
-
-  return shuffleVocabulary(available)
-    .sort((a, b) => Number(Boolean(pending[b.id])) - Number(Boolean(pending[a.id])))
-    .slice(0, VOCABULARY_ROUND_SIZE)
-    .map((word, position) => {
-      const review = pending[word.id] ?? {};
-      const type = review.meaning ? "meaning" : review.spelling ? "letter" : VOCABULARY_FORMATS[position];
-      const alternatives = shuffleVocabulary(words.filter(other =>
-        other.id !== word.id && other.pt !== word.pt && other.explanation_pt !== word.explanation_pt
-      ));
-      return vocabularyTask(word, type, alternatives, Array.isArray(review.meaning) ? review.meaning : []);
-    });
-}
-
-function vocabularyTask(word, type, alternatives, pendingDefinitions) {
-  const distractors = [...new Set([...pendingDefinitions, ...alternatives.map(other => other.explanation_pt)])].slice(0, 2);
-  if (type === "term" && alternatives.length) {
-    return {
-      word, key: "meaning", distractors, prompt: "Que palavra corresponde à definição?",
-      clue: word.explanation_pt, russianClue: word.explanation_ru, expected: word.pt,
-      options: shuffleVocabulary([word.pt, ...[...new Set(alternatives.map(other => other.pt))].slice(0, 2)])
-    };
-  }
-  if (type === "meaning" && distractors.length) {
-    return {
-      word, key: "meaning", distractors, prompt: `O que significa «${word.pt}»?`,
-      expected: word.explanation_pt, options: shuffleVocabulary([word.explanation_pt, ...distractors])
-    };
-  }
-  if (type === "pair" && distractors.length) {
-    const matches = Math.random() < .5;
-    return {
-      word, key: "meaning", distractors, prompt: `Esta definição corresponde a «${word.pt}»?`,
-      clue: matches ? word.explanation_pt : distractors[0],
-      expected: matches ? "Sim" : "Não", options: ["Sim", "Não"]
-    };
-  }
-
-  const letters = Array.from(word.pt);
-  const accented = letters.findIndex(letter => /\p{M}/u.test(letter.normalize("NFD")));
-  const eligible = letters.map((letter, index) => /\p{L}/u.test(letter) ? index : -1).filter(index => index >= 0);
-  const index = accented >= 0 ? accented : eligible[Math.floor(Math.random() * eligible.length)];
-  const expected = letters[index];
-  const plain = expected.normalize("NFD").replace(/\p{M}/gu, "");
-  const pool = [...new Set([plain, `${plain}\u0301`.normalize("NFC"), ...Array.from("aeioursm")])]
-    .filter(letter => letter !== expected);
-  const choices = accented >= 0 ? [plain, ...shuffleVocabulary(pool.filter(letter => letter !== plain)).slice(0, 1)]
-    : shuffleVocabulary(pool).slice(0, 2);
-  letters[index] = "_";
-  return {
-    word, key: "spelling", prompt: "Que letra falta?",
-    clue: letters.join(""), hint: word.explanation_pt, russianClue: word.ru,
-    expected, options: shuffleVocabulary([expected, ...choices])
-  };
-}
-
-function renderVocabularyTrainer(seen = new Set(), scope = "") {
-  const source = scope ? hgpDictionaryWords(scope === "todas" ? undefined : scope) : load("pt-words", []);
+function renderVocabularyTrainer(scope) {
+  const all = hgpDictionaryWords();
+  let lessonId;
+  try { lessonId = decodeURIComponent(scope); } catch { lessonId = ""; }
+  const selectedIds = new Set(scope === "selecao" ? load("pt-training-selection", []) : favoriteIds());
+  const source = scope === "todas" ? all : !scope || scope === "selecao"
+    ? all.filter(word => selectedIds.has(word.id)) : hgpDictionaryWords(lessonId);
   const words = source.filter(word => word.pt && word.explanation_pt);
-  const round = vocabularyRound(words, load(VOCABULARY_REVIEW_KEY, {}), seen);
-  let position = 0;
-  let correct = 0;
+  const entry = dictionaryLessonIndex().find(item => item.key === lessonId);
+  let queue = [];
+  let format = "definition";
+  let reverse = false;
+  let round = [];
 
-  page.innerHTML = `<a href="#dicionario">Voltar ao dicionário</a>
+  page.innerHTML = `<a href="${entry ? safe(entryUrl(entry)) : "#dicionario"}">← ${entry ? "Voltar à aula" : "Dicionário"}</a>
     ${heading("Treinar vocabulário")}
-    <div id="vocabulary-card" class="panel"></div>`;
+    ${entry ? `<p>${safe(entry.title)}</p>` : ""}
+    <div id="training-formats" class="filter-row">
+      <button type="button" data-format="definition">Termo e definição</button>
+      <button type="button" data-format="translation" data-russian>Termo e tradução</button>
+    </div>
+    <section id="vocabulary-card" class="panel"></section>`;
   const card = $("#vocabulary-card");
 
-  function renderCard(focus = false) {
-    if (position >= round.length) {
-      card.innerHTML = round.length
-        ? `<h2 tabindex="-1">Ronda concluída!</h2><p>Acertaste em ${correct} de ${round.length}.</p>
-           <button class="primary" type="button">Próxima ronda</button>`
-        : "<p>Guarda palavras de uma aula para começares a treinar.</p>";
-      card.querySelector("button")?.addEventListener("click", () => {
-        renderVocabularyTrainer(seen, scope);
-        $("#page-heading").focus();
-      });
-      if (focus) card.querySelector("h2")?.focus();
+  function start(nextFormat = format) {
+    format = nextFormat;
+    reverse = false;
+    const pending = load(VOCABULARY_REVIEW_KEY, {});
+    queue = shuffleVocabulary(words.filter(word => format === "definition" || word.ru))
+      .sort((a, b) => Number(Boolean(pending[b.id])) - Number(Boolean(pending[a.id])));
+    nextRound();
+  }
+
+  function nextRound() {
+    const remaining = [];
+    round = [];
+    for (const word of queue) {
+      const value = format === "translation" ? word.ru : word.explanation_pt;
+      if (round.length < 3 && !round.some(item => item.pt === word.pt
+        || (format === "translation" ? item.ru : item.explanation_pt) === value)) round.push(word);
+      else remaining.push(word);
+    }
+    queue = remaining;
+    showRound();
+  }
+
+  function showRound() {
+    for (const button of page.querySelectorAll("[data-format]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.format === format));
+    }
+    if (!round.length) {
+      card.innerHTML = "<p>Não há palavras nesta seleção para treinar.</p>";
       return;
     }
-
-    const { word, key, distractors, prompt, clue, hint, russianClue, expected, options } = round[position];
-    const input = options.map((option, index) => `<label><input type="radio" name="answer" value="${index}" required>
-      <span>${safe(option)}</span></label>`).join("");
-    const meter = round.map((_, index) =>
-      `<span${index < position ? " data-done" : index === position ? " data-current" : ""}></span>`
-    ).join("");
-
-    card.innerHTML = `<p class="muted">Palavra ${position + 1} de ${round.length}</p>
-      <div class="vocab-meter" style="--round-size:${round.length}" aria-hidden="true">${meter}</div>
-      <form id="vocabulary-answer">
-        <fieldset class="question">
-          <legend tabindex="-1"><strong>${safe(prompt)}</strong></legend>
-          ${clue ? `<p class="vocab-clue">${safe(clue)}</p>` : ""}
-          ${hint ? `<p>${safe(hint)}</p>` : ""}
-          ${russian(russianClue)}
-          ${input}
-          <button class="primary" type="submit">Verificar</button>
-        </fieldset>
+    const language = format === "translation" ? "ru" : "pt-PT";
+    const meaning = word => format === "translation" ? word.ru : word.explanation_pt;
+    const options = shuffleVocabulary(round.map((word, index) => ({
+      index, label: reverse ? word.pt : meaning(word)
+    })));
+    card.innerHTML = `<h2 tabindex="-1">Liga cada elemento ao seu par</h2>
+      <form id="vocabulary-pairs">
+        ${round.map((word, index) => `<label class="practice-pair">
+          <span lang="${reverse ? language : "pt-PT"}">${safe(reverse ? meaning(word) : word.pt)}</span>
+          <select name="pair-${index}" required>
+            <option value="">Escolhe o par</option>
+            ${options.map(option => `<option value="${option.index}" lang="${reverse ? "pt-PT" : language}">${safe(option.label)}</option>`).join("")}
+          </select>
+        </label>`).join("")}
+        <button type="submit" class="primary">Verificar pares</button>
       </form>
-      <div id="vocabulary-feedback" role="status"></div>
-      <button type="button" id="vocabulary-next" hidden>${position + 1 < round.length ? "Continuar" : "Ver resultado"}</button>`;
-
-    const form = card.querySelector("form");
-    const next = card.querySelector("#vocabulary-next");
-    if (focus) form.querySelector("legend").focus();
-
+      <p id="pair-score" role="status"></p><ul id="pair-review"></ul><div id="pair-actions" class="filter-row"></div>`;
+    const form = $("#vocabulary-pairs");
     form.addEventListener("submit", event => {
       event.preventDefault();
-      const answer = new FormData(form).get("answer");
-      if (answer === null || !answer.trim()) return;
-      const ok = options[Number(answer)] === expected;
-      if (ok) correct += 1;
-
-      const review = load(VOCABULARY_REVIEW_KEY, {});
-      const pending = { ...review[word.id] };
-      if (ok) delete pending[key];
-      else pending[key] = distractors ?? true;
-      if (Object.keys(pending).length) review[word.id] = pending;
-      else delete review[word.id];
-      save(VOCABULARY_REVIEW_KEY, review);
-
-      const feedback = card.querySelector("#vocabulary-feedback");
-      feedback.innerHTML = `<p><strong>${ok ? "Correto." : "Revê esta palavra."}</strong> ${safe(word.pt)} — ${safe(word.explanation_pt)}</p>
-        ${russian(word.explanation_ru)}`;
-      form.querySelector("fieldset").disabled = true;
-      next.hidden = false;
-      next.focus();
-    });
-
-    next.addEventListener("click", () => {
-      seen.add(word.id);
-      position += 1;
-      renderCard(true);
+      const values = new FormData(form);
+      const incorrect = round.filter((_, index) => values.get(`pair-${index}`) !== String(index));
+      const pending = load(VOCABULARY_REVIEW_KEY, {});
+      for (const word of round) {
+        if (incorrect.includes(word)) pending[word.id] = { ...pending[word.id], pairs: true };
+        else if (pending[word.id]) {
+          delete pending[word.id].pairs;
+          if (!Object.keys(pending[word.id]).length) delete pending[word.id];
+        }
+      }
+      save(VOCABULARY_REVIEW_KEY, pending);
+      $("#pair-score").textContent = `Acertaste em ${round.length - incorrect.length} de ${round.length}.`;
+      $("#pair-review").innerHTML = incorrect.map(word =>
+        `<li>${safe(word.pt)} — <span lang="${language}">${safe(meaning(word))}</span></li>`).join("");
+      for (const field of form.elements) field.disabled = true;
+      const addAction = (label, action) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.addEventListener("click", () => {
+          action();
+          card.querySelector("h2")?.focus();
+        });
+        $("#pair-actions").append(button);
+      };
+      if (incorrect.length) addAction("Repetir os pares com erros", () => { round = incorrect; showRound(); });
+      if (format === "translation") addAction("Inverter o sentido", () => { reverse = !reverse; showRound(); });
+      if (queue.length) addAction("Próxima ronda", nextRound);
+      else addAction("Recomeçar", () => start());
+      $("#pair-actions button").focus();
     });
   }
 
-  renderCard();
+  for (const button of page.querySelectorAll("[data-format]")) {
+    button.addEventListener("click", () => start(button.dataset.format));
+  }
+  page.addEventListener("dictionarymodechange", () => {
+    if (mode !== "ru" && format === "translation") start("definition");
+  }, { signal: dictionaryView.signal });
+  start();
 }

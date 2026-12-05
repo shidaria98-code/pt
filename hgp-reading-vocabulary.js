@@ -5,6 +5,12 @@ if (readingLesson?.terms.length) {
   const name = "pt-mode";
   let bilingual = false;
   try { bilingual = JSON.parse(localStorage.getItem(name)) === "ru"; } catch {}
+  try {
+    const visited = JSON.parse(localStorage.getItem("pt-lesson-words")) ?? {};
+    visited[reading.dataset.lesson] = readingLesson.terms
+      .map(id => ({ ...HGP_WORDS[id], id })).filter(word => word.pt);
+    localStorage.setItem("pt-lesson-words", JSON.stringify(visited));
+  } catch {}
   const root = reading.dataset.root;
   const make = (tag, content) => {
     const node = document.createElement(tag);
@@ -32,8 +38,6 @@ if (readingLesson?.terms.length) {
   training.href = root + "#dicionario/treinar/" + reading.dataset.lesson;
   const heading = make("h2", "Vocabulário da aula");
   reading.append(heading, button, list, training);
-  const original = [...reading.parentElement.querySelectorAll("h2, h3")].find(node => node.textContent.trim() === "Conceitos-chave");
-  if (original) original.before(reading);
   const tables = reading.parentElement.querySelectorAll("table");
   for (const table of tables) {
     if ([...table.rows].some(row => row.cells.length === 4 && row.cells[0].querySelector("code"))) {

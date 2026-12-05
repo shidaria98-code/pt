@@ -173,7 +173,7 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
   });
 }
 
-function renderHgpLesson(lesson, dictionary, area) {
+function renderHgpLesson(lesson, dictionary, area, entry) {
   const terms = lesson.terms.map(id => ({ id, ...dictionary[id] }));
   const draft = load("pt-hgp-drafts", {})[lesson.id] ?? {};
   const progress = load("pt-hgp-progress", {})[lesson.id] ?? {};
@@ -186,21 +186,18 @@ function renderHgpLesson(lesson, dictionary, area) {
     : "";
 
   area.innerHTML = `<section aria-label="Teoria">${lesson.theory.map(item =>
-    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}${russian(lesson.supportRu)}</section>
+    `<h2>${safe(item.title)}</h2>${item.blocks.map(formatTheory).join("")}`).join("")}${russian(lesson.supportRu)}${renderLessonFigure(lesson.figure)}</section>
     ${terms.length ? `<section>
       <h2>O meu vocabulário</h2>
       <dl>${terms.map(term => `<div class="term"><dt><a href="${wordHash(term.id)}"><strong>${safe(term.pt)}</strong></a> ${russian(term.ru, "span")}</dt>
         <dd><p>${safe(term.explanation_pt)}</p>${russian(term.explanation_ru)}</dd></div>`).join("")}</dl>
-      <button class="primary" type="button" id="add-words">Guardar palavras no dicionário</button>
-      <p id="word-status" role="status"></p>
-      <p><a href="#dicionario/treinar/${safe(lesson.id)}">Treinar as palavras da aula</a></p>
+      ${lessonWordTools(lessonKey(entry))}
     </section>` : ""}
     ${renderHgpAtlas(lesson.atlas)}
     ${lesson.references?.length ? `<section><h2>Fontes para explorar</h2><ul>${lesson.references.map(reference =>
       `<li><a href="${safe(reference.url)}">${safe(reference.title)}</a></li>`).join("")}</ul></section>` : ""}
     ${section("Praticar", practice)}
     ${section("Verificar", checks)}`;
-  area.querySelector("#add-words")?.addEventListener("click", () => saveWords(terms));
   const forms = area.querySelectorAll("[data-activity]");
   [...practice, ...checks].forEach((activity, index) =>
     connectHgpActivity(forms[index], lesson.id, activity, progress[activity.id], dictionary));

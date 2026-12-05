@@ -19,12 +19,14 @@ const SUBJECTS = [
 const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
 const YEARS = ["5", "6", "7", "8", "9", "10", "11", "12"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
+const sessionStorageFallback = new Map();
 const $ = selector => document.querySelector(selector);
 const safe = value => String(value ?? "").replace(/[&<>"']/g, char =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]
 );
 
 function load(key, fallback) {
+  if (sessionStorageFallback.has(key)) return sessionStorageFallback.get(key);
   try {
     return JSON.parse(localStorage.getItem(key)) ?? fallback;
   } catch {
@@ -35,13 +37,12 @@ function load(key, fallback) {
 function save(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
+    sessionStorageFallback.delete(key);
   } catch {
-    // The current session still works when browser storage is unavailable.
+    sessionStorageFallback.set(key, value);
   }
 }
 
-let year = String(load("pt-year", "5"));
-if (!YEARS.includes(year)) year = "5";
 let mode = load("pt-mode", null);
 if (mode !== "pt" && mode !== "ru") mode = null;
 let renderId = 0;
@@ -58,39 +59,35 @@ const russian = (value, tag = "p") => value
   ? `<${tag} lang="ru" data-russian>${safe(value)}</${tag}>`
   : "";
 
+function setMode(value) {
+  mode = value;
+  save("pt-mode", mode);
+  applyMode();
+}
+
 function applyMode() {
   page.dataset.mode = mode || "pt";
   page.dispatchEvent(new Event("dictionarymodechange"));
   modeButton.textContent = mode ? `Apoio linguístico · ${MODE_LABELS[mode]}` : "Apoio linguístico";
-  dialog.querySelectorAll("[data-mode]").forEach(button => {
+  document.querySelectorAll("button[data-mode]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
   });
 }
 
 function openMode() {
-  $("#close-mode").hidden = !mode;
+  $("#close-mode").hidden = false;
   dialog.showModal();
   (dialog.querySelector('[aria-pressed="true"]') || dialog.querySelector("[data-mode]")).focus();
 }
 
 modeButton.addEventListener("click", openMode);
 $("#close-mode").addEventListener("click", () => dialog.close());
-dialog.addEventListener("cancel", event => {
-  if (!mode) event.preventDefault();
-});
 dialog.addEventListener("click", event => {
   const choice = event.target.closest("[data-mode]");
   if (!choice) return;
-  const firstChoice = !mode;
-  mode = choice.dataset.mode;
-  save("pt-mode", mode);
-  applyMode();
+  setMode(choice.dataset.mode);
   dialog.close();
-  if (firstChoice && (!location.hash || location.hash === "#inicio")) {
-    location.hash = "#anos";
-  } else if (firstChoice) {
-    $("#page-heading").focus();
-  }
+
 });
 
 $(".skip").addEventListener("click", event => {
@@ -100,32 +97,541 @@ $(".skip").addEventListener("click", event => {
 
 const hgpLink = "#hgp/5/02";
 
-function lessonMenu(subject, title, summary = title) {
-  const entries = LESSONS.filter(lesson => lesson.year === "5" && lesson.subject === subject);
-  return `<details class="lesson-menu">
-    <summary><span>${safe(summary)}</span></summary>
-    ${subject === "hgp" ? `<a class="topic-link" href="${hgpLink}">${safe(HGP_TOPIC)}</a>` : ""}
-    <ul>${entries.map(entry => `<li><a href="${lessonLink(entry)}">${safe(entry.title)}</a></li>`).join("")}</ul>
-  </details>`;
+const HGP6_READING = [
+  {
+    "id": "HGP6.01.02",
+    "title": "O Brasil e a economia portuguesa",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.02/"
+  },
+  {
+    "id": "HGP6.01.03",
+    "title": "As migrações e o tráfico de pessoas escravizadas",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.03/"
+  },
+  {
+    "id": "HGP6.01.04",
+    "title": "A alimentação e o crescimento da população",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.04/"
+  },
+  {
+    "id": "HGP6.01.05",
+    "title": "A sociedade de ordens",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.05/"
+  },
+  {
+    "id": "HGP6.01.06",
+    "title": "D. João V e a monarquia absoluta",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.06/"
+  },
+  {
+    "id": "HGP6.01.07",
+    "title": "A corte, a arte barroca e as construções monumentais",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.07/"
+  },
+  {
+    "id": "HGP6.01.08",
+    "title": "O legado africano em Portugal e no Brasil",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.08/"
+  },
+  {
+    "id": "HGP6.01.09",
+    "title": "O terramoto de 1755 e a reconstrução de Lisboa",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal no século XVIII",
+    "url": "hgp6/hgp6.01.09/"
+  },
+  {
+    "id": "HGP6.02.01",
+    "title": "Portugal e a Europa no início do século XIX",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.01/"
+  },
+  {
+    "id": "HGP6.02.02",
+    "title": "As invasões francesas",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.02/"
+  },
+  {
+    "id": "HGP6.02.03",
+    "title": "A transferência da corte portuguesa para o Brasil",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.03/"
+  },
+  {
+    "id": "HGP6.02.04",
+    "title": "A Revolução Liberal de 1820",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.04/"
+  },
+  {
+    "id": "HGP6.02.05",
+    "title": "A Constituição de 1822",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.05/"
+  },
+  {
+    "id": "HGP6.02.06",
+    "title": "A independência do Brasil",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.06/"
+  },
+  {
+    "id": "HGP6.02.07",
+    "title": "O conflito entre liberais e absolutistas",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.07/"
+  },
+  {
+    "id": "HGP6.02.08",
+    "title": "A Guerra Civil e o triunfo do liberalismo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O triunfo do liberalismo",
+    "url": "hgp6/hgp6.02.08/"
+  },
+  {
+    "id": "HGP6.03.01",
+    "title": "Portugal na segunda metade do século XIX",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.01/"
+  },
+  {
+    "id": "HGP6.03.02",
+    "title": "A modernização da agricultura",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.02/"
+  },
+  {
+    "id": "HGP6.03.03",
+    "title": "A industrialização e a máquina a vapor",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.03/"
+  },
+  {
+    "id": "HGP6.03.05",
+    "title": "O crescimento da população",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.05/"
+  },
+  {
+    "id": "HGP6.03.06",
+    "title": "O êxodo rural e a emigração",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.06/"
+  },
+  {
+    "id": "HGP6.03.07",
+    "title": "A burguesia, a nobreza e o operariado",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.07/"
+  },
+  {
+    "id": "HGP6.03.09",
+    "title": "A abolição da escravatura",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.09/"
+  },
+  {
+    "id": "HGP6.03.10",
+    "title": "A abolição da pena de morte",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal na segunda metade do século XIX",
+    "url": "hgp6/hgp6.03.10/"
+  },
+  {
+    "id": "HGP6.04.01",
+    "title": "Portugal no final do século XIX",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.01/"
+  },
+  {
+    "id": "HGP6.04.02",
+    "title": "O Ultimato Britânico de 1890",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.02/"
+  },
+  {
+    "id": "HGP6.04.03",
+    "title": "O crescimento do republicanismo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.03/"
+  },
+  {
+    "id": "HGP6.04.04",
+    "title": "A crise da monarquia e o regicídio de 1908",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.04/"
+  },
+  {
+    "id": "HGP6.04.05",
+    "title": "A Revolução de 5 de Outubro de 1910",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.05/"
+  },
+  {
+    "id": "HGP6.04.06",
+    "title": "Os símbolos da República",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.06/"
+  },
+  {
+    "id": "HGP6.04.07",
+    "title": "A Constituição de 1911 e as reformas republicanas",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.07/"
+  },
+  {
+    "id": "HGP6.04.08",
+    "title": "Portugal na Primeira Guerra Mundial",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.08/"
+  },
+  {
+    "id": "HGP6.04.09",
+    "title": "As dificuldades da Primeira República",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "A Revolução Republicana",
+    "url": "hgp6/hgp6.04.09/"
+  },
+  {
+    "id": "HGP6.05.01",
+    "title": "Da Ditadura Militar ao Estado Novo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.01/"
+  },
+  {
+    "id": "HGP6.05.02",
+    "title": "António de Oliveira Salazar e a Constituição de 1933",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.02/"
+  },
+  {
+    "id": "HGP6.05.03",
+    "title": "A organização política do Estado Novo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.03/"
+  },
+  {
+    "id": "HGP6.05.04",
+    "title": "A censura e a propaganda",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.04/"
+  },
+  {
+    "id": "HGP6.05.05",
+    "title": "A polícia política e a repressão",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.05/"
+  },
+  {
+    "id": "HGP6.05.06",
+    "title": "A educação e a vida quotidiana durante o Estado Novo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.06/"
+  },
+  {
+    "id": "HGP6.05.07",
+    "title": "O trabalho, os sindicatos e a economia",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.07/"
+  },
+  {
+    "id": "HGP6.05.08",
+    "title": "A oposição ao Estado Novo",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.08/"
+  },
+  {
+    "id": "HGP6.05.10",
+    "title": "A Guerra Colonial",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.10/"
+  },
+  {
+    "id": "HGP6.05.11",
+    "title": "Marcelismo e crise do regime",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Os anos de ditadura",
+    "url": "hgp6/hgp6.05.11/"
+  },
+  {
+    "id": "HGP6.06.01",
+    "title": "As causas da Revolução de 25 de Abril",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.01/"
+  },
+  {
+    "id": "HGP6.06.02",
+    "title": "A Revolução dos Cravos",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.02/"
+  },
+  {
+    "id": "HGP6.06.03",
+    "title": "O fim da ditadura e a conquista das liberdades",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.03/"
+  },
+  {
+    "id": "HGP6.06.05",
+    "title": "As eleições de 1975 e a Assembleia Constituinte",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.05/"
+  },
+  {
+    "id": "HGP6.06.06",
+    "title": "A Constituição de 1976 e a revisão de 1982",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.06/"
+  },
+  {
+    "id": "HGP6.06.07",
+    "title": "Os órgãos de soberania",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.07/"
+  },
+  {
+    "id": "HGP6.06.09",
+    "title": "Os direitos e os deveres dos cidadãos",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.09/"
+  },
+  {
+    "id": "HGP6.06.10",
+    "title": "Portugal e a integração europeia",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "O 25 de Abril e a construção da democracia",
+    "url": "hgp6/hgp6.06.10/"
+  },
+  {
+    "id": "HGP6.07.01",
+    "title": "A população portuguesa",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal hoje",
+    "url": "hgp6/hgp6.07.01/"
+  },
+  {
+    "id": "HGP6.07.02",
+    "title": "Os lugares onde vivemos",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal hoje",
+    "url": "hgp6/hgp6.07.02/"
+  },
+  {
+    "id": "HGP6.07.03",
+    "title": "As atividades económicas",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal hoje",
+    "url": "hgp6/hgp6.07.03/"
+  },
+  {
+    "id": "HGP6.07.04",
+    "title": "Como ocupamos os tempos livres",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal hoje",
+    "url": "hgp6/hgp6.07.04/"
+  },
+  {
+    "id": "HGP6.07.05",
+    "title": "O Mundo mais perto de nós",
+    "year": "6",
+    "subject": "hgp",
+    "topic": "Portugal hoje",
+    "url": "hgp6/hgp6.07.05/"
+  }
+];
+const HGP6_TIMELINES = {
+  "A Revolução Republicana": ["1890 · Ultimato Britânico", "1908 · Regicídio", "1910 · Implantação da República", "1911 · Constituição republicana"],
+  "Os anos de ditadura": ["1926 · Golpe militar", "1933 · Constituição do Estado Novo", "1961 · Início da Guerra Colonial", "1968 · Marcelo Caetano sucede a Salazar"],
+  "O 25 de Abril e a construção da democracia": ["1974 · Revolução de 25 de Abril", "1975 · Eleições para a Assembleia Constituinte", "1976 · Constituição", "1986 · Adesão às Comunidades Europeias"]
+};
+const CATALOG = [...LESSONS, ...HGP6_READING];
+const subjectLabel = id => SUBJECTS.find(([key]) => key === id)?.[1] ?? id;
+const entryUrl = entry => entry.url ? "./" + entry.url : lessonLink(entry);
+
+function lessonTopic(entry) {
+  if (entry.topic) return entry.topic;
+  if (entry.subject === "hgp") return entry.year === "5" ? HGP_TOPIC : "Portugal no século XVIII";
+  const n = Number(entry.slug.match(/-(\d+)$/)?.[1]);
+  const bands = {
+    matematica: {
+      5: [[8, "Frações"], [13, "Decimais"], [19, "Divisibilidade e potências"], [25, "Álgebra"], [31, "Dados e probabilidades"], [38, "Geometria e medida"]],
+      6: [[6, "Divisibilidade e potências"], [13, "Frações e cálculo"], [16, "Álgebra e proporcionalidade"], [25, "Dados e probabilidades"], [34, "Geometria e medida"], [35, "Revisão"]],
+      7: [[9, "Números"], [14, "Álgebra"], [20, "Dados e probabilidades"], [26, "Geometria e medida"], [27, "Revisão"], [28, "Geometria e medida"]],
+      8: [[7, "Números"], [13, "Álgebra"], [22, "Dados e probabilidades"], [29, "Geometria e medida"], [30, "Revisão"]]
+    },
+    ciencias: {
+      5: [[3, "Terra, solo e rochas"], [9, "Água e ar"], [15, "Animais"], [18, "Plantas"], [21, "Biodiversidade"], [25, "Células e classificação"]],
+      6: [[6, "Alimentação e digestão"], [11, "Respiração"], [15, "Circulação"], [18, "Excreção"], [21, "Nutrição das plantas"], [24, "Reprodução humana"], [27, "Reprodução das plantas"], [33, "Microrganismos e defesas"], [38, "Saúde"], [39, "Nutrição das plantas"]],
+      7: [[5, "Rochas e história da Terra"], [8, "Tectónica"], [15, "Dinâmica interna e história da Terra"]]
+    }
+  };
+  const topic = bands[entry.subject]?.[entry.year]?.find(([last]) => (Number.isNaN(n) ? 1 : n) <= last)?.[1];
+  if (topic) return topic;
+  return "";
 }
 
-function renderCatalog() {
-  return `<a href="#anos">← Escolher outro ano</a>
-    ${heading(`Disciplinas · ${yearLabel(year)}`)}
-    ${Number(year) >= 7 ? "" : '<p class="muted">O catálogo está a ser preparado.</p>'}
-    <div class="grid">${SUBJECTS.filter(([id, , firstYear = 5]) => (Number(year) >= firstYear && Number(year) < 7 && id !== "matematica-a") || LESSONS.some(entry => entry.year === year && entry.subject === id)).map(([id, name]) => {
-      const lessons = LESSONS.filter(entry => entry.year === year && entry.subject === id);
+function pickerOptions(values, selected, empty) {
+  return `<option value="">${safe(empty)}</option>${values.map(([id, label]) =>
+    `<option value="${safe(id)}"${id === selected ? " selected" : ""}>${safe(label)}</option>`
+  ).join("")}`;
+}
+
+function renderCatalog(selectedYear, selectedSubject) {
+  const entries = CATALOG.filter(entry => (!selectedYear || entry.year === selectedYear)
+    && (!selectedSubject || entry.subject === selectedSubject));
+  const subjects = SUBJECTS.filter(([id]) => CATALOG.some(entry => entry.subject === id));
+  const groups = new Map();
+  for (const entry of entries) {
+    const key = `${entry.year}/${entry.subject}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(entry);
+  }
+  return `${heading(selectedYear ? `Disciplinas · ${yearLabel(selectedYear)}` : "Disciplinas")}
+    <div class="filter-row">
+      <label>Ano <select id="catalog-year">${pickerOptions(YEARS.map(value => [value, yearLabel(value)]), selectedYear, "Todos os anos")}</select></label>
+      <label>Disciplina <select id="catalog-subject">${pickerOptions(subjects, selectedSubject, "Todas as disciplinas")}</select></label>
+    </div>
+    <div class="catalog-results">${[...groups.values()].map(group => {
+      const { year: groupYear, subject } = group[0];
+      const topics = new Map();
+      for (const entry of group) {
+        const topic = lessonTopic(entry) || "Aulas disponíveis";
+        if (!topics.has(topic)) topics.set(topic, []);
+        topics.get(topic).push(entry);
+      }
       return `<article class="subject">
-        <h2>${safe(name)}</h2>
-        ${year === "5" && id === "hgp"
-          ? lessonMenu("hgp", HGP_TOPIC, "Escolher uma aula")
-          : year === "6" && id === "hgp"
-          ? '<a class="action" href="./hgp6/">Escolher tema e aula</a>'
-          : lessons.length ? lessons.map(entry =>
-          `<a class="action" href="${lessonLink(entry)}">${safe(entry.title)}</a>`
-        ).join("") : '<p class="muted">Em preparação</p>'}
+        <h2><a href="#disciplinas/${groupYear}/${subject}">${safe(subjectLabel(subject))} · ${yearLabel(groupYear)}</a></h2>
+        <p class="muted">${group.length} ${group.length === 1 ? "material disponível" : "materiais disponíveis"}</p>
+        ${[...topics].map(([topic, lessons]) => `<details class="lesson-menu"${selectedSubject && topics.size === 1 ? " open" : ""}>
+          <summary>${safe(topic)} (${lessons.length})</summary>
+          ${HGP6_TIMELINES[topic] ? `<p><strong>Cronologia</strong></p><ol>${HGP6_TIMELINES[topic].map(event => `<li>${safe(event)}</li>`).join("")}</ol>` : ""}
+          <ul>${lessons.map(entry => `<li><a href="${safe(entryUrl(entry))}">${safe(entry.title)}</a>
+            ${entry.url ? '<small> · Leitura</small>' : ""}</li>`).join("")}</ul>
+        </details>`).join("")}
       </article>`;
-    }).join("")}</div>`;
+    }).join("") || "<p>Não há materiais publicados para esta seleção.</p>"}</div>`;
+}
+
+function connectCatalog() {
+  for (const id of ["catalog-year", "catalog-subject"]) {
+    $(`#${id}`).addEventListener("change", () => {
+      const selectedYear = $("#catalog-year").value;
+      const subject = $("#catalog-subject").value;
+      location.hash = "#disciplinas" + (subject ? `/${selectedYear || "todos"}/${subject}` : selectedYear ? `/${selectedYear}` : "");
+    });
+  }
+}
+
+function lessonWordTools(id) {
+  return `<p><a class="action" href="#dicionario/treinar/${encodeURIComponent(id)}">Treinar palavras desta aula</a></p>`;
 }
 
 function saveWords(vocabulary, announce = true) {
@@ -133,7 +639,7 @@ function saveWords(vocabulary, announce = true) {
   const words = new Map(existing.map(word => [word.id, word]));
   vocabulary.forEach(word => words.set(word.id, { ...words.get(word.id), ...word }));
   save("pt-words", [...words.values()]);
-  if (announce) $("#word-status").textContent = "Palavras guardadas.";
+  if (announce && $("#word-status")) $("#word-status").textContent = "Palavras guardadas.";
 }
 
 function renderLessonPractice(practice) {
@@ -175,7 +681,7 @@ function connectLessonPractice(practice, area) {
   });
 }
 
-function renderLesson(lesson, area) {
+function renderLesson(lesson, area, entry) {
   const previous = load("pt-progress", {})[lesson.id];
   area.innerHTML = `<p>${safe(lesson.intro)}</p>
     ${russian(lesson.intro_ru)}
@@ -188,8 +694,7 @@ function renderLesson(lesson, area) {
       `<div class="term"><dt><a href="${wordHash(word.id)}"><strong>${safe(word.pt)}</strong></a> ${russian(word.ru, "span")}</dt>
         <dd>${word.explanation_pt ? `<p>${safe(word.explanation_pt)}</p>` : ""}${russian(word.explanation_ru)}</dd></div>`
     ).join("")}</dl>
-    <button class="primary" id="add-words" type="button">Guardar palavras no dicionário</button>
-    <p id="word-status" role="status"></p>` : ""}
+    ${lessonWordTools(lessonKey(entry))}` : ""}
     ${lesson.practice ? renderLessonPractice(lesson.practice) : ""}
     <h2>Praticar</h2>
     ${previous ? `<p class="muted" id="previous-result">Último resultado: ${safe(previous.correct)}/${safe(previous.total)}</p>` : ""}
@@ -197,7 +702,7 @@ function renderLesson(lesson, area) {
       ${lesson.questions.map((question, index) =>
         `<fieldset class="question">
           <legend><strong>${index + 1}. ${safe(question.prompt)}</strong> ${lesson.revision ? "" : russian(question.prompt_ru, "span")}</legend>
-          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details><summary>Apoio em russo</summary>
+          ${lesson.revision && russian(question.prompt_ru, "span") ? `<details data-russian><summary>Apoio em russo</summary>
             <p>${safe(question.prompt_ru)}</p>
             ${question.options_ru ? `<ol>${question.options_ru.map(option => `<li>${safe(option)}</li>`).join("")}</ol>` : ""}</details>` : ""}
           ${question.options.map((option, choice) =>
@@ -211,7 +716,6 @@ function renderLesson(lesson, area) {
       <p id="result" role="status"></p>
     </form>`;
 
-  $("#add-words")?.addEventListener("click", () => saveWords(lesson.vocabulary));
 
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
@@ -243,7 +747,8 @@ async function openLesson(entry, currentRender) {
       const revisedMathLessons = ["proporcionalidade-direta-tabela-e-formula-16","dos-dados-ao-relatorio-24","rotacao-no-plano-33","simetria-das-rosaceas-34"];
       const revisedScienceLessons = ["placas-tectonicas-e-limites-07", "rochas-magmaticas-metamorficas-e-ciclo-10", "prevencao-e-risco-sismico-12"];
       const revisedMath7Lessons = ["poliedros-regulares-e-planificacoes-26", "revisao-final-matematica-27"];
-      const revision = entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
+      const revised = new Set(["inteiros-na-reta-numerica-01", "geodiversidade-e-minerais-01", "tema-e-ideia-principal-01", "sociedades-recoletoras", "ler-mapas-e-escalas", "terra-sistema-solar-e-via-lactea", "hgp5-02-05"]);
+      const revision = revised.has(name) ? "?v=publico-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
         ? "?v=mat7-completo-2"
         : entry.year === "7" && entry.subject === "ciencias" && revisedScienceLessons.includes(name)
         ? "?v=cn7-3"
@@ -262,8 +767,10 @@ async function openLesson(entry, currentRender) {
       isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null
     ]);
     if (currentRender !== renderId) return;
-    if (structured) renderHgpLesson(lesson, dictionary, area);
-    else renderLesson(lesson, area);
+    const words = structured ? lesson.terms.map(id => ({ ...dictionary[id], id })) : lesson.vocabulary;
+    rememberLessonWords(entry, words);
+    if (structured) renderHgpLesson(lesson, dictionary, area, entry);
+    else renderLesson(lesson, area, entry);
   } catch {
     if (currentRender !== renderId) return;
     area.innerHTML = '<p role="alert">Não foi possível carregar a aula.</p><button type="button">Tentar novamente</button>';
@@ -285,39 +792,39 @@ function renderRoute(focus = true) {
     page.innerHTML = `<section class="hero">
       ${heading("Estuda, compreende, pratica.")}
       <p>Materiais de apoio escolar. Escolhe o teu ano e a forma como preferes aprender.</p>
-      <a class="action" href="#anos">Escolher ano</a>
-    </section>
-    <section class="home-lessons" aria-label="Aulas disponíveis">
-      ${lessonMenu("hgp", "História e Geografia · 5.º ano")}
-      ${lessonMenu("matematica", "Matemática · 5.º ano")}
-      <a class="action" href="#disciplinas/6">Ciências Naturais · 6.º ano</a>
-      <a class="action" href="#disciplinas/7">Disciplinas · 7.º ano</a>
+      <fieldset class="home-mode">
+        <legend>Como preferes aprender? <span lang="ru">Как тебе удобнее учиться?</span></legend>
+        <div class="choice-grid">
+          <button type="button" data-mode="pt">Em português</button>
+          <button type="button" data-mode="ru">Em português com apoio em russo
+            <small lang="ru">На португальском с пояснениями на русском</small>
+          </button>
+        </div>
+      </fieldset>
+      <a class="action" href="#anos">Escolher ano ${russian("Выбрать год", "span")}</a>
     </section>`;
+    page.querySelectorAll("button[data-mode]").forEach(button =>
+      button.addEventListener("click", () => setMode(button.dataset.mode)));
   } else if (hash === "anos") {
     page.innerHTML = `${heading("Escolhe o teu ano")}
       <div class="grid">${YEARS.map(value =>
         `<a class="year-card" href="${catalogLink(value)}">${yearLabel(value)}</a>`
       ).join("")}</div>`;
-  } else if (hash === "disciplinas" || YEARS.some(value => hash === `disciplinas/${value}`)) {
-    if (selectedYear) {
-      year = selectedYear;
-      save("pt-year", year);
-    }
-    page.innerHTML = renderCatalog();
+  } else if (route === "disciplinas" && !slug && !extra.length
+    && (!selectedYear || selectedYear === "todos" || YEARS.includes(selectedYear))
+    && (!subject || SUBJECTS.some(([id]) => id === subject))) {
+    page.innerHTML = renderCatalog(selectedYear === "todos" ? "" : selectedYear, subject);
+    connectCatalog();
   } else if (`#${hash}` === hgpLink) {
     active = "disciplinas";
-    year = "5";
-    save("pt-year", year);
     page.innerHTML = renderHgpTopic();
   } else if (entry) {
     active = "disciplinas";
-    year = entry.year;
-    save("pt-year", year);
+    const year = entry.year;
     const subjectName = SUBJECTS.find(([id]) => id === entry.subject)[1];
-    page.innerHTML = `<a href="${entry.subject === "hgp" && year === "5" ? hgpLink : entry.subject === "hgp" ? "./hgp6/?v=aulas#tema-01" : catalogLink(year)}">
-      ${entry.subject === "hgp" ? "← Voltar ao tema" : `← Disciplinas · ${yearLabel(year)}`}</a>
+    page.innerHTML = `<a href="${catalogLink(year)}/${entry.subject}">← ${safe(subjectName)} · ${yearLabel(year)}</a>
       <article class="panel">
-        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" && !entry.curriculum ? " · demonstração" : ""}</p>
+        <p class="tag">${safe(subjectName)} · ${yearLabel(year)}</p>
         ${heading(entry.title)}
         ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">${safe(entry.curriculum.label ?? "Aprendizagens Essenciais, DGE")}</a></p>` : ""}
         <div id="lesson"><p role="status">A carregar…</p></div>
@@ -328,12 +835,11 @@ function renderRoute(focus = true) {
   } else if (route === "dicionario" && selectedYear === "palavra" && subject && !slug) {
     renderDictionaryWord(subject);
   } else if (route === "dicionario" && selectedYear === "treinar" && !slug) {
-    const scope = subject === "todas" || Object.hasOwn(HGP_WORD_LESSONS, subject) ? subject : "";
-    renderVocabularyTrainer(new Set(), scope);
+    renderVocabularyTrainer(subject || "");
   } else if (hash === "sobre") {
     page.innerHTML = `<section class="panel">${heading("Sobre o projeto")}
       <p>Plataforma educativa independente em desenvolvimento. Os materiais são originais e sujeitos a revisão pedagógica. As Aprendizagens Essenciais são a referência curricular; a sequência dos temas será organizada com apoio de outras fontes educativas, sem reprodução dos seus conteúdos.</p>
-      <p>Esta versão é uma demonstração funcional, não um curso completo.</p></section>`;
+      <p>Os temas disponíveis estão no catálogo. São publicados novos materiais à medida que ficam prontos.</p></section>`;
   } else {
     active = "";
     page.innerHTML = `${heading("Página indisponível")}<a href="#anos">Escolher ano</a>`;
@@ -346,6 +852,7 @@ function renderRoute(focus = true) {
       link.removeAttribute("aria-current");
     }
   });
+  applyMode();
   const title = $("#page-heading");
   document.title = `${title.textContent} · A Minha Escola`;
   if (focus && !dialog.open) {
@@ -357,4 +864,4 @@ function renderRoute(focus = true) {
 window.addEventListener("hashchange", () => renderRoute());
 renderRoute(false);
 applyMode();
-if (!mode) openMode();
+

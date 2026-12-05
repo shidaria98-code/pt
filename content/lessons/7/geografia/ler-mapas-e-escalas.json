@@ -117,6 +117,63 @@
           "explanation_ru": "Чтобы узнать длину пути, измеряем линию с её поворотами."
         }
       ]
+    },
+    {
+      "id": "GEO7.01.01.V3",
+      "prompt": "Usa o mapa da aula.",
+      "prompt_ru": "Воспользуйся картой.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que representa o círculo azul?",
+          "prompt_ru": "Что означает синий круг?",
+          "options": [
+            "A escola",
+            "A fonte",
+            "A estrada"
+          ],
+          "answers": [
+            "A fonte"
+          ],
+          "explanation": "Na legenda, o círculo azul corresponde à fonte.",
+          "explanation_ru": "По легенде синий круг обозначает источник."
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que direção está a fonte a partir da escola?",
+          "prompt_ru": "В каком направлении от школы находится источник?",
+          "options": [
+            "Leste",
+            "Oeste",
+            "Sul"
+          ],
+          "answers": [
+            "Leste"
+          ],
+          "explanation": "Com o norte para cima, leste fica à direita.",
+          "explanation_ru": "При севере наверху восток находится справа."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a distância em linha reta entre a escola e a fonte?",
+          "prompt_ru": "Каково расстояние по прямой между школой и источником?",
+          "options": [
+            "500 m",
+            "1 km",
+            "2 km"
+          ],
+          "answers": [
+            "1 km"
+          ],
+          "explanation": "A distância equivale a duas barras de 500 m: 1000 m.",
+          "explanation_ru": "Расстояние равно двум отрезкам по 500 м, то есть 1000 м."
+        }
+      ]
     }
-  ]
+  ],
+  "figure": {
+    "kind": "map",
+    "alt": "Mapa fictício com norte para cima. A escola fica a oeste da fonte. A distância entre ambas é igual a duas barras de 500 metros.",
+    "alt_ru": "На учебной карте север наверху. Школа к западу от источника. Между ними два отрезка масштаба по 500 м."
+  }
 }
