@@ -1,0 +1,95 @@
+{
+  "id": "MAT6.01.04",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Potências com a mesma base",
+  "intro": "Em 2³ × 2², juntamos três fatores iguais a 2 a outros dois. Obtemos 2⁵: a base mantém-se e os expoentes somam-se. Em 3⁵ ÷ 3², cancelamos dois fatores iguais a 3, ficando 3³: mantemos a base e subtraímos 2 a 5. A divisão exige uma base diferente de zero. Com expoentes iguais, o quociente é 1, por exemplo 5³ ÷ 5³ = 1. Neste bloco trabalhamos com expoentes naturais e escolhemos divisões em que o primeiro expoente é maior ou igual ao segundo.",
+  "intro_ru": "У степеней с одинаковым основанием при умножении складываем показатели: 2³ × 2² = 2⁵. При делении вычитаем показатель делителя из показателя делимого: 3⁵ ÷ 3² = 3³. Основание при делении не может быть нулём. Если показатели равны, частное равно 1.",
+  "vocabulary": [
+    {
+      "id": "potencia",
+      "pt": "potência",
+      "ru": "степень",
+      "explanation_pt": "Forma de escrever um produto de fatores iguais, usando uma base e um expoente.",
+      "explanation_ru": "Запись произведения одинаковых множителей с помощью основания и показателя."
+    },
+    {
+      "id": "base-potencia",
+      "pt": "base de uma potência",
+      "ru": "основание степени",
+      "explanation_pt": "Número que se repete como fator.",
+      "explanation_ru": "Число, которое повторяется как множитель."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "quociente",
+      "pt": "quociente",
+      "ru": "частное",
+      "explanation_pt": "Resultado de uma divisão.",
+      "explanation_ru": "Результат деления."
+    },
+    {
+      "id": "potencias-mesma-base",
+      "pt": "potências com a mesma base",
+      "ru": "степени с одинаковым основанием",
+      "explanation_pt": "Potências em que o número que se repete como fator é o mesmo.",
+      "explanation_ru": "Степени, в которых повторяется один и тот же множитель."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Escreve 4² × 4³ como uma só potência.",
+      "prompt_ru": "Запиши 4² × 4³ одной степенью.",
+      "options": [
+        "4⁶",
+        "4⁵",
+        "8⁵"
+      ],
+      "answer": 1,
+      "explanation": "Mantém a base 4 e soma os expoentes: 2 + 3 = 5.",
+      "explanation_ru": "Сохраняем основание 4 и складываем показатели: 2 + 3 = 5."
+    },
+    {
+      "prompt": "Escreve 7⁶ ÷ 7² como uma só potência.",
+      "prompt_ru": "Запиши 7⁶ ÷ 7² одной степенью.",
+      "options": [
+        "7⁴",
+        "7³",
+        "7⁸"
+      ],
+      "answer": 0,
+      "explanation": "Cancelam-se dois dos seis fatores 7. Ficam quatro.",
+      "explanation_ru": "Сокращаем два из шести множителей 7. Остаются четыре."
+    },
+    {
+      "prompt": "Qual é o valor de 9⁴ ÷ 9⁴?",
+      "prompt_ru": "Чему равно 9⁴ ÷ 9⁴?",
+      "options": [
+        "0",
+        "9",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Dividir um número diferente de zero por si próprio dá 1.",
+      "explanation_ru": "Ненулевое число, делённое на себя, даёт 1."
+    },
+    {
+      "prompt": "Que expoente falta em 5 elevado a x, multiplicado por 5², dá 5⁷?",
+      "prompt_ru": "Какой показатель пропущен в первой степени, если её произведение с 5² равно 5⁷?",
+      "options": [
+        "9",
+        "5",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "O expoente procurado somado a 2 dá 7. Logo, é 5.",
+      "explanation_ru": "Искомый показатель плюс 2 равен 7, значит это 5."
+    }
+  ]
+}

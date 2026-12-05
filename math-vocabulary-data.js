@@ -1045,3 +1045,85 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "potencias-com-a-mesma-base-04",
+    "title": "Potências com a mesma base",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=35",
+      "target": "Multiplicar e dividir potências com a mesma base"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "potencias-com-o-mesmo-expoente-05",
+    "title": "Potências com o mesmo expoente",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=35",
+      "target": "Multiplicar e dividir potências com o mesmo expoente"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "escolher-regras-de-potencias-06",
+    "title": "Escolher a regra certa para potências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=35",
+      "target": "Selecionar e justificar regras de potências e completar igualdades"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "potencias-mesma-base": {
+    "pt": "potências com a mesma base",
+    "ru": "степени с одинаковым основанием",
+    "explanation_pt": "Potências em que o número que se repete como fator é o mesmo.",
+    "explanation_ru": "Степени, в которых повторяется один и тот же множитель."
+  },
+  "potencias-mesmo-expoente": {
+    "pt": "potências com o mesmo expoente",
+    "ru": "степени с одинаковым показателем",
+    "explanation_pt": "Potências em que o número de fatores repetidos é o mesmo.",
+    "explanation_ru": "Степени, в которых основания записаны множителями одинаковое число раз."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.01.04": {
+    "title": "Potências com a mesma base",
+    "url": "#aula/6/matematica/potencias-com-a-mesma-base-04",
+    "terms": [
+      "potencia",
+      "base-potencia",
+      "expoente",
+      "quociente",
+      "potencias-mesma-base"
+    ]
+  },
+  "MAT6.01.05": {
+    "title": "Potências com o mesmo expoente",
+    "url": "#aula/6/matematica/potencias-com-o-mesmo-expoente-05",
+    "terms": [
+      "base-potencia",
+      "expoente",
+      "produto",
+      "divisor",
+      "potencias-mesmo-expoente"
+    ]
+  },
+  "MAT6.01.06": {
+    "title": "Escolher a regra certa para potências",
+    "url": "#aula/6/matematica/escolher-regras-de-potencias-06",
+    "terms": [
+      "potencias-mesma-base",
+      "potencias-mesmo-expoente",
+      "produto",
+      "quociente",
+      "contraexemplo-algebra"
+    ]
+  }
+});
