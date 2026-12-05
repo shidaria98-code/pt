@@ -201,7 +201,50 @@ function renderHgpLesson(lesson, dictionary, area, entry) {
       `<li><a href="${safe(reference.url)}">${safe(reference.title)}</a></li>`).join("")}</ul></section>` : ""}
     ${section("Praticar", practice)}
     ${section("Verificar", checks)}`;
+  if (entry.year === "5" && entry.subject === "hgp" && entry.slug === "aula-01-05") renderIberiaMap(area);
   const forms = area.querySelectorAll("[data-activity]");
   [...practice, ...checks].forEach((activity, index) =>
     connectHgpActivity(forms[index], lesson.id, activity, progress[activity.id], dictionary));
+}
+
+function renderIberiaMap(area) {
+  const figure = document.createElement("figure");
+  figure.className = "study-map";
+  figure.innerHTML = `<fieldset><legend>Explora as camadas da Península Ibérica</legend>
+    <label><input type="checkbox" data-map-layer="rios" checked> Rios</label>
+    <label><input type="checkbox" data-map-layer="relevo"> Relevo</label></fieldset>
+    <svg viewBox="0 0 420 290" role="img" aria-label="Esquema interativo da Península Ibérica">
+      <rect width="420" height="290" rx="12" fill="#e4f4fb"/>
+      <path d="M83 47L118 54 150 47 195 54 236 52 267 62 310 76 337 83 328 111 297 129 283 150 290 169 264 187 230 218 197 223 180 242 140 221 99 228 94 196 83 170 87 140 77 110 65 83Z" fill="#f8edce" stroke="#61747d" stroke-width="2"/>
+      <path d="M93 98L131 104 131 126 122 147 132 165 119 191 128 222" fill="none" stroke="#626262" stroke-dasharray="4 4"/>
+      <g fill="#18354a" font-size="13"><text x="18" y="146">Atlântico</text><text x="303" y="217">Mediterrâneo</text><text x="350" y="43">N ↑</text></g>
+      <g data-map-graphic="relevo" fill="#825318" font-size="13">
+        <path d="M250 65L275 61 308 77L332 81M162 109L202 99 236 89" stroke="#a96d22" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <text x="259" y="55">Pirenéus</text><text x="159" y="86">Sistema Central</text>
+      </g>
+      <g data-map-graphic="rios" fill="#075b94" font-size="13">
+        <path d="M211 99L179 110 146 113 126 120 88 123M235 142L199 150 171 145 141 150 119 157 84 172" fill="none" stroke="#0879b6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="139" y="106">Douro</text><text x="146" y="169">Tejo</text>
+      </g>
+    </svg>
+    <figcaption>Esquema sem escala, com posições e trajetos aproximados. A linha tracejada indica a fronteira terrestre portuguesa.</figcaption>
+    <p data-map-description></p>`;
+  const descriptions = {
+    rios: "Segue o Douro e o Tejo de Espanha até ao Atlântico. Os dois atravessam a fronteira entre Espanha e Portugal.",
+    relevo: "Os Pirenéus formam uma cadeia montanhosa a nordeste. O Sistema Central atravessa uma parte do interior peninsular."
+  };
+  const update = () => {
+    const visible = [];
+    for (const control of figure.querySelectorAll("[data-map-layer]")) {
+      const layer = control.dataset.mapLayer;
+      figure.querySelector(`[data-map-graphic="${layer}"]`).style.display = control.checked ? "" : "none";
+      if (control.checked) visible.push(descriptions[layer]);
+    }
+    figure.querySelector("[data-map-description]").textContent = visible.join(" ");
+  };
+  figure.addEventListener("change", update);
+  update();
+  const theory = area.firstElementChild;
+  const comparison = theory.querySelector(".lesson-comparison");
+  theory.insertBefore(figure, comparison);
 }
