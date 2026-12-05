@@ -1,0 +1,130 @@
+{
+  "id": "CN5.04.01",
+  "title": "Como os animais se deslocam no seu meio",
+  "theory": [
+    {
+      "title": "Forma e movimento",
+      "blocks": [
+        "A sardinha tem o corpo alongado e afilado nas extremidades. Esta forma reduz a resistência da água. Ao nadar, os movimentos do corpo e da barbatana caudal ajudam a impulsioná-la, enquanto outras barbatanas ajudam a manter o equilíbrio e a mudar de direção."
+      ]
+    },
+    {
+      "title": "Revestimentos com funções diferentes",
+      "blocks": [
+        "Nas aves, as penas ajudam a proteger e a isolar o corpo. Em muitas aves, algumas penas também ajudam no voo. As penas do pinguim ajudam a proteger do frio e a limitar a entrada de água junto à pele. O pinguim usa as asas para nadar. Em muitos mamíferos terrestres, o pelo também ajuda a conservar o calor."
+      ]
+    },
+    {
+      "title": "Compara pelo que fazem",
+      "blocks": [
+        "O coelho usa as patas traseiras fortes para saltar. O pato tem membranas entre os dedos que ajudam a empurrar a água. As patas de ambos permitem a locomoção, mas a sua estrutura adapta-se a movimentos diferentes."
+      ]
+    }
+  ],
+  "terms": [
+    "science.locomocao",
+    "science.revestimento-corporal",
+    "science.barbatana-caudal",
+    "science.membrana-interdigital",
+    "science.ambiente-aquatico",
+    "science.ambiente-terrestre"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que característica reduz a resistência da água no caso da sardinha?",
+          "options": [
+            "Corpo alongado e afilado",
+            "Patas traseiras fortes",
+            "Pelo espesso"
+          ],
+          "answers": [
+            "Corpo alongado e afilado"
+          ],
+          "explanation": "A forma afilada facilita o movimento através da água."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que parte ajuda a impulsionar a sardinha?",
+          "options": [
+            "Membrana entre os dedos",
+            "Barbatana caudal",
+            "Penas"
+          ],
+          "answers": [
+            "Barbatana caudal"
+          ],
+          "explanation": "A barbatana caudal participa na propulsão.",
+          "term": "science.barbatana-caudal"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual destes revestimentos é característico das aves?",
+          "options": [
+            "Pelo",
+            "Membrana interdigital",
+            "Penas"
+          ],
+          "answers": [
+            "Penas"
+          ],
+          "explanation": "As penas revestem o corpo das aves, incluindo o pinguim.",
+          "term": "science.revestimento-corporal"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Para que servem as asas do pinguim durante a natação?",
+          "options": [
+            "Ajudam a impulsionar o animal na água.",
+            "Servem apenas para voar.",
+            "Permitem escavar tocas."
+          ],
+          "answers": [
+            "Ajudam a impulsionar o animal na água."
+          ],
+          "explanation": "O pinguim usa as asas como estruturas de propulsão na água."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que estrutura ajuda o pato a empurrar a água com as patas?",
+          "options": [
+            "Pelo",
+            "Membrana interdigital",
+            "Barbatana caudal"
+          ],
+          "answers": [
+            "Membrana interdigital"
+          ],
+          "explanation": "A membrana entre os dedos aumenta a superfície da pata.",
+          "term": "science.membrana-interdigital"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual par associa corretamente estrutura e movimento?",
+          "options": [
+            "Coelho — penas para voar",
+            "Pato — pelo para nadar",
+            "Coelho — patas traseiras fortes para saltar"
+          ],
+          "answers": [
+            "Coelho — patas traseiras fortes para saltar"
+          ],
+          "explanation": "As patas traseiras fortes ajudam a produzir o impulso do salto."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Форма тела, покровы и органы движения помогают животным жить в своей среде. Сравнивай не только то, где живёт животное, но и какую работу выполняет каждая особенность."
+}
