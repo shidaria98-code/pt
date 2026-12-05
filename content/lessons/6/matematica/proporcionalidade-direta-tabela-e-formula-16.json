@@ -1,0 +1,93 @@
+{
+  "id": "MAT6.03.03",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Proporcionalidade direta: da tabela à fórmula",
+  "intro": "Uma papelaria vende cadernos a 2,50 € cada, sem cobrança fixa. Na tabela, as quantidades 1, 2 e 4 correspondem a 2,50 €, 5 € e 10 €. O preço por caderno mantém-se: dividindo o preço total pelo número de cadernos, obtemos sempre 2,50. A fórmula é y = 2,50x, com x igual ao número de cadernos e y ao preço em euros. Para 6 cadernos, podes calcular 6 × 2,50 ou triplicar o preço de 2 cadernos. Se houvesse uma taxa fixa de 3 €, o preço seria y = 3 + 2,50x e duplicar a quantidade não duplicaria o preço.",
+  "intro_ru": "Тетрадь стоит 2,50 €, дополнительных сборов нет. Для 1, 2 и 4 тетрадей цена составляет 2,50 €, 5 € и 10 €. Цена за одну тетрадь постоянна. Значит, y = 2,50x, где x — количество тетрадей, а y — общая цена. Если прибавить фиксированный сбор 3 €, зависимость уже не будет прямо пропорциональной.",
+  "vocabulary": [
+    {
+      "id": "constante-proporcionalidade",
+      "pt": "constante de proporcionalidade",
+      "ru": "коэффициент пропорциональности",
+      "explanation_pt": "Número fixo pelo qual se multiplica uma grandeza para obter a outra numa relação de proporcionalidade direta.",
+      "explanation_ru": "Постоянное число, на которое умножают одну величину, чтобы получить другую при прямой пропорциональности."
+    },
+    {
+      "id": "expressao-algebrica",
+      "pt": "expressão algébrica",
+      "ru": "алгебраическое выражение",
+      "explanation_pt": "Expressão que combina números, letras e operações.",
+      "explanation_ru": "Запись, в которой есть числа, буквы и математические действия."
+    },
+    {
+      "id": "proporcionalidade-direta",
+      "pt": "proporcionalidade direta",
+      "ru": "прямая пропорциональность",
+      "explanation_pt": "Relação em que uma grandeza se obtém multiplicando a outra por uma constante.",
+      "explanation_ru": "Зависимость, при которой одну величину получают умножением другой на постоянное число."
+    },
+    {
+      "id": "valor-omisso",
+      "pt": "valor omisso",
+      "ru": "пропущенное значение",
+      "explanation_pt": "Valor em falta que se pode encontrar pela relação entre os dados.",
+      "explanation_ru": "Недостающее значение, которое можно найти по связи между данными."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Se 2 cadernos custam 5 €, quanto custam 6 ao mesmo preço por unidade?",
+      "prompt_ru": "Если 2 тетради стоят 5 €, сколько стоят 6 по той же цене за штуку?",
+      "options": [
+        "10 €",
+        "15 €",
+        "30 €"
+      ],
+      "answer": 1,
+      "explanation": "Seis é o triplo de dois, por isso o custo também triplica: 3 × 5 € = 15 €.",
+      "explanation_ru": "Шесть — это втрое больше двух. Поэтому цена тоже утраивается: 3 × 5 € = 15 €."
+    },
+    {
+      "prompt": "Qual tabela mostra proporcionalidade direta entre x e y?",
+      "prompt_ru": "В какой таблице x и y прямо пропорциональны?",
+      "options": [
+        "x: 1, 2, 3 | y: 4, 8, 12",
+        "x: 1, 2, 3 | y: 4, 5, 6",
+        "x: 1, 2, 3 | y: 4, 8, 13"
+      ],
+      "answer": 0,
+      "explanation": "Na primeira tabela, y ÷ x vale sempre 4.",
+      "explanation_ru": "В первой таблице y ÷ x всегда равно 4."
+    },
+    {
+      "prompt": "Que fórmula representa um custo de 2,50 € por caderno sem taxa fixa?",
+      "prompt_ru": "Какая формула показывает цену при 2,50 € за тетрадь без фиксированного сбора?",
+      "options": [
+        "y = 2,50 + x",
+        "y = 3 + 2,50x",
+        "y = 2,50x"
+      ],
+      "answer": 2,
+      "explanation": "Multiplica-se o número de cadernos pelo preço de um caderno.",
+      "explanation_ru": "Умножаем количество тетрадей на цену одной тетради."
+    },
+    {
+      "prompt": "Um aluguer custa 3 € fixos mais 2 € por hora. O preço é diretamente proporcional ao tempo?",
+      "prompt_ru": "Прокат стоит 3 € плюс 2 € за час. Прямо ли пропорциональна цена времени?",
+      "options": [
+        "Sim, porque o preço aumenta.",
+        "Não, porque o custo fixo impede a duplicação do total quando se duplica o tempo.",
+        "Sim, porque existe uma fórmula."
+      ],
+      "answer": 1,
+      "explanation": "Uma hora custa 5 €, mas duas horas custam 7 € e não 10 €.",
+      "explanation_ru": "Один час стоит 5 €, а два часа стоят 7 €, а не 10 €.",
+      "options_ru": [
+        "Да, потому что цена растёт.",
+        "Нет: из-за фиксированного сбора при удвоении времени цена не удваивается.",
+        "Да, потому что есть формула."
+      ]
+    }
+  ]
+}

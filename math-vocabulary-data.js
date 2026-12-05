@@ -1326,3 +1326,107 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "sequencias-com-fracoes-e-potencias-14",
+    "title": "Sequências com frações e potências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=40",
+      "target": "Descrever sequências crescentes e decrescentes e verificar se um número é um termo"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "razao-proporcao-e-constante-15",
+    "title": "Razão, proporção e constante",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=41",
+      "target": "Interpretar razões e proporções e determinar a constante de proporcionalidade"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "proporcionalidade-direta-tabela-e-formula-16",
+    "title": "Proporcionalidade direta: da tabela à fórmula",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=42",
+      "target": "Distinguir relações proporcionais e resolver problemas com valores em falta"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "sequencia-decrescente": {
+    "pt": "sequência decrescente",
+    "ru": "убывающая последовательность",
+    "explanation_pt": "Sequência em que cada termo é menor do que o anterior.",
+    "explanation_ru": "Последовательность, в которой каждый следующий член меньше предыдущего."
+  },
+  "razao-matematica": {
+    "pt": "razão",
+    "ru": "отношение",
+    "explanation_pt": "Quociente que compara duas quantidades numa ordem definida.",
+    "explanation_ru": "Частное, которое сравнивает две величины в заданном порядке."
+  },
+  "proporcao-matematica": {
+    "pt": "proporção",
+    "ru": "пропорция",
+    "explanation_pt": "Igualdade entre duas razões.",
+    "explanation_ru": "Равенство двух отношений."
+  },
+  "constante-proporcionalidade": {
+    "pt": "constante de proporcionalidade",
+    "ru": "коэффициент пропорциональности",
+    "explanation_pt": "Número fixo pelo qual se multiplica uma grandeza para obter a outra numa relação de proporcionalidade direta.",
+    "explanation_ru": "Постоянное число, на которое умножают одну величину, чтобы получить другую при прямой пропорциональности."
+  },
+  "proporcionalidade-direta": {
+    "pt": "proporcionalidade direta",
+    "ru": "прямая пропорциональность",
+    "explanation_pt": "Relação em que uma grandeza se obtém multiplicando a outra por uma constante.",
+    "explanation_ru": "Зависимость, при которой одну величину получают умножением другой на постоянное число."
+  },
+  "valor-omisso": {
+    "pt": "valor omisso",
+    "ru": "пропущенное значение",
+    "explanation_pt": "Valor em falta que se pode encontrar pela relação entre os dados.",
+    "explanation_ru": "Недостающее значение, которое можно найти по связи между данными."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.03.01": {
+    "title": "Sequências com frações e potências",
+    "url": "#aula/6/matematica/sequencias-com-fracoes-e-potencias-14",
+    "terms": [
+      "lei-formacao",
+      "termo-geral",
+      "base-fracionaria",
+      "expoente",
+      "sequencia-decrescente"
+    ]
+  },
+  "MAT6.03.02": {
+    "title": "Razão, proporção e constante",
+    "url": "#aula/6/matematica/razao-proporcao-e-constante-15",
+    "terms": [
+      "fracoes-equivalentes",
+      "razao-matematica",
+      "proporcao-matematica",
+      "constante-proporcionalidade"
+    ]
+  },
+  "MAT6.03.03": {
+    "title": "Proporcionalidade direta: da tabela à fórmula",
+    "url": "#aula/6/matematica/proporcionalidade-direta-tabela-e-formula-16",
+    "terms": [
+      "constante-proporcionalidade",
+      "expressao-algebrica",
+      "proporcionalidade-direta",
+      "valor-omisso"
+    ]
+  }
+});
