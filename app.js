@@ -877,7 +877,7 @@ function renderStudyStart(entry, questions, area) {
   if (mainTarget) mainTarget.tabIndex = -1;
   let stage = 0;
   function show(question) {
-    panel.innerHTML = `<h3>${label}</h3><p>${safe(question.prompt)}</p>
+    panel.innerHTML = `<h3>${label}</h3>${(question.context ?? []).map(text => `<p>${safe(text)}</p>`).join("")}<p>${safe(question.prompt)}</p>
       ${studySupport(question.prompt, question.prompt_ru, question.options_ru)}
       ${question.options?.length ? `<form>
         <label>Escolhe uma resposta <select required>
