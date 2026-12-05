@@ -1,0 +1,60 @@
+{
+  "id": "MAT9.01.01",
+  "year": 9,
+  "subject": "matematica",
+  "title": "Números reais e irracionais",
+  "intro": "ℝ reúne os números racionais e os irracionais. Uma fração como 2/3 tem expansão decimal infinita periódica; √2 e π têm expansão infinita não periódica. Cada número real corresponde a um ponto da reta. Para localizar √2, usa 1,4² = 1,96 e 1,5² = 2,25; assim 1,4 < √2 < 1,5.",
+  "intro_ru": "ℝ объединяет рациональные и иррациональные числа. У дроби 2/3 бесконечная периодическая десятичная запись, а у √2 и π — бесконечная непериодическая. Каждое действительное число соответствует точке на прямой. Поскольку 1,4² = 1,96, а 1,5² = 2,25, выполняется 1,4 < √2 < 1,5.",
+  "vocabulary": [
+    {
+      "id": "mat9-numeros-reais-e-irracionais-01-termo",
+      "pt": "Número irracional",
+      "ru": "иррациональное число",
+      "explanation_pt": "Número real que não pode ser representado como razão de dois inteiros e tem dízima infinita não periódica.",
+      "explanation_ru": "Действительное число, которое нельзя записать дробью из целых чисел. Его десятичная запись бесконечна и непериодична."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual número é irracional?",
+      "prompt_ru": "Какое число иррационально?",
+      "options": [
+        "0,25",
+        "2/3",
+        "√2"
+      ],
+      "answer": 2,
+      "explanation": "√2 não é uma razão de inteiros.",
+      "explanation_ru": "√2 нельзя представить отношением целых чисел."
+    },
+    {
+      "prompt": "Entre que números está √2?",
+      "prompt_ru": "Между какими числами находится √2?",
+      "options": [
+        "1,4 e 1,5",
+        "1,5 e 1,6",
+        "2 e 3"
+      ],
+      "answer": 0,
+      "explanation": "1,4² < 2 < 1,5².",
+      "explanation_ru": "1,4² < 2 < 1,5²."
+    },
+    {
+      "prompt": "Qual destas dízimas pode representar um racional?",
+      "prompt_ru": "Какая десятичная запись может представлять рациональное число?",
+      "options": [
+        "Infinita não periódica",
+        "Infinita periódica",
+        "Nenhuma dízima infinita"
+      ],
+      "answer": 1,
+      "explanation": "Uma dízima infinita periódica pode ser escrita como fração.",
+      "explanation_ru": "Бесконечную периодическую запись можно представить дробью.",
+      "options_ru": [
+        "Бесконечная непериодическая",
+        "Бесконечная периодическая",
+        "Никакая бесконечная"
+      ]
+    }
+  ]
+}

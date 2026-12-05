@@ -2643,3 +2643,171 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "adicao-de-inteiros-03",
+    "title": "Adição de números inteiros",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=35",
+      "target": "Adição de números inteiros"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "subtracao-de-inteiros-04",
+    "title": "Subtração de números inteiros",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=36",
+      "target": "Subtração de números inteiros"
+    }
+  },
+  {
+    "year": "8",
+    "subject": "matematica",
+    "slug": "notacao-cientifica-01",
+    "title": "Notação científica e potências de dez",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/8_matematica.pdf#page=39",
+      "target": "Notação científica e potências de dez"
+    }
+  },
+  {
+    "year": "9",
+    "subject": "matematica",
+    "slug": "numeros-reais-e-irracionais-01",
+    "title": "Números reais e irracionais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/9_matematica.pdf#page=35",
+      "target": "Números reais e irracionais"
+    }
+  },
+  {
+    "year": "10",
+    "subject": "matematica-a",
+    "slug": "metodo-de-hondt-01",
+    "title": "Método de Hondt: votos e mandatos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/es_10_matematica_a.pdf#page=31",
+      "target": "Método de Hondt: votos e mandatos"
+    }
+  },
+  {
+    "year": "11",
+    "subject": "matematica-a",
+    "slug": "sucessoes-termo-geral-e-recorrencia-01",
+    "title": "Sucessões: termo geral e recorrência",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/es_11_matematica_a.pdf#page=37",
+      "target": "Sucessões: termo geral e recorrência"
+    }
+  },
+  {
+    "year": "12",
+    "subject": "matematica-a",
+    "slug": "probabilidade-espaco-amostral-01",
+    "title": "Probabilidade: espaço amostral e acontecimentos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/es_12_matematica_a.pdf#page=33",
+      "target": "Probabilidade: espaço amostral e acontecimentos"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat7-adicao-de-inteiros-03-termo": {
+    "pt": "Parcela",
+    "ru": "слагаемое",
+    "explanation_pt": "Cada número que se adiciona numa soma.",
+    "explanation_ru": "Каждое число, которое участвует в сложении."
+  },
+  "mat7-subtracao-de-inteiros-04-termo": {
+    "pt": "Subtrativo",
+    "ru": "вычитаемое",
+    "explanation_pt": "Número que se subtrai a outro na diferença.",
+    "explanation_ru": "Число, которое вычитают из другого."
+  },
+  "mat8-notacao-cientifica-01-termo": {
+    "pt": "Notação científica",
+    "ru": "стандартный вид числа",
+    "explanation_pt": "Escrita de um número positivo como a × 10ⁿ, com 1 ≤ a < 10 e n inteiro.",
+    "explanation_ru": "Запись положительного числа как a × 10ⁿ, где 1 ≤ a < 10, а n целое."
+  },
+  "mat9-numeros-reais-e-irracionais-01-termo": {
+    "pt": "Número irracional",
+    "ru": "иррациональное число",
+    "explanation_pt": "Número real que não pode ser representado como razão de dois inteiros e tem dízima infinita não periódica.",
+    "explanation_ru": "Действительное число, которое нельзя записать дробью из целых чисел. Его десятичная запись бесконечна и непериодична."
+  },
+  "mat10-metodo-de-hondt-01-termo": {
+    "pt": "Quociente eleitoral",
+    "ru": "избирательное частное",
+    "explanation_pt": "Resultado de dividir os votos de uma lista por um divisor usado na distribuição de mandatos.",
+    "explanation_ru": "Результат деления числа голосов списка на делитель, используемый при распределении мандатов."
+  },
+  "mat11-sucessoes-termo-geral-e-recorrencia-01-termo": {
+    "pt": "Definição por recorrência",
+    "ru": "рекуррентное задание",
+    "explanation_pt": "Definição que indica termos iniciais e uma regra para obter termos seguintes a partir de anteriores.",
+    "explanation_ru": "Начальные члены и правило получения следующих членов из предыдущих."
+  },
+  "mat12-probabilidade-espaco-amostral-01-termo": {
+    "pt": "Espaço amostral",
+    "ru": "пространство элементарных исходов",
+    "explanation_pt": "Conjunto de todos os resultados possíveis de uma experiência aleatória.",
+    "explanation_ru": "Множество всех возможных исходов случайного эксперимента."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT7.01.03": {
+    "title": "Adição de números inteiros",
+    "url": "#aula/7/matematica/adicao-de-inteiros-03",
+    "terms": [
+      "mat7-adicao-de-inteiros-03-termo"
+    ]
+  },
+  "MAT7.01.04": {
+    "title": "Subtração de números inteiros",
+    "url": "#aula/7/matematica/subtracao-de-inteiros-04",
+    "terms": [
+      "mat7-subtracao-de-inteiros-04-termo"
+    ]
+  },
+  "MAT8.01.01": {
+    "title": "Notação científica e potências de dez",
+    "url": "#aula/8/matematica/notacao-cientifica-01",
+    "terms": [
+      "mat8-notacao-cientifica-01-termo"
+    ]
+  },
+  "MAT9.01.01": {
+    "title": "Números reais e irracionais",
+    "url": "#aula/9/matematica/numeros-reais-e-irracionais-01",
+    "terms": [
+      "mat9-numeros-reais-e-irracionais-01-termo"
+    ]
+  },
+  "MAT10.01.01": {
+    "title": "Método de Hondt: votos e mandatos",
+    "url": "#aula/10/matematica-a/metodo-de-hondt-01",
+    "terms": [
+      "mat10-metodo-de-hondt-01-termo"
+    ]
+  },
+  "MAT11.01.01": {
+    "title": "Sucessões: termo geral e recorrência",
+    "url": "#aula/11/matematica-a/sucessoes-termo-geral-e-recorrencia-01",
+    "terms": [
+      "mat11-sucessoes-termo-geral-e-recorrencia-01-termo"
+    ]
+  },
+  "MAT12.01.01": {
+    "title": "Probabilidade: espaço amostral e acontecimentos",
+    "url": "#aula/12/matematica-a/probabilidade-espaco-amostral-01",
+    "terms": [
+      "mat12-probabilidade-espaco-amostral-01-termo"
+    ]
+  }
+});

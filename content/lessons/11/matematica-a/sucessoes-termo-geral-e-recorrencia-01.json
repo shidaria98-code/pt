@@ -1,0 +1,60 @@
+{
+  "id": "MAT11.01.01",
+  "year": 11,
+  "subject": "matematica-a",
+  "title": "Sucessões: termo geral e recorrência",
+  "intro": "Uma sucessão associa um termo a cada inteiro positivo n. Na fórmula uₙ = 3n − 1, podemos calcular qualquer termo diretamente. A mesma sucessão pode ser dada por u₁ = 2 e uₙ₊₁ = uₙ + 3 para n ≥ 1. A primeira definição usa a posição; a segunda usa o termo anterior e precisa de um valor inicial.",
+  "intro_ru": "Последовательность сопоставляет каждому натуральному номеру n начиная с 1 свой член. Формула uₙ = 3n − 1 даёт любой член напрямую. Ту же последовательность задают условия u₁ = 2 и uₙ₊₁ = uₙ + 3 при n ≥ 1. Первая запись использует номер, вторая — предыдущий член и начальное значение.",
+  "vocabulary": [
+    {
+      "id": "mat11-sucessoes-termo-geral-e-recorrencia-01-termo",
+      "pt": "Definição por recorrência",
+      "ru": "рекуррентное задание",
+      "explanation_pt": "Definição que indica termos iniciais e uma regra para obter termos seguintes a partir de anteriores.",
+      "explanation_ru": "Начальные члены и правило получения следующих членов из предыдущих."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale u₄ se uₙ = 3n − 1?",
+      "prompt_ru": "Чему равно u₄, если uₙ = 3n − 1?",
+      "options": [
+        "12",
+        "8",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "3 × 4 − 1 = 11.",
+      "explanation_ru": "3 × 4 − 1 = 11."
+    },
+    {
+      "prompt": "Se u₁ = 2 e uₙ₊₁ = uₙ + 3, quanto vale u₃?",
+      "prompt_ru": "Если u₁ = 2 и uₙ₊₁ = uₙ + 3, чему равно u₃?",
+      "options": [
+        "8",
+        "5",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "Os três primeiros termos são 2, 5 e 8.",
+      "explanation_ru": "Первые три члена: 2, 5 и 8."
+    },
+    {
+      "prompt": "Que falta para definir a sucessão apenas com uₙ₊₁ = uₙ + 3?",
+      "prompt_ru": "Чего не хватает для задания последовательности только формулой uₙ₊₁ = uₙ + 3?",
+      "options": [
+        "O valor inicial",
+        "O último termo",
+        "O dobro do índice"
+      ],
+      "answer": 0,
+      "explanation": "Valores iniciais diferentes geram sucessões diferentes.",
+      "explanation_ru": "Разные начальные значения дают разные последовательности.",
+      "options_ru": [
+        "Начального значения",
+        "Последнего члена",
+        "Удвоенного номера"
+      ]
+    }
+  ]
+}
