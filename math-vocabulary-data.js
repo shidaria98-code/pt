@@ -1724,3 +1724,59 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "probabilidade-e-resultados-equiprovaveis-25",
+  "title": "Probabilidade: resultados equiprováveis",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=52",
+    "target": "Identificar resultados equiprováveis e comparar acontecimentos com a mesma possibilidade de ocorrer."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "experiencia-aleatoria": {
+    "pt": "experiência aleatória",
+    "ru": "случайный эксперимент",
+    "explanation_pt": "Experiência cujo resultado não sabemos de antemão, embora possamos indicar resultados possíveis.",
+    "explanation_ru": "Действие, для которого можно перечислить возможные исходы, но заранее неизвестно, какой выпадет."
+  },
+  "resultado-possivel": {
+    "pt": "resultado possível",
+    "ru": "возможный исход",
+    "explanation_pt": "Um dos resultados que podem ocorrer numa realização da experiência.",
+    "explanation_ru": "Один из результатов, которые могут получиться при одной попытке."
+  },
+  "resultados-equiprovaveis": {
+    "pt": "resultados equiprováveis",
+    "ru": "равновозможные исходы",
+    "explanation_pt": "Resultados que têm a mesma probabilidade de ocorrer.",
+    "explanation_ru": "Исходы с одинаковой вероятностью."
+  },
+  "acontecimento-probabilidade": {
+    "pt": "acontecimento",
+    "ru": "событие",
+    "explanation_pt": "Algo que pode acontecer na experiência. Por exemplo, sair um número par ao lançar um dado.",
+    "explanation_ru": "То, что может произойти в эксперименте. Например, на кубике выпадет чётное число."
+  },
+  "probabilidade-acontecimento": {
+    "pt": "probabilidade",
+    "ru": "вероятность",
+    "explanation_pt": "Medida que indica a possibilidade de um acontecimento ocorrer.",
+    "explanation_ru": "Величина, которая показывает, насколько возможно наступление события."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.05.01": {
+    "title": "Probabilidade: resultados equiprováveis",
+    "url": "#aula/6/matematica/probabilidade-e-resultados-equiprovaveis-25",
+    "terms": [
+      "experiencia-aleatoria",
+      "resultado-possivel",
+      "resultados-equiprovaveis",
+      "acontecimento-probabilidade",
+      "probabilidade-acontecimento"
+    ]
+  }
+});
