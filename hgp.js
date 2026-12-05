@@ -218,13 +218,13 @@ function renderHgpLesson(lesson, dictionary, area, entry) {
     if (entry.slug === "aula-01-05") renderIberiaMap(area, lesson.id, dictionary);
     renderHgpTimeline(area, entry.slug);
   }
-  if (!area.querySelector(".study-map")) renderStudyStart(entry, [...checks, ...practice].flatMap(activity => activity.parts).map(part => ({
+  if (!area.querySelector(".study-map")) renderStudyStart(entry, [...checks, ...practice].flatMap(activity => activity.parts.map(part => ({
     ...part,
     context: activity.context,
     prompt: [activity.prompt, part.prompt].filter(Boolean).join(" "),
     prompt_ru: [activity.prompt_ru, part.prompt_ru].filter(Boolean).join(" "),
     answer: part.options?.indexOf(part.answers[0])
-  })).filter(part => !part.options || part.answer >= 0), area);
+  }))).filter(part => !part.options || part.answer >= 0), area);
 }
 
 function renderIberiaMap(area, lessonId, dictionary) {
