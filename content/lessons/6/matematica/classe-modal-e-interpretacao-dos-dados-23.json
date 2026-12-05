@@ -1,0 +1,120 @@
+{
+  "id": "MAT6.04.07",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Classe modal e interpretação dos dados",
+  "intro": "No histograma dos tempos de viagem até à escola há 2 alunos em [5, 10[, 3 em [10, 15[ e 3 em [15, 20[. Para encontrar a classe modal, compara as frequências. A frequência máxima é 3 e aparece em duas classes, por isso [10, 15[ e [15, 20[ são ambas modais. O resultado descreve intervalos. Para saber se um tempo exato se repete mais do que os outros, consulta os registos antes do agrupamento.",
+  "intro_ru": "На гистограмме времени пути до школы в интервале [5, 10[ два ученика, в [10, 15[ — три и в [15, 20[ — тоже три. Чтобы найти модальный интервал, сравни частоты. Самая высокая частота равна трём. Она встречается дважды, поэтому [10, 15[ и [15, 20[ — оба модальные. Чтобы узнать, какое точное время встречалось чаще всего, потребуются исходные записи.",
+  "figure": {
+    "image": "assets/math/histogramas-21.svg",
+    "alt": "Tempos até à escola: [5, 10[ tem 2 alunos, [10, 15[ tem 3 e [15, 20[ tem 3.",
+    "alt_ru": "Время пути до школы: в интервале [5, 10[ два ученика, в [10, 15[ три, в [15, 20[ три."
+  },
+  "vocabulary": [
+    {
+      "id": "classe-modal",
+      "pt": "classe modal",
+      "ru": "модальный интервал",
+      "explanation_pt": "Intervalo cuja frequência é a mais alta da distribuição. Se várias classes tiverem a mesma frequência máxima, todas são modais.",
+      "explanation_ru": "Интервал с наибольшей частотой. Если несколько интервалов делят первое место, каждый из них модальный."
+    },
+    {
+      "id": "distribuicao-de-dados",
+      "pt": "distribuição dos dados",
+      "ru": "распределение данных",
+      "explanation_pt": "Forma como as observações se repartem pelos valores ou pelas classes.",
+      "explanation_ru": "То, как наблюдения распределены по отдельным значениям или интервалам."
+    },
+    {
+      "id": "frequencia-absoluta-classe",
+      "pt": "frequência absoluta de uma classe",
+      "ru": "абсолютная частота интервала",
+      "explanation_pt": "Número de observações com valores que pertencem à classe.",
+      "explanation_ru": "Число наблюдений, значения которых попали в интервал."
+    },
+    {
+      "id": "histograma",
+      "pt": "histograma",
+      "ru": "гистограмма",
+      "explanation_pt": "Gráfico que agrupa valores numéricos em intervalos. Com classes de igual largura, a altura de cada retângulo pode indicar a frequência da classe.",
+      "explanation_ru": "График, который группирует числа по интервалам. При одинаковой ширине интервалов высота каждого прямоугольника может показывать частоту."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quais são as classes modais dos tempos de viagem?",
+      "prompt_ru": "Какие интервалы времени пути являются модальными?",
+      "options": [
+        "Só [5, 10[",
+        "[10, 15[ e [15, 20[",
+        "Só [15, 20["
+      ],
+      "options_ru": [
+        "Только [5, 10[",
+        "[10, 15[ и [15, 20[",
+        "Только [15, 20["
+      ],
+      "answer": 1,
+      "explanation": "Cada um dos dois intervalos tem frequência 3. Nenhum intervalo tem uma frequência maior.",
+      "explanation_ru": "В каждом из двух интервалов по три результата. Ни в одном интервале нет больше трёх."
+    },
+    {
+      "prompt": "Quantos alunos demoraram pelo menos 10 e menos de 20 minutos?",
+      "prompt_ru": "Сколько учеников добирались от 10 минут включительно до 20 минут невключительно?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Os dois intervalos cobrem juntos [10, 20[. Somamos 3 + 3 = 6.",
+      "explanation_ru": "Вместе эти два интервала покрывают [10, 20[. Складываем 3 + 3 = 6."
+    },
+    {
+      "prompt": "Um colega diz: «15 minutos foi o tempo mais frequente». É possível concluir isso pelo histograma?",
+      "prompt_ru": "Одноклассник говорит: «Чаще всего дорога заняла 15 минут». Можно ли сделать такой вывод по гистограмме?",
+      "options": [
+        "Não. O histograma dá contagens por intervalo.",
+        "Sim. O número 15 aparece no eixo.",
+        "Sim. A classe [15, 20[ tem frequência 3."
+      ],
+      "options_ru": [
+        "Нет. Гистограмма показывает число результатов в каждом интервале.",
+        "Да. Число 15 отмечено на оси.",
+        "Да. Частота интервала [15, 20[ равна 3."
+      ],
+      "answer": 0,
+      "explanation": "Os três valores na classe [15, 20[ podem ser diferentes. Para determinar o tempo exato mais frequente, seriam necessários os registos individuais.",
+      "explanation_ru": "Три значения в интервале [15, 20[ могут различаться. Чтобы найти самое частое точное значение, нужны исходные записи."
+    },
+    {
+      "prompt": "Noutra turma, as classes [5, 10[, [10, 15[ e [15, 20[ têm frequências 4, 6 e 5. Qual é a classe modal?",
+      "prompt_ru": "В другом классе частоты интервалов [5, 10[, [10, 15[ и [15, 20[ равны 4, 6 и 5. Какой интервал модальный?",
+      "options": [
+        "[5, 10[",
+        "[10, 15[",
+        "[15, 20["
+      ],
+      "answer": 1,
+      "explanation": "A maior frequência é 6, na classe [10, 15[.",
+      "explanation_ru": "Наибольшая частота равна 6. Она у интервала [10, 15[."
+    },
+    {
+      "prompt": "Na outra turma, 6 de 15 alunos pertencem à classe modal. Podemos dizer que mais de metade dos alunos estão nessa classe?",
+      "prompt_ru": "В другом классе в модальный интервал попали 6 из 15 учеников. Это больше половины?",
+      "options": [
+        "Sim, porque 6 é a maior frequência.",
+        "Sim, porque a classe fica no centro da tabela.",
+        "Não, porque 6 em 15 corresponde a 40%."
+      ],
+      "options_ru": [
+        "Да, потому что 6 — наибольшая частота.",
+        "Да, потому что интервал находится в середине таблицы.",
+        "Нет, потому что 6 из 15 — это 40%."
+      ],
+      "answer": 2,
+      "explanation": "A classe modal tem a maior contagem entre as classes. Neste exemplo, a sua frequência relativa é 6 ÷ 15 = 40%.",
+      "explanation_ru": "У модального интервала самая высокая частота среди интервалов. В этом примере его доля равна 6 ÷ 15 = 40%."
+    }
+  ]
+}
