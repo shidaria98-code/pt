@@ -169,6 +169,7 @@ function connectHgpActivity(form, lessonId, activity, previous, dictionary) {
     queueVocabularyErrors(activity.parts, answers, dictionary);
     updateHgpStorage("pt-hgp-drafts", lessonId, activity.id, answers);
     updateHgpStorage("pt-hgp-progress", lessonId, activity.id, previous);
+    form.dispatchEvent(new CustomEvent("studygraded", { bubbles: true, detail: { correct: previous.earned, total: previous.total } }));
   });
 }
 
@@ -201,13 +202,16 @@ function renderHgpLesson(lesson, dictionary, area, entry) {
       `<li><a href="${safe(reference.url)}">${safe(reference.title)}</a></li>`).join("")}</ul></section>` : ""}
     ${section("Praticar", practice)}
     ${section("Verificar", checks)}`;
-  if (entry.year === "5" && entry.subject === "hgp" && entry.slug === "aula-01-05") renderIberiaMap(area);
   const forms = area.querySelectorAll("[data-activity]");
   [...practice, ...checks].forEach((activity, index) =>
     connectHgpActivity(forms[index], lesson.id, activity, progress[activity.id], dictionary));
+  if (entry.year === "5" && entry.subject === "hgp") {
+    if (entry.slug === "aula-01-05") renderIberiaMap(area, lesson.id, dictionary);
+    renderHgpTimeline(area, entry.slug);
+  }
 }
 
-function renderIberiaMap(area) {
+function renderIberiaMap(area, lessonId, dictionary) {
   const figure = document.createElement("figure");
   figure.className = "study-map";
   figure.innerHTML = `<fieldset><legend>Explora as camadas da Península Ibérica</legend>
@@ -247,4 +251,78 @@ function renderIberiaMap(area) {
   const theory = area.firstElementChild;
   const comparison = theory.querySelector(".lesson-comparison");
   theory.insertBefore(figure, comparison);
+  const activity = {
+    id: "hgp5-mapa-relevo-rios", prompt: "Usa as duas camadas", prompt_ru: "Используй оба слоя карты",
+    parts: [
+      {
+        id: "observacao", prompt: "Segue o Douro e o Tejo. Que conclusão podes tirar?",
+        prompt_ru: "Проследи путь Дору и Тежу. Какой вывод можно сделать?",
+        options: ["Os dois rios desaguam no Mediterrâneo.", "Os dois rios atravessam a fronteira e desaguam no Atlântico.", "Os dois rios correm inteiramente em Portugal."],
+        answers: ["Os dois rios atravessam a fronteira e desaguam no Atlântico."],
+        explanation: "No mapa, os dois rios cruzam a linha tracejada e chegam ao oceano a oeste.",
+        explanation_ru: "Обе реки пересекают пунктирную линию границы и впадают в океан на западе."
+      },
+      {
+        id: "limites", prompt: "Que mapa adicional ajudaria a delimitar a bacia do Tejo?",
+        prompt_ru: "Какая дополнительная карта поможет определить границы бассейна Тежу?",
+        options: ["Um mapa político com capitais.", "Um mapa com os fusos horários.", "Um mapa com curvas de nível e afluentes."],
+        answers: ["Um mapa com curvas de nível e afluentes."],
+        explanation: "As altitudes e os afluentes ajudam a identificar as vertentes que escoam água para o Tejo. O esquema mostra apenas os cursos principais.",
+        explanation_ru: "Высоты и притоки помогают понять, с каких склонов вода стекает в Тежу. На схеме показаны только основные русла."
+      }
+    ]
+  };
+  const saved = load("pt-hgp-progress", {})[lessonId]?.[activity.id];
+  const draft = load("pt-hgp-drafts", {})[lessonId]?.[activity.id] ?? saved?.answers ?? {};
+  figure.insertAdjacentHTML("afterend", renderHgpActivity(activity, draft));
+  connectHgpActivity(figure.nextElementSibling, lessonId, activity, saved, dictionary);
+}
+
+const HGP5_TIMELINE_STOPS = {
+  "aula-03-01": [
+    ["1128", "São Mamede", "D. Afonso Henriques afirma o seu poder no Condado Portucalense."],
+    ["1143", "Zamora", "O acordo assinala o reconhecimento da posição régia de D. Afonso Henriques por Afonso VII."],
+    ["1179", "Manifestis Probatum", "O papa Alexandre III reconhece o reino português."],
+    ["1249", "Conquista do Algarve", "Completa-se a expansão territorial portuguesa para sul no continente."],
+    ["1297", "Tratado de Alcanizes", "Portugal e Castela fixam grande parte da fronteira terrestre."]
+  ],
+  "aula-05-01": [
+    ["1383", "Morte de D. Fernando", "A sucessão abre uma disputa entre partidários de D. Beatriz e opositores à regência."],
+    ["1385", "Cortes de Coimbra", "D. João é escolhido como rei; a disputa militar continua."],
+    ["1385", "Aljubarrota", "A vitória consolida a posição de D. João I."],
+    ["1386", "Tratado de Windsor", "Portugal reforça a aliança com a Inglaterra."]
+  ],
+  "aula-07-01": [
+    ["1578", "Alcácer Quibir", "D. Sebastião morre sem descendentes."],
+    ["1580", "Crise de sucessão", "Filipe II de Espanha afirma-se como rei de Portugal."],
+    ["1640", "Restauração", "D. João IV é aclamado rei de Portugal."],
+    ["1668", "Reconhecimento da independência", "Espanha reconhece a independência portuguesa."]
+  ]
+};
+
+function renderHgpTimeline(area, slug) {
+  const stops = HGP5_TIMELINE_STOPS[slug];
+  if (!stops) return;
+  const section = document.createElement("section");
+  section.className = "study-timeline";
+  section.innerHTML = `<h2>Explora a sequência dos acontecimentos</h2>
+    <label>Etapa <input type="range" min="1" max="${stops.length}" value="1"></label>
+    <output></output>
+    <ol>${stops.map(([year, title]) => `<li>${year} · ${safe(title)}</li>`).join("")}</ol>`;
+  area.firstElementChild.before(section);
+  const slider = section.querySelector("input");
+  const output = section.querySelector("output");
+  const labels = [...section.querySelectorAll("li")];
+  const update = () => {
+    const index = Number(slider.value) - 1;
+    const [year, title, explanation] = stops[index];
+    labels.forEach((label, position) => {
+      if (position === index) label.setAttribute("aria-current", "step");
+      else label.removeAttribute("aria-current");
+    });
+    slider.setAttribute("aria-valuetext", `${year} · ${title}`);
+    output.textContent = `${year} · ${title}. ${explanation}`;
+  };
+  slider.addEventListener("input", update);
+  update();
 }
