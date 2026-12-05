@@ -1976,3 +1976,188 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "angulos-do-triangulo-30",
+    "title": "Ângulos internos e externos do triângulo",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=55",
+      "target": "Relacionar os ângulos internos e externos de um triângulo."
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "volume-do-cubo-e-do-paralelepipedo-31",
+    "title": "Volume, unidades, cubo e paralelepípedo",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=56",
+      "target": "Medir volumes, relacionar dm³ e litro e calcular o volume do cubo e do paralelepípedo."
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "volume-do-cilindro-32",
+    "title": "Volume do cilindro e de sólidos compostos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=57",
+      "target": "Calcular volumes de cilindros e de sólidos que se podem decompor."
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "rotacao-no-plano-33",
+    "title": "Rotação no plano: centro, ângulo e sentido",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=58",
+      "target": "Construir imagens por rotação de pontos, triângulos e quadriláteros."
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "simetria-das-rosaceas-34",
+    "title": "Rosáceas: simetria de rotação e de reflexão",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=59",
+      "target": "Analisar e construir rosáceas por rotação e identificar eixos de reflexão."
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "angulo-interno-triangulo": {
+    "pt": "ângulo interno",
+    "ru": "внутренний угол",
+    "explanation_pt": "Ângulo formado por dois lados do triângulo no seu interior.",
+    "explanation_ru": "Угол между двумя сторонами внутри треугольника."
+  },
+  "angulo-externo-triangulo": {
+    "pt": "ângulo externo",
+    "ru": "внешний угол",
+    "explanation_pt": "Ângulo formado por um lado e pelo prolongamento do lado vizinho.",
+    "explanation_ru": "Угол между стороной треугольника и продолжением соседней стороны."
+  },
+  "volume-geometria": {
+    "pt": "volume",
+    "ru": "объём",
+    "explanation_pt": "Medida do espaço ocupado por um corpo.",
+    "explanation_ru": "Мера пространства, которое занимает тело."
+  },
+  "cubo-unitario-volume": {
+    "pt": "cubo unitário",
+    "ru": "единичный куб",
+    "explanation_pt": "Cubo usado como unidade de volume, com aresta de uma unidade de comprimento.",
+    "explanation_ru": "Куб с ребром длиной в одну единицу. Его используют как единицу объёма."
+  },
+  "decimetro-cubico": {
+    "pt": "decímetro cúbico",
+    "ru": "кубический дециметр",
+    "explanation_pt": "Volume de um cubo com 1 dm de aresta. Corresponde a 1 litro.",
+    "explanation_ru": "Объём куба с ребром 1 дм. Равен одному литру."
+  },
+  "base-do-cilindro": {
+    "pt": "base do cilindro",
+    "ru": "основание цилиндра",
+    "explanation_pt": "Cada um dos dois círculos iguais e paralelos que limitam o cilindro.",
+    "explanation_ru": "Один из двух одинаковых кругов, лежащих в параллельных плоскостях на концах цилиндра."
+  },
+  "altura-do-cilindro": {
+    "pt": "altura do cilindro",
+    "ru": "высота цилиндра",
+    "explanation_pt": "Distância perpendicular entre os planos das duas bases.",
+    "explanation_ru": "Расстояние между плоскостями оснований, измеренное по перпендикуляру."
+  },
+  "solido-composto": {
+    "pt": "sólido composto",
+    "ru": "составное тело",
+    "explanation_pt": "Sólido que podes separar em partes mais simples para calcular o seu volume.",
+    "explanation_ru": "Тело, которое можно разделить на более простые части, чтобы вычислить объём."
+  },
+  "rotacao-no-plano": {
+    "pt": "rotação",
+    "ru": "поворот",
+    "explanation_pt": "Transformação que roda uma figura à volta de um ponto segundo um ângulo e um sentido.",
+    "explanation_ru": "Преобразование, при котором фигуру поворачивают вокруг точки на заданный угол в заданном направлении."
+  },
+  "centro-de-rotacao": {
+    "pt": "centro de rotação",
+    "ru": "центр поворота",
+    "explanation_pt": "Ponto fixo à volta do qual se faz a rotação.",
+    "explanation_ru": "Неподвижная точка, вокруг которой выполняют поворот."
+  },
+  "sentido-da-rotacao": {
+    "pt": "sentido da rotação",
+    "ru": "направление поворота",
+    "explanation_pt": "Indicação de que se roda no sentido dos ponteiros do relógio ou no sentido contrário.",
+    "explanation_ru": "Указание, выполняется ли поворот по часовой стрелке или против неё."
+  },
+  "rosacea-geometria": {
+    "pt": "rosácea",
+    "ru": "розетка",
+    "explanation_pt": "Padrão que se organiza em torno de um centro, frequentemente formado pela repetição de um motivo.",
+    "explanation_ru": "Узор вокруг центра, часто собранный из повторяющегося мотива."
+  },
+  "simetria-de-rotacao": {
+    "pt": "simetria de rotação",
+    "ru": "поворотная симметрия",
+    "explanation_pt": "Propriedade de uma figura que coincide consigo própria após uma rotação menor do que uma volta completa e maior do que zero.",
+    "explanation_ru": "Свойство фигуры совпадать с собой при повороте на угол больше нуля и меньше полного оборота."
+  },
+  "eixo-de-simetria": {
+    "pt": "eixo de simetria",
+    "ru": "ось симметрии",
+    "explanation_pt": "Reta que divide uma figura em partes que se correspondem por reflexão.",
+    "explanation_ru": "Прямая, по разные стороны от которой части фигуры зеркально соответствуют друг другу."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.06.05": {
+    "title": "Ângulos internos e externos do triângulo",
+    "url": "#aula/6/matematica/angulos-do-triangulo-30",
+    "terms": [
+      "angulo-interno-triangulo",
+      "angulo-externo-triangulo"
+    ]
+  },
+  "MAT6.06.06": {
+    "title": "Volume, unidades, cubo e paralelepípedo",
+    "url": "#aula/6/matematica/volume-do-cubo-e-do-paralelepipedo-31",
+    "terms": [
+      "volume-geometria",
+      "cubo-unitario-volume",
+      "decimetro-cubico"
+    ]
+  },
+  "MAT6.06.07": {
+    "title": "Volume do cilindro e de sólidos compostos",
+    "url": "#aula/6/matematica/volume-do-cilindro-32",
+    "terms": [
+      "base-do-cilindro",
+      "altura-do-cilindro",
+      "solido-composto"
+    ]
+  },
+  "MAT6.06.08": {
+    "title": "Rotação no plano: centro, ângulo e sentido",
+    "url": "#aula/6/matematica/rotacao-no-plano-33",
+    "terms": [
+      "rotacao-no-plano",
+      "centro-de-rotacao",
+      "sentido-da-rotacao"
+    ]
+  },
+  "MAT6.06.09": {
+    "title": "Rosáceas: simetria de rotação e de reflexão",
+    "url": "#aula/6/matematica/simetria-das-rosaceas-34",
+    "terms": [
+      "rosacea-geometria",
+      "simetria-de-rotacao",
+      "eixo-de-simetria"
+    ]
+  }
+});

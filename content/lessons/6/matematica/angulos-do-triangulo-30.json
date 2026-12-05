@@ -1,0 +1,91 @@
+{
+  "id": "MAT6.06.05",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Ângulos internos e externos do triângulo",
+  "intro": "Os três ângulos internos de um triângulo somam 180°. Podes recortar os três cantos de um triângulo de papel e juntá-los com os vértices no mesmo ponto: formam um ângulo raso. Um ângulo externo e o ângulo interno adjacente somam 180°. Por isso, o ângulo externo também é igual à soma dos dois internos não adjacentes. Se escolheres um ângulo externo em cada vértice, a soma é 360°: 3 × 180° − 180°.",
+  "intro_ru": "Сумма внутренних углов треугольника равна 180°. Вырежи три угла бумажного треугольника и сложи их вершинами в одной точке: получится развёрнутый угол. Внешний и соседний внутренний углы дают 180°. Поэтому внешний угол равен сумме двух внутренних углов, с которыми он не соседствует. Если взять по одному внешнему углу при каждой вершине, их сумма равна 360°: 3 × 180° − 180°.",
+  "figure": {
+    "image": "assets/math/angulos-do-triangulo-30.svg",
+    "alt": "Triângulo ABC com o lado BC prolongado para além de C.",
+    "alt_ru": "Треугольник ABC. Сторона BC продолжена за C."
+  },
+  "vocabulary": [
+    {
+      "id": "angulo-interno-triangulo",
+      "pt": "ângulo interno",
+      "ru": "внутренний угол",
+      "explanation_pt": "Ângulo formado por dois lados do triângulo no seu interior.",
+      "explanation_ru": "Угол между двумя сторонами внутри треугольника."
+    },
+    {
+      "id": "angulo-externo-triangulo",
+      "pt": "ângulo externo",
+      "ru": "внешний угол",
+      "explanation_pt": "Ângulo formado por um lado e pelo prolongamento do lado vizinho.",
+      "explanation_ru": "Угол между стороной треугольника и продолжением соседней стороны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Dois ângulos internos medem 50° e 60°. Quanto mede o terceiro?",
+      "prompt_ru": "Два внутренних угла равны 50° и 60°. Чему равен третий?",
+      "options": [
+        "60°",
+        "70°",
+        "110°"
+      ],
+      "answer": 1,
+      "explanation": "180° − 50° − 60° = 70°.",
+      "explanation_ru": "180° − 50° − 60° = 70°."
+    },
+    {
+      "prompt": "O ângulo interno junto de um ângulo externo mede 70°. Quanto mede o externo?",
+      "prompt_ru": "Внутренний угол, соседний с внешним, равен 70°. Чему равен внешний?",
+      "options": [
+        "110°",
+        "70°",
+        "290°"
+      ],
+      "answer": 0,
+      "explanation": "Os dois somam 180°: 180° − 70° = 110°.",
+      "explanation_ru": "Сумма равна 180°: 180° − 70° = 110°."
+    },
+    {
+      "prompt": "Um ângulo externo mede 125°. Um dos internos não adjacentes mede 45°. Quanto mede o outro?",
+      "prompt_ru": "Внешний угол равен 125°. Один из двух внутренних углов, не соседних с ним, равен 45°. Чему равен другой?",
+      "options": [
+        "45°",
+        "55°",
+        "80°"
+      ],
+      "answer": 2,
+      "explanation": "Os dois internos não adjacentes somam 125°. Logo, 125° − 45° = 80°.",
+      "explanation_ru": "Сумма двух внутренних углов, не соседних с внешним, равна 125°. Значит, 125° − 45° = 80°."
+    },
+    {
+      "prompt": "Qual é a soma quando escolhes um ângulo externo em cada vértice?",
+      "prompt_ru": "Чему равна сумма, если выбрать по одному внешнему углу при каждой вершине?",
+      "options": [
+        "180°",
+        "360°",
+        "540°"
+      ],
+      "answer": 1,
+      "explanation": "Cada par interno e externo soma 180°. Subtraímos os 180° internos aos 540° dos três pares.",
+      "explanation_ru": "Каждая пара даёт 180°. Из 540° вычитаем 180°, которые приходятся на внутренние углы."
+    },
+    {
+      "prompt": "Num triângulo isósceles, o ângulo entre os lados iguais mede 40°. Quanto mede cada ângulo da base?",
+      "prompt_ru": "В равнобедренном треугольнике угол между равными сторонами равен 40°. Чему равен каждый угол при основании?",
+      "options": [
+        "40°",
+        "70°",
+        "140°"
+      ],
+      "answer": 1,
+      "explanation": "Os ângulos da base são iguais e somam 180° − 40° = 140°. Cada um mede 70°.",
+      "explanation_ru": "Углы при основании равны. Их сумма 180° − 40° = 140°, значит, каждый равен 70°."
+    }
+  ]
+}

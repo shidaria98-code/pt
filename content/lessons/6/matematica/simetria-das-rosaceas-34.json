@@ -1,0 +1,108 @@
+{
+  "id": "MAT6.06.09",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Rosáceas: simetria de rotação e de reflexão",
+  "intro": "Uma rosácea com seis pétalas iguais, colocadas a intervalos regulares, coincide consigo própria ao rodar 60°, 120°, 180°, 240° ou 300°. O menor ângulo é 360° ÷ 6 = 60°. Se cada pétala for simétrica em relação à reta que a liga ao centro, a rosácea tem seis eixos de reflexão: três passam por pares de pétalas opostas e três passam entre pétalas. Se usares seis motivos iguais em forma de vírgula, todos curvados no mesmo sentido, podes manter a rotação de 60°, mas a reflexão passa a inverter a curvatura. Para construir o primeiro padrão, desenha uma pétala e cria cinco cópias por rotações sucessivas de 60°.",
+  "intro_ru": "Розетка с шестью одинаковыми лепестками через равные промежутки совпадает с собой при повороте на 60°, 120°, 180°, 240° или 300°. Наименьший угол равен 360° ÷ 6 = 60°. Если каждый лепесток зеркально симметричен относительно прямой, которая соединяет его с центром, у розетки шесть осей: три проходят через противоположные лепестки, ещё три — между ними. Если заменить лепестки одинаковыми завитками, направленными в одну сторону, поворот на 60° сохранит узор, а отражение изменит направление завитков. Чтобы построить первую розетку, нарисуй лепесток и добавь пять копий, каждый раз поворачивая на 60°.",
+  "figure": {
+    "image": "assets/math/simetria-das-rosaceas-34.svg",
+    "alt": "Rosácea de seis pétalas iguais e um dos seus seis eixos de reflexão, desenhado a tracejado.",
+    "alt_ru": "Розетка с шестью одинаковыми лепестками. Одна из шести осей симметрии показана пунктиром."
+  },
+  "vocabulary": [
+    {
+      "id": "rosacea-geometria",
+      "pt": "rosácea",
+      "ru": "розетка",
+      "explanation_pt": "Padrão que se organiza em torno de um centro, frequentemente formado pela repetição de um motivo.",
+      "explanation_ru": "Узор вокруг центра, часто собранный из повторяющегося мотива."
+    },
+    {
+      "id": "simetria-de-rotacao",
+      "pt": "simetria de rotação",
+      "ru": "поворотная симметрия",
+      "explanation_pt": "Propriedade de uma figura que coincide consigo própria após uma rotação menor do que uma volta completa e maior do que zero.",
+      "explanation_ru": "Свойство фигуры совпадать с собой при повороте на угол больше нуля и меньше полного оборота."
+    },
+    {
+      "id": "eixo-de-simetria",
+      "pt": "eixo de simetria",
+      "ru": "ось симметрии",
+      "explanation_pt": "Reta que divide uma figura em partes que se correspondem por reflexão.",
+      "explanation_ru": "Прямая, по разные стороны от которой части фигуры зеркально соответствуют друг другу."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o menor ângulo de rotação da rosácea de seis pétalas descrita?",
+      "prompt_ru": "Какой наименьший угол поворота у описанной розетки из шести лепестков?",
+      "options": [
+        "30°",
+        "60°",
+        "120°"
+      ],
+      "answer": 1,
+      "explanation": "Uma volta tem 360°. Dividindo por seis posições iguais, obtemos 60°.",
+      "explanation_ru": "Полный оборот равен 360°. Делим его на шесть равных шагов и получаем 60°."
+    },
+    {
+      "prompt": "Além de 60°, qual destas rotações também faz coincidir o padrão consigo próprio?",
+      "prompt_ru": "При каком из этих углов, кроме 60°, узор также совпадает с собой?",
+      "options": [
+        "90°",
+        "150°",
+        "180°"
+      ],
+      "answer": 2,
+      "explanation": "180° corresponde a três passos de 60°.",
+      "explanation_ru": "180° — это три поворота по 60°."
+    },
+    {
+      "prompt": "Quantos eixos de reflexão tem a rosácea descrita com seis pétalas simétricas?",
+      "prompt_ru": "Сколько осей симметрии у описанной розетки из шести симметричных лепестков?",
+      "options": [
+        "6",
+        "3",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Há três eixos que passam por pétalas opostas e três que passam entre pétalas.",
+      "explanation_ru": "Три оси проходят через противоположные лепестки, ещё три — между лепестками."
+    },
+    {
+      "prompt": "Que instrução gera oito cópias contando a posição inicial, sem repetir posições?",
+      "prompt_ru": "Какая инструкция даёт восемь положений мотива вместе с начальным, без повторов?",
+      "options": [
+        "Desenhar uma vez e acrescentar sete imagens com passos de 45°.",
+        "Desenhar uma vez e acrescentar oito imagens com passos de 45°.",
+        "Desenhar uma vez e acrescentar sete imagens com passos de 60°."
+      ],
+      "answer": 0,
+      "explanation": "360° ÷ 8 = 45°. A posição inicial já conta como uma das oito.",
+      "explanation_ru": "360° ÷ 8 = 45°. Начальное положение уже входит в восемь.",
+      "options_ru": [
+        "Нарисовать один мотив и добавить семь образов с шагом 45°.",
+        "Нарисовать один мотив и добавить восемь образов с шагом 45°.",
+        "Нарисовать один мотив и добавить семь образов с шагом 60°."
+      ]
+    },
+    {
+      "prompt": "O que acontece ao refletir a rosácea de seis motivos curvados no mesmo sentido?",
+      "prompt_ru": "Что произойдёт при отражении розетки из шести завитков, направленных в одну сторону?",
+      "options": [
+        "A curvatura mantém o sentido.",
+        "A curvatura troca de sentido.",
+        "O número de motivos duplica."
+      ],
+      "answer": 1,
+      "explanation": "A imagem ao espelho inverte o sentido da curvatura.",
+      "explanation_ru": "Зеркальное отражение меняет направление завитка на противоположное.",
+      "options_ru": [
+        "Направление завитка сохранится.",
+        "Направление завитка изменится на противоположное.",
+        "Число завитков удвоится."
+      ]
+    }
+  ]
+}
