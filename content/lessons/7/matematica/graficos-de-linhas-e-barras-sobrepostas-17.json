@@ -1,0 +1,82 @@
+{
+  "id": "MAT7.02.13",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Gráficos de linhas e barras sobrepostas",
+  "intro": "Um gráfico de linhas pode mostrar o tempo médio de viagem ao longo da semana: dias no eixo horizontal e minutos no vertical. Para comparar duas turmas por meio de transporte, podemos sobrepor barras de frequências relativas por categoria. Usa barras de larguras diferentes ou contornos distinguíveis para evitar ocultar séries, e inclui legenda, fonte, título e escala comum. Uma alteração na escala vertical pode exagerar a aparência de uma variação.",
+  "intro_ru": "Линейный график может показывать среднее время пути по дням недели: дни по горизонтали, минуты по вертикали. Для сравнения способов передвижения в двух классах можно наложить столбцы относительных частот по каждой категории. Разная ширина или контур помогут видеть оба набора. Добавь легенду, источник, заголовок и общую шкалу. Смена вертикальной шкалы может визуально преувеличить изменение.",
+  "figure": {
+    "image": "assets/math/mat7-graficos-de-linhas-e-barras-sobrepostas-17.svg",
+    "alt": "Linhas de A e B para quatro dias e barras sobrepostas de 40% e 30%.",
+    "alt_ru": "Линии классов A и B за четыре дня и наложенные столбцы 40% и 30%."
+  },
+  "vocabulary": [
+    {
+      "id": "mat7-graficos-de-linhas-e-barras-sobrepostas-termo",
+      "pt": "Gráfico de barras sobrepostas",
+      "ru": "диаграмма с наложенными столбцами",
+      "explanation_pt": "Representação de dois conjuntos de dados com barras na mesma posição e escala.",
+      "explanation_ru": "Изображение двух наборов данных столбцами на общей шкале и в одной позиции для каждой категории."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que gráfico mostra melhor a evolução ao longo dos dias?",
+      "prompt_ru": "Какой график лучше показывает изменение по дням?",
+      "options": [
+        "Gráfico de linhas",
+        "Gráfico circular",
+        "Tabela sem ordem dos dias"
+      ],
+      "answer": 0,
+      "explanation": "A linha liga pontos na ordem temporal.",
+      "explanation_ru": "Линия соединяет точки по порядку времени.",
+      "options_ru": [
+        "Линейный график",
+        "Круговая диаграмма",
+        "Таблица без порядка дней"
+      ]
+    },
+    {
+      "prompt": "Que elemento permite identificar cada turma nas barras sobrepostas?",
+      "prompt_ru": "Что позволяет отличить классы на диаграмме с наложенными столбцами?",
+      "options": [
+        "Só o título",
+        "A legenda",
+        "Só o eixo horizontal"
+      ],
+      "answer": 1,
+      "explanation": "A legenda associa cada cor ou contorno à turma.",
+      "explanation_ru": "Легенда связывает цвет или контур с классом.",
+      "options_ru": [
+        "Только заголовок",
+        "Легенда",
+        "Только горизонтальная ось"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Constrói e compara gráficos",
+    "title_ru": "Построй и сравни графики",
+    "steps": [
+      {
+        "pt": "Numa grelha, representa os tempos médios de segunda a quinta: A = 8, 10, 12, 9 e B = 10, 9, 11, 13 minutos. Usa a mesma escala e legenda. Noutro gráfico, sobrepõe barras de ida a pé para as turmas A (40%) e B (30%) com duas larguras. Compara as duas leituras.",
+        "ru": "На сетке построй среднее время с понедельника по четверг: A = 8, 10, 12, 9 и B = 10, 9, 11, 13 минут. Используй общую шкалу и легенду. На другой диаграмме наложи столбцы для доли пешеходов: A — 40%, B — 30%, задай разную ширину. Сравни результаты."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Maior tempo médio de B (min)",
+        "label_ru": "Максимальное среднее время B (мин)",
+        "value": 13
+      },
+      {
+        "label": "Diferença entre barras (pontos percentuais)",
+        "label_ru": "Разница столбцов (процентные пункты)",
+        "value": 10
+      }
+    ],
+    "answer": "O máximo de B é 13 na quinta. A diferença entre 40% e 30% é 10 pontos percentuais.",
+    "answer_ru": "У B максимум 13 в четверг. Разница между 40% и 30% — 10 процентных пунктов."
+  }
+}

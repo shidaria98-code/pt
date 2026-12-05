@@ -1,0 +1,48 @@
+{
+  "id": "MAT7.02.21",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Triângulos semelhantes: critérios, perímetros e áreas",
+  "intro": "Nos triângulos, basta AA, LLL com lados proporcionais ou LAL com dois pares de lados proporcionais e ângulo compreendido igual. Se a razão de semelhança é k, os perímetros ficam multiplicados por k e as áreas por k². Por exemplo, triângulos 3, 4, 5 e 6, 8, 10 são semelhantes por LLL; as áreas estão na razão 4.",
+  "intro_ru": "Для подобия треугольников достаточно двух равных углов, трёх пропорциональных сторон или двух пропорциональных сторон с равным углом между ними. При коэффициенте k периметр умножается на k, площадь — на k². Треугольники со сторонами 3, 4, 5 и 6, 8, 10 подобны по трём сторонам; отношение площадей равно 4.",
+  "vocabulary": [
+    {
+      "id": "mat7-triangulos-semelhantes-perimetros-e-areas-termo",
+      "pt": "Critério AA",
+      "ru": "признак подобия по двум углам",
+      "explanation_pt": "Dois triângulos são semelhantes se tiverem dois pares de ângulos correspondentes iguais.",
+      "explanation_ru": "Два треугольника подобны, если два угла одного равны двум соответствующим углам другого."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Uma figura de área 20 cm² foi ampliada com razão 3. Qual é a nova área?",
+      "prompt_ru": "Фигуру площадью 20 см² увеличили с коэффициентом 3. Какова новая площадь?",
+      "options": [
+        "60 cm²",
+        "180 cm²",
+        "23 cm²"
+      ],
+      "answer": 1,
+      "explanation": "A área é multiplicada por 3² = 9.",
+      "explanation_ru": "Площадь умножаем на 3² = 9."
+    },
+    {
+      "prompt": "Que critério se aplica a triângulos com lados 4, 6, 8 e 6, 9, 12?",
+      "prompt_ru": "Какой признак применим к треугольникам со сторонами 4, 6, 8 и 6, 9, 12?",
+      "options": [
+        "LLL",
+        "AA",
+        "Nenhum"
+      ],
+      "answer": 0,
+      "explanation": "As três razões são iguais a 1,5.",
+      "explanation_ru": "Все три отношения равны 1,5.",
+      "options_ru": [
+        "По трём сторонам",
+        "По двум углам",
+        "Ни один"
+      ]
+    }
+  ]
+}

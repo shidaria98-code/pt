@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.05",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Notação científica e ordem de grandeza",
+  "intro": "3 600 000 = 3,6 × 10⁶. Para comparar números positivos nesta forma, compara primeiro os expoentes e depois os coeficientes quando os expoentes são iguais. Em unidades iguais, 3,6 × 10⁶ + 2 × 10⁵ = (3,6 + 0,2) × 10⁶.",
+  "intro_ru": "3 600 000 = 3,6 × 10⁶. У положительных чисел в стандартном виде сначала сравни показатели степени, а при равных показателях — коэффициенты. В одинаковых единицах 3,6 × 10⁶ + 2 × 10⁵ = (3,6 + 0,2) × 10⁶.",
+  "vocabulary": [
+    {
+      "id": "mat8-notacao-cientifica-01-termo",
+      "pt": "Notação científica",
+      "ru": "стандартный вид числа",
+      "explanation_pt": "Escrita de um número positivo como a × 10ⁿ, com 1 ≤ a < 10 e n inteiro.",
+      "explanation_ru": "Запись положительного числа как a × 10ⁿ, где 1 ≤ a < 10, а n целое."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Como se escreve 720 000 em notação científica?",
+      "prompt_ru": "Как записать 720 000 в стандартном виде?",
+      "options": [
+        "72 × 10⁴",
+        "7,2 × 10⁵",
+        "7,2 × 10⁶"
+      ],
+      "answer": 1,
+      "explanation": "O coeficiente é 7,2 e o expoente é 5.",
+      "explanation_ru": "Коэффициент 7,2, показатель 5."
+    },
+    {
+      "prompt": "Qual o dobro de 6 × 10⁴ em notação científica?",
+      "prompt_ru": "Чему равно удвоенное 6 × 10⁴ в стандартном виде?",
+      "options": [
+        "1,2 × 10⁵",
+        "12 × 10⁵",
+        "3 × 10⁴"
+      ],
+      "answer": 0,
+      "explanation": "12 × 10⁴ = 1,2 × 10⁵.",
+      "explanation_ru": "12 × 10⁴ = 1,2 × 10⁵."
+    }
+  ]
+}

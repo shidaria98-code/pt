@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.14",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Mediana, média, moda e amplitude",
+  "intro": "Nos tempos 6, 8, 10, 11, 12, 13, 16 e 24, a mediana é (11 + 12)/2 = 11,5, a média é 12,5 e a amplitude é 24 − 6 = 18. A mediana resume a posição central, a média distribui o total por todos e a amplitude mede dispersão. A moda, se existir, é o valor mais frequente. Se 24 passar para 40, a média e a amplitude sobem, mas a mediana mantém-se.",
+  "intro_ru": "Для 6, 8, 10, 11, 12, 13, 16 и 24 медиана равна (11 + 12)/2 = 11,5, среднее — 12,5, размах — 24 − 6 = 18. Медиана описывает центр, среднее распределяет общую сумму поровну, размах показывает разброс. Мода, если она есть, — самое частое значение. Если заменить 24 на 40, среднее и размах вырастут, а медиана не изменится.",
+  "vocabulary": [
+    {
+      "id": "mat7-mediana-media-moda-e-amplitude-termo",
+      "pt": "Mediana",
+      "ru": "медиана",
+      "explanation_pt": "Valor central dos dados ordenados ou média dos dois valores centrais.",
+      "explanation_ru": "Среднее по положению значение упорядоченного ряда или среднее двух центральных значений."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a mediana de 3, 5, 8, 10?",
+      "prompt_ru": "Какова медиана ряда 3, 5, 8, 10?",
+      "options": [
+        "5",
+        "6,5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "(5 + 8) ÷ 2 = 6,5.",
+      "explanation_ru": "(5 + 8) ÷ 2 = 6,5."
+    },
+    {
+      "prompt": "Qual é a amplitude de 2, 2, 7, 9?",
+      "prompt_ru": "Каков размах ряда 2, 2, 7, 9?",
+      "options": [
+        "7",
+        "2",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "9 − 2 = 7.",
+      "explanation_ru": "9 − 2 = 7."
+    }
+  ]
+}

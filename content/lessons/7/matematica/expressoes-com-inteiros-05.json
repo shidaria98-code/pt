@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.01",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Expressões e estratégias com inteiros",
+  "intro": "Em 8 − (3 − 5), calcula primeiro 3 − 5 = −2 e depois 8 − (−2) = 10. A subtração não é comutativa nem associativa: 8 − 3 e 3 − 8 são diferentes. Pode ser mais fácil escrever diferenças como somas de simétricos e agrupar parcelas opostas.",
+  "intro_ru": "В 8 − (3 − 5) сначала вычисли 3 − 5 = −2, затем 8 − (−2) = 10. При вычитании порядок и группировка влияют на ответ. Удобно заменять вычитание сложением с противоположным числом и объединять противоположные слагаемые.",
+  "vocabulary": [
+    {
+      "id": "expressao-numerica",
+      "pt": "expressão numérica",
+      "ru": "числовое выражение",
+      "explanation_pt": "Escrita com números, operações e, quando necessário, parênteses.",
+      "explanation_ru": "Запись из чисел и действий, при необходимости со скобками."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale 5 − (2 − 7)?",
+      "prompt_ru": "Чему равно 5 − (2 − 7)?",
+      "options": [
+        "0",
+        "10",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "2 − 7 = −5, e 5 − (−5) = 10.",
+      "explanation_ru": "2 − 7 = −5, а 5 − (−5) = 10."
+    },
+    {
+      "prompt": "Quanto vale −12 + 19 − 19 + 5?",
+      "prompt_ru": "Чему равно −12 + 19 − 19 + 5?",
+      "options": [
+        "−7",
+        "7",
+        "−17"
+      ],
+      "answer": 0,
+      "explanation": "19 e −19 cancelam-se.",
+      "explanation_ru": "19 и −19 в сумме дают ноль."
+    }
+  ]
+}

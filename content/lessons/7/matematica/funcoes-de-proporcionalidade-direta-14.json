@@ -1,0 +1,67 @@
+{
+  "id": "MAT7.02.10",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Funções de proporcionalidade direta",
+  "intro": "Se cada quilograma custa 3 €, o custo é y = 3x e o gráfico passa pela origem. Para x ≠ 0, a razão y/x é sempre 3. Com uma taxa fixa de 2 €, y = 3x + 2 e a relação deixa de ser de proporcionalidade direta. Para construir o gráfico, escolhe dois pares, marca os pontos e interpreta o domínio na situação.",
+  "intro_ru": "Если каждый килограмм стоит 3 €, цена y = 3x, а график проходит через начало координат. Для x ≠ 0 отношение y/x всегда равно 3. При фиксированном сборе 2 € получаем y = 3x + 2, и прямая пропорциональность исчезает. Для графика отметь пары значений и выбери допустимые x по смыслу задачи.",
+  "vocabulary": [
+    {
+      "id": "constante-proporcionalidade",
+      "pt": "constante de proporcionalidade",
+      "ru": "коэффициент пропорциональности",
+      "explanation_pt": "Número fixo pelo qual se multiplica uma grandeza para obter a outra numa relação de proporcionalidade direta.",
+      "explanation_ru": "Постоянное число, на которое умножают одну величину, чтобы получить другую при прямой пропорциональности."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Se 4 kg custam 10 €, qual é a constante?",
+      "prompt_ru": "Если 4 кг стоят 10 €, каков коэффициент?",
+      "options": [
+        "2,50 €/kg",
+        "4 €/kg",
+        "40 €/kg"
+      ],
+      "answer": 0,
+      "explanation": "10 ÷ 4 = 2,50.",
+      "explanation_ru": "10 ÷ 4 = 2,50."
+    },
+    {
+      "prompt": "Qual expressão tem proporcionalidade direta?",
+      "prompt_ru": "Какое выражение задаёт прямую пропорциональность?",
+      "options": [
+        "y = x + 5",
+        "y = 5x",
+        "y = 5 − x"
+      ],
+      "answer": 1,
+      "explanation": "y = 5x tem a forma y = kx.",
+      "explanation_ru": "y = 5x имеет вид y = kx."
+    }
+  ],
+  "practice": {
+    "title": "Compara dois preços no gráfico",
+    "title_ru": "Сравни две цены на графике",
+    "steps": [
+      {
+        "pt": "Traça y = 3x e y = 3x + 2 na mesma grelha usando x = 0, 2 e 4. Confirma quais as ordenadas na origem e lê o preço de 4 kg.",
+        "ru": "Построй на одной сетке y = 3x и y = 3x + 2, используя x = 0, 2 и 4. Проверь пересечения с вертикальной осью и считай цены за 4 кг."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Sem taxa (€)",
+        "label_ru": "Без сбора (€)",
+        "value": 12
+      },
+      {
+        "label": "Com taxa (€)",
+        "label_ru": "Со сбором (€)",
+        "value": 14
+      }
+    ],
+    "answer": "A primeira reta passa por (0; 0) e (4; 12); a segunda por (0; 2) e (4; 14).",
+    "answer_ru": "Первая прямая проходит через (0; 0) и (4; 12), вторая — через (0; 2) и (4; 14)."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "MAT7.02.18",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Diagonais e classificação de quadriláteros",
+  "intro": "De cada vértice de um n-ágono saem n − 3 diagonais; divide n(n − 3) por 2 para evitar contar duas vezes. Num paralelogramo, as diagonais cortam-se a meio. No retângulo têm também igual comprimento e no losango são perpendiculares. O quadrado é simultaneamente retângulo e losango. Num papagaio, dois pares de lados adjacentes têm comprimentos iguais e uma diagonal é mediatriz da outra.",
+  "intro_ru": "Из каждой вершины n-угольника выходит n − 3 диагонали. Делим n(n − 3) на 2, чтобы убрать двойной подсчёт. В параллелограмме диагонали делятся пополам. У прямоугольника они также равны, а у ромба перпендикулярны. Квадрат — одновременно прямоугольник и ромб. У дельтоида равны две пары соседних сторон; одна диагональ перпендикулярна другой и делит её пополам.",
+  "vocabulary": [
+    {
+      "id": "mat7-diagonais-e-quadrilateros-termo",
+      "pt": "Diagonal",
+      "ru": "диагональ",
+      "explanation_pt": "Segmento que une dois vértices não consecutivos de um polígono.",
+      "explanation_ru": "Отрезок, соединяющий две несоседние вершины многоугольника."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantas diagonais tem um hexágono?",
+      "prompt_ru": "Сколько диагоналей у шестиугольника?",
+      "options": [
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "6 × (6 − 3) ÷ 2 = 9.",
+      "explanation_ru": "6 × (6 − 3) ÷ 2 = 9."
+    },
+    {
+      "prompt": "Que classificação se aplica a todo quadrado?",
+      "prompt_ru": "К каким фигурам относится любой квадрат?",
+      "options": [
+        "Retângulo e losango",
+        "Só losango",
+        "Só retângulo"
+      ],
+      "answer": 0,
+      "explanation": "Tem quatro ângulos retos e quatro lados iguais.",
+      "explanation_ru": "У него четыре прямых угла и четыре равные стороны.",
+      "options_ru": [
+        "Прямоугольник и ромб",
+        "Только ромб",
+        "Только прямоугольник"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "MAT7.02.06",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Sequências e expressão do termo geral",
+  "intro": "Para 4, 7, 10, …, a regra de passagem é somar 3. Uma expressão explícita é 4 + 3(n − 1) = 3n + 1, com n a partir de 1. O termo geral permite calcular uma posição distante sem escrever os termos anteriores. Testa uma regra substituindo vários valores de n e explica por que representa o padrão.",
+  "intro_ru": "В последовательности 4, 7, 10, … следующий член на 3 больше предыдущего. Формула общего члена: 4 + 3(n − 1) = 3n + 1, начиная с n = 1. По формуле можно найти далёкий член, не выписывая все предыдущие. Проверь правило подстановкой нескольких номеров и объясни закономерность.",
+  "vocabulary": [
+    {
+      "id": "termo-geral",
+      "pt": "termo geral",
+      "ru": "формула общего члена",
+      "explanation_pt": "Regra que permite calcular um termo a partir da sua posição.",
+      "explanation_ru": "Правило, по которому можно вычислить член по его номеру."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o termo de posição 10?",
+      "prompt_ru": "Каков десятый член?",
+      "options": [
+        "30",
+        "31",
+        "34"
+      ],
+      "answer": 1,
+      "explanation": "3 × 10 + 1 = 31.",
+      "explanation_ru": "3 × 10 + 1 = 31."
+    },
+    {
+      "prompt": "O número 25 pertence à sequência?",
+      "prompt_ru": "Входит ли 25 в последовательность?",
+      "options": [
+        "Sim, na posição 8",
+        "Sim, na posição 9",
+        "Não"
+      ],
+      "answer": 0,
+      "explanation": "3n + 1 = 25 implica n = 8.",
+      "explanation_ru": "Из 3n + 1 = 25 получаем n = 8.",
+      "options_ru": [
+        "Да, на восьмой позиции",
+        "Да, на девятой позиции",
+        "Нет"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Compara regra de passagem e termo geral",
+    "title_ru": "Сравни два способа задания",
+    "steps": [
+      {
+        "pt": "Numa folha de cálculo, escreve as posições de 1 a 15. Usa 3n + 1 numa coluna e, noutra, começa em 4 e soma 3 à célula anterior. Compara os valores e verifica a posição 15.",
+        "ru": "В таблице запиши номера от 1 до 15. В одном столбце используй 3n + 1, в другом начни с 4 и добавляй 3 к предыдущей ячейке. Сравни результаты и проверь позицию 15."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Termo 15",
+        "label_ru": "Пятнадцатый член",
+        "value": 46
+      }
+    ],
+    "answer": "3 × 15 + 1 = 46. As duas colunas coincidem.",
+    "answer_ru": "3 × 15 + 1 = 46. Столбцы совпадают."
+  }
+}

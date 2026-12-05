@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.04",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Percentagens, aumentos e descontos",
+  "intro": "15% de 80 € é 0,15 × 80 = 12 €. Um desconto de 15% corresponde a multiplicar por 0,85, e um aumento de 15% por 1,15. Se 24 alunos são 60% do grupo, o total é 24 ÷ 0,60 = 40. Variações sucessivas usam bases diferentes: aumentar 20% e depois diminuir 20% dá o fator 1,2 × 0,8 = 0,96.",
+  "intro_ru": "15% от 80 € — это 0,15 × 80 = 12 €. При скидке 15% умножаем на 0,85, при повышении на 15% — на 1,15. Если 24 ученика составляют 60%, всего 24 ÷ 0,60 = 40. Последовательные изменения считаются от разных величин: рост на 20% и снижение на 20% дают множитель 1,2 × 0,8 = 0,96.",
+  "vocabulary": [
+    {
+      "id": "mat7-percentagens-e-variacoes-termo",
+      "pt": "Fator multiplicativo",
+      "ru": "множитель изменения",
+      "explanation_pt": "Número pelo qual multiplicamos o valor inicial para obter o final.",
+      "explanation_ru": "Число, на которое умножают начальное значение, чтобы получить конечное."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto custa um artigo de 50 € após um desconto de 20%?",
+      "prompt_ru": "Сколько стоит товар за 50 € после скидки 20%?",
+      "options": [
+        "10 €",
+        "40 €",
+        "60 €"
+      ],
+      "answer": 1,
+      "explanation": "50 × 0,8 = 40.",
+      "explanation_ru": "50 × 0,8 = 40."
+    },
+    {
+      "prompt": "18 respostas equivalem a 30%. Qual é o total?",
+      "prompt_ru": "18 ответов составляют 30%. Сколько ответов всего?",
+      "options": [
+        "60",
+        "54",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "18 ÷ 0,30 = 60.",
+      "explanation_ru": "18 ÷ 0,30 = 60."
+    }
+  ]
+}
