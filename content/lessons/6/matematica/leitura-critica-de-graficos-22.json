@@ -1,0 +1,125 @@
+{
+  "id": "MAT6.04.06",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Leitura crítica de gráficos: o efeito da escala",
+  "intro": "Um jornal escolar vai publicar um gráfico sobre a utilização da biblioteca. Os dois esboços mostram os mesmos valores, 48 na segunda, 50 na quarta e 52 na sexta. No gráfico A, o eixo vertical vai de 0 a 60 alunos. No B, vai de 46 a 54. A subida parece mais acentuada em B, mas corresponde aos mesmos 4 alunos. Uma escala mais estreita pode ajudar a ver pequenas variações. Antes de aceitar a conclusão de uma notícia, lê o título, confirma o início e os intervalos da escala e verifica a unidade e a fonte dos dados.",
+  "intro_ru": "Школьная газета готовит график посещений библиотеки. На двух вариантах одни и те же данные: 48 учеников в понедельник, 50 в среду и 52 в пятницу. На графике A вертикальная шкала идёт от 0 до 60, на графике B — от 46 до 54. На B линия поднимается резче, хотя прибавка та же — 4 ученика. Узкая шкала помогает разглядеть небольшие изменения. Чтобы проверить вывод в новости, прочитай заголовок, посмотри, где начинается шкала и каков её шаг, затем проверь единицы измерения и источник.",
+  "figure": {
+    "image": "assets/math/leitura-critica-de-graficos-22.svg",
+    "alt": "Dois gráficos de linha registam 48 alunos na segunda, 50 na quarta e 52 na sexta. Em A, a escala vertical vai de 0 a 60. Em B, vai de 46 a 54 e a linha parece subir mais depressa.",
+    "alt_ru": "На обоих графиках 48 учеников в понедельник, 50 в среду и 52 в пятницу. Шкала графика A идёт от 0 до 60, графика B — от 46 до 54. Линия на графике B выглядит круче."
+  },
+  "vocabulary": [
+    {
+      "id": "escala-grafico",
+      "pt": "escala",
+      "ru": "шкала графика",
+      "explanation_pt": "Relação entre a distância no eixo e a diferença de valores que ela representa.",
+      "explanation_ru": "Правило, по которому расстояние на оси соответствует разности между значениями."
+    },
+    {
+      "id": "fonte-dados-grafico",
+      "pt": "fonte dos dados",
+      "ru": "источник данных",
+      "explanation_pt": "Indicação de onde vieram os dados usados num gráfico ou numa tabela.",
+      "explanation_ru": "Указание, откуда взяты данные для графика или таблицы."
+    },
+    {
+      "id": "eixo-vertical-grafico",
+      "pt": "eixo vertical",
+      "ru": "вертикальная ось",
+      "explanation_pt": "Eixo que, neste gráfico, indica os valores da grandeza medida.",
+      "explanation_ru": "Ось, на которой в этом графике отмечены значения измеряемой величины."
+    },
+    {
+      "id": "eixo-truncado-grafico",
+      "pt": "eixo truncado",
+      "ru": "усечённая ось",
+      "explanation_pt": "Eixo em que se omite parte do intervalo de valores. Por exemplo, um eixo que mostra apenas os valores de 46 a 54 alunos.",
+      "explanation_ru": "Ось, на которой опущена часть диапазона значений. Например, на оси показаны только отметки от 46 до 54 учеников."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quantos alunos usaram a biblioteca a mais na sexta-feira do que na segunda-feira?",
+      "prompt_ru": "На сколько больше учеников воспользовались библиотекой в пятницу, чем в понедельник?",
+      "options": [
+        "2",
+        "4",
+        "52"
+      ],
+      "answer": 1,
+      "explanation": "Nos dois gráficos a diferença é 52 − 48 = 4 alunos.",
+      "explanation_ru": "На обоих графиках разница одинаковая: 52 − 48 = 4 ученика."
+    },
+    {
+      "prompt": "Porque parece mais acentuada a subida no gráfico B?",
+      "prompt_ru": "Почему подъём на графике B выглядит резче?",
+      "options": [
+        "Os valores de sexta-feira são diferentes.",
+        "A ordem dos dias mudou.",
+        "A escala do eixo vertical mostra um intervalo de valores mais estreito."
+      ],
+      "options_ru": [
+        "Значения за пятницу различаются.",
+        "Порядок дней изменился.",
+        "На вертикальной оси показан более узкий диапазон значений."
+      ],
+      "answer": 2,
+      "explanation": "O eixo de B mostra 46 a 54 alunos. A mesma diferença de 4 ocupa uma parte maior da altura do gráfico.",
+      "explanation_ru": "На оси B показаны значения от 46 до 54 учеников. Та же разница в 4 ученика занимает большую часть высоты графика."
+    },
+    {
+      "prompt": "Uma notícia diz «O número de alunos duplicou entre segunda e sexta». O que mostram os dados?",
+      "prompt_ru": "В новости написали: «С понедельника по пятницу число учеников удвоилось». Что показывают данные?",
+      "options": [
+        "O número passou de 48 para 52. Para duplicar teria de chegar a 96.",
+        "O número duplicou no gráfico B.",
+        "Não há dados de sexta-feira."
+      ],
+      "options_ru": [
+        "Число выросло с 48 до 52. При удвоении было бы 96.",
+        "На графике B число удвоилось.",
+        "За пятницу данных нет."
+      ],
+      "answer": 0,
+      "explanation": "A forma da linha pode chamar a atenção, mas são os valores que permitem verificar a afirmação.",
+      "explanation_ru": "Форма линии может привлечь внимание, но утверждение проверяют по числам."
+    },
+    {
+      "prompt": "Qual é a melhor forma de publicar o gráfico B para estudar pequenas variações?",
+      "prompt_ru": "Как лучше опубликовать график B, если задача — показать небольшие изменения?",
+      "options": [
+        "Apagar os números do eixo para simplificar a leitura.",
+        "Identificar a escala, dizer que começa em 46 e indicar a fonte.",
+        "Trocar os valores por «baixo», «médio» e «alto»."
+      ],
+      "options_ru": [
+        "Убрать числа с оси ради простоты.",
+        "Показать шкалу, указать, что она начинается с 46, и назвать источник.",
+        "Заменить числа словами «мало», «средне» и «много»."
+      ],
+      "answer": 1,
+      "explanation": "Uma escala ampliada pode mostrar variações pequenas, desde que os limites da escala e a fonte estejam claros.",
+      "explanation_ru": "Узкий диапазон шкалы помогает заметить небольшие изменения, если границы шкалы и источник указаны ясно."
+    },
+    {
+      "prompt": "Que título descreve os dados com mais precisão?",
+      "prompt_ru": "Какой заголовок точнее всего описывает данные?",
+      "options": [
+        "A biblioteca teve o dobro dos alunos",
+        "A biblioteca bateu um recorde anual",
+        "Mais quatro alunos na sexta-feira do que na segunda-feira"
+      ],
+      "options_ru": [
+        "В библиотеке стало вдвое больше учеников",
+        "Библиотека побила годовой рекорд",
+        "В пятницу в библиотеке было на четыре ученика больше, чем в понедельник"
+      ],
+      "answer": 2,
+      "explanation": "A diferença de quatro está nos dados. Para afirmar um recorde anual seriam precisos dados do resto do ano.",
+      "explanation_ru": "Разницу в четыре ученика видно по данным. Для вывода о годовом рекорде нужны данные за остальную часть года."
+    }
+  ]
+}

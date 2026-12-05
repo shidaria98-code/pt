@@ -1606,3 +1606,40 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "leitura-critica-de-graficos-22",
+  "title": "Leitura crítica de gráficos: o efeito da escala",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=48",
+    "target": "Comparar gráficos com escalas diferentes e verificar conclusões apresentadas nos media."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "eixo-vertical-grafico": {
+    "pt": "eixo vertical",
+    "ru": "вертикальная ось",
+    "explanation_pt": "Eixo que, neste gráfico, indica os valores da grandeza medida.",
+    "explanation_ru": "Ось, на которой в этом графике отмечены значения измеряемой величины."
+  },
+  "eixo-truncado-grafico": {
+    "pt": "eixo truncado",
+    "ru": "усечённая ось",
+    "explanation_pt": "Eixo em que se omite parte do intervalo de valores. Por exemplo, um eixo que mostra apenas os valores de 46 a 54 alunos.",
+    "explanation_ru": "Ось, на которой опущена часть диапазона значений. Например, на оси показаны только отметки от 46 до 54 учеников."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.04.06": {
+    "title": "Leitura crítica de gráficos: o efeito da escala",
+    "url": "#aula/6/matematica/leitura-critica-de-graficos-22",
+    "terms": [
+      "escala-grafico",
+      "fonte-dados-grafico",
+      "eixo-vertical-grafico",
+      "eixo-truncado-grafico"
+    ]
+  }
+});
