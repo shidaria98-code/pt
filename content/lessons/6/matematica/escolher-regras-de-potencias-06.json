@@ -1,0 +1,95 @@
+{
+  "id": "MAT6.01.06",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Escolher a regra certa para potências",
+  "intro": "Primeiro, confirma que a operação é uma multiplicação ou uma divisão. Depois procura o que as potências têm em comum. Em 2⁴ × 2³, a base é igual, por isso o resultado é 2⁷. Em 2⁴ × 3⁴, o expoente é igual, por isso o resultado é 6⁴. Em 2³ × 3², as bases e os expoentes são diferentes. Podes calcular os valores e multiplicar: 8 × 9 = 72. Para verificar uma regra, escreve as potências na forma de produtos: isso mostra quais fatores se juntam ou se cancelam.",
+  "intro_ru": "Сначала проверь, что между степенями стоит знак умножения или деления. Если основания одинаковые, работай с показателями. Если показатели одинаковые, работай с основаниями. Когда различаются и основания, и показатели, можно посчитать каждую степень отдельно: 2³ × 3² = 8 × 9 = 72.",
+  "vocabulary": [
+    {
+      "id": "potencias-mesma-base",
+      "pt": "potências com a mesma base",
+      "ru": "степени с одинаковым основанием",
+      "explanation_pt": "Potências em que o número que se repete como fator é o mesmo.",
+      "explanation_ru": "Степени, в которых повторяется один и тот же множитель."
+    },
+    {
+      "id": "potencias-mesmo-expoente",
+      "pt": "potências com o mesmo expoente",
+      "ru": "степени с одинаковым показателем",
+      "explanation_pt": "Potências em que o número de fatores repetidos é o mesmo.",
+      "explanation_ru": "Степени, в которых основания записаны множителями одинаковое число раз."
+    },
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "quociente",
+      "pt": "quociente",
+      "ru": "частное",
+      "explanation_pt": "Resultado de uma divisão.",
+      "explanation_ru": "Результат деления."
+    },
+    {
+      "id": "contraexemplo-algebra",
+      "pt": "contraexemplo",
+      "ru": "контрпример",
+      "explanation_pt": "Caso que mostra que uma afirmação apresentada como geral é falsa.",
+      "explanation_ru": "Пример, который опровергает утверждение, заявленное как верное во всех случаях."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual expressão dá 10⁵?",
+      "prompt_ru": "Какое выражение равно 10⁵?",
+      "options": [
+        "10³ × 10²",
+        "10⁷ × 10²",
+        "10³ + 10²"
+      ],
+      "answer": 0,
+      "explanation": "Na multiplicação de potências com base 10, somam-se os expoentes: 3 + 2 = 5.",
+      "explanation_ru": "При умножении степеней с основанием 10 складываем показатели: 3 + 2 = 5."
+    },
+    {
+      "prompt": "Qual potência, dividida por 8³, dá 8²?",
+      "prompt_ru": "Какую степень надо разделить на 8³, чтобы получить 8²?",
+      "options": [
+        "8⁶",
+        "8⁵",
+        "8¹"
+      ],
+      "answer": 1,
+      "explanation": "O expoente deve ser 5 porque 5 − 3 = 2.",
+      "explanation_ru": "Показатель равен 5, потому что 5 − 3 = 2."
+    },
+    {
+      "prompt": "Que igualdade é verdadeira?",
+      "prompt_ru": "Какое равенство верное?",
+      "options": [
+        "2³ × 3² = 6⁵",
+        "2³ × 3² = 5⁵",
+        "2³ × 3² = 72"
+      ],
+      "answer": 2,
+      "explanation": "Nem a base nem o expoente coincidem. Calcula 8 × 9 = 72.",
+      "explanation_ru": "Основания и показатели различаются. Считаем отдельно: 8 × 9 = 72."
+    },
+    {
+      "prompt": "O Luís escreveu 12² ÷ 4² = 8². Qual é a correção?",
+      "prompt_ru": "Луиш записал 12² ÷ 4² = 8². Как исправить?",
+      "options": [
+        "12² ÷ 4² = 3²",
+        "12² ÷ 4² = 3⁴",
+        "12² ÷ 4² = 12⁰"
+      ],
+      "answer": 0,
+      "explanation": "Como o expoente é o mesmo, dividem-se as bases em vez de as subtrair: 12 ÷ 4 = 3.",
+      "explanation_ru": "При одинаковом показателе основания делим: 12 ÷ 4 = 3."
+    }
+  ]
+}

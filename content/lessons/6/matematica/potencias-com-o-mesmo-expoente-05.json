@@ -1,0 +1,95 @@
+{
+  "id": "MAT6.01.05",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Potências com o mesmo expoente",
+  "intro": "Em 2³ × 5³, há três fatores 2 e três fatores 5. Podemos formar três pares 2 × 5. Por isso, 2³ × 5³ = (2 × 5)³ = 10³. Na divisão, 12² ÷ 3² = (12 ÷ 3)² = 4²: cada fator 12 é emparelhado com um fator 3 do divisor. Nos dois casos o expoente mantém-se. Na divisão, a base do divisor tem de ser diferente de zero.",
+  "intro_ru": "Если показатели одинаковые, при умножении перемножаем основания и сохраняем показатель: 2³ × 5³ = (2 × 5)³ = 10³. При делении делим основания и сохраняем показатель: 12² ÷ 3² = (12 ÷ 3)² = 4². Основание делителя не может быть нулём.",
+  "vocabulary": [
+    {
+      "id": "base-potencia",
+      "pt": "base de uma potência",
+      "ru": "основание степени",
+      "explanation_pt": "Número que se repete como fator.",
+      "explanation_ru": "Число, которое повторяется как множитель."
+    },
+    {
+      "id": "expoente",
+      "pt": "expoente",
+      "ru": "показатель степени",
+      "explanation_pt": "Neste contexto, número de vezes que a base aparece como fator.",
+      "explanation_ru": "Здесь показывает, сколько раз основание записывают как множитель."
+    },
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "divisor",
+      "pt": "divisor",
+      "ru": "делитель",
+      "explanation_pt": "Número pelo qual se divide.",
+      "explanation_ru": "Число, на которое делят."
+    },
+    {
+      "id": "potencias-mesmo-expoente",
+      "pt": "potências com o mesmo expoente",
+      "ru": "степени с одинаковым показателем",
+      "explanation_pt": "Potências em que o número de fatores repetidos é o mesmo.",
+      "explanation_ru": "Степени, в которых основания записаны множителями одинаковое число раз."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Escreve 3² × 5² como uma só potência.",
+      "prompt_ru": "Запиши 3² × 5² одной степенью.",
+      "options": [
+        "15²",
+        "8²",
+        "15⁴"
+      ],
+      "answer": 0,
+      "explanation": "Com o mesmo expoente, multiplicam-se as bases: (3 × 5)² = 15².",
+      "explanation_ru": "При одинаковом показателе перемножаем основания: (3 × 5)² = 15²."
+    },
+    {
+      "prompt": "Escreve 18³ ÷ 6³ como uma só potência.",
+      "prompt_ru": "Запиши 18³ ÷ 6³ одной степенью.",
+      "options": [
+        "12³",
+        "3³",
+        "3⁶"
+      ],
+      "answer": 1,
+      "explanation": "Mantém-se o expoente 3 e dividem-se as bases: 18 ÷ 6 = 3.",
+      "explanation_ru": "Сохраняем показатель 3, а основания делим: 18 ÷ 6 = 3."
+    },
+    {
+      "prompt": "Qual é a forma correta de reagrupar 4³ × 2³?",
+      "prompt_ru": "Как правильно перегруппировать множители в 4³ × 2³?",
+      "options": [
+        "(4 + 2)³",
+        "(4 × 2)⁶",
+        "(4 × 2)³"
+      ],
+      "answer": 2,
+      "explanation": "Há três pares de fatores 4 × 2.",
+      "explanation_ru": "Получаются три пары множителей 4 × 2."
+    },
+    {
+      "prompt": "Completa: a potência com base desconhecida e expoente 2 que, dividida por 3², dá 5² tem que base?",
+      "prompt_ru": "Каково основание степени с показателем 2, если при делении этой степени на 3² получается 5²?",
+      "options": [
+        "15",
+        "8",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "A base procurada, a dividir por 3, dá 5. Logo, é 15.",
+      "explanation_ru": "При делении искомого основания на 3 получается 5. Значит, основание равно 15."
+    }
+  ]
+}
