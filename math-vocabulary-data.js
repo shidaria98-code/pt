@@ -3491,3 +3491,492 @@ MATH_LESSONS.push({
   "slug": "revisao-final-matematica-30",
   "title": "Revisão final de Matemática"
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "expressoes-com-inteiros-05",
+    "title": "Expressões e estratégias com inteiros",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=36",
+      "target": "Expressões e estratégias com inteiros"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "racionais-na-reta-numerica-06",
+    "title": "Números racionais na reta numérica",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=38",
+      "target": "Números racionais na reta numérica"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "adicionar-e-subtrair-racionais-07",
+    "title": "Adição e subtração de racionais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=39",
+      "target": "Adição e subtração de racionais"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "percentagens-e-variacoes-08",
+    "title": "Percentagens, aumentos e descontos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=40",
+      "target": "Percentagens, aumentos e descontos"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "notacao-cientifica-09",
+    "title": "Notação científica e ordem de grandeza",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=41",
+      "target": "Notação científica e ordem de grandeza"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "sequencias-e-termo-geral-10",
+    "title": "Sequências e expressão do termo geral",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=42",
+      "target": "Sequências e expressão do termo geral"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "equacoes-e-solucoes-11",
+    "title": "Equações, incógnitas e soluções",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=43",
+      "target": "Equações, incógnitas e soluções"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "equacoes-equivalentes-e-problemas-12",
+    "title": "Equações equivalentes e problemas do 1.º grau",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=44",
+      "target": "Equações equivalentes e problemas do 1.º grau"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "funcoes-e-representacoes-13",
+    "title": "Funções: objetos, imagens e representações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=45",
+      "target": "Funções: objetos, imagens e representações"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "funcoes-de-proporcionalidade-direta-14",
+    "title": "Funções de proporcionalidade direta",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=46",
+      "target": "Funções de proporcionalidade direta"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "populacao-amostra-e-variaveis-15",
+    "title": "População, amostra e variáveis",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=50",
+      "target": "População, amostra e variáveis"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "classes-frequencias-e-valores-atipicos-16",
+    "title": "Dados contínuos, classes e frequências",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=52",
+      "target": "Dados contínuos, classes e frequências"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "graficos-de-linhas-e-barras-sobrepostas-17",
+    "title": "Gráficos de linhas e barras sobrepostas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=54",
+      "target": "Gráficos de linhas e barras sobrepostas"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "mediana-media-moda-e-amplitude-18",
+    "title": "Mediana, média, moda e amplitude",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=55",
+      "target": "Mediana, média, moda e amplitude"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "estudo-estatistico-e-comunicacao-19",
+    "title": "Do estudo estatístico à comunicação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=57",
+      "target": "Do estudo estatístico à comunicação"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "probabilidade-de-acontecimentos-compostos-20",
+    "title": "Probabilidade de acontecimentos compostos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=58",
+      "target": "Probabilidade de acontecimentos compostos"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "angulos-internos-e-externos-de-poligonos-21",
+    "title": "Ângulos internos e externos de polígonos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=59",
+      "target": "Ângulos internos e externos de polígonos"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "diagonais-e-quadrilateros-22",
+    "title": "Diagonais e classificação de quadriláteros",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=61",
+      "target": "Diagonais e classificação de quadriláteros"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "areas-de-trapezios-losangos-e-papagaios-23",
+    "title": "Áreas de trapézios, losangos e papagaios",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=61",
+      "target": "Áreas de trapézios, losangos e papagaios"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "semelhanca-ampliacoes-e-escalas-24",
+    "title": "Semelhança, ampliações e escalas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=62",
+      "target": "Semelhança, ampliações e escalas"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "triangulos-semelhantes-perimetros-e-areas-25",
+    "title": "Triângulos semelhantes: critérios, perímetros e áreas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=63",
+      "target": "Triângulos semelhantes: critérios, perímetros e áreas"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "poliedros-regulares-e-planificacoes-26",
+    "title": "Poliedros regulares e planificações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=64",
+      "target": "Poliedros regulares e planificações"
+    }
+  },
+  {
+    "year": "7",
+    "subject": "matematica",
+    "slug": "revisao-final-matematica-27",
+    "title": "Revisão final de Matemática"
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "mat7-racionais-na-reta-numerica-termo": {
+    "pt": "Número racional",
+    "ru": "рациональное число",
+    "explanation_pt": "Quociente de dois inteiros com denominador diferente de zero.",
+    "explanation_ru": "Частное двух целых чисел с ненулевым знаменателем."
+  },
+  "mat7-percentagens-e-variacoes-termo": {
+    "pt": "Fator multiplicativo",
+    "ru": "множитель изменения",
+    "explanation_pt": "Número pelo qual multiplicamos o valor inicial para obter o final.",
+    "explanation_ru": "Число, на которое умножают начальное значение, чтобы получить конечное."
+  },
+  "mat7-equacoes-e-solucoes-termo": {
+    "pt": "Incógnita",
+    "ru": "неизвестное",
+    "explanation_pt": "Letra que representa um valor a determinar numa equação.",
+    "explanation_ru": "Буква, обозначающая значение, которое нужно найти в уравнении."
+  },
+  "mat7-equacoes-equivalentes-e-problemas-termo": {
+    "pt": "Solução de uma equação",
+    "ru": "решение уравнения",
+    "explanation_pt": "Valor que transforma a equação numa igualdade verdadeira.",
+    "explanation_ru": "Значение, при подстановке которого уравнение становится верным равенством."
+  },
+  "mat7-funcoes-e-representacoes-termo": {
+    "pt": "Função",
+    "ru": "функция",
+    "explanation_pt": "Correspondência que associa a cada elemento do domínio exatamente uma imagem.",
+    "explanation_ru": "Соответствие, при котором каждому элементу области определения соответствует ровно одно значение."
+  },
+  "mat7-populacao-amostra-e-variaveis-termo": {
+    "pt": "Amostra",
+    "ru": "выборка",
+    "explanation_pt": "Parte da população selecionada para um estudo.",
+    "explanation_ru": "Часть изучаемой совокупности, которую отобрали для исследования."
+  },
+  "mat7-classes-frequencias-e-valores-atipicos-termo": {
+    "pt": "Valor atípico",
+    "ru": "нетипичное значение",
+    "explanation_pt": "Observação muito afastada das restantes que merece ser analisada.",
+    "explanation_ru": "Наблюдение, резко отличающееся от остальных и требующее проверки."
+  },
+  "mat7-graficos-de-linhas-e-barras-sobrepostas-termo": {
+    "pt": "Gráfico de barras sobrepostas",
+    "ru": "диаграмма с наложенными столбцами",
+    "explanation_pt": "Representação de dois conjuntos de dados com barras na mesma posição e escala.",
+    "explanation_ru": "Изображение двух наборов данных столбцами на общей шкале и в одной позиции для каждой категории."
+  },
+  "mat7-mediana-media-moda-e-amplitude-termo": {
+    "pt": "Mediana",
+    "ru": "медиана",
+    "explanation_pt": "Valor central dos dados ordenados ou média dos dois valores centrais.",
+    "explanation_ru": "Среднее по положению значение упорядоченного ряда или среднее двух центральных значений."
+  },
+  "mat7-estudo-estatistico-e-comunicacao-termo": {
+    "pt": "Conclusão fundamentada",
+    "ru": "обоснованный вывод",
+    "explanation_pt": "Afirmação apoiada pelos dados e limitada ao âmbito do estudo.",
+    "explanation_ru": "Утверждение, опирающееся на данные и ограниченное рамками исследования."
+  },
+  "mat7-probabilidade-de-acontecimentos-compostos-termo": {
+    "pt": "Acontecimento composto",
+    "ru": "составное событие",
+    "explanation_pt": "Acontecimento que reúne mais do que um resultado elementar.",
+    "explanation_ru": "Событие, которому соответствует несколько элементарных исходов."
+  },
+  "mat7-angulos-internos-e-externos-de-poligonos-termo": {
+    "pt": "Ângulo externo de um polígono",
+    "ru": "внешний угол многоугольника",
+    "explanation_pt": "Ângulo que se obtém prolongando um lado junto de um vértice.",
+    "explanation_ru": "Угол между стороной многоугольника и продолжением соседней стороны."
+  },
+  "mat7-diagonais-e-quadrilateros-termo": {
+    "pt": "Diagonal",
+    "ru": "диагональ",
+    "explanation_pt": "Segmento que une dois vértices não consecutivos de um polígono.",
+    "explanation_ru": "Отрезок, соединяющий две несоседние вершины многоугольника."
+  },
+  "mat7-areas-de-trapezios-losangos-e-papagaios-termo": {
+    "pt": "Altura do trapézio",
+    "ru": "высота трапеции",
+    "explanation_pt": "Distância perpendicular entre as duas bases paralelas.",
+    "explanation_ru": "Расстояние по перпендикуляру между параллельными основаниями."
+  },
+  "mat7-semelhanca-ampliacoes-e-escalas-termo": {
+    "pt": "Razão de semelhança",
+    "ru": "коэффициент подобия",
+    "explanation_pt": "Quociente entre um comprimento na imagem e o correspondente no original.",
+    "explanation_ru": "Отношение длины на изображении к соответствующей длине исходной фигуры."
+  },
+  "mat7-triangulos-semelhantes-perimetros-e-areas-termo": {
+    "pt": "Critério AA",
+    "ru": "признак подобия по двум углам",
+    "explanation_pt": "Dois triângulos são semelhantes se tiverem dois pares de ângulos correspondentes iguais.",
+    "explanation_ru": "Два треугольника подобны, если два угла одного равны двум соответствующим углам другого."
+  },
+  "mat7-poliedros-regulares-e-planificacoes-termo": {
+    "pt": "Poliedro regular",
+    "ru": "правильный многогранник",
+    "explanation_pt": "Poliedro convexo com faces regulares congruentes e a mesma configuração de faces em todos os vértices.",
+    "explanation_ru": "Выпуклый многогранник с одинаковыми правильными гранями и одним и тем же расположением граней в каждой вершине."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT7.02.01": {
+    "title": "Expressões e estratégias com inteiros",
+    "url": "#aula/7/matematica/expressoes-com-inteiros-05",
+    "terms": [
+      "expressao-numerica"
+    ]
+  },
+  "MAT7.02.02": {
+    "title": "Números racionais na reta numérica",
+    "url": "#aula/7/matematica/racionais-na-reta-numerica-06",
+    "terms": [
+      "mat7-racionais-na-reta-numerica-termo"
+    ]
+  },
+  "MAT7.02.03": {
+    "title": "Adição e subtração de racionais",
+    "url": "#aula/7/matematica/adicionar-e-subtrair-racionais-07",
+    "terms": [
+      "denominador-comum"
+    ]
+  },
+  "MAT7.02.04": {
+    "title": "Percentagens, aumentos e descontos",
+    "url": "#aula/7/matematica/percentagens-e-variacoes-08",
+    "terms": [
+      "mat7-percentagens-e-variacoes-termo"
+    ]
+  },
+  "MAT7.02.05": {
+    "title": "Notação científica e ordem de grandeza",
+    "url": "#aula/7/matematica/notacao-cientifica-09",
+    "terms": [
+      "mat8-notacao-cientifica-01-termo"
+    ]
+  },
+  "MAT7.02.06": {
+    "title": "Sequências e expressão do termo geral",
+    "url": "#aula/7/matematica/sequencias-e-termo-geral-10",
+    "terms": [
+      "termo-geral"
+    ]
+  },
+  "MAT7.02.07": {
+    "title": "Equações, incógnitas e soluções",
+    "url": "#aula/7/matematica/equacoes-e-solucoes-11",
+    "terms": [
+      "mat7-equacoes-e-solucoes-termo"
+    ]
+  },
+  "MAT7.02.08": {
+    "title": "Equações equivalentes e problemas do 1.º grau",
+    "url": "#aula/7/matematica/equacoes-equivalentes-e-problemas-12",
+    "terms": [
+      "mat7-equacoes-equivalentes-e-problemas-termo"
+    ]
+  },
+  "MAT7.02.09": {
+    "title": "Funções: objetos, imagens e representações",
+    "url": "#aula/7/matematica/funcoes-e-representacoes-13",
+    "terms": [
+      "mat7-funcoes-e-representacoes-termo"
+    ]
+  },
+  "MAT7.02.10": {
+    "title": "Funções de proporcionalidade direta",
+    "url": "#aula/7/matematica/funcoes-de-proporcionalidade-direta-14",
+    "terms": [
+      "constante-proporcionalidade"
+    ]
+  },
+  "MAT7.02.11": {
+    "title": "População, amostra e variáveis",
+    "url": "#aula/7/matematica/populacao-amostra-e-variaveis-15",
+    "terms": [
+      "mat7-populacao-amostra-e-variaveis-termo"
+    ]
+  },
+  "MAT7.02.12": {
+    "title": "Dados contínuos, classes e frequências",
+    "url": "#aula/7/matematica/classes-frequencias-e-valores-atipicos-16",
+    "terms": [
+      "mat7-classes-frequencias-e-valores-atipicos-termo"
+    ]
+  },
+  "MAT7.02.13": {
+    "title": "Gráficos de linhas e barras sobrepostas",
+    "url": "#aula/7/matematica/graficos-de-linhas-e-barras-sobrepostas-17",
+    "terms": [
+      "mat7-graficos-de-linhas-e-barras-sobrepostas-termo"
+    ]
+  },
+  "MAT7.02.14": {
+    "title": "Mediana, média, moda e amplitude",
+    "url": "#aula/7/matematica/mediana-media-moda-e-amplitude-18",
+    "terms": [
+      "mat7-mediana-media-moda-e-amplitude-termo"
+    ]
+  },
+  "MAT7.02.15": {
+    "title": "Do estudo estatístico à comunicação",
+    "url": "#aula/7/matematica/estudo-estatistico-e-comunicacao-19",
+    "terms": [
+      "mat7-estudo-estatistico-e-comunicacao-termo"
+    ]
+  },
+  "MAT7.02.16": {
+    "title": "Probabilidade de acontecimentos compostos",
+    "url": "#aula/7/matematica/probabilidade-de-acontecimentos-compostos-20",
+    "terms": [
+      "mat7-probabilidade-de-acontecimentos-compostos-termo"
+    ]
+  },
+  "MAT7.02.17": {
+    "title": "Ângulos internos e externos de polígonos",
+    "url": "#aula/7/matematica/angulos-internos-e-externos-de-poligonos-21",
+    "terms": [
+      "mat7-angulos-internos-e-externos-de-poligonos-termo"
+    ]
+  },
+  "MAT7.02.18": {
+    "title": "Diagonais e classificação de quadriláteros",
+    "url": "#aula/7/matematica/diagonais-e-quadrilateros-22",
+    "terms": [
+      "mat7-diagonais-e-quadrilateros-termo"
+    ]
+  },
+  "MAT7.02.19": {
+    "title": "Áreas de trapézios, losangos e papagaios",
+    "url": "#aula/7/matematica/areas-de-trapezios-losangos-e-papagaios-23",
+    "terms": [
+      "mat7-areas-de-trapezios-losangos-e-papagaios-termo"
+    ]
+  },
+  "MAT7.02.20": {
+    "title": "Semelhança, ampliações e escalas",
+    "url": "#aula/7/matematica/semelhanca-ampliacoes-e-escalas-24",
+    "terms": [
+      "mat7-semelhanca-ampliacoes-e-escalas-termo"
+    ]
+  },
+  "MAT7.02.21": {
+    "title": "Triângulos semelhantes: critérios, perímetros e áreas",
+    "url": "#aula/7/matematica/triangulos-semelhantes-perimetros-e-areas-25",
+    "terms": [
+      "mat7-triangulos-semelhantes-perimetros-e-areas-termo"
+    ]
+  },
+  "MAT7.02.22": {
+    "title": "Poliedros regulares e planificações",
+    "url": "#aula/7/matematica/poliedros-regulares-e-planificacoes-26",
+    "terms": [
+      "mat7-poliedros-regulares-e-planificacoes-termo"
+    ]
+  }
+});

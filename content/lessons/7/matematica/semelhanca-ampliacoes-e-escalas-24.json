@@ -1,0 +1,67 @@
+{
+  "id": "MAT7.02.20",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Semelhança, ampliações e escalas",
+  "intro": "Figuras semelhantes conservam os ângulos e têm comprimentos correspondentes proporcionais. Uma ampliação de razão 2 duplica todos os comprimentos e não muda os ângulos. Para construir numa grelha, multiplica por 2 as diferenças horizontais e verticais de cada vértice em relação ao centro escolhido. Numa escala 1:25 000, 1 cm no mapa equivale a 250 m no terreno.",
+  "intro_ru": "У подобных фигур соответствующие углы равны, а соответствующие длины пропорциональны. Увеличение с коэффициентом 2 удваивает длины и сохраняет углы. Для построения на сетке удвой горизонтальное и вертикальное смещения каждой вершины относительно выбранного центра. В масштабе 1:25 000 один сантиметр на карте равен 250 м на местности.",
+  "vocabulary": [
+    {
+      "id": "mat7-semelhanca-ampliacoes-e-escalas-termo",
+      "pt": "Razão de semelhança",
+      "ru": "коэффициент подобия",
+      "explanation_pt": "Quociente entre um comprimento na imagem e o correspondente no original.",
+      "explanation_ru": "Отношение длины на изображении к соответствующей длине исходной фигуры."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que distância real representam 4 cm à escala 1:25 000?",
+      "prompt_ru": "Какое расстояние на местности соответствует 4 см в масштабе 1:25 000?",
+      "options": [
+        "100 m",
+        "10 km",
+        "1 km"
+      ],
+      "answer": 2,
+      "explanation": "4 × 250 m = 1 000 m.",
+      "explanation_ru": "4 × 250 м = 1 000 м."
+    },
+    {
+      "prompt": "Um lado de 12 cm fica com 9 cm na imagem. Qual é a razão?",
+      "prompt_ru": "На исходной фигуре сторона 12 см, на изображении 9 см. Каков коэффициент подобия?",
+      "options": [
+        "3/4",
+        "4/3",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "9 ÷ 12 = 3/4.",
+      "explanation_ru": "9 ÷ 12 = 3/4."
+    }
+  ],
+  "practice": {
+    "title": "Amplia um triângulo numa grelha",
+    "title_ru": "Увеличь треугольник на сетке",
+    "steps": [
+      {
+        "pt": "Marca O(0; 0) e os vértices A(1; 1), B(3; 1) e C(1; 2). Constrói a imagem com centro O e razão 2. Compara as coordenadas e os comprimentos de AB e A′B′.",
+        "ru": "Отметь O(0; 0) и вершины A(1; 1), B(3; 1), C(1; 2). Построй увеличение с центром O и коэффициентом 2. Сравни координаты и длины AB и A′B′."
+      }
+    ],
+    "fields": [
+      {
+        "label": "x do ponto B′",
+        "label_ru": "x точки B′",
+        "value": 6
+      },
+      {
+        "label": "Comprimento de A′B′",
+        "label_ru": "Длина A′B′",
+        "value": 4
+      }
+    ],
+    "answer": "A′(2; 2), B′(6; 2), C′(2; 4). O lado AB passa de 2 para 4.",
+    "answer_ru": "A′(2; 2), B′(6; 2), C′(2; 4). Длина AB увеличивается с 2 до 4."
+  }
+}

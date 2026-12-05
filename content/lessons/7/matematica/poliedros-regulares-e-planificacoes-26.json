@@ -1,0 +1,82 @@
+{
+  "id": "MAT7.02.22",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Poliedros regulares e planificações",
+  "intro": "Há cinco poliedros regulares convexos: tetraedro, cubo, octaedro, dodecaedro e icosaedro. Num vértice têm de caber pelo menos três faces e a soma dos seus ângulos tem de ser menor do que 360°. Triângulos equiláteros (60°) permitem três, quatro ou cinco faces; quadrados (90°) e pentágonos regulares (108°) permitem três. Para hexágonos (120°), três já dão 360°, e para lados em maior número a soma é superior. Testa uma planificação com quatro triângulos equiláteros, três ligados aos três lados do quarto.",
+  "intro_ru": "Существует пять выпуклых правильных многогранников: тетраэдр, куб, октаэдр, додекаэдр и икосаэдр. В вершине сходятся минимум три грани, а сумма углов при вершине меньше 360°. Равносторонние треугольники по 60° дают три случая: по три, четыре или пять граней. Квадраты по 90° и пятиугольники по 108° допускают по три. Три шестиугольника уже дают 360°, а у многоугольников с большим числом сторон сумма ещё больше. Проверь развёртку из четырёх равносторонних треугольников: три прикреплены к сторонам четвёртого.",
+  "figure": {
+    "image": "assets/math/mat7-poliedros-regulares-e-planificacoes-26.svg",
+    "alt": "Quatro triângulos equiláteros, três ligados aos lados do triângulo central.",
+    "alt_ru": "Четыре равносторонних треугольника: три прилегают к сторонам центрального."
+  },
+  "vocabulary": [
+    {
+      "id": "mat7-poliedros-regulares-e-planificacoes-termo",
+      "pt": "Poliedro regular",
+      "ru": "правильный многогранник",
+      "explanation_pt": "Poliedro convexo com faces regulares congruentes e a mesma configuração de faces em todos os vértices.",
+      "explanation_ru": "Выпуклый многогранник с одинаковыми правильными гранями и одним и тем же расположением граней в каждой вершине."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que sólido se monta com quatro triângulos equiláteros na planificação descrita?",
+      "prompt_ru": "Какое тело складывается из четырёх равносторонних треугольников в описанной развёртке?",
+      "options": [
+        "Cubo",
+        "Tetraedro",
+        "Dodecaedro"
+      ],
+      "answer": 1,
+      "explanation": "O tetraedro regular tem quatro faces triangulares.",
+      "explanation_ru": "У правильного тетраэдра четыре треугольные грани.",
+      "options_ru": [
+        "Куб",
+        "Тетраэдр",
+        "Додекаэдр"
+      ]
+    },
+    {
+      "prompt": "Por que três hexágonos regulares não formam um vértice saliente?",
+      "prompt_ru": "Почему три правильных шестиугольника не образуют выпуклую вершину?",
+      "options": [
+        "Porque cada ângulo mede 60°.",
+        "Porque a soma é 270°.",
+        "Porque 3 × 120° = 360°."
+      ],
+      "answer": 2,
+      "explanation": "A configuração fica plana quando a soma é 360°.",
+      "explanation_ru": "При сумме 360° грани образуют плоскую конфигурацию.",
+      "options_ru": [
+        "Потому что каждый угол равен 60°.",
+        "Потому что сумма равна 270°.",
+        "Потому что 3 × 120° = 360°."
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Recorta e dobra um tetraedro",
+    "title_ru": "Вырежи и сложи тетраэдр",
+    "steps": [
+      {
+        "pt": "Desenha um triângulo equilátero de lado 4 cm. Acrescenta um triângulo igual junto a cada lado. Recorta o contorno e dobra pelos lados do triângulo central. Conta faces e arestas no sólido montado.",
+        "ru": "Начерти равносторонний треугольник со стороной 4 см. Пристрой к каждой стороне такой же треугольник. Вырежи контур и согни по сторонам центрального треугольника. Сосчитай грани и рёбра."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Faces",
+        "label_ru": "Грани",
+        "value": 4
+      },
+      {
+        "label": "Arestas",
+        "label_ru": "Рёбра",
+        "value": 6
+      }
+    ],
+    "answer": "O tetraedro tem 4 faces, 6 arestas e 4 vértices.",
+    "answer_ru": "У тетраэдра 4 грани, 6 рёбер и 4 вершины."
+  }
+}

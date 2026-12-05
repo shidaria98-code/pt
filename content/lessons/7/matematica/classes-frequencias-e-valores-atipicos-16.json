@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.12",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Dados contínuos, classes e frequências",
+  "intro": "Tempos em minutos: 6, 8, 10, 11, 12, 13, 16, 24. Agrupa em [5, 10[, [10, 15[, [15, 20[ e [20, 25[. As frequências absolutas são 2, 4, 1 e 1; as relativas são 25%, 50%, 12,5% e 12,5%. Inclui o limite esquerdo e exclui o direito. Se 24 parecer invulgar, confirma o registo e mantém-no se a observação for válida.",
+  "intro_ru": "Время в минутах: 6, 8, 10, 11, 12, 13, 16, 24. Разобьём данные на [5, 10[, [10, 15[, [15, 20[ и [20, 25[. Частоты равны 2, 4, 1 и 1, доли — 25%, 50%, 12,5% и 12,5%. Левая граница входит, правая нет. Если 24 выглядит нетипично, проверь запись. Подтверждённый результат сохрани.",
+  "vocabulary": [
+    {
+      "id": "mat7-classes-frequencias-e-valores-atipicos-termo",
+      "pt": "Valor atípico",
+      "ru": "нетипичное значение",
+      "explanation_pt": "Observação muito afastada das restantes que merece ser analisada.",
+      "explanation_ru": "Наблюдение, резко отличающееся от остальных и требующее проверки."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em que classe entra 10?",
+      "prompt_ru": "В какой интервал входит 10?",
+      "options": [
+        "[5, 10[",
+        "[10, 15[",
+        "[15, 20["
+      ],
+      "answer": 1,
+      "explanation": "10 é o limite esquerdo da segunda classe.",
+      "explanation_ru": "10 — левая граница второго интервала."
+    },
+    {
+      "prompt": "Qual é a frequência relativa de [15, 20[?",
+      "prompt_ru": "Какова относительная частота [15, 20[?",
+      "options": [
+        "25%",
+        "50%",
+        "12,5%"
+      ],
+      "answer": 2,
+      "explanation": "Há um valor em oito: 1 ÷ 8 = 12,5%.",
+      "explanation_ru": "Один результат из восьми: 1 ÷ 8 = 12,5%."
+    }
+  ]
+}

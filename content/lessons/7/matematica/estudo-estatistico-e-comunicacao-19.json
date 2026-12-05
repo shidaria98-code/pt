@@ -1,0 +1,77 @@
+{
+  "id": "MAT7.02.15",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Do estudo estatístico à comunicação",
+  "intro": "Escolhe uma pergunta, define população, amostra e método, recolhe dados anónimos, revê valores atípicos, organiza uma tabela e escolhe um gráfico. Num póster ou apresentação, indica fonte e condições de recolha, apresenta duas medidas e escreve uma conclusão que distinga o observado de uma hipótese. Exemplo: «Nesta amostra, a mediana foi 11,5 minutos». O resultado não basta para generalizar à cidade. Propõe uma pergunta para um estudo seguinte.",
+  "intro_ru": "Выбери вопрос, определи, кого изучаешь и как отбираешь участников. Собери анонимные данные, проверь необычные значения, сделай таблицу и выбери график. В плакате или презентации укажи источник и условия сбора, приведи два показателя и отдели наблюдение от гипотезы. Например: «В этой выборке медиана составила 11,5 минуты». Этого недостаточно для вывода обо всём городе. Предложи вопрос для следующего исследования.",
+  "vocabulary": [
+    {
+      "id": "mat7-estudo-estatistico-e-comunicacao-termo",
+      "pt": "Conclusão fundamentada",
+      "ru": "обоснованный вывод",
+      "explanation_pt": "Afirmação apoiada pelos dados e limitada ao âmbito do estudo.",
+      "explanation_ru": "Утверждение, опирающееся на данные и ограниченное рамками исследования."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é uma conclusão adequada?",
+      "prompt_ru": "Какой вывод уместен?",
+      "options": [
+        "Todos na cidade demoram 11,5 minutos.",
+        "A mediana na amostra foi 11,5 minutos.",
+        "A média de amanhã será igual."
+      ],
+      "answer": 1,
+      "explanation": "A frase limita a conclusão ao grupo observado.",
+      "explanation_ru": "Вывод ограничен изученной группой.",
+      "options_ru": [
+        "Все в городе тратят 11,5 минуты.",
+        "Медиана в выборке составила 11,5 минуты.",
+        "Среднее завтра будет таким же."
+      ]
+    },
+    {
+      "prompt": "Que dado torna o gráfico verificável?",
+      "prompt_ru": "Какая деталь помогает проверить график?",
+      "options": [
+        "A cor do fundo",
+        "O nome da aplicação",
+        "A fonte e o período de recolha"
+      ],
+      "answer": 2,
+      "explanation": "A fonte e o período permitem localizar os dados e perceber o contexto.",
+      "explanation_ru": "Источник и период помогают найти данные и понять контекст.",
+      "options_ru": [
+        "Цвет фона",
+        "Название приложения",
+        "Источник и период сбора"
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Realiza um pequeno estudo",
+    "title_ru": "Проведи мини-исследование",
+    "steps": [
+      {
+        "pt": "Com a turma ou com dados simulados, escolhe a pergunta sobre a viagem para a escola, regista tempos sem nomes e apresenta uma tabela, um gráfico e uma conclusão com a fonte e limites da amostra. Para verificar o método, usa os oito tempos das aulas anteriores.",
+        "ru": "В классе или на учебных данных сформулируй вопрос о дороге в школу. Запиши время без имён, составь таблицу, построй график и сформулируй вывод с источником и ограничениями выборки. Для проверки используй восемь значений из предыдущих уроков."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Mediana dos dados simulados",
+        "label_ru": "Медиана учебных данных",
+        "value": 11.5
+      },
+      {
+        "label": "Amplitude dos dados simulados",
+        "label_ru": "Размах учебных данных",
+        "value": 18
+      }
+    ],
+    "answer": "A mediana é (11 + 12)/2 = 11,5 e a amplitude é 24 − 6 = 18.",
+    "answer_ru": "Медиана (11 + 12)/2 = 11,5, размах 24 − 6 = 18."
+  }
+}

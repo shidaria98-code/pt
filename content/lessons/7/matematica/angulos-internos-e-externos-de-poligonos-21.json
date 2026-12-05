@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.17",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Ângulos internos e externos de polígonos",
+  "intro": "De um vértice de um polígono convexo de n lados traçam-se n − 3 diagonais, obtendo n − 2 triângulos. A soma dos ângulos internos é (n − 2) × 180°. Percorrer o contorno corresponde a uma volta completa: tomando um ângulo externo em cada vértice, a soma é 360°. Num polígono regular, cada ângulo externo é 360°/n e cada interno é o seu suplemento.",
+  "intro_ru": "Из одной вершины выпуклого n-угольника можно провести n − 3 диагонали и получить n − 2 треугольника. Сумма внутренних углов равна (n − 2) × 180°. Обход границы даёт полный оборот: по одному внешнему углу при каждой вершине в сумме дают 360°. У правильного многоугольника каждый внешний угол равен 360°/n, а внутренний дополняет его до 180°.",
+  "vocabulary": [
+    {
+      "id": "mat7-angulos-internos-e-externos-de-poligonos-termo",
+      "pt": "Ângulo externo de um polígono",
+      "ru": "внешний угол многоугольника",
+      "explanation_pt": "Ângulo que se obtém prolongando um lado junto de um vértice.",
+      "explanation_ru": "Угол между стороной многоугольника и продолжением соседней стороны."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a soma dos ângulos internos de um pentágono convexo?",
+      "prompt_ru": "Чему равна сумма внутренних углов выпуклого пятиугольника?",
+      "options": [
+        "360°",
+        "540°",
+        "720°"
+      ],
+      "answer": 1,
+      "explanation": "(5 − 2) × 180° = 540°.",
+      "explanation_ru": "(5 − 2) × 180° = 540°."
+    },
+    {
+      "prompt": "Qual é um ângulo externo de um octógono regular?",
+      "prompt_ru": "Чему равен внешний угол правильного восьмиугольника?",
+      "options": [
+        "45°",
+        "90°",
+        "135°"
+      ],
+      "answer": 0,
+      "explanation": "360° ÷ 8 = 45°.",
+      "explanation_ru": "360° ÷ 8 = 45°."
+    }
+  ]
+}

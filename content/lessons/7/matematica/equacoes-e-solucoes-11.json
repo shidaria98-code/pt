@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.07",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Equações, incógnitas e soluções",
+  "intro": "Uma expressão como 3x + 2 não é uma igualdade. A equação 3x + 2 = 14 procura valores de x que tornam a igualdade verdadeira. Experimenta x = 4: os dois membros valem 14. Para traduzir «o triplo de um número mais 2 é 14», escolhe a incógnita e conserva a ordem indicada.",
+  "intro_ru": "Выражение 3x + 2 не является равенством. Уравнение 3x + 2 = 14 задаёт поиск значений x, при которых равенство верно. Если x = 4, обе части равны 14. Чтобы записать «утроенное число плюс 2 равно 14», обозначь неизвестное и сохрани порядок действий.",
+  "vocabulary": [
+    {
+      "id": "mat7-equacoes-e-solucoes-termo",
+      "pt": "Incógnita",
+      "ru": "неизвестное",
+      "explanation_pt": "Letra que representa um valor a determinar numa equação.",
+      "explanation_ru": "Буква, обозначающая значение, которое нужно найти в уравнении."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que valor satisfaz 2x − 3 = 9?",
+      "prompt_ru": "Какое значение удовлетворяет 2x − 3 = 9?",
+      "options": [
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "2 × 6 − 3 = 9.",
+      "explanation_ru": "2 × 6 − 3 = 9."
+    },
+    {
+      "prompt": "Como representas «o dobro de um número mais 5 é 17»?",
+      "prompt_ru": "Как записать «удвоенное число плюс 5 равно 17»?",
+      "options": [
+        "2(x + 5) = 17",
+        "x + 10 = 17",
+        "2x + 5 = 17"
+      ],
+      "answer": 2,
+      "explanation": "Duplica-se primeiro x; depois adiciona-se 5.",
+      "explanation_ru": "Сначала удваиваем x, затем прибавляем 5."
+    }
+  ]
+}

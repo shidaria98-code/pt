@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.02",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Números racionais na reta numérica",
+  "intro": "O conjunto ℚ contém os números que se escrevem como a/b, b ≠ 0. Inclui ℤ porque todo inteiro n pode escrever-se n/1. Na reta, −3/4 = −0,75 fica à esquerda de −1/2 = −0,5. Para localizar −3/4, divide a unidade em quatro e anda três partes para a esquerda de zero.",
+  "intro_ru": "Множество ℚ содержит числа вида a/b при b ≠ 0. Оно включает ℤ, так как n = n/1. На прямой −3/4 = −0,75 левее −1/2 = −0,5. Чтобы отметить −3/4, раздели единицу на четыре части и отложи три части влево от нуля.",
+  "vocabulary": [
+    {
+      "id": "mat7-racionais-na-reta-numerica-termo",
+      "pt": "Número racional",
+      "ru": "рациональное число",
+      "explanation_pt": "Quociente de dois inteiros com denominador diferente de zero.",
+      "explanation_ru": "Частное двух целых чисел с ненулевым знаменателем."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual número fica mais à esquerda?",
+      "prompt_ru": "Какое число расположено левее всех?",
+      "options": [
+        "−0,6",
+        "−1/4",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "−0,6 é menor do que −0,25 e 0.",
+      "explanation_ru": "−0,6 меньше −0,25 и 0."
+    },
+    {
+      "prompt": "Qual é uma escrita fracionária de −1,2?",
+      "prompt_ru": "Как записать −1,2 обычной дробью?",
+      "options": [
+        "−3/5",
+        "6/5",
+        "−6/5"
+      ],
+      "answer": 2,
+      "explanation": "−1,2 = −12/10 = −6/5.",
+      "explanation_ru": "−1,2 = −12/10 = −6/5."
+    }
+  ]
+}

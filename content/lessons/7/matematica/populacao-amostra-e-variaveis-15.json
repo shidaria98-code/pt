@@ -1,0 +1,53 @@
+{
+  "id": "MAT7.02.11",
+  "year": 7,
+  "subject": "matematica",
+  "title": "População, amostra e variáveis",
+  "intro": "Se a pergunta é «Quanto tempo demoram os alunos do 7.º ano a chegar à escola?», a população são todos os alunos desse ano na escola. Uma amostra pode incluir alunos de todas as turmas escolhidos ao acaso. Perguntar só aos colegas que vivem perto pode enviesar os resultados. Meio de transporte é qualitativo; número de transbordos é quantitativo discreto; duração da viagem é quantitativa contínua, mesmo se arredondada.",
+  "intro_ru": "Если спрашиваем, сколько времени ученики 7-го класса тратят на дорогу, генеральная совокупность — все семиклассники школы. Выборка может включать случайно отобранных учеников из всех классов. Опрос только тех, кто живёт рядом, может исказить вывод. Вид транспорта — качественный признак, число пересадок — дискретный количественный, время в пути — непрерывный, даже если его округлили.",
+  "vocabulary": [
+    {
+      "id": "mat7-populacao-amostra-e-variaveis-termo",
+      "pt": "Amostra",
+      "ru": "выборка",
+      "explanation_pt": "Parte da população selecionada para um estudo.",
+      "explanation_ru": "Часть изучаемой совокупности, которую отобрали для исследования."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual amostra é mais adequada para estudar todo o 7.º ano?",
+      "prompt_ru": "Какая выборка лучше для исследования всей параллели?",
+      "options": [
+        "Só alunos do clube de futebol",
+        "Alunos sorteados de todas as turmas",
+        "Só quem vem de carro"
+      ],
+      "answer": 1,
+      "explanation": "Incluir todas as turmas reduz o risco de restringir o estudo a um grupo particular.",
+      "explanation_ru": "Отбор из всех классов снижает риск изучить только одну группу.",
+      "options_ru": [
+        "Только ученики футбольного клуба",
+        "Ученики, отобранные случайно из всех классов",
+        "Только те, кто приезжает на машине"
+      ]
+    },
+    {
+      "prompt": "Que variável é contínua?",
+      "prompt_ru": "Какая переменная непрерывная?",
+      "options": [
+        "Tempo de viagem",
+        "Número de transbordos",
+        "Meio de transporte"
+      ],
+      "answer": 0,
+      "explanation": "O tempo resulta de uma medição, não de uma contagem.",
+      "explanation_ru": "Время измеряют, а не подсчитывают.",
+      "options_ru": [
+        "Время в пути",
+        "Число пересадок",
+        "Вид транспорта"
+      ]
+    }
+  ]
+}

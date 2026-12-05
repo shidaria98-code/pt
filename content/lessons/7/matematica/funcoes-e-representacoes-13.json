@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.09",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Funções: objetos, imagens e representações",
+  "intro": "Numa função, cada objeto x tem uma única imagem f(x). O domínio contém os objetos admitidos; o contradomínio contém os valores de chegada previstos, e o conjunto imagem reúne os valores efetivamente obtidos. Se f(x)=2x+1 para x em {0,1,2}, a tabela dá 1, 3, 5; o gráfico consiste só em três pontos, porque o domínio é finito.",
+  "intro_ru": "У функции каждому аргументу x соответствует одно значение f(x). Область определения — допустимые аргументы, множество значений — фактически полученные результаты. Для f(x)=2x+1 при x из {0,1,2} таблица даёт 1, 3, 5. График состоит из трёх точек, поскольку область определения конечна.",
+  "vocabulary": [
+    {
+      "id": "mat7-funcoes-e-representacoes-termo",
+      "pt": "Função",
+      "ru": "функция",
+      "explanation_pt": "Correspondência que associa a cada elemento do domínio exatamente uma imagem.",
+      "explanation_ru": "Соответствие, при котором каждому элементу области определения соответствует ровно одно значение."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale f(2) nesse exemplo?",
+      "prompt_ru": "Чему равно f(2) в этом примере?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "2 × 2 + 1 = 5.",
+      "explanation_ru": "2 × 2 + 1 = 5."
+    },
+    {
+      "prompt": "Que conjunto de pares não define uma função de x?",
+      "prompt_ru": "Какой набор пар не задаёт функцию от x?",
+      "options": [
+        "(0; 1), (1; 2)",
+        "(0; 3), (1; 3)",
+        "(0; 1), (0; 2)"
+      ],
+      "answer": 2,
+      "explanation": "O mesmo objeto 0 ficaria com duas imagens.",
+      "explanation_ru": "Одному аргументу 0 соответствовали бы два значения."
+    }
+  ]
+}

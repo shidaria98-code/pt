@@ -1,0 +1,373 @@
+{
+  "id": "MAT7.REV.01",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Revisão final de Matemática",
+  "revision": true,
+  "intro": "Escolhe uma resposta por questão. Verifica no fim e usa as ligações para rever Números, Álgebra, Dados e Probabilidades ou Geometria e Medida.",
+  "intro_ru": "Выбери один ответ в каждом задании. Проверь работу в конце и воспользуйся ссылками, чтобы повторить числа, алгебру, статистику и вероятность или геометрию.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Na reta numérica, qual é o simétrico de −7?",
+      "prompt_ru": "Какое число на числовой прямой противоположно −7?",
+      "options": [
+        "0",
+        "7",
+        "−7"
+      ],
+      "answer": 1,
+      "explanation": "7 fica do outro lado do zero e à mesma distância.",
+      "explanation_ru": "7 лежит по другую сторону от нуля на том же расстоянии.",
+      "review": {
+        "slug": "simetrico-e-valor-absoluto-02",
+        "title": "Simétrico e valor absoluto"
+      }
+    },
+    {
+      "prompt": "Quanto vale 5 − (2 − 7)?",
+      "prompt_ru": "Чему равно 5 − (2 − 7)?",
+      "options": [
+        "0",
+        "10",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "2 − 7 = −5, e 5 − (−5) = 10.",
+      "explanation_ru": "2 − 7 = −5, а 5 − (−5) = 10.",
+      "review": {
+        "slug": "expressoes-com-inteiros-05",
+        "title": "Expressões e estratégias com inteiros"
+      }
+    },
+    {
+      "prompt": "Qual é uma escrita fracionária de −1,2?",
+      "prompt_ru": "Как записать −1,2 обычной дробью?",
+      "options": [
+        "6/5",
+        "−6/5",
+        "−3/5"
+      ],
+      "answer": 1,
+      "explanation": "−1,2 = −12/10 = −6/5.",
+      "explanation_ru": "−1,2 = −12/10 = −6/5.",
+      "review": {
+        "slug": "racionais-na-reta-numerica-06",
+        "title": "Números racionais na reta numérica"
+      }
+    },
+    {
+      "prompt": "Quanto vale −2/3 + 1/6?",
+      "prompt_ru": "Чему равно −2/3 + 1/6?",
+      "options": [
+        "−5/6",
+        "−1/2",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "−4/6 + 1/6 = −3/6.",
+      "explanation_ru": "−4/6 + 1/6 = −3/6.",
+      "review": {
+        "slug": "adicionar-e-subtrair-racionais-07",
+        "title": "Adição e subtração de racionais"
+      }
+    },
+    {
+      "prompt": "18 respostas equivalem a 30%. Qual é o total?",
+      "prompt_ru": "18 ответов составляют 30%. Сколько ответов всего?",
+      "options": [
+        "60",
+        "54",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "18 ÷ 0,30 = 60.",
+      "explanation_ru": "18 ÷ 0,30 = 60.",
+      "review": {
+        "slug": "percentagens-e-variacoes-08",
+        "title": "Percentagens, aumentos e descontos"
+      }
+    },
+    {
+      "prompt": "Como se escreve 720 000 em notação científica?",
+      "prompt_ru": "Как записать 720 000 в стандартном виде?",
+      "options": [
+        "7,2 × 10⁵",
+        "7,2 × 10⁶",
+        "72 × 10⁴"
+      ],
+      "answer": 0,
+      "explanation": "O coeficiente é 7,2 e o expoente é 5.",
+      "explanation_ru": "Коэффициент 7,2, показатель 5.",
+      "review": {
+        "slug": "notacao-cientifica-09",
+        "title": "Notação científica e ordem de grandeza"
+      }
+    },
+    {
+      "prompt": "O número 25 pertence à sequência?",
+      "prompt_ru": "Входит ли 25 в последовательность?",
+      "options": [
+        "Não",
+        "Sim, na posição 8",
+        "Sim, na posição 9"
+      ],
+      "answer": 1,
+      "explanation": "3n + 1 = 25 implica n = 8.",
+      "explanation_ru": "Из 3n + 1 = 25 получаем n = 8.",
+      "options_ru": [
+        "Нет",
+        "Да, на восьмой позиции",
+        "Да, на девятой позиции"
+      ],
+      "review": {
+        "slug": "sequencias-e-termo-geral-10",
+        "title": "Sequências e expressão do termo geral"
+      }
+    },
+    {
+      "prompt": "Qual é a solução de 2(x + 3) = x + 10?",
+      "prompt_ru": "Каково решение 2(x + 3) = x + 10?",
+      "options": [
+        "4",
+        "7",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "2x + 6 = x + 10, logo x = 4.",
+      "explanation_ru": "2x + 6 = x + 10, значит x = 4.",
+      "review": {
+        "slug": "equacoes-equivalentes-e-problemas-12",
+        "title": "Equações equivalentes e problemas do 1.º grau"
+      }
+    },
+    {
+      "prompt": "Que conjunto de pares não define uma função de x?",
+      "prompt_ru": "Какой набор пар не задаёт функцию от x?",
+      "options": [
+        "(0; 3), (1; 3)",
+        "(0; 1), (0; 2)",
+        "(0; 1), (1; 2)"
+      ],
+      "answer": 1,
+      "explanation": "O mesmo objeto 0 ficaria com duas imagens.",
+      "explanation_ru": "Одному аргументу 0 соответствовали бы два значения.",
+      "review": {
+        "slug": "funcoes-e-representacoes-13",
+        "title": "Funções: objetos, imagens e representações"
+      }
+    },
+    {
+      "prompt": "Se 4 kg custam 10 €, qual é a constante?",
+      "prompt_ru": "Если 4 кг стоят 10 €, каков коэффициент?",
+      "options": [
+        "40 €/kg",
+        "2,50 €/kg",
+        "4 €/kg"
+      ],
+      "answer": 1,
+      "explanation": "10 ÷ 4 = 2,50.",
+      "explanation_ru": "10 ÷ 4 = 2,50.",
+      "review": {
+        "slug": "funcoes-de-proporcionalidade-direta-14",
+        "title": "Funções de proporcionalidade direta"
+      }
+    },
+    {
+      "prompt": "Que variável é contínua?",
+      "prompt_ru": "Какая переменная непрерывная?",
+      "options": [
+        "Tempo de viagem",
+        "Número de transbordos",
+        "Meio de transporte"
+      ],
+      "answer": 0,
+      "explanation": "O tempo resulta de uma medição, não de uma contagem.",
+      "explanation_ru": "Время измеряют, а не подсчитывают.",
+      "options_ru": [
+        "Время в пути",
+        "Число пересадок",
+        "Вид транспорта"
+      ],
+      "review": {
+        "slug": "populacao-amostra-e-variaveis-15",
+        "title": "População, amostra e variáveis"
+      }
+    },
+    {
+      "prompt": "Em que classe entra 10?",
+      "prompt_ru": "В какой интервал входит 10?",
+      "options": [
+        "[10, 15[",
+        "[15, 20[",
+        "[5, 10["
+      ],
+      "answer": 0,
+      "explanation": "10 é o limite esquerdo da segunda classe.",
+      "explanation_ru": "10 — левая граница второго интервала.",
+      "review": {
+        "slug": "classes-frequencias-e-valores-atipicos-16",
+        "title": "Dados contínuos, classes e frequências"
+      }
+    },
+    {
+      "prompt": "Que elemento permite identificar cada turma nas barras sobrepostas?",
+      "prompt_ru": "Что позволяет отличить классы на диаграмме с наложенными столбцами?",
+      "options": [
+        "Só o eixo horizontal",
+        "Só o título",
+        "A legenda"
+      ],
+      "answer": 2,
+      "explanation": "A legenda associa cada cor ou contorno à turma.",
+      "explanation_ru": "Легенда связывает цвет или контур с классом.",
+      "options_ru": [
+        "Только горизонтальная ось",
+        "Только заголовок",
+        "Легенда"
+      ],
+      "review": {
+        "slug": "graficos-de-linhas-e-barras-sobrepostas-17",
+        "title": "Gráficos de linhas e barras sobrepostas"
+      }
+    },
+    {
+      "prompt": "Qual é a mediana de 3, 5, 8, 10?",
+      "prompt_ru": "Какова медиана ряда 3, 5, 8, 10?",
+      "options": [
+        "5",
+        "6,5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "(5 + 8) ÷ 2 = 6,5.",
+      "explanation_ru": "(5 + 8) ÷ 2 = 6,5.",
+      "review": {
+        "slug": "mediana-media-moda-e-amplitude-18",
+        "title": "Mediana, média, moda e amplitude"
+      }
+    },
+    {
+      "prompt": "Qual é P(pelo menos uma verde)?",
+      "prompt_ru": "Чему равна вероятность хотя бы одной зелёной?",
+      "options": [
+        "5/9",
+        "1/9",
+        "4/9"
+      ],
+      "answer": 0,
+      "explanation": "Só AA não tem verde; 1 − 4/9 = 5/9.",
+      "explanation_ru": "Только в AA нет зелёной: 1 − 4/9 = 5/9.",
+      "review": {
+        "slug": "probabilidade-de-acontecimentos-compostos-20",
+        "title": "Probabilidade de acontecimentos compostos"
+      }
+    },
+    {
+      "prompt": "Qual é a soma dos ângulos internos de um pentágono convexo?",
+      "prompt_ru": "Чему равна сумма внутренних углов выпуклого пятиугольника?",
+      "options": [
+        "720°",
+        "360°",
+        "540°"
+      ],
+      "answer": 2,
+      "explanation": "(5 − 2) × 180° = 540°.",
+      "explanation_ru": "(5 − 2) × 180° = 540°.",
+      "review": {
+        "slug": "angulos-internos-e-externos-de-poligonos-21",
+        "title": "Ângulos internos e externos de polígonos"
+      }
+    },
+    {
+      "prompt": "Que classificação se aplica a todo quadrado?",
+      "prompt_ru": "К каким фигурам относится любой квадрат?",
+      "options": [
+        "Retângulo e losango",
+        "Só losango",
+        "Só retângulo"
+      ],
+      "answer": 0,
+      "explanation": "Tem quatro ângulos retos e quatro lados iguais.",
+      "explanation_ru": "У него четыре прямых угла и четыре равные стороны.",
+      "options_ru": [
+        "Прямоугольник и ромб",
+        "Только ромб",
+        "Только прямоугольник"
+      ],
+      "review": {
+        "slug": "diagonais-e-quadrilateros-22",
+        "title": "Diagonais e classificação de quadriláteros"
+      }
+    },
+    {
+      "prompt": "Bases de 6 e 10 cm, altura 4 cm. Qual é a área do trapézio?",
+      "prompt_ru": "Основания трапеции 6 и 10 см, высота 4 см. Какова площадь?",
+      "options": [
+        "32 cm²",
+        "40 cm²",
+        "64 cm²"
+      ],
+      "answer": 0,
+      "explanation": "(6 + 10) × 4 ÷ 2 = 32 cm².",
+      "explanation_ru": "(6 + 10) × 4 ÷ 2 = 32 см².",
+      "review": {
+        "slug": "areas-de-trapezios-losangos-e-papagaios-23",
+        "title": "Áreas de trapézios, losangos e papagaios"
+      }
+    },
+    {
+      "prompt": "Um lado de 12 cm fica com 9 cm na imagem. Qual é a razão?",
+      "prompt_ru": "На исходной фигуре сторона 12 см, на изображении 9 см. Каков коэффициент подобия?",
+      "options": [
+        "3",
+        "3/4",
+        "4/3"
+      ],
+      "answer": 1,
+      "explanation": "9 ÷ 12 = 3/4.",
+      "explanation_ru": "9 ÷ 12 = 3/4.",
+      "review": {
+        "slug": "semelhanca-ampliacoes-e-escalas-24",
+        "title": "Semelhança, ampliações e escalas"
+      }
+    },
+    {
+      "prompt": "Uma figura de área 20 cm² foi ampliada com razão 3. Qual é a nova área?",
+      "prompt_ru": "Фигуру площадью 20 см² увеличили с коэффициентом 3. Какова новая площадь?",
+      "options": [
+        "60 cm²",
+        "180 cm²",
+        "23 cm²"
+      ],
+      "answer": 1,
+      "explanation": "A área é multiplicada por 3² = 9.",
+      "explanation_ru": "Площадь умножаем на 3² = 9.",
+      "review": {
+        "slug": "triangulos-semelhantes-perimetros-e-areas-25",
+        "title": "Triângulos semelhantes: critérios, perímetros e áreas"
+      }
+    },
+    {
+      "prompt": "Por que três hexágonos regulares não formam um vértice saliente?",
+      "prompt_ru": "Почему три правильных шестиугольника не образуют выпуклую вершину?",
+      "options": [
+        "Porque a soma é 270°.",
+        "Porque 3 × 120° = 360°.",
+        "Porque cada ângulo mede 60°."
+      ],
+      "answer": 1,
+      "explanation": "A configuração fica plana quando a soma é 360°.",
+      "explanation_ru": "При сумме 360° грани образуют плоскую конфигурацию.",
+      "options_ru": [
+        "Потому что сумма равна 270°.",
+        "Потому что 3 × 120° = 360°.",
+        "Потому что каждый угол равен 60°."
+      ],
+      "review": {
+        "slug": "poliedros-regulares-e-planificacoes-26",
+        "title": "Poliedros regulares e planificações"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "MAT7.02.19",
+  "year": 7,
+  "subject": "matematica",
+  "title": "Áreas de trapézios, losangos e papagaios",
+  "intro": "Dois trapézios congruentes podem formar um paralelogramo de base B + b e altura h. Logo a área de um é (B + b)h/2. Num losango ou papagaio, uma diagonal divide a figura em dois triângulos com a mesma base; as alturas somam o comprimento da outra diagonal, que é perpendicular. Assim A = Dd/2.",
+  "intro_ru": "Две равные трапеции можно сложить в параллелограмм с основанием B + b и высотой h. Значит, площадь одной равна (B + b)h/2. В ромбе или дельтоиде одна диагональ делит фигуру на два треугольника с общим основанием. Сумма их высот равна другой, перпендикулярной диагонали. Поэтому A = Dd/2.",
+  "vocabulary": [
+    {
+      "id": "mat7-areas-de-trapezios-losangos-e-papagaios-termo",
+      "pt": "Altura do trapézio",
+      "ru": "высота трапеции",
+      "explanation_pt": "Distância perpendicular entre as duas bases paralelas.",
+      "explanation_ru": "Расстояние по перпендикуляру между параллельными основаниями."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Bases de 6 e 10 cm, altura 4 cm. Qual é a área do trapézio?",
+      "prompt_ru": "Основания трапеции 6 и 10 см, высота 4 см. Какова площадь?",
+      "options": [
+        "64 cm²",
+        "32 cm²",
+        "40 cm²"
+      ],
+      "answer": 1,
+      "explanation": "(6 + 10) × 4 ÷ 2 = 32 cm².",
+      "explanation_ru": "(6 + 10) × 4 ÷ 2 = 32 см²."
+    },
+    {
+      "prompt": "Qual é a área de um losango de diagonais 8 e 5 m?",
+      "prompt_ru": "Какова площадь ромба с диагоналями 8 и 5 м?",
+      "options": [
+        "20 m²",
+        "40 m²",
+        "13 m²"
+      ],
+      "answer": 0,
+      "explanation": "8 × 5 ÷ 2 = 20 m².",
+      "explanation_ru": "8 × 5 ÷ 2 = 20 м²."
+    }
+  ]
+}
