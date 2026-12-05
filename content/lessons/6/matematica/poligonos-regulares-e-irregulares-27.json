@@ -1,0 +1,130 @@
+{
+  "id": "MAT6.06.02",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Polígonos regulares e irregulares",
+  "intro": "Para decidir se um polígono é regular, verifica duas condições: os lados têm todos o mesmo comprimento e os ângulos internos têm todos a mesma amplitude. No esquema, o quadrado A cumpre as duas condições. O retângulo B tem quatro ângulos de 90°, com lados de comprimentos diferentes. O losango C tem quatro lados iguais e ângulos de duas amplitudes diferentes. B e C são irregulares. Para calcular o perímetro de qualquer polígono, soma os comprimentos dos lados. Se forem todos iguais, podes multiplicar o comprimento de um lado pelo número de lados.",
+  "intro_ru": "Чтобы определить, правильный ли многоугольник, проверь два условия: все стороны должны быть одной длины, а все внутренние углы — одной величины. Квадрат A выполняет оба условия. У прямоугольника B четыре угла по 90°, а стороны разной длины. У ромба C четыре равные стороны и углы двух разных величин. B и C — неправильные многоугольники. Чтобы найти периметр, сложи длины всех сторон. Если стороны равны, можно умножить длину одной стороны на их число.",
+  "figure": {
+    "image": "assets/math/poligonos-regulares-e-irregulares-27.svg",
+    "alt": "A é um quadrado de lado 4 cm e ângulos de 90°. B é um retângulo de 6 cm por 3 cm e ângulos de 90°. C é um losango de lado 4 cm, com dois ângulos de 60° e dois de 120°.",
+    "alt_ru": "A — квадрат со стороной 4 см и углами по 90°. B — прямоугольник 6 на 3 см с углами по 90°. C — ромб со стороной 4 см, двумя углами по 60° и двумя по 120°."
+  },
+  "vocabulary": [
+    {
+      "id": "poligono-regular",
+      "pt": "polígono regular",
+      "ru": "правильный многоугольник",
+      "explanation_pt": "Polígono com todos os lados do mesmo comprimento e todos os ângulos internos da mesma amplitude.",
+      "explanation_ru": "Многоугольник, у которого все стороны равны и все внутренние углы равны."
+    },
+    {
+      "id": "poligono-irregular",
+      "pt": "polígono irregular",
+      "ru": "неправильный многоугольник",
+      "explanation_pt": "Polígono em que há lados de comprimentos diferentes ou ângulos internos de amplitudes diferentes.",
+      "explanation_ru": "Многоугольник, у которого отличаются длины сторон, величины внутренних углов или и то и другое."
+    },
+    {
+      "id": "lados-congruentes",
+      "pt": "lados congruentes",
+      "ru": "равные стороны",
+      "explanation_pt": "Lados que têm o mesmo comprimento.",
+      "explanation_ru": "Стороны одинаковой длины."
+    },
+    {
+      "id": "angulos-congruentes",
+      "pt": "ângulos congruentes",
+      "ru": "равные углы",
+      "explanation_pt": "Ângulos que têm a mesma amplitude.",
+      "explanation_ru": "Углы одной величины, например два угла по 90°."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual das figuras do esquema é um polígono regular?",
+      "prompt_ru": "Какая фигура на схеме — правильный многоугольник?",
+      "options": [
+        "Só A",
+        "A e B",
+        "A e C"
+      ],
+      "options_ru": [
+        "Только A",
+        "A и B",
+        "A и C"
+      ],
+      "answer": 0,
+      "explanation": "Só A tem os quatro lados com o mesmo comprimento e os quatro ângulos com a mesma amplitude.",
+      "explanation_ru": "Только у A все четыре стороны равны и все четыре угла равны."
+    },
+    {
+      "prompt": "Porque é que o retângulo B é irregular?",
+      "prompt_ru": "Почему прямоугольник B — неправильный многоугольник?",
+      "options": [
+        "Tem mais de quatro vértices.",
+        "Tem lados de 6 cm e lados de 3 cm.",
+        "Os seus ângulos internos são diferentes."
+      ],
+      "options_ru": [
+        "У него больше четырёх вершин.",
+        "У него есть стороны длиной 6 см и 3 см.",
+        "Его внутренние углы различаются."
+      ],
+      "answer": 1,
+      "explanation": "Os quatro ângulos do retângulo são iguais, mas 6 cm e 3 cm são comprimentos diferentes.",
+      "explanation_ru": "Все четыре угла прямоугольника равны, но 6 см и 3 см — разные длины."
+    },
+    {
+      "prompt": "O que falta ao losango C para ser regular?",
+      "prompt_ru": "Какого признака не хватает ромбу C, чтобы он был правильным?",
+      "options": [
+        "Ter quatro lados.",
+        "Ter lados com o mesmo comprimento.",
+        "Ter todos os ângulos internos com a mesma amplitude."
+      ],
+      "options_ru": [
+        "Иметь четыре стороны.",
+        "Иметь стороны одинаковой длины.",
+        "Иметь все внутренние углы одной величины."
+      ],
+      "answer": 2,
+      "explanation": "O losango C já tem quatro lados iguais, mas tem ângulos de 60° e de 120°.",
+      "explanation_ru": "У ромба C уже есть четыре равные стороны, но его углы равны 60° и 120°."
+    },
+    {
+      "prompt": "Uma peça hexagonal regular tem 30 cm de perímetro. Quanto mede cada lado?",
+      "prompt_ru": "Периметр детали в форме правильного шестиугольника равен 30 см. Какова длина стороны?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "15 cm"
+      ],
+      "options_ru": [
+        "5 см",
+        "6 см",
+        "15 см"
+      ],
+      "answer": 0,
+      "explanation": "Como os seis lados têm o mesmo comprimento, divide-se 30 por 6.",
+      "explanation_ru": "Все шесть сторон одинаковой длины, поэтому 30 делим на 6."
+    },
+    {
+      "prompt": "Um quadrado tem lado de 4 cm e um retângulo tem lados de 5 cm e 3 cm. Que afirmação é verdadeira?",
+      "prompt_ru": "У квадрата сторона 4 см, а у прямоугольника стороны 5 см и 3 см. Какое утверждение верно?",
+      "options": [
+        "O retângulo tem maior perímetro.",
+        "O quadrado tem maior perímetro.",
+        "Têm o mesmo perímetro, mas só o quadrado é regular."
+      ],
+      "options_ru": [
+        "Периметр прямоугольника больше.",
+        "Периметр квадрата больше.",
+        "Периметры равны, но правильный многоугольник только квадрат."
+      ],
+      "answer": 2,
+      "explanation": "Os perímetros são 4 × 4 = 16 cm e 2 × (5 + 3) = 16 cm. Só o quadrado tem os quatro lados iguais e os quatro ângulos iguais.",
+      "explanation_ru": "Периметры равны: 4 × 4 = 16 см и 2 × (5 + 3) = 16 см. Только у квадрата равны и все стороны, и все углы."
+    }
+  ]
+}
