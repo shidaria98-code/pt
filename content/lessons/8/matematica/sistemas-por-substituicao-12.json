@@ -1,0 +1,89 @@
+{
+  "id": "MAT8.02.05",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Sistemas de equações: substituição e gráficos",
+  "intro": "Para resolver y = 7 − x e 2x + y = 10, substitui y na segunda equação: 2x + 7 − x = 10. Assim x = 3 e y = 4. Confirma o par nas duas igualdades. Graficamente, a solução está na interseção das duas retas. Retas paralelas distintas não dão solução, e duas equações que descrevem a mesma reta dão infinitas soluções. Num problema, verifica se o par também faz sentido no contexto.",
+  "intro_ru": "Чтобы решить систему y = 7 − x и 2x + y = 10, подставь выражение для y во второе уравнение: 2x + 7 − x = 10. Получаем x = 3, y = 4. Проверь пару в обоих уравнениях. На графике решение — точка пересечения прямых. Разные параллельные прямые не дают решений, а совпадающие дают бесконечно много. В задаче проверь, подходит ли найденная пара по смыслу.",
+  "vocabulary": [
+    {
+      "id": "mat8-sistemas-por-substituicao-12-termo",
+      "pt": "Sistema de equações",
+      "ru": "система уравнений",
+      "explanation_pt": "Conjunto de equações cujas soluções têm de satisfazer todas as igualdades ao mesmo tempo.",
+      "explanation_ru": "Несколько уравнений, которым решение должно удовлетворять одновременно."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual resolve x + y = 9 e x − y = 3?",
+      "prompt_ru": "Какая пара решает x + y = 9 и x − y = 3?",
+      "options": [
+        "(6; 3)",
+        "(3; 6)",
+        "(5; 4)"
+      ],
+      "answer": 0,
+      "explanation": "6 + 3 = 9 e 6 − 3 = 3.",
+      "explanation_ru": "6 + 3 = 9 и 6 − 3 = 3."
+    },
+    {
+      "prompt": "Quantas soluções tem y = 2x + 1 e y = 2x − 3?",
+      "prompt_ru": "Сколько решений у системы y = 2x + 1 и y = 2x − 3?",
+      "options": [
+        "Uma",
+        "Nenhuma",
+        "Infinitas"
+      ],
+      "answer": 1,
+      "explanation": "As retas são paralelas distintas.",
+      "explanation_ru": "Прямые параллельны и не совпадают.",
+      "options_ru": [
+        "Одно",
+        "Ни одного",
+        "Бесконечно много"
+      ]
+    },
+    {
+      "prompt": "Há 8 bilhetes, uns de 2 € e outros de 4 €, com custo total de 22 €. Quantos bilhetes custam 4 €?",
+      "prompt_ru": "Купили 8 билетов по 2 и 4 евро на 22 евро. Сколько билетов по 4 евро?",
+      "options": [
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Se y é o número de bilhetes de 4 €, 2(8 − y) + 4y = 22, logo y = 3.",
+      "explanation_ru": "Если y — число билетов по 4 €, то 2(8 − y) + 4y = 22, откуда y = 3."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/mat8-sistemas-por-substituicao-12.svg",
+    "alt": "As retas y = 7 − x e y = 10 − 2x cruzam-se em (3; 4).",
+    "alt_ru": "Прямые y = 7 − x и y = 10 − 2x пересекаются в точке (3; 4)."
+  },
+  "practice": {
+    "title": "Confirma por substituição e no gráfico",
+    "title_ru": "Проверь подстановкой и на графике",
+    "steps": [
+      {
+        "pt": "Resolve y = 5 − x e y = 2x − 1 por substituição. Em papel quadriculado, traça cada reta usando dois pontos e compara a interseção com o par calculado.",
+        "ru": "Реши y = 5 − x и y = 2x − 1 подстановкой. На клетчатой бумаге построй каждую прямую по двум точкам и сравни пересечение с вычисленной парой."
+      }
+    ],
+    "fields": [
+      {
+        "label": "x da interseção",
+        "label_ru": "x точки пересечения",
+        "value": 2
+      },
+      {
+        "label": "y da interseção",
+        "label_ru": "y точки пересечения",
+        "value": 3
+      }
+    ],
+    "answer": "5 − x = 2x − 1 implica x = 2 e y = 3. As retas cruzam-se em (2; 3).",
+    "answer_ru": "Из 5 − x = 2x − 1 получаем x = 2 и y = 3. Прямые пересекаются в (2; 3)."
+  }
+}

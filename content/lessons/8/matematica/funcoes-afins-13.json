@@ -1,0 +1,84 @@
+{
+  "id": "MAT8.02.06",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Funções afins: tabela, expressão e gráfico",
+  "intro": "Em f(x) = ax + b, a é o declive e b é a ordenada na origem, f(0). Com a > 0 a função cresce; com a < 0 decresce. Se a = 0, é constante. A proporcionalidade direta é o caso em que b = 0 e a é o coeficiente de proporcionalidade. Um aluguer com taxa de 3 € e 2 € por hora dá f(x) = 2x + 3. Marca (0; 3) e (2; 7) para construir a reta, mas interpreta apenas x ≥ 0 no problema.",
+  "intro_ru": "В f(x) = ax + b коэффициент a задаёт наклон, а b — значение f(0). При a > 0 функция возрастает, при a < 0 убывает, при a = 0 постоянна. Прямая пропорциональность соответствует b = 0. Если прокат стоит 3 € плюс 2 € за час, то f(x) = 2x + 3. Для построения прямой отметь (0; 3) и (2; 7), а по смыслу задачи используй x ≥ 0.",
+  "vocabulary": [
+    {
+      "id": "mat8-funcoes-afins-13-termo",
+      "pt": "Função afim",
+      "ru": "аффинная функция",
+      "explanation_pt": "Função da forma f(x) = ax + b; o gráfico em ℝ é uma reta.",
+      "explanation_ru": "Функция вида f(x) = ax + b. Её график на ℝ — прямая."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a ordenada na origem de f(x) = −3x + 2?",
+      "prompt_ru": "Чему равна ордината пересечения графика f(x) = −3x + 2 с вертикальной осью?",
+      "options": [
+        "−3",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "A ordenada na origem é f(0) = 2.",
+      "explanation_ru": "Ордината равна f(0) = 2."
+    },
+    {
+      "prompt": "Uma reta passa por (0; 1) e (2; 7). Qual é o declive?",
+      "prompt_ru": "Прямая проходит через (0; 1) и (2; 7). Чему равен коэффициент наклона?",
+      "options": [
+        "1",
+        "6",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "O declive é (7 − 1)/(2 − 0) = 3.",
+      "explanation_ru": "Коэффициент наклона равен (7 − 1)/(2 − 0) = 3."
+    },
+    {
+      "prompt": "Qual expressão representa proporcionalidade direta?",
+      "prompt_ru": "Какое выражение задаёт прямую пропорциональность?",
+      "options": [
+        "f(x) = −4x",
+        "f(x) = 4x + 2",
+        "f(x) = 2 − x"
+      ],
+      "answer": 0,
+      "explanation": "O termo constante é zero e a reta passa pela origem.",
+      "explanation_ru": "Свободный член равен нулю, прямая проходит через начало координат."
+    }
+  ],
+  "figure": {
+    "image": "assets/math/mat8-funcoes-afins-13.svg",
+    "alt": "O gráfico do custo parte de (0; 3) e passa por (2; 7).",
+    "alt_ru": "График стоимости начинается в (0; 3) и проходит через (2; 7)."
+  },
+  "practice": {
+    "title": "Da expressão ao gráfico",
+    "title_ru": "От формулы к графику",
+    "steps": [
+      {
+        "pt": "Para f(x) = −2x + 6, constrói uma tabela com x = 0, 1, 2 e 3. Marca os pontos e traça a reta. Lê onde encontra cada eixo.",
+        "ru": "Для f(x) = −2x + 6 составь таблицу при x = 0, 1, 2 и 3. Отметь точки и проведи прямую. Определи, где она пересекает каждую ось."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Ordenada na origem",
+        "label_ru": "Ордината пересечения с вертикальной осью",
+        "value": 6
+      },
+      {
+        "label": "Abcissa do ponto em que f(x) = 0",
+        "label_ru": "Абсцисса точки, где f(x) = 0",
+        "value": 3
+      }
+    ],
+    "answer": "Os pontos são (0; 6), (1; 4), (2; 2) e (3; 0). A reta é decrescente.",
+    "answer_ru": "Точки: (0; 6), (1; 4), (2; 2) и (3; 0). Функция убывает."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.02.02",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Adicionar e multiplicar polinómios",
+  "intro": "Para adicionar polinómios, junta apenas termos semelhantes: 3x² + 2x² = 5x², mas 3x² e 2x não se reduzem a um só termo. Na multiplicação, distribui cada termo de um fator por cada termo do outro. Por exemplo, (x + 2)(x − 3) = x² − 3x + 2x − 6 = x² − x − 6. Um modelo de área para (x + 2)(x + 3), com x positivo, contém quatro parcelas: x², 3x, 2x e 6.",
+  "intro_ru": "При сложении многочленов объединяй только подобные слагаемые: 3x² + 2x² = 5x². Слагаемые 3x² и 2x объединить нельзя. При умножении каждый член первого множителя умножается на каждый член второго. Например, (x + 2)(x − 3) = x² − 3x + 2x − 6 = x² − x − 6. На модели площади (x + 2)(x + 3) при положительном x получаются четыре части: x², 3x, 2x и 6.",
+  "vocabulary": [
+    {
+      "id": "mat8-operacoes-com-polinomios-09-termo",
+      "pt": "Termos semelhantes",
+      "ru": "подобные слагаемые",
+      "explanation_pt": "Monómios com a mesma parte literal.",
+      "explanation_ru": "Одночлены с одинаковой буквенной частью."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Simplifica (3x² + 2x) + (x² − 5x).",
+      "prompt_ru": "Упрости (3x² + 2x) + (x² − 5x).",
+      "options": [
+        "4x² − 3x",
+        "4x² + 7x",
+        "x² − 3x"
+      ],
+      "answer": 0,
+      "explanation": "Somam-se separadamente os coeficientes de x² e de x.",
+      "explanation_ru": "Отдельно складываем коэффициенты при x² и при x."
+    },
+    {
+      "prompt": "Desenvolve −2x(x − 3).",
+      "prompt_ru": "Раскрой скобки в −2x(x − 3).",
+      "options": [
+        "−2x² − 6x",
+        "−2x² + 6x",
+        "−2x + 6"
+      ],
+      "answer": 1,
+      "explanation": "−2x multiplica os dois termos; o produto dos dois negativos é positivo.",
+      "explanation_ru": "Умножаем −2x на оба члена. Произведение двух отрицательных положительно."
+    },
+    {
+      "prompt": "Que polinómio resulta de (x + 2)(x + 3)?",
+      "prompt_ru": "Какой многочлен получается из (x + 2)(x + 3)?",
+      "options": [
+        "x² + 6",
+        "x² + 6x + 5",
+        "x² + 5x + 6"
+      ],
+      "answer": 2,
+      "explanation": "x² + 3x + 2x + 6 = x² + 5x + 6.",
+      "explanation_ru": "x² + 3x + 2x + 6 = x² + 5x + 6."
+    }
+  ]
+}

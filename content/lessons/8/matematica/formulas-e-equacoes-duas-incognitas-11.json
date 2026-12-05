@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.02.04",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Fórmulas e equações com duas incógnitas",
+  "intro": "Em A = b × h, podes isolar h: h = A/b, desde que b ≠ 0. Nesta fórmula, cada letra representa uma grandeza. Uma equação como 2x + y = 6 tem muitos pares solução. Isolando y, obtemos y = 6 − 2x. Os pares (0; 6) e (2; 2) satisfazem a igualdade e os seus pontos ficam na mesma reta.",
+  "intro_ru": "В формуле A = b × h можно выразить h: h = A/b при b ≠ 0. Каждая буква обозначает величину. Уравнение 2x + y = 6 имеет много пар решений. Выражаем y: y = 6 − 2x. Пары (0; 6) и (2; 2) удовлетворяют равенству, и соответствующие точки лежат на одной прямой.",
+  "vocabulary": [
+    {
+      "id": "mat8-formulas-e-equacoes-duas-incognitas-11-termo",
+      "pt": "Equação literal",
+      "ru": "уравнение с буквенными параметрами",
+      "explanation_pt": "Igualdade com várias letras na qual se pode isolar uma letra escolhida.",
+      "explanation_ru": "Равенство с несколькими буквами, в котором можно выразить одну из них."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Em P = 2(a + b), como se isola a?",
+      "prompt_ru": "Как выразить a из P = 2(a + b)?",
+      "options": [
+        "P − 2b",
+        "P/2 − b",
+        "P/2 + b"
+      ],
+      "answer": 1,
+      "explanation": "Divide primeiro por 2 e depois subtrai b.",
+      "explanation_ru": "Сначала делим на 2, затем вычитаем b."
+    },
+    {
+      "prompt": "Qual par satisfaz 2x + y = 6?",
+      "prompt_ru": "Какая пара удовлетворяет 2x + y = 6?",
+      "options": [
+        "(1; 2)",
+        "(0; 3)",
+        "(2; 2)"
+      ],
+      "answer": 2,
+      "explanation": "2 × 2 + 2 = 6.",
+      "explanation_ru": "2 × 2 + 2 = 6."
+    },
+    {
+      "prompt": "Se x = 4 em y = 6 − 2x, qual é y?",
+      "prompt_ru": "Если x = 4 в y = 6 − 2x, чему равно y?",
+      "options": [
+        "−2",
+        "2",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "6 − 8 = −2.",
+      "explanation_ru": "6 − 8 = −2."
+    }
+  ]
+}

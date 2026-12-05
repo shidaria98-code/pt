@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.02.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Monómios e polinómios",
+  "intro": "Em −3x²y, −3 é o coeficiente e x²y é a parte literal. Um polinómio é uma soma de monómios: 2x² − 3x + 1 tem três termos. Para calcular o valor, substitui cada variável: para x = −2, 2x² − 3x + 1 = 8 + 6 + 1 = 15. Em 1/x a variável está no denominador; essa expressão não é um polinómio em x. A expressão 2n representa um inteiro par quando n é inteiro.",
+  "intro_ru": "В −3x²y число −3 — коэффициент, а x²y — буквенная часть. Многочлен — сумма одночленов: у 2x² − 3x + 1 три члена. Для x = −2 получаем 8 + 6 + 1 = 15. В выражении 1/x переменная в знаменателе, поэтому это не многочлен от x. Выражение 2n задаёт чётное число при любом целом n.",
+  "vocabulary": [
+    {
+      "id": "mat8-monomios-e-polinomios-08-termo",
+      "pt": "Monómio",
+      "ru": "одночлен",
+      "explanation_pt": "Expressão formada por um coeficiente e um produto de variáveis com expoentes inteiros não negativos.",
+      "explanation_ru": "Выражение из числового коэффициента и произведения переменных в целых неотрицательных степенях."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o coeficiente de −3x²y?",
+      "prompt_ru": "Чему равен коэффициент −3x²y?",
+      "options": [
+        "3",
+        "−3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "O coeficiente inclui o sinal.",
+      "explanation_ru": "Знак входит в коэффициент."
+    },
+    {
+      "prompt": "Qual é um polinómio em x?",
+      "prompt_ru": "Какое выражение — многочлен от x?",
+      "options": [
+        "1/x + 2",
+        "√x + 1",
+        "x² − 2x + 3"
+      ],
+      "answer": 2,
+      "explanation": "As potências de x têm expoentes inteiros não negativos.",
+      "explanation_ru": "У степеней x целые неотрицательные показатели."
+    },
+    {
+      "prompt": "Quanto vale x² − 3x para x = −2?",
+      "prompt_ru": "Чему равно x² − 3x при x = −2?",
+      "options": [
+        "10",
+        "−2",
+        "−10"
+      ],
+      "answer": 0,
+      "explanation": "(−2)² − 3 × (−2) = 4 + 6 = 10.",
+      "explanation_ru": "(−2)² − 3 × (−2) = 4 + 6 = 10."
+    }
+  ]
+}
