@@ -2456,3 +2456,137 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.03.01",
+    "slug": "composicao-do-ar-07",
+    "title": "De que é feito o ar?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Identificar os gases do ar e algumas funções na atmosfera"
+    }
+  },
+  {
+    "id": "CN5.03.02",
+    "slug": "propriedades-do-ar-08",
+    "title": "O ar ocupa espaço e pode ser comprimido",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Demonstrar propriedades do ar a partir de observações simples"
+    }
+  },
+  {
+    "id": "CN5.03.03",
+    "slug": "qualidade-do-ar-09",
+    "title": "Como podemos melhorar a qualidade do ar?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Interpretar dados sobre a qualidade do ar e reconhecer medidas de proteção"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.mistura-de-gases": {
+    "pt": "Mistura de gases",
+    "ru": "Смесь газов",
+    "explanation_pt": "Conjunto de dois ou mais gases presentes no mesmo espaço.",
+    "explanation_ru": "Два или больше газов, которые находятся в одном пространстве."
+  },
+  "science.ar-seco": {
+    "pt": "Ar seco",
+    "ru": "Сухой воздух",
+    "explanation_pt": "Ar considerado sem o vapor de água.",
+    "explanation_ru": "Воздух, состав которого рассматривают без водяного пара."
+  },
+  "science.vapor-de-agua": {
+    "pt": "Vapor de água",
+    "ru": "Водяной пар",
+    "explanation_pt": "Água no estado gasoso.",
+    "explanation_ru": "Вода в газообразном состоянии. Водяной пар невидим."
+  },
+  "science.combustao": {
+    "pt": "Combustão",
+    "ru": "Горение",
+    "explanation_pt": "Transformação química que liberta energia e que, nos exemplos do dia a dia, ocorre com oxigénio.",
+    "explanation_ru": "Химическое превращение, при котором выделяется энергия. В обычных примерах горения участвует кислород."
+  },
+  "science.compressibilidade": {
+    "pt": "Compressibilidade",
+    "ru": "Сжимаемость",
+    "explanation_pt": "Propriedade que permite reduzir o volume de um material quando é comprimido.",
+    "explanation_ru": "Свойство, благодаря которому объём вещества при сжатии уменьшается."
+  },
+  "science.volume": {
+    "pt": "Volume",
+    "ru": "Объём",
+    "explanation_pt": "Quantidade de espaço ocupada por um corpo ou material.",
+    "explanation_ru": "Количество пространства, которое занимает тело или вещество."
+  },
+  "science.massa": {
+    "pt": "Massa",
+    "ru": "Масса",
+    "explanation_pt": "Grandeza que pode ser medida com uma balança e expressa em gramas ou quilogramas.",
+    "explanation_ru": "Величина, которую измеряют весами и выражают, например, в граммах или килограммах."
+  },
+  "science.poluente-atmosferico": {
+    "pt": "Poluente atmosférico",
+    "ru": "Загрязнитель воздуха",
+    "explanation_pt": "Substância ou partícula cuja presença no ar pode prejudicar a saúde ou o ambiente.",
+    "explanation_ru": "Вещество или частица в воздухе, которые могут вредить здоровью или окружающей среде."
+  },
+  "science.particulas-finas": {
+    "pt": "Partículas finas",
+    "ru": "Мелкие частицы в воздухе",
+    "explanation_pt": "Partículas muito pequenas em suspensão no ar, como as classificadas como PM2,5.",
+    "explanation_ru": "Очень мелкие частицы, взвешенные в воздухе. Один из примеров — частицы PM2,5."
+  },
+  "science.emissoes-atmosfericas": {
+    "pt": "Emissões para o ar",
+    "ru": "Выбросы в воздух",
+    "explanation_pt": "Libertação de substâncias ou partículas para a atmosfera.",
+    "explanation_ru": "Поступление веществ или частиц в атмосферу, например с выхлопными газами."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.03.01": {
+    "title": "De que é feito o ar?",
+    "url": "#aula/5/ciencias/composicao-do-ar-07",
+    "terms": [
+      "science.mistura-de-gases",
+      "science.ar-seco",
+      "science.vapor-de-agua",
+      "science.combustao",
+      "science.azoto",
+      "science.oxigenio",
+      "science.dioxido-carbono",
+      "science.atmosfera",
+      "science.condensacao-agua"
+    ]
+  },
+  "CN5.03.02": {
+    "title": "O ar ocupa espaço e pode ser comprimido",
+    "url": "#aula/5/ciencias/propriedades-do-ar-08",
+    "terms": [
+      "science.compressibilidade",
+      "science.volume",
+      "science.massa"
+    ]
+  },
+  "CN5.03.03": {
+    "title": "Como podemos melhorar a qualidade do ar?",
+    "url": "#aula/5/ciencias/qualidade-do-ar-09",
+    "terms": [
+      "science.poluente-atmosferico",
+      "science.particulas-finas",
+      "science.emissoes-atmosfericas",
+      "science.indice-qualidade-ar"
+    ]
+  }
+});

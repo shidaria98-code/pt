@@ -1,0 +1,127 @@
+{
+  "id": "CN5.03.03",
+  "title": "Como podemos melhorar a qualidade do ar?",
+  "theory": [
+    {
+      "title": "O que pode alterar a qualidade do ar?",
+      "blocks": [
+        "O trânsito, a queima de combustíveis e algumas atividades industriais podem libertar gases e partículas. Os incêndios também podem aumentar a quantidade de partículas no ar. A concentração de poluentes varia com o local, as emissões e o tempo atmosférico."
+      ]
+    },
+    {
+      "title": "Lê um registo ilustrativo",
+      "blocks": [
+        "Uma estação A junto a uma avenida registou 35 µg/m³ de partículas finas num dado período. Uma estação B num parque registou 12 µg/m³ no mesmo período. A unidade indica microgramas de partículas por metro cúbico de ar. A medição na estação A foi maior. Dois valores isolados não mostram a causa nem permitem concluir que o mesmo acontece todos os dias."
+      ]
+    },
+    {
+      "title": "Da informação à ação",
+      "blocks": [
+        "Em Portugal, a Agência Portuguesa do Ambiente disponibiliza medições e um índice da qualidade do ar na plataforma QualAr. O índice ajuda a interpretar medições de vários poluentes. Em trajetos em que seja viável, andar a pé, usar bicicleta ou transporte público em vez do automóvel pode ajudar a reduzir emissões do trânsito."
+      ]
+    }
+  ],
+  "terms": [
+    "science.poluente-atmosferico",
+    "science.particulas-finas",
+    "science.emissoes-atmosfericas",
+    "science.indice-qualidade-ar"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que estação foi maior a concentração no período indicado?",
+          "options": [
+            "Na B",
+            "Na A",
+            "Foi igual"
+          ],
+          "answers": [
+            "Na A"
+          ],
+          "explanation": "A registou 35 µg/m³ e B registou 12 µg/m³."
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a diferença entre os dois registos em µg/m³?",
+          "options": [
+            "23",
+            "47",
+            "12"
+          ],
+          "answers": [
+            "23"
+          ],
+          "explanation": "35 menos 12 dá 23 µg/m³."
+        },
+        {
+          "id": "p3",
+          "prompt": "O que os dados permitem concluir?",
+          "options": [
+            "Que o trânsito foi a única causa.",
+            "Que em todos os dias o parque tem menos partículas.",
+            "Que nesse período A registou mais partículas finas do que B."
+          ],
+          "answers": [
+            "Que nesse período A registou mais partículas finas do que B."
+          ],
+          "explanation": "Os registos descrevem aquele período. Não identificam sozinhos a causa."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fonte permite consultar medições e o índice em Portugal?",
+          "options": [
+            "QualAr, da Agência Portuguesa do Ambiente",
+            "A cor do passeio",
+            "O horário escolar"
+          ],
+          "answers": [
+            "QualAr, da Agência Portuguesa do Ambiente"
+          ],
+          "explanation": "A plataforma reúne dados de estações e informação sobre a qualidade do ar.",
+          "term": "science.indice-qualidade-ar"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que escolha pode ajudar a reduzir as emissões do trânsito?",
+          "options": [
+            "Fazer mais viagens curtas de automóvel.",
+            "Ir a pé quando o percurso é seguro e viável.",
+            "Deixar um automóvel parado com o motor a trabalhar."
+          ],
+          "answers": [
+            "Ir a pé quando o percurso é seguro e viável."
+          ],
+          "explanation": "Substituir uma viagem de automóvel por um trajeto a pé evita as emissões desse veículo nessa viagem.",
+          "term": "science.emissoes-atmosfericas"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que dados ajudariam a verificar se a diferença é habitual?",
+          "options": [
+            "Uma fotografia do parque.",
+            "Só a maior medição do mês.",
+            "Medições comparáveis em vários dias e horas."
+          ],
+          "answers": [
+            "Medições comparáveis em vários dias e horas."
+          ],
+          "explanation": "Repetir a comparação mostra se o padrão é frequente ou apenas pontual."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Качество воздуха оценивают по измерениям загрязняющих веществ. Прозрачный воздух тоже может быть загрязнён. Сравнивай данные за несколько дней и всегда проверяй место и время измерения."
+}

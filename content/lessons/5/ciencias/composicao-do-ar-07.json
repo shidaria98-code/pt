@@ -1,0 +1,135 @@
+{
+  "id": "CN5.03.01",
+  "title": "De que é feito o ar?",
+  "theory": [
+    {
+      "title": "O ar é uma mistura",
+      "blocks": [
+        "Em cada 100 litros de ar seco, cerca de 78 litros correspondem a azoto e 21 a oxigénio. O litro restante corresponde aproximadamente ao conjunto dos outros gases, sobretudo árgon, e inclui uma pequena quantidade de dióxido de carbono. Falamos em ar seco quando deixamos de fora o vapor de água."
+      ]
+    },
+    {
+      "title": "Para que servem estes gases?",
+      "blocks": [
+        "O oxigénio é utilizado por muitos seres vivos na respiração celular e permite a combustão de muitos materiais. As plantas utilizam dióxido de carbono na fotossíntese. A quantidade de vapor de água varia de lugar para lugar e pode mudar ao longo do dia."
+      ]
+    },
+    {
+      "title": "Do vapor às nuvens",
+      "blocks": [
+        "Quando o ar húmido arrefece, parte do vapor de água pode condensar em gotículas. Uma nuvem contém gotículas de água, cristais de gelo ou ambos. O vapor de água, no estado gasoso, é invisível."
+      ]
+    }
+  ],
+  "terms": [
+    "science.mistura-de-gases",
+    "science.ar-seco",
+    "science.vapor-de-agua",
+    "science.combustao",
+    "science.azoto",
+    "science.oxigenio",
+    "science.dioxido-carbono",
+    "science.atmosfera",
+    "science.condensacao-agua"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é o gás mais abundante no ar seco?",
+          "options": [
+            "Oxigénio",
+            "Azoto",
+            "Dióxido de carbono"
+          ],
+          "answers": [
+            "Azoto"
+          ],
+          "explanation": "O azoto corresponde a cerca de 78% do ar seco.",
+          "term": "science.azoto"
+        },
+        {
+          "id": "p2",
+          "prompt": "Em 100 litros de ar seco, quantos litros correspondem aproximadamente a oxigénio?",
+          "options": [
+            "21",
+            "78",
+            "1"
+          ],
+          "answers": [
+            "21"
+          ],
+          "explanation": "O oxigénio representa cerca de 21% do ar seco.",
+          "term": "science.oxigenio"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que gás utilizam as plantas na fotossíntese?",
+          "options": [
+            "Árgon",
+            "Azoto",
+            "Dióxido de carbono"
+          ],
+          "answers": [
+            "Dióxido de carbono"
+          ],
+          "explanation": "As plantas utilizam dióxido de carbono para produzir açúcares.",
+          "term": "science.dioxido-carbono"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Porque é que as percentagens apresentadas se referem ao ar seco?",
+          "options": [
+            "Porque omitem o vapor de água.",
+            "Porque só incluem o azoto.",
+            "Porque eliminam o oxigénio."
+          ],
+          "answers": [
+            "Porque omitem o vapor de água."
+          ],
+          "explanation": "O teor de vapor de água varia e é excluído da composição do ar seco.",
+          "term": "science.ar-seco"
+        },
+        {
+          "id": "p2",
+          "prompt": "Que descrição de uma nuvem está correta?",
+          "options": [
+            "É formada apenas por vapor invisível.",
+            "Pode conter gotículas de água ou cristais de gelo.",
+            "É sempre composta apenas por oxigénio."
+          ],
+          "answers": [
+            "Pode conter gotículas de água ou cristais de gelo."
+          ],
+          "explanation": "As gotículas e os cristais tornam a nuvem visível."
+        },
+        {
+          "id": "p3",
+          "prompt": "Que gás permite a combustão em muitos exemplos do quotidiano?",
+          "options": [
+            "Árgon",
+            "Dióxido de carbono",
+            "Oxigénio"
+          ],
+          "answers": [
+            "Oxigénio"
+          ],
+          "explanation": "O oxigénio participa na combustão de muitos materiais.",
+          "term": "science.oxigenio"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Воздух — смесь газов. В сухом воздухе около 78% азота и 21% кислорода. Остальное — аргон, углекислый газ и другие газы. Количество водяного пара меняется."
+}

@@ -1,0 +1,127 @@
+{
+  "id": "CN5.03.02",
+  "title": "O ar ocupa espaço e pode ser comprimido",
+  "theory": [
+    {
+      "title": "O ar ocupa espaço",
+      "blocks": [
+        "Mesmo quando parece vazio, um copo aberto contém ar. Num copo virado para baixo e mergulhado a direito em água, o ar preso ocupa espaço. Ao inclinar o copo, podem sair bolhas e a água entra no espaço que o ar ocupava."
+      ]
+    },
+    {
+      "title": "O volume pode mudar",
+      "blocks": [
+        "Usa uma seringa de plástico sem agulha. Com a ponta tapada, empurra suavemente o êmbolo sem o forçar. O ar fica num espaço menor: foi comprimido. Se a ponta estiver aberta, o ar pode sair. A comparação ajuda a explicar porque é diferente empurrar o êmbolo nas duas condições."
+      ]
+    },
+    {
+      "title": "O ar tem massa",
+      "blocks": [
+        "Imagina um recipiente rígido e próprio para uma demonstração, medido numa balança antes e depois de lhe ser introduzido mais ar, sem mudar o seu volume exterior. A massa total aumenta porque entrou ar. Uma balança escolar pode não conseguir detetar variações muito pequenas."
+      ]
+    }
+  ],
+  "terms": [
+    "science.compressibilidade",
+    "science.volume",
+    "science.massa"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que ocupa espaço num copo aparentemente vazio?",
+          "options": [
+            "Ar",
+            "Nada",
+            "Apenas vapor visível"
+          ],
+          "answers": [
+            "Ar"
+          ],
+          "explanation": "O ar dentro do copo ocupa espaço."
+        },
+        {
+          "id": "p2",
+          "prompt": "Com a ponta da seringa tapada, o que diminui ao empurrar suavemente?",
+          "options": [
+            "A massa do êmbolo",
+            "O volume do ar preso",
+            "A quantidade de ar por ele sair"
+          ],
+          "answers": [
+            "O volume do ar preso"
+          ],
+          "explanation": "O ar fica confinado a um espaço menor.",
+          "term": "science.volume"
+        },
+        {
+          "id": "p3",
+          "prompt": "O que pode acontecer se a ponta da seringa estiver aberta?",
+          "options": [
+            "O ar transforma-se em água.",
+            "O volume exterior da seringa desaparece.",
+            "Parte do ar sai."
+          ],
+          "answers": [
+            "Parte do ar sai."
+          ],
+          "explanation": "A abertura permite a saída de ar."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Quando o copo mergulhado é inclinado, o que mostram as bolhas que saem do copo?",
+          "options": [
+            "Que estava ar preso no interior.",
+            "Que o vidro se dissolveu.",
+            "Que toda a água ferveu."
+          ],
+          "answers": [
+            "Que estava ar preso no interior."
+          ],
+          "explanation": "As bolhas contêm ar que antes estava preso no copo."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que propriedade se observa ao comprimir o ar numa seringa tapada?",
+          "options": [
+            "Transparência",
+            "Compressibilidade",
+            "Evaporação"
+          ],
+          "answers": [
+            "Compressibilidade"
+          ],
+          "explanation": "Comprimir o ar significa reduzir o seu volume.",
+          "term": "science.compressibilidade"
+        },
+        {
+          "id": "p3",
+          "prompt": "Num recipiente rígido introduziu-se mais ar sem alterar o volume exterior. O que se espera medir?",
+          "options": [
+            "Menor massa total",
+            "A mesma massa total em todas as condições",
+            "Maior massa total"
+          ],
+          "answers": [
+            "Maior massa total"
+          ],
+          "explanation": "O ar introduzido tem massa e aumenta a massa total.",
+          "term": "science.massa"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Воздух занимает место и имеет массу. В закрытом шприце без иглы поршень уменьшает объём воздуха, хотя воздух остаётся внутри."
+}
