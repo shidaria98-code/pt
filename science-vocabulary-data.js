@@ -3313,3 +3313,427 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN7.01.01",
+    "slug": "geodiversidade-e-minerais-01",
+    "title": "Geodiversidade e identificação de minerais",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=11",
+      "target": "Geodiversidade e identificação de minerais"
+    }
+  },
+  {
+    "id": "CN7.01.02",
+    "slug": "paisagens-erosao-e-rios-02",
+    "title": "Paisagens, erosão e dinâmica dos rios",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=11",
+      "target": "Paisagens, erosão e dinâmica dos rios"
+    }
+  },
+  {
+    "id": "CN7.01.03",
+    "slug": "rochas-sedimentares-e-diagenese-03",
+    "title": "Rochas sedimentares e diagénese",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=12",
+      "target": "Rochas sedimentares e diagénese"
+    }
+  },
+  {
+    "id": "CN7.01.04",
+    "slug": "fosseis-e-fossilizacao-04",
+    "title": "Fósseis e fossilização",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=12",
+      "target": "Fósseis e fossilização"
+    }
+  },
+  {
+    "id": "CN7.01.05",
+    "slug": "tempo-geologico-e-datacao-relativa-05",
+    "title": "Tempo geológico e datação relativa",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=12",
+      "target": "Tempo geológico e datação relativa"
+    }
+  },
+  {
+    "id": "CN7.01.06",
+    "slug": "deriva-continental-e-fundo-oceanico-06",
+    "title": "Deriva continental e fundo oceânico",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=13",
+      "target": "Deriva continental e fundo oceânico"
+    }
+  },
+  {
+    "id": "CN7.01.07",
+    "slug": "placas-tectonicas-e-limites-07",
+    "title": "Litosfera, placas e limites",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=13",
+      "target": "Litosfera, placas e limites"
+    }
+  },
+  {
+    "id": "CN7.01.08",
+    "slug": "dobras-falhas-e-montanhas-08",
+    "title": "Dobras, falhas e montanhas",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=14",
+      "target": "Dobras, falhas e montanhas"
+    }
+  },
+  {
+    "id": "CN7.01.09",
+    "slug": "vulcanismo-magma-e-risco-09",
+    "title": "Vulcanismo, magma e risco",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=14",
+      "target": "Vulcanismo, magma e risco"
+    }
+  },
+  {
+    "id": "CN7.01.10",
+    "slug": "rochas-magmaticas-metamorficas-e-ciclo-10",
+    "title": "Rochas magmáticas, metamórficas e ciclo das rochas",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=14",
+      "target": "Rochas magmáticas, metamórficas e ciclo das rochas"
+    }
+  },
+  {
+    "id": "CN7.01.11",
+    "slug": "sismos-intensidade-e-isossistas-11",
+    "title": "Sismos, epicentro e cartas de isossistas",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=15",
+      "target": "Sismos, epicentro e cartas de isossistas"
+    }
+  },
+  {
+    "id": "CN7.01.12",
+    "slug": "prevencao-e-risco-sismico-12",
+    "title": "Risco sísmico e preparação",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=15",
+      "target": "Risco sísmico e preparação"
+    }
+  },
+  {
+    "id": "CN7.01.13",
+    "slug": "geologia-saude-e-sustentabilidade-13",
+    "title": "Geologia, saúde e sustentabilidade",
+    "year": "7",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=16",
+      "target": "Geologia, saúde e sustentabilidade"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.cn7-01-1": {
+    "pt": "Geodiversidade",
+    "ru": "георазнообразие",
+    "explanation_pt": "Variedade de minerais, rochas, solos, formas de relevo e processos geológicos.",
+    "explanation_ru": "Разнообразие минералов, пород, почв, форм рельефа и геологических процессов."
+  },
+  "science.cn7-01-2": {
+    "pt": "Clivagem",
+    "ru": "спайность",
+    "explanation_pt": "Tendência de um mineral para se partir segundo superfícies planas.",
+    "explanation_ru": "Свойство минерала раскалываться по плоским поверхностям."
+  },
+  "science.cn7-02-1": {
+    "pt": "Meteorização",
+    "ru": "выветривание",
+    "explanation_pt": "Alteração ou desagregação da rocha no lugar onde se encontra.",
+    "explanation_ru": "Изменение или разрушение горной породы на месте."
+  },
+  "science.cn7-02-2": {
+    "pt": "Deposição",
+    "ru": "отложение",
+    "explanation_pt": "Acumulação de materiais anteriormente transportados.",
+    "explanation_ru": "Накопление материала после переноса."
+  },
+  "science.cn7-03-1": {
+    "pt": "Diagénese",
+    "ru": "диагенез",
+    "explanation_pt": "Transformações dos sedimentos depois de depositados, incluindo compactação e cimentação em muitos casos.",
+    "explanation_ru": "Изменения после отложения осадка, в том числе его уплотнение и цементация."
+  },
+  "science.cn7-03-2": {
+    "pt": "Sedimentogénese",
+    "ru": "седиментогенез",
+    "explanation_pt": "Conjunto dos processos que produzem, transportam e depositam sedimentos.",
+    "explanation_ru": "Образование, перенос и отложение осадков."
+  },
+  "science.cn7-04-1": {
+    "pt": "Fóssil",
+    "ru": "ископаемый остаток или след",
+    "explanation_pt": "Resto ou vestígio de um organismo do passado conservado em materiais geológicos.",
+    "explanation_ru": "Сохранившийся в геологическом материале остаток организма или след его жизнедеятельности."
+  },
+  "science.cn7-04-2": {
+    "pt": "Fossilização",
+    "ru": "фоссилизация",
+    "explanation_pt": "Conjunto de processos que permitem conservar restos ou vestígios de seres vivos.",
+    "explanation_ru": "Процессы, при которых сохраняются остатки или следы организмов."
+  },
+  "science.cn7-05-1": {
+    "pt": "Datação relativa",
+    "ru": "относительное датирование",
+    "explanation_pt": "Ordenação de acontecimentos do mais antigo ao mais recente sem indicar idades numéricas.",
+    "explanation_ru": "Установление порядка событий без определения их возраста в годах."
+  },
+  "science.cn7-05-2": {
+    "pt": "Fóssil-guia",
+    "ru": "руководящее ископаемое",
+    "explanation_pt": "Fóssil útil para correlacionar camadas de idade semelhante.",
+    "explanation_ru": "Ископаемое, по которому можно сопоставлять слои близкого возраста."
+  },
+  "science.cn7-06-1": {
+    "pt": "Deriva continental",
+    "ru": "дрейф континентов",
+    "explanation_pt": "Hipótese segundo a qual os continentes mudaram de posição ao longo do tempo geológico.",
+    "explanation_ru": "Гипотеза о перемещении континентов в геологическом прошлом."
+  },
+  "science.cn7-06-2": {
+    "pt": "Dorsal oceânica",
+    "ru": "срединно-океанический хребет",
+    "explanation_pt": "Cadeia montanhosa submarina associada à formação de crosta oceânica.",
+    "explanation_ru": "Подводная горная цепь, связанная с образованием океанической коры."
+  },
+  "science.cn7-07-1": {
+    "pt": "Subducção",
+    "ru": "субдукция",
+    "explanation_pt": "Mergulho de uma placa litosférica sob outra.",
+    "explanation_ru": "Погружение одной литосферной плиты под другую."
+  },
+  "science.cn7-07-2": {
+    "pt": "Litosfera",
+    "ru": "литосфера",
+    "explanation_pt": "Camada rígida que inclui a crosta e a parte rígida superior do manto.",
+    "explanation_ru": "Жёсткая оболочка, включающая кору и верхнюю жёсткую часть мантии."
+  },
+  "science.cn7-07-3": {
+    "pt": "Astenosfera",
+    "ru": "астеносфера",
+    "explanation_pt": "Região do manto superior que se deforma lentamente sob a litosfera.",
+    "explanation_ru": "Область верхней мантии под литосферой, которая медленно деформируется."
+  },
+  "science.cn7-08-1": {
+    "pt": "Falha",
+    "ru": "геологический разлом",
+    "explanation_pt": "Fratura ao longo da qual houve deslocamento relativo.",
+    "explanation_ru": "Трещина, по которой произошло смещение блоков породы."
+  },
+  "science.cn7-08-2": {
+    "pt": "Dobra",
+    "ru": "складка",
+    "explanation_pt": "Encurvamento de camadas rochosas.",
+    "explanation_ru": "Изгиб слоёв породы."
+  },
+  "science.cn7-09-1": {
+    "pt": "Viscosidade do magma",
+    "ru": "вязкость магмы",
+    "explanation_pt": "Resistência do magma a escoar.",
+    "explanation_ru": "Сопротивление магмы течению."
+  },
+  "science.cn7-09-2": {
+    "pt": "Lava",
+    "ru": "лава",
+    "explanation_pt": "Material rochoso fundido que chega à superfície.",
+    "explanation_ru": "Расплавленная порода, вышедшая на поверхность."
+  },
+  "science.cn7-10-1": {
+    "pt": "Metamorfismo",
+    "ru": "метаморфизм",
+    "explanation_pt": "Transformação de uma rocha sob pressão e/ou temperatura, sem fusão total.",
+    "explanation_ru": "Изменение породы под действием давления или температуры без полного плавления."
+  },
+  "science.cn7-10-2": {
+    "pt": "Ciclo das rochas",
+    "ru": "круговорот горных пород",
+    "explanation_pt": "Conjunto de processos que ligam rochas sedimentares, magmáticas e metamórficas.",
+    "explanation_ru": "Процессы, связывающие осадочные, магматические и метаморфические породы."
+  },
+  "science.cn7-11-1": {
+    "pt": "Isossista",
+    "ru": "изосейста",
+    "explanation_pt": "Linha que liga locais onde se atribuiu a mesma intensidade sísmica.",
+    "explanation_ru": "Линия, соединяющая места с одинаковой интенсивностью землетрясения."
+  },
+  "science.cn7-11-2": {
+    "pt": "Hipocentro",
+    "ru": "гипоцентр",
+    "explanation_pt": "Ponto em profundidade onde se inicia a rutura associada a um sismo.",
+    "explanation_ru": "Точка в глубине, где начинается разрыв при землетрясении."
+  },
+  "science.cn7-11-3": {
+    "pt": "Epicentro",
+    "ru": "эпицентр",
+    "explanation_pt": "Ponto à superfície situado na vertical do hipocentro.",
+    "explanation_ru": "Точка на поверхности над гипоцентром."
+  },
+  "science.cn7-12-1": {
+    "pt": "Risco sísmico",
+    "ru": "сейсмический риск",
+    "explanation_pt": "Possibilidade de perdas associadas a sismos, tendo em conta perigo, exposição e vulnerabilidade.",
+    "explanation_ru": "Возможные потери от землетрясений с учётом опасности, подверженности и уязвимости."
+  },
+  "science.cn7-12-2": {
+    "pt": "Vulnerabilidade",
+    "ru": "уязвимость",
+    "explanation_pt": "Grau em que pessoas ou bens podem sofrer danos face a um perigo.",
+    "explanation_ru": "Степень подверженности людей или объектов ущербу при опасном явлении."
+  },
+  "science.cn7-13-1": {
+    "pt": "Água subterrânea",
+    "ru": "подземная вода",
+    "explanation_pt": "Água que ocupa poros e fraturas abaixo da superfície.",
+    "explanation_ru": "Вода, заполняющая поры и трещины под поверхностью земли."
+  },
+  "science.cn7-13-2": {
+    "pt": "Radão",
+    "ru": "радон",
+    "explanation_pt": "Gás radioativo de origem natural que pode acumular-se em espaços interiores.",
+    "explanation_ru": "Природный радиоактивный газ, который может накапливаться в помещении."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN7.01.01": {
+    "title": "Geodiversidade e identificação de minerais",
+    "url": "#aula/7/ciencias/geodiversidade-e-minerais-01",
+    "terms": [
+      "science.cn7-01-1",
+      "science.cn7-01-2"
+    ]
+  },
+  "CN7.01.02": {
+    "title": "Paisagens, erosão e dinâmica dos rios",
+    "url": "#aula/7/ciencias/paisagens-erosao-e-rios-02",
+    "terms": [
+      "science.cn7-02-1",
+      "science.cn7-02-2"
+    ]
+  },
+  "CN7.01.03": {
+    "title": "Rochas sedimentares e diagénese",
+    "url": "#aula/7/ciencias/rochas-sedimentares-e-diagenese-03",
+    "terms": [
+      "science.cn7-03-1",
+      "science.cn7-03-2"
+    ]
+  },
+  "CN7.01.04": {
+    "title": "Fósseis e fossilização",
+    "url": "#aula/7/ciencias/fosseis-e-fossilizacao-04",
+    "terms": [
+      "science.cn7-04-1",
+      "science.cn7-04-2"
+    ]
+  },
+  "CN7.01.05": {
+    "title": "Tempo geológico e datação relativa",
+    "url": "#aula/7/ciencias/tempo-geologico-e-datacao-relativa-05",
+    "terms": [
+      "science.cn7-05-1",
+      "science.cn7-05-2"
+    ]
+  },
+  "CN7.01.06": {
+    "title": "Deriva continental e fundo oceânico",
+    "url": "#aula/7/ciencias/deriva-continental-e-fundo-oceanico-06",
+    "terms": [
+      "science.cn7-06-1",
+      "science.cn7-06-2"
+    ]
+  },
+  "CN7.01.07": {
+    "title": "Litosfera, placas e limites",
+    "url": "#aula/7/ciencias/placas-tectonicas-e-limites-07",
+    "terms": [
+      "science.cn7-07-1",
+      "science.cn7-07-2",
+      "science.cn7-07-3"
+    ]
+  },
+  "CN7.01.08": {
+    "title": "Dobras, falhas e montanhas",
+    "url": "#aula/7/ciencias/dobras-falhas-e-montanhas-08",
+    "terms": [
+      "science.cn7-08-1",
+      "science.cn7-08-2"
+    ]
+  },
+  "CN7.01.09": {
+    "title": "Vulcanismo, magma e risco",
+    "url": "#aula/7/ciencias/vulcanismo-magma-e-risco-09",
+    "terms": [
+      "science.cn7-09-1",
+      "science.cn7-09-2"
+    ]
+  },
+  "CN7.01.10": {
+    "title": "Rochas magmáticas, metamórficas e ciclo das rochas",
+    "url": "#aula/7/ciencias/rochas-magmaticas-metamorficas-e-ciclo-10",
+    "terms": [
+      "science.cn7-10-1",
+      "science.cn7-10-2"
+    ]
+  },
+  "CN7.01.11": {
+    "title": "Sismos, epicentro e cartas de isossistas",
+    "url": "#aula/7/ciencias/sismos-intensidade-e-isossistas-11",
+    "terms": [
+      "science.cn7-11-1",
+      "science.cn7-11-2",
+      "science.cn7-11-3"
+    ]
+  },
+  "CN7.01.12": {
+    "title": "Risco sísmico e preparação",
+    "url": "#aula/7/ciencias/prevencao-e-risco-sismico-12",
+    "terms": [
+      "science.cn7-12-1",
+      "science.cn7-12-2"
+    ]
+  },
+  "CN7.01.13": {
+    "title": "Geologia, saúde e sustentabilidade",
+    "url": "#aula/7/ciencias/geologia-saude-e-sustentabilidade-13",
+    "terms": [
+      "science.cn7-13-1",
+      "science.cn7-13-2"
+    ]
+  }
+});

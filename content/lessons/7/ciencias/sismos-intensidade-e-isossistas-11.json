@@ -1,0 +1,88 @@
+{
+  "id": "CN7.01.11",
+  "title": "Sismos, epicentro e cartas de isossistas",
+  "theory": [
+    {
+      "title": "Sismos, epicentro e cartas de isossistas",
+      "blocks": [
+        "Um sismo resulta da libertação súbita de energia, frequentemente quando uma falha desliza. O hipocentro é a origem em profundidade; o epicentro fica à superfície, na vertical do hipocentro. A magnitude caracteriza o sismo na fonte; a intensidade descreve os efeitos em cada local. As isossistas unem pontos de igual intensidade. Compara uma carta nacional com a posição dos limites de placas e verifica se distância, profundidade, terrenos e edifícios ajudam a explicar diferenças locais. Sismos e vulcões concentram-se frequentemente junto a limites, embora existam exceções."
+      ]
+    },
+    {
+      "title": "Lê uma carta portuguesa",
+      "blocks": [
+        "Abre a carta do sismo de Benavente de 1909 indicada nas fontes. Localiza Benavente, identifica os números romanos e compara um local dentro da zona VII com outro na zona IV. Explica por que não se pode usar apenas a distância para prever todos os efeitos."
+      ]
+    }
+  ],
+  "supportRu": "Землетрясение возникает при резком высвобождении энергии, часто при смещении по разлому. Гипоцентр находится в глубине, эпицентр — над ним на поверхности. Магнитуда характеризует событие в очаге, интенсивность — его проявления на месте. Изосейсты соединяют точки равной интенсивности. При чтении португальской карты сравни расстояние, глубину, грунты и здания. Землетрясения и вулканы часто сосредоточены у границ плит, но встречаются и вне их.",
+  "terms": [
+    "science.cn7-11-1",
+    "science.cn7-11-2",
+    "science.cn7-11-3"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que liga uma isossista?",
+          "prompt_ru": "Что соединяет изосейста?",
+          "options": [
+            "Locais à mesma altitude",
+            "Locais com sismos de igual magnitude",
+            "Locais com a mesma intensidade"
+          ],
+          "answers": [
+            "Locais com a mesma intensidade"
+          ],
+          "explanation": "A intensidade refere-se aos efeitos observados no local.",
+          "explanation_ru": "Интенсивность описывает проявления в данной точке.",
+          "term": "science.cn7-11-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que ponto fica à superfície, na vertical da origem do sismo?",
+          "prompt_ru": "Какая точка находится на поверхности над очагом?",
+          "options": [
+            "Centro da Terra",
+            "Epicentro",
+            "Hipocentro"
+          ],
+          "answers": [
+            "Epicentro"
+          ],
+          "explanation": "Essa projeção à superfície chama-se epicentro.",
+          "explanation_ru": "Эта проекция очага на поверхность называется эпицентром.",
+          "term": "science.cn7-11-2"
+        }
+      ]
+    }
+  ],
+  "atlas": [
+    {
+      "image": "./assets/science/sismos-intensidade-e-isossistas-11.svg",
+      "source": "./assets/science/sismos-intensidade-e-isossistas-11.svg",
+      "license": "./assets/science/sismos-intensidade-e-isossistas-11.svg",
+      "credit": "Esquema original",
+      "title": "Hipocentro e epicentro",
+      "caption": "O epicentro situa-se à superfície na vertical do hipocentro."
+    }
+  ],
+  "references": [
+    {
+      "title": "Carta de isossistas de Benavente (1909), IAVE",
+      "url": "https://iave.pt/wp-content/uploads/2020/04/EX-BG702-EE-2017.pdf#page=2"
+    }
+  ]
+}

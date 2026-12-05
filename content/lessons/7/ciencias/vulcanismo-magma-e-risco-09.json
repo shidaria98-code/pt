@@ -1,0 +1,75 @@
+{
+  "id": "CN7.01.09",
+  "title": "Vulcanismo, magma e risco",
+  "theory": [
+    {
+      "title": "Vulcanismo, magma e risco",
+      "blocks": [
+        "O magma acumula-se em profundidade e pode subir por condutas; à superfície, a rocha fundida chama-se lava. Num esquema, identifica reservatório, conduta, cratera e edifício. Um magma pouco viscoso tende a escoar mais facilmente; um magma viscoso pode reter gases e favorecer atividade explosiva. A forma do edifício depende dos materiais e da história eruptiva. Fumarolas e águas termais são exemplos de manifestações secundárias. Nos Açores, o vulcanismo tem usos geotérmicos e riscos; monitorizar gases, sismos e deformação ajuda a avaliar mudanças, sem garantir previsões exatas."
+      ]
+    }
+  ],
+  "supportRu": "Магма может накапливаться на глубине и подниматься по каналам. На поверхности расплав называют лавой. На схеме найди магматический очаг, канал, кратер и постройку вулкана. Жидкая магма легче течёт, вязкая может задерживать газы и способствовать взрывным извержениям. Форма вулкана зависит от материалов и истории извержений. Фумаролы и горячие источники — примеры вторичных проявлений. На Азорах вулканизм даёт геотермальные ресурсы и создаёт риски. Наблюдение за газами, толчками и деформацией помогает оценить изменения.",
+  "terms": [
+    "science.cn7-09-1",
+    "science.cn7-09-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que nome recebe o material rochoso fundido à superfície?",
+          "prompt_ru": "Как называется расплавленная порода на поверхности?",
+          "options": [
+            "Calcite",
+            "Lava",
+            "Cinza sólida"
+          ],
+          "answers": [
+            "Lava"
+          ],
+          "explanation": "À superfície, o material fundido chama-se lava.",
+          "explanation_ru": "На поверхности расплав называют лавой.",
+          "term": "science.cn7-09-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é uma manifestação de vulcanismo secundário?",
+          "prompt_ru": "Что относится к вторичному вулканизму?",
+          "options": [
+            "Fumarola",
+            "Sedimentação num rio",
+            "Cimentação de arenito"
+          ],
+          "answers": [
+            "Fumarola"
+          ],
+          "explanation": "Uma fumarola liberta gases e vapor.",
+          "explanation_ru": "Фумарола выделяет газы и пар.",
+          "term": "science.cn7-09-2"
+        }
+      ]
+    }
+  ],
+  "atlas": [
+    {
+      "image": "./assets/science/vulcanismo-magma-e-risco-09.svg",
+      "source": "./assets/science/vulcanismo-magma-e-risco-09.svg",
+      "license": "./assets/science/vulcanismo-magma-e-risco-09.svg",
+      "credit": "Esquema original",
+      "title": "Corte simplificado de um vulcão",
+      "caption": "O magma sobe do reservatório pela conduta até à cratera."
+    }
+  ]
+}

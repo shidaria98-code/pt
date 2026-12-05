@@ -1,0 +1,76 @@
+{
+  "id": "CN7.01.07",
+  "title": "Litosfera, placas e limites",
+  "theory": [
+    {
+      "title": "Litosfera, placas e limites",
+      "blocks": [
+        "A litosfera rígida inclui a crosta e a parte superior rígida do manto. A astenosfera, abaixo, é maioritariamente sólida e deforma-se lentamente. Num limite divergente, as placas afastam-se e forma-se litosfera oceânica junto ao rifte. Num convergente pode ocorrer subducção, ou colisão continental com formação de montanhas. Num transformante as placas deslizam lateralmente. À escala global, a criação de litosfera oceânica é compensada pelo seu consumo em zonas de subducção."
+      ]
+    }
+  ],
+  "supportRu": "Жёсткая литосфера включает кору и жёсткую верхнюю часть мантии. Ниже находится преимущественно твёрдая астеносфера, способная медленно деформироваться. При расхождении возникает новая океаническая литосфера. При сближении одна плита может погружаться под другую, а столкновение континентов образует горы. На трансформной границе плиты скользят вдоль друг друга. В глобальном масштабе образование океанической литосферы компенсируется её погружением.",
+  "terms": [
+    "science.cn7-07-1",
+    "science.cn7-07-2",
+    "science.cn7-07-3"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Em que limite se forma nova litosfera oceânica?",
+          "prompt_ru": "На какой границе образуется новая океаническая литосфера?",
+          "options": [
+            "Divergente",
+            "Transformante",
+            "Colisão continental"
+          ],
+          "answers": [
+            "Divergente"
+          ],
+          "explanation": "As placas afastam-se junto ao rifte.",
+          "explanation_ru": "Плиты расходятся в зоне рифта.",
+          "term": "science.cn7-07-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que tipo de movimento ocorre num limite transformante?",
+          "prompt_ru": "Как движутся плиты на трансформной границе?",
+          "options": [
+            "Afastamento perpendicular",
+            "Colisão frontal",
+            "Deslizamento lateral"
+          ],
+          "answers": [
+            "Deslizamento lateral"
+          ],
+          "explanation": "As placas deslizam lateralmente ao longo do limite.",
+          "explanation_ru": "Плиты скользят вдоль границы.",
+          "term": "science.cn7-07-2"
+        }
+      ]
+    }
+  ],
+  "atlas": [
+    {
+      "image": "./assets/science/placas-tectonicas-e-limites-07.svg",
+      "source": "./assets/science/placas-tectonicas-e-limites-07.svg",
+      "license": "./assets/science/placas-tectonicas-e-limites-07.svg",
+      "credit": "Esquema original",
+      "title": "Limites divergente, convergente e transformante",
+      "caption": "As setas mostram afastamento, convergência e deslizamento lateral."
+    }
+  ]
+}

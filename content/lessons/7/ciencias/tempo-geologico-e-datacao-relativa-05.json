@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.05",
+  "title": "Tempo geológico e datação relativa",
+  "theory": [
+    {
+      "title": "Tempo geológico e datação relativa",
+      "blocks": [
+        "O tempo histórico pode organizar-se em anos e séculos; a história geológica usa escalas de milhões de anos. O Fanerozoico inclui Paleozoico, Mesozoico e Cenozoico. Numa sequência sedimentar não invertida, as camadas inferiores são mais antigas. Uma intrusão ou falha é posterior às camadas que corta. Um fragmento incluído é mais antigo do que a rocha que o contém. Fósseis-guia ajudam a correlacionar camadas de locais diferentes quando as espécies tiveram distribuição ampla e duração curta."
+      ]
+    }
+  ],
+  "supportRu": "Историческое время часто измеряют годами и веками, геологическое — миллионами лет. Фанерозой включает палеозой, мезозой и кайнозой. В неперевёрнутой последовательности нижние слои старше верхних. Разлом или внедрение магмы моложе слоёв, которые они пересекают. Включённый обломок старше вмещающей породы. Руководящие ископаемые помогают сопоставлять слои.",
+  "terms": [
+    "science.cn7-05-1",
+    "science.cn7-05-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Uma falha corta duas camadas. O que é mais recente?",
+          "prompt_ru": "Разлом пересекает два слоя. Что моложе?",
+          "options": [
+            "A camada inferior",
+            "As duas camadas",
+            "A falha"
+          ],
+          "answers": [
+            "A falha"
+          ],
+          "explanation": "O corte ocorreu depois de ambas as camadas se formarem.",
+          "explanation_ru": "Разлом возник после образования обоих слоёв.",
+          "term": "science.cn7-05-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que informação dá a datação relativa?",
+          "prompt_ru": "Что даёт относительное датирование?",
+          "options": [
+            "O peso dos fósseis",
+            "A ordem dos acontecimentos",
+            "A idade em anos de cada rocha"
+          ],
+          "answers": [
+            "A ordem dos acontecimentos"
+          ],
+          "explanation": "Os princípios permitem ordenar sem medir uma idade numérica.",
+          "explanation_ru": "Принципы дают порядок событий без возраста в годах.",
+          "term": "science.cn7-05-2"
+        }
+      ]
+    }
+  ]
+}

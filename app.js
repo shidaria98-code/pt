@@ -13,7 +13,7 @@ const SUBJECTS = [
   ["emr", "Educação Moral e Religiosa (opcional)"]
 ];
 const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS];
-const YEARS = ["5", "6"];
+const YEARS = ["5", "6", "7"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const $ = selector => document.querySelector(selector);
 const safe = value => String(value ?? "").replace(/[&<>"']/g, char =>
@@ -108,8 +108,8 @@ function lessonMenu(subject, title, summary = title) {
 function renderCatalog() {
   return `<a href="#anos">← Escolher outro ano</a>
     ${heading(`Disciplinas · ${yearLabel(year)}`)}
-    <p class="muted">O catálogo está a ser preparado.</p>
-    <div class="grid">${SUBJECTS.map(([id, name]) => {
+    ${year === "7" ? "" : '<p class="muted">O catálogo está a ser preparado.</p>'}
+    <div class="grid">${SUBJECTS.filter(([id]) => year !== "7" || LESSONS.some(entry => entry.year === year && entry.subject === id)).map(([id, name]) => {
       const lessons = LESSONS.filter(entry => entry.year === year && entry.subject === id);
       return `<article class="subject">
         <h2>${safe(name)}</h2>
@@ -281,6 +281,7 @@ function renderRoute(focus = true) {
       ${lessonMenu("hgp", "História e Geografia · 5.º ano")}
       ${lessonMenu("matematica", "Matemática · 5.º ano")}
       <a class="action" href="#disciplinas/6">Ciências Naturais · 6.º ano</a>
+      <a class="action" href="#disciplinas/7">Ciências Naturais · 7.º ano</a>
     </section>`;
   } else if (hash === "anos") {
     page.innerHTML = `${heading("Escolhe o teu ano")}

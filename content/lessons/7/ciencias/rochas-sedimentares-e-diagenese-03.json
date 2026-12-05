@@ -1,0 +1,65 @@
+{
+  "id": "CN7.01.03",
+  "title": "Rochas sedimentares e diagénese",
+  "theory": [
+    {
+      "title": "Rochas sedimentares e diagénese",
+      "blocks": [
+        "A sedimentogénese inclui produção, transporte e deposição de sedimentos. Na diagénese, a compactação aproxima os grãos e a cimentação pode ligá-los. Arenito e argilito são detríticos. Certos calcários resultam de precipitação química; outros têm origem biogénica. O carvão forma-se a partir de matéria vegetal acumulada e transformada. Compara numa amostra o tamanho dos grãos e a presença de restos visíveis."
+      ]
+    }
+  ],
+  "supportRu": "Седиментогенез включает образование, перенос и отложение осадков. При диагенезе осадок уплотняется, а цемент может связать зёрна. Песчаник и аргиллит относятся к обломочным породам. Одни известняки образуются при химическом осаждении, другие имеют биогенное происхождение. Уголь образуется из накопившихся и изменившихся растительных остатков.",
+  "terms": [
+    "science.cn7-03-1",
+    "science.cn7-03-2"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Verifica a tua compreensão.",
+      "prompt_ru": "Проверь понимание.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que rocha detrítica é formada sobretudo por grãos de areia?",
+          "prompt_ru": "Какая обломочная порода состоит главным образом из песчаных зёрен?",
+          "options": [
+            "Basalto",
+            "Arenito",
+            "Carvão"
+          ],
+          "answers": [
+            "Arenito"
+          ],
+          "explanation": "O arenito conserva grãos do tamanho da areia.",
+          "explanation_ru": "В песчанике сохраняются зёрна размером с песчинки.",
+          "term": "science.cn7-03-1"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que etapa pode unir os grãos já depositados?",
+          "prompt_ru": "Какой процесс может связать уже отложенные зёрна?",
+          "options": [
+            "Cimentação",
+            "Transporte fluvial",
+            "Erupção"
+          ],
+          "answers": [
+            "Cimentação"
+          ],
+          "explanation": "O cimento mineral preenche espaços e liga os grãos.",
+          "explanation_ru": "Минеральный цемент заполняет промежутки и связывает зёрна.",
+          "term": "science.cn7-03-2"
+        }
+      ]
+    }
+  ]
+}
