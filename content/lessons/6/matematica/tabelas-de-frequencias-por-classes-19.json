@@ -1,0 +1,74 @@
+{
+  "id": "MAT6.04.03",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Tabelas de frequências por classes",
+  "intro": "Oito alunos mediram estes tempos, em minutos: 7, 9, 10, 11, 12, 15, 16 e 18. Na tabela «Tempo até à escola (min)», [5, 10[ tem frequência absoluta 2, [10, 15[ tem 3 e [15, 20[ tem 3. Dividindo cada contagem por 8, obtemos as frequências relativas 25%, 37,5% e 37,5%. Para verificar a tabela, somamos as contagens e confirmamos que correspondem aos 8 registos. Os valores iguais ao limite entre duas classes contam na classe que começa nesse limite.",
+  "intro_ru": "Восемь учеников измерили время пути в минутах: 7, 9, 10, 11, 12, 15, 16 и 18. В таблице «Время пути до школы (мин)» в интервале [5, 10[ два результата, в [10, 15[ три, в [15, 20[ тоже три. Это абсолютные частоты. Чтобы получить относительные, делим каждое число на 8: получаем 25%, 37,5% и 37,5%. Для проверки складываем абсолютные частоты. Должно получиться 8.",
+  "vocabulary": [
+    {
+      "id": "frequencia-absoluta-classe",
+      "pt": "frequência absoluta de uma classe",
+      "ru": "абсолютная частота интервала",
+      "explanation_pt": "Número de observações com valores que pertencem à classe.",
+      "explanation_ru": "Число наблюдений, значения которых попали в интервал."
+    },
+    {
+      "id": "frequencia-relativa-classe",
+      "pt": "frequência relativa de uma classe",
+      "ru": "относительная частота интервала",
+      "explanation_pt": "Frequência absoluta da classe dividida pelo número total de observações. Pode ser expressa como percentagem.",
+      "explanation_ru": "Доля наблюдений в интервале. Чтобы её найти, делим число наблюдений в интервале на общее число наблюдений."
+    },
+    {
+      "id": "classe-dados",
+      "pt": "classe de dados",
+      "ru": "интервал группировки",
+      "explanation_pt": "Intervalo que reúne valores para facilitar a leitura dos dados.",
+      "explanation_ru": "Промежуток, в который объединяют значения, чтобы данные было легче читать."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a frequência absoluta de [10, 15[ nos oito registos?",
+      "prompt_ru": "Какова абсолютная частота интервала [10, 15[ для восьми результатов?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Contam-se 10, 11 e 12. O valor 15 entra na classe seguinte.",
+      "explanation_ru": "Считаем 10, 11 и 12. Значение 15 входит в следующий интервал."
+    },
+    {
+      "prompt": "Qual é a frequência relativa de [5, 10[?",
+      "prompt_ru": "Какова относительная частота интервала [5, 10[?",
+      "options": [
+        "20%",
+        "37,5%",
+        "25%"
+      ],
+      "answer": 2,
+      "explanation": "A classe contém 2 dos 8 registos: 2 ÷ 8 = 0,25 = 25%.",
+      "explanation_ru": "В интервале 2 результата из 8: 2 ÷ 8 = 0,25 = 25%."
+    },
+    {
+      "prompt": "Uma tabela com três classes tem contagens 2, 3 e 4. Sabes que só houve oito medições. O que podes concluir?",
+      "prompt_ru": "В таблице по трём интервалам указаны частоты 2, 3 и 4. Всего было восемь измерений. Что можно заключить?",
+      "options": [
+        "É preciso rever a contagem: a soma é 9.",
+        "A tabela está certa porque há três classes.",
+        "A última classe tem sempre de ter frequência zero."
+      ],
+      "answer": 0,
+      "explanation": "Com uma classe por medição, o total tem de ser 8. A soma 2 + 3 + 4 dá 9.",
+      "explanation_ru": "Каждое измерение учитываем один раз. Должно получиться 8, а 2 + 3 + 4 = 9.",
+      "options_ru": [
+        "Нужно проверить подсчёт: сумма равна 9.",
+        "Таблица верна, потому что интервалов три.",
+        "В последнем интервале частота всегда должна быть нулевой."
+      ]
+    }
+  ]
+}

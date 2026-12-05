@@ -1,0 +1,74 @@
+{
+  "id": "MAT6.04.02",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Dados contínuos em classes",
+  "intro": "Os tempos de um grupo foram 8, 10, 12,5, 14, 15 e 19 minutos. Podemos usar [5, 10[, [10, 15[ e [15, 20[. A classe [10, 15[ inclui 10 e todos os valores até 15, sem incluir 15. Assim, 15 pertence à classe seguinte. Cada classe tem amplitude 5 minutos: subtrai-se o limite inferior ao superior. As classes devem cobrir todas as medições, e cada valor fica numa única classe.",
+  "intro_ru": "Ученики добирались до школы за 8, 10, 12,5, 14, 15 и 19 минут. Разобьём результаты на интервалы [5, 10[, [10, 15[ и [15, 20[. Запись [10, 15[ включает 10 и все значения меньше 15 в этом промежутке. Значение 15 попадает в следующий интервал. Ширина каждого интервала — 5 минут. Все результаты должны попасть в интервалы, причём каждый результат только в один.",
+  "vocabulary": [
+    {
+      "id": "dados-continuos",
+      "pt": "dados quantitativos contínuos",
+      "ru": "непрерывные количественные данные",
+      "explanation_pt": "Valores de uma medição que podem assumir qualquer valor dentro de um intervalo, mesmo que sejam registados com arredondamento.",
+      "explanation_ru": "Результаты измерения, которые могут принимать любое значение внутри промежутка, даже если их записывают с округлением."
+    },
+    {
+      "id": "classe-dados",
+      "pt": "classe de dados",
+      "ru": "интервал группировки",
+      "explanation_pt": "Intervalo que reúne valores para facilitar a leitura dos dados.",
+      "explanation_ru": "Промежуток, в который объединяют значения, чтобы данные было легче читать."
+    },
+    {
+      "id": "amplitude-classe",
+      "pt": "amplitude de uma classe",
+      "ru": "ширина интервала",
+      "explanation_pt": "Diferença entre o limite superior e o limite inferior de uma classe.",
+      "explanation_ru": "Разность между верхней и нижней границами интервала."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A que classe pertence o tempo de 15 minutos?",
+      "prompt_ru": "В какой интервал попадает значение 15 минут?",
+      "options": [
+        "[5, 10[",
+        "[10, 15[",
+        "[15, 20["
+      ],
+      "answer": 2,
+      "explanation": "O limite inferior está incluído. O limite superior está excluído.",
+      "explanation_ru": "Левая граница включается, правая исключается."
+    },
+    {
+      "prompt": "Qual é a amplitude da classe [10, 15[?",
+      "prompt_ru": "Какова ширина интервала [10, 15[?",
+      "options": [
+        "5 minutos",
+        "10 minutos",
+        "15 minutos"
+      ],
+      "answer": 0,
+      "explanation": "A amplitude é 15 − 10 = 5 minutos.",
+      "explanation_ru": "Ширина равна 15 − 10 = 5 минутам.",
+      "options_ru": [
+        "5 минут",
+        "10 минут",
+        "15 минут"
+      ]
+    },
+    {
+      "prompt": "O grupo registou também 20 minutos. Que classe mantém a mesma amplitude e inclui esse valor?",
+      "prompt_ru": "В группе также записали 20 минут. Какой следующий интервал сохранит ширину и включит это значение?",
+      "options": [
+        "[19, 24[",
+        "[20, 25[",
+        "[20, 24["
+      ],
+      "answer": 1,
+      "explanation": "[20, 25[ começa onde a classe anterior termina e tem amplitude de 5 minutos.",
+      "explanation_ru": "[20, 25[ начинается там, где заканчивается предыдущий интервал. Его ширина — 5 минут."
+    }
+  ]
+}
