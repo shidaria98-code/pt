@@ -1,0 +1,137 @@
+{
+  "id": "CN5.05.02",
+  "title": "Ovíparos, ovovivíparos e vivíparos",
+  "theory": [
+    {
+      "title": "Ovíparos: ovos postos no exterior",
+      "blocks": [
+        "Uma galinha põe ovos. Num ovo fecundado e em condições adequadas, o embrião pode desenvolver-se fora do corpo da mãe, usando reservas do ovo. A galinha é ovípara."
+      ]
+    },
+    {
+      "title": "Ovovivíparos: ovos retidos no organismo",
+      "blocks": [
+        "Na classificação escolar, os ovovivíparos são animais cujos embriões se desenvolvem a partir de ovos retidos no corpo da mãe. Alimentam-se principalmente das reservas do ovo e as crias são libertadas vivas. O galhudo, um tubarão, é um exemplo."
+      ]
+    },
+    {
+      "title": "Vivíparos: desenvolvimento no corpo materno",
+      "blocks": [
+        "Num coelho, o embrião desenvolve-se no corpo materno. Recebe nutrientes da mãe através da placenta e nasce vivo. Muitos mamíferos, como o coelho, são vivíparos."
+      ]
+    },
+    {
+      "title": "Duas perguntas para comparar",
+      "blocks": [
+        "Em que local se desenvolve o embrião? De onde vêm os nutrientes? O galhudo e o coelho libertam crias vivas, mas a sua fonte principal de nutrientes durante o desenvolvimento é diferente."
+      ]
+    }
+  ],
+  "terms": [
+    "science.oviparo",
+    "science.ovoviviparo",
+    "science.viviparo",
+    "science.embriao",
+    "science.placenta"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Como se classifica a galinha?",
+          "options": [
+            "Vivípara",
+            "Ovípara",
+            "Ovovivípara"
+          ],
+          "answers": [
+            "Ovípara"
+          ],
+          "explanation": "A galinha põe ovos e o desenvolvimento prossegue no exterior.",
+          "term": "science.oviparo"
+        },
+        {
+          "id": "p2",
+          "prompt": "Onde se desenvolve o embrião do coelho?",
+          "options": [
+            "No corpo materno",
+            "Num ovo posto fora do corpo",
+            "No solo"
+          ],
+          "answers": [
+            "No corpo materno"
+          ],
+          "explanation": "O embrião desenvolve-se dentro do corpo materno.",
+          "term": "science.embriao"
+        },
+        {
+          "id": "p3",
+          "prompt": "No galhudo, de onde vêm principalmente os nutrientes do embrião?",
+          "options": [
+            "De alimentos que captura",
+            "De uma placenta como a do coelho",
+            "Das reservas do ovo"
+          ],
+          "answers": [
+            "Das reservas do ovo"
+          ],
+          "explanation": "O embrião utiliza sobretudo as reservas do ovo.",
+          "term": "science.ovoviviparo"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que estrutura participa nas trocas de nutrientes entre mãe e embrião no coelho?",
+          "options": [
+            "Placenta",
+            "Casca do ovo",
+            "Barbatana"
+          ],
+          "answers": [
+            "Placenta"
+          ],
+          "explanation": "A placenta permite trocas entre a circulação materna e a do embrião.",
+          "term": "science.placenta"
+        },
+        {
+          "id": "p2",
+          "prompt": "Qual é a melhor pergunta para distinguir os exemplos do galhudo e do coelho?",
+          "options": [
+            "Têm os dois o mesmo tamanho?",
+            "De onde vêm os nutrientes enquanto o embrião se desenvolve?",
+            "Têm a mesma cor?"
+          ],
+          "answers": [
+            "De onde vêm os nutrientes enquanto o embrião se desenvolve?"
+          ],
+          "explanation": "Ambos libertam crias vivas, mas a fonte de nutrientes é diferente."
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual é a classificação esperada para um animal que põe ovos e cujo embrião continua a desenvolver-se fora do corpo da mãe?",
+          "options": [
+            "Vivíparo",
+            "Ovovivíparo",
+            "Ovíparo"
+          ],
+          "answers": [
+            "Ovíparo"
+          ],
+          "explanation": "O local de desenvolvimento após a postura permite reconhecer o exemplo ovíparo.",
+          "term": "science.oviparo"
+        }
+      ]
+    }
+  ],
+  "supportRu": "Чтобы различить группы, спроси: где развивается зародыш и откуда он получает питание? То, что детёныш рождается живым, само по себе не даёт полного ответа."
+}

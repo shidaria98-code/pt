@@ -1,0 +1,129 @@
+{
+  "id": "CN5.05.03",
+  "title": "Metamorfose completa e incompleta",
+  "theory": [
+    {
+      "title": "Metamorfose completa: a borboleta",
+      "blocks": [
+        "Do ovo sai uma lagarta, que é a larva. A larva alimenta-se e cresce. Segue-se a fase de pupa, também chamada crisálida nas borboletas. Durante esta fase ocorrem transformações. Da pupa sai a borboleta adulta."
+      ]
+    },
+    {
+      "title": "Metamorfose incompleta: o gafanhoto",
+      "blocks": [
+        "Do ovo sai uma ninfa, que já se parece com o adulto. A ninfa cresce através de mudas e vai adquirindo as características do adulto. Neste ciclo não há fase de pupa."
+      ]
+    },
+    {
+      "title": "Compara as duas sequências",
+      "blocks": [
+        "- Borboleta: ovo → larva → pupa → adulto.\n- Gafanhoto: ovo → ninfa → adulto.",
+        "Num registo de observação, anota a data e a fase observada. Se vires apenas o ovo e o adulto, não podes concluir que as fases intermédias não existiram."
+      ]
+    }
+  ],
+  "terms": [
+    "science.metamorfose",
+    "science.larva",
+    "science.pupa",
+    "science.ninfa"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que fase vem depois da larva no ciclo da borboleta?",
+          "options": [
+            "Adulto imediatamente",
+            "Ovo",
+            "Pupa"
+          ],
+          "answers": [
+            "Pupa"
+          ],
+          "explanation": "Na metamorfose completa, entre a larva e o adulto existe uma pupa.",
+          "term": "science.pupa"
+        },
+        {
+          "id": "p2",
+          "prompt": "Como se chama a fase jovem do gafanhoto?",
+          "options": [
+            "Ninfa",
+            "Pupa",
+            "Crisálida"
+          ],
+          "answers": [
+            "Ninfa"
+          ],
+          "explanation": "A ninfa assemelha-se ao adulto e cresce através de mudas.",
+          "term": "science.ninfa"
+        },
+        {
+          "id": "p3",
+          "prompt": "Que sequência corresponde à metamorfose completa?",
+          "options": [
+            "Ovo → ninfa → adulto",
+            "Ovo → larva → pupa → adulto",
+            "Ovo → adulto → pupa"
+          ],
+          "answers": [
+            "Ovo → larva → pupa → adulto"
+          ],
+          "explanation": "Na metamorfose completa há uma larva e uma pupa antes do adulto."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a diferença visível entre os ciclos apresentados?",
+          "options": [
+            "O gafanhoto não começa num ovo.",
+            "A borboleta não tem fase jovem.",
+            "A borboleta passa por uma fase de pupa e o gafanhoto não."
+          ],
+          "answers": [
+            "A borboleta passa por uma fase de pupa e o gafanhoto não."
+          ],
+          "explanation": "A presença de pupa distingue a sequência completa da sequência incompleta."
+        },
+        {
+          "id": "p2",
+          "prompt": "Se só observaste o ovo e o adulto, que registo é mais rigoroso?",
+          "options": [
+            "Registar essas fases e indicar que não observaste as intermédias.",
+            "Afirmar que não houve fases intermédias.",
+            "Inventar o dia de cada mudança."
+          ],
+          "answers": [
+            "Registar essas fases e indicar que não observaste as intermédias."
+          ],
+          "explanation": "O registo deve separar o que foi observado do que não se sabe."
+        },
+        {
+          "id": "p3",
+          "prompt": "A lagarta corresponde a que fase?",
+          "options": [
+            "Pupa",
+            "Larva",
+            "Adulto"
+          ],
+          "answers": [
+            "Larva"
+          ],
+          "explanation": "A lagarta é a larva da borboleta.",
+          "term": "science.larva"
+        }
+      ]
+    }
+  ],
+  "supportRu": "При полном превращении у насекомого есть стадии яйца, личинки, куколки и взрослой особи. При неполном превращении куколки нет: из яйца выходит нимфа, которая постепенно взрослеет."
+}

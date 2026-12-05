@@ -1,0 +1,132 @@
+{
+  "id": "CN5.05.01",
+  "title": "Como se reproduzem os animais?",
+  "theory": [
+    {
+      "title": "Duas formas de reprodução",
+      "blocks": [
+        "Na reprodução sexuada, duas células reprodutoras, chamadas gâmetas, unem-se na fecundação. Os descendentes podem apresentar combinações diferentes de características hereditárias. Na reprodução assexuada não ocorre união de gâmetas. Por exemplo, numa hidra, um pequeno broto pode crescer no corpo do progenitor e separar-se, formando um novo indivíduo."
+      ]
+    },
+    {
+      "title": "O papel do cortejo",
+      "blocks": [
+        "Em algumas aves, os cantos ou as exibições ajudam a atrair um parceiro. Estes comportamentos de cortejo podem facilitar o acasalamento. Se houver descendentes, estes recebem informação hereditária. O cortejo facilita o encontro: a informação hereditária é transmitida através das células reprodutoras."
+      ]
+    },
+    {
+      "title": "Da diferença entre indivíduos à mudança das populações",
+      "blocks": [
+        "A diversidade de características hereditárias é importante para a evolução. Numa população, algumas diferenças podem influenciar a sobrevivência e a reprodução em determinado ambiente. Ao longo de muitas gerações, certas características podem tornar-se mais frequentes."
+      ]
+    }
+  ],
+  "terms": [
+    "science.reproducao-sexuada",
+    "science.reproducao-assexuada",
+    "science.gameta",
+    "science.cortejo",
+    "science.caracteristica-hereditaria",
+    "science.fecundacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que acontecimento distingue a reprodução sexuada?",
+          "options": [
+            "União de gâmetas",
+            "Crescimento de um broto",
+            "Mudança de abrigo"
+          ],
+          "answers": [
+            "União de gâmetas"
+          ],
+          "explanation": "A união de gâmetas é a fecundação.",
+          "term": "science.reproducao-sexuada"
+        },
+        {
+          "id": "p2",
+          "prompt": "Um broto de hidra cresce e separa-se sem união de gâmetas. Que tipo de reprodução ocorreu?",
+          "options": [
+            "Sexuada",
+            "Assexuada",
+            "Metamorfose"
+          ],
+          "answers": [
+            "Assexuada"
+          ],
+          "explanation": "Na reprodução assexuada pode formar-se outro indivíduo sem união de gâmetas.",
+          "term": "science.reproducao-assexuada"
+        },
+        {
+          "id": "p3",
+          "prompt": "Qual pode ser a função do canto de cortejo de uma ave?",
+          "options": [
+            "Transformar a ave num adulto",
+            "Transmitir diretamente informação hereditária",
+            "Atrair um parceiro"
+          ],
+          "answers": [
+            "Atrair um parceiro"
+          ],
+          "explanation": "O canto pode ajudar na aproximação entre parceiros.",
+          "term": "science.cortejo"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual destas diferenças pode contribuir para a evolução de uma população?",
+          "options": [
+            "Uma diferença hereditária que afeta a sobrevivência e a reprodução",
+            "Uma mudança momentânea de posição",
+            "O nome escolhido para um animal"
+          ],
+          "answers": [
+            "Uma diferença hereditária que afeta a sobrevivência e a reprodução"
+          ],
+          "explanation": "A evolução envolve mudanças nas características hereditárias das populações ao longo das gerações.",
+          "term": "science.caracteristica-hereditaria"
+        },
+        {
+          "id": "p2",
+          "prompt": "Como se chamam as células que se unem na fecundação?",
+          "options": [
+            "Pupas",
+            "Gâmetas",
+            "Barbatanas"
+          ],
+          "answers": [
+            "Gâmetas"
+          ],
+          "explanation": "Os gâmetas são células reprodutoras.",
+          "term": "science.gameta"
+        },
+        {
+          "id": "p3",
+          "prompt": "Em que escala se observa a mudança evolutiva descrita?",
+          "options": [
+            "Num único canto",
+            "Durante uma refeição",
+            "Ao longo de gerações"
+          ],
+          "answers": [
+            "Ao longo de gerações"
+          ],
+          "explanation": "A frequência de características hereditárias pode mudar ao longo de gerações."
+        }
+      ]
+    }
+  ],
+  "supportRu": "При половом размножении сливаются половые клетки. При бесполом новый организм может развиться из части тела одного родителя. Брачное поведение помогает животным найти партнёра."
+}

@@ -2721,3 +2721,154 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.05.01",
+    "slug": "reproducao-dos-animais-13",
+    "title": "Como se reproduzem os animais?",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Distinguir reprodução sexuada e assexuada e compreender o papel do acasalamento"
+    }
+  },
+  {
+    "id": "CN5.05.02",
+    "slug": "oviparos-ovoviviparos-e-viviparos-14",
+    "title": "Ovíparos, ovovivíparos e vivíparos",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Comparar o local de desenvolvimento do embrião e a origem do alimento"
+    }
+  },
+  {
+    "id": "CN5.05.03",
+    "slug": "metamorfose-completa-e-incompleta-15",
+    "title": "Metamorfose completa e incompleta",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=14",
+      "target": "Interpretar sequências de desenvolvimento de insetos com e sem fase de pupa"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.reproducao-sexuada": {
+    "pt": "Reprodução sexuada",
+    "ru": "Половое размножение",
+    "explanation_pt": "Reprodução que envolve a união de gâmetas.",
+    "explanation_ru": "Размножение, при котором сливаются половые клетки."
+  },
+  "science.reproducao-assexuada": {
+    "pt": "Reprodução assexuada",
+    "ru": "Бесполое размножение",
+    "explanation_pt": "Reprodução em que um novo indivíduo surge sem união de gâmetas.",
+    "explanation_ru": "Образование нового организма без слияния половых клеток."
+  },
+  "science.gameta": {
+    "pt": "Gâmeta",
+    "ru": "Половая клетка",
+    "explanation_pt": "Célula reprodutora que pode unir-se a outra na fecundação.",
+    "explanation_ru": "Клетка, которая может слиться с другой половой клеткой при оплодотворении."
+  },
+  "science.cortejo": {
+    "pt": "Cortejo",
+    "ru": "Брачное поведение",
+    "explanation_pt": "Comportamentos que podem facilitar a aproximação de potenciais parceiros.",
+    "explanation_ru": "Действия, которые могут помочь животным привлечь партнёра."
+  },
+  "science.caracteristica-hereditaria": {
+    "pt": "Característica hereditária",
+    "ru": "Наследственный признак",
+    "explanation_pt": "Característica cuja transmissão entre gerações depende da informação hereditária.",
+    "explanation_ru": "Признак, который может передаваться потомкам с наследственной информацией."
+  },
+  "science.oviparo": {
+    "pt": "Ovíparo",
+    "ru": "Яйцекладущее животное",
+    "explanation_pt": "Animal que põe ovos nos quais o desenvolvimento pode prosseguir fora do corpo materno.",
+    "explanation_ru": "Животное, которое откладывает яйца, и зародыш продолжает развиваться вне тела матери."
+  },
+  "science.ovoviviparo": {
+    "pt": "Ovovivíparo",
+    "ru": "Яйцеживородящее животное",
+    "explanation_pt": "Animal cujos embriões se desenvolvem em ovos retidos no corpo materno e usam sobretudo as reservas do ovo.",
+    "explanation_ru": "Животное, у которого яйца остаются в теле матери, а зародыш питается в основном запасами яйца."
+  },
+  "science.viviparo": {
+    "pt": "Vivíparo",
+    "ru": "Живородящее животное",
+    "explanation_pt": "Animal cujas crias se desenvolvem dentro do organismo materno e nascem vivas. No exemplo dos mamíferos placentários, recebem nutrientes através da placenta.",
+    "explanation_ru": "Животное, у которого детёныши развиваются внутри тела матери и рождаются живыми. У плацентарных млекопитающих зародыш получает питание через плаценту."
+  },
+  "science.embriao": {
+    "pt": "Embrião",
+    "ru": "Зародыш",
+    "explanation_pt": "Organismo nas primeiras fases do desenvolvimento.",
+    "explanation_ru": "Организм на ранних стадиях развития."
+  },
+  "science.metamorfose": {
+    "pt": "Metamorfose",
+    "ru": "Метаморфоз",
+    "explanation_pt": "Conjunto de transformações do corpo durante o desenvolvimento de alguns animais.",
+    "explanation_ru": "Изменения строения тела при развитии некоторых животных."
+  },
+  "science.larva": {
+    "pt": "Larva",
+    "ru": "Личинка",
+    "explanation_pt": "Fase jovem que, na metamorfose completa, vem antes da pupa.",
+    "explanation_ru": "Молодая стадия развития. При полном превращении она предшествует куколке."
+  },
+  "science.pupa": {
+    "pt": "Pupa",
+    "ru": "Куколка",
+    "explanation_pt": "Fase entre a larva e o adulto na metamorfose completa dos insetos.",
+    "explanation_ru": "Стадия между личинкой и взрослым насекомым при полном превращении."
+  },
+  "science.ninfa": {
+    "pt": "Ninfa",
+    "ru": "Нимфа",
+    "explanation_pt": "Fase jovem de certos insetos que se assemelha ao adulto e cresce através de mudas.",
+    "explanation_ru": "Молодая стадия некоторых насекомых. Нимфа похожа на взрослую особь и растёт, линяя."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.05.01": {
+    "title": "Como se reproduzem os animais?",
+    "url": "#aula/5/ciencias/reproducao-dos-animais-13",
+    "terms": [
+      "science.reproducao-sexuada",
+      "science.reproducao-assexuada",
+      "science.gameta",
+      "science.cortejo",
+      "science.caracteristica-hereditaria",
+      "science.fecundacao"
+    ]
+  },
+  "CN5.05.02": {
+    "title": "Ovíparos, ovovivíparos e vivíparos",
+    "url": "#aula/5/ciencias/oviparos-ovoviviparos-e-viviparos-14",
+    "terms": [
+      "science.oviparo",
+      "science.ovoviviparo",
+      "science.viviparo",
+      "science.embriao",
+      "science.placenta"
+    ]
+  },
+  "CN5.05.03": {
+    "title": "Metamorfose completa e incompleta",
+    "url": "#aula/5/ciencias/metamorfose-completa-e-incompleta-15",
+    "terms": [
+      "science.metamorfose",
+      "science.larva",
+      "science.pupa",
+      "science.ninfa"
+    ]
+  }
+});
