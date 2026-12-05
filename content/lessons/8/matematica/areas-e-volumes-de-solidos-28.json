@@ -1,0 +1,60 @@
+{
+  "id": "MAT8.05.06",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Áreas e volumes de pirâmides, cones e sólidos compostos",
+  "intro": "Com a mesma base e altura, a pirâmide tem um terço do volume do prisma. O cone tem um terço do volume do cilindro correspondente: V = A da base × h ÷ 3. Para sólidos compostos, soma os volumes sem sobreposição ou subtrai o que foi retirado. Na área exterior, conta apenas faces expostas. Um cilindro fechado de raio 3 cm e altura 5 cm tem área 48π cm² e volume 45π cm³. Se colares um cone com a mesma base por cima, as duas faces em contacto deixam de ser exteriores.",
+  "intro_ru": "При одинаковых основании и высоте объём пирамиды составляет треть объёма призмы, а объём конуса — треть объёма цилиндра: V = площадь основания × высота ÷ 3. Для составного тела сложи объёмы неперекрывающихся частей или вычти удалённую часть. При вычислении внешней площади учитывай только открытые поверхности. У закрытого цилиндра радиуса 3 см и высоты 5 см площадь равна 48π см², объём — 45π см³. Если сверху прикрепить конус с тем же основанием, две соприкасающиеся поверхности больше не входят во внешнюю площадь.",
+  "vocabulary": [
+    {
+      "id": "mat8-areas-e-volumes-de-solidos-28-termo",
+      "pt": "Volume da pirâmide",
+      "ru": "объём пирамиды",
+      "explanation_pt": "Um terço do produto da área da base pela altura perpendicular.",
+      "explanation_ru": "Одна треть произведения площади основания на высоту, перпендикулярную основанию."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o volume de uma pirâmide com base de área 24 cm² e altura 9 cm?",
+      "prompt_ru": "Чему равен объём пирамиды с площадью основания 24 см² и высотой 9 см?",
+      "options": [
+        "72 cm³",
+        "216 cm³",
+        "33 cm³"
+      ],
+      "answer": 0,
+      "explanation": "24 × 9 ÷ 3 = 72 cm³.",
+      "explanation_ru": "24 × 9 ÷ 3 = 72 см³."
+    },
+    {
+      "prompt": "De um cilindro de volume 60 cm³ retira-se um cone com a mesma base e altura. Quanto volume resta?",
+      "prompt_ru": "Из цилиндра объёмом 60 см³ удалили конус с тем же основанием и высотой. Какой объём остался?",
+      "options": [
+        "20 cm³",
+        "40 cm³",
+        "60 cm³"
+      ],
+      "answer": 1,
+      "explanation": "O cone mede 20 cm³; restam 60 − 20 = 40 cm³.",
+      "explanation_ru": "Объём конуса 20 см³. Остаётся 60 − 20 = 40 см³."
+    },
+    {
+      "prompt": "Um cone e um cilindro são unidos por bases iguais. Que parte se exclui da área exterior?",
+      "prompt_ru": "Конус и цилиндр соединены равными основаниями. Что исключается из внешней площади?",
+      "options": [
+        "Só a base inferior do cilindro",
+        "As duas superfícies laterais",
+        "As duas faces em contacto"
+      ],
+      "answer": 2,
+      "explanation": "As bases coladas ficam no interior do sólido composto.",
+      "explanation_ru": "Соединённые основания оказываются внутри составного тела.",
+      "options_ru": [
+        "Только нижнее основание цилиндра",
+        "Обе боковые поверхности",
+        "Обе соприкасающиеся поверхности"
+      ]
+    }
+  ]
+}

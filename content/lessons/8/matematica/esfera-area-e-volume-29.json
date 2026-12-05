@@ -1,0 +1,55 @@
+{
+  "id": "MAT8.05.07",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Esfera: área, volume e composição",
+  "intro": "A área da superfície de uma esfera é 4πr² e o seu volume é 4πr³/3. Uma semiesfera tem metade do volume e metade da área curva, mas, se estiver fechada, tem também a base circular: A = 2πr² + πr². Numa cápsula modelada por um cilindro e duas semiesferas do mesmo raio, as tampas circulares ficam no interior. A área exterior é a área lateral do cilindro mais a área da esfera; o volume é a soma do volume do cilindro com o da esfera.",
+  "intro_ru": "Площадь сферы равна 4πr², объём шара — 4πr³/3. У полушара вдвое меньше объём и площадь кривой поверхности. Если учитывать плоское основание, полная площадь равна 2πr² + πr². У капсулы из цилиндра и двух полушаров одного радиуса круглые поверхности соединения находятся внутри. Внешняя площадь равна боковой площади цилиндра плюс площадь сферы, а объём — сумме объёмов цилиндра и шара.",
+  "vocabulary": [
+    {
+      "id": "mat8-esfera-area-e-volume-29-termo",
+      "pt": "Esfera",
+      "ru": "сфера и шар",
+      "explanation_pt": "Sólido limitado pelos pontos à mesma distância do seu centro; essa distância é o raio.",
+      "explanation_ru": "Шар ограничен сферой, все точки которой находятся на одном расстоянии от центра. Это расстояние — радиус."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale a área da superfície de uma esfera com r = 3 cm?",
+      "prompt_ru": "Чему равна площадь сферы с r = 3 см?",
+      "options": [
+        "12π cm²",
+        "36π cm²",
+        "108π cm²"
+      ],
+      "answer": 1,
+      "explanation": "4π × 3² = 36π cm².",
+      "explanation_ru": "4π × 3² = 36π см²."
+    },
+    {
+      "prompt": "Qual é o volume de uma semiesfera com r = 3 cm?",
+      "prompt_ru": "Чему равен объём полушара с r = 3 см?",
+      "options": [
+        "18π cm³",
+        "36π cm³",
+        "9π cm³"
+      ],
+      "answer": 0,
+      "explanation": "Metade de 4π × 27 ÷ 3 é 18π cm³.",
+      "explanation_ru": "Половина от 4π × 27 ÷ 3 равна 18π см³."
+    },
+    {
+      "prompt": "Uma cápsula tem r = 3 cm e o cilindro central mede 5 cm de altura. Qual é o volume total?",
+      "prompt_ru": "Радиус капсулы — 3 см, высота центрального цилиндра — 5 см. Каков общий объём?",
+      "options": [
+        "45π cm³",
+        "63π cm³",
+        "81π cm³"
+      ],
+      "answer": 2,
+      "explanation": "O cilindro tem 45π cm³ e as duas semiesferas juntas têm 36π cm³.",
+      "explanation_ru": "Объём цилиндра 45π см³, двух полушаров вместе — 36π см³."
+    }
+  ]
+}

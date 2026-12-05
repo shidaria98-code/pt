@@ -1,0 +1,103 @@
+{
+  "id": "MAT8.05.04",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Frisos e reflexão deslizante",
+  "intro": "Um friso repete um motivo ao longo de uma faixa. Todos os frisos têm simetria de translação ao longo dessa direção. Alguns têm também reflexão, rotação de 180° ou reflexão deslizante. Imagina pegadas: refletir uma pegada no eixo da faixa muda o lado, e deslocá-la ao longo do eixo coloca-a na posição seguinte. Testa cada transformação sobre o friso completo, porque uma simetria de um motivo isolado pode não ser uma simetria do padrão.",
+  "intro_ru": "Фриз повторяет мотив вдоль полосы. У любого фриза есть симметрия переноса вдоль неё. У некоторых также есть зеркальная симметрия, полуповорот на 180° или скользящее отражение. Представь следы ног: отражение относительно оси полосы меняет сторону, а перенос вдоль оси ставит след на следующую позицию. Проверяй преобразование на всём фризе: симметрия отдельного мотива может не быть симметрией узора.",
+  "figure": {
+    "image": "assets/math/mat8-frisos-simetrias-e-reflexao-deslizante-26.svg",
+    "alt": "Friso de setas em que as posições alternam acima e abaixo do eixo. As setas de cima e de baixo apontam em direções verticais opostas.",
+    "alt_ru": "Фриз из стрелок, которые чередуются над осью и под ней. Вертикальные направления стрелок сверху и снизу противоположны."
+  },
+  "vocabulary": [
+    {
+      "id": "mat8-frisos-simetrias-e-reflexao-deslizante-26-termo",
+      "pt": "Reflexão deslizante",
+      "ru": "скользящее отражение",
+      "explanation_pt": "Composição de uma reflexão numa reta com uma translação paralela a essa reta.",
+      "explanation_ru": "Сочетание отражения относительно прямой и переноса вдоль неё."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Que transformação é comum a todos os frisos?",
+      "prompt_ru": "Какое преобразование есть у всех фризов?",
+      "options": [
+        "Rotação de 90°",
+        "Translação ao longo da faixa",
+        "Reflexão numa reta vertical"
+      ],
+      "answer": 1,
+      "explanation": "O motivo repete-se por deslocamentos regulares ao longo da faixa.",
+      "explanation_ru": "Мотив повторяется через равные сдвиги вдоль полосы.",
+      "options_ru": [
+        "Поворот на 90°",
+        "Перенос вдоль полосы",
+        "Отражение относительно вертикальной прямой"
+      ]
+    },
+    {
+      "prompt": "Numa reflexão deslizante, para onde aponta o vetor de translação?",
+      "prompt_ru": "Как направлен вектор переноса при скользящем отражении?",
+      "options": [
+        "Paralelo ao eixo de reflexão",
+        "Perpendicular ao eixo de reflexão",
+        "Sempre para baixo"
+      ],
+      "answer": 0,
+      "explanation": "O deslizamento é feito paralelamente ao eixo.",
+      "explanation_ru": "Сдвиг выполняется параллельно оси отражения.",
+      "options_ru": [
+        "Параллельно оси отражения",
+        "Перпендикулярно оси отражения",
+        "Всегда вниз"
+      ]
+    },
+    {
+      "prompt": "Um motivo isolado tem reflexão. Isso garante que todo o friso tem essa simetria?",
+      "prompt_ru": "Если отдельный мотив зеркально симметричен, гарантирует ли это такую же симметрию всего фриза?",
+      "options": [
+        "Sim, sempre.",
+        "Sim, se o friso tiver quatro motivos.",
+        "Não; é preciso verificar o padrão inteiro."
+      ],
+      "answer": 2,
+      "explanation": "As posições e orientações de todos os motivos também têm de coincidir após a transformação.",
+      "explanation_ru": "После преобразования должны совпасть положения и ориентация всех мотивов.",
+      "options_ru": [
+        "Да, всегда.",
+        "Да, если на фризе четыре мотива.",
+        "Нет, нужно проверить весь узор."
+      ]
+    }
+  ],
+  "practice": {
+    "title": "Desenha e verifica dois frisos",
+    "title_ru": "Нарисуй и проверь два фриза",
+    "steps": [
+      {
+        "pt": "Num papel quadriculado desenha uma seta a uma unidade acima do eixo horizontal. Repete-a por translação de quatro quadrículas. Noutro friso, intercala a imagem refletida duas quadrículas à direita e repete o par de quatro em quatro.",
+        "ru": "На клетчатой бумаге нарисуй стрелку на клетку выше горизонтальной оси. Повторяй её переносом на четыре клетки. Для второго фриза вставь её зеркальный образ на две клетки правее, а затем повторяй пары через четыре клетки."
+      },
+      {
+        "pt": "Testa com papel vegetal a translação e a reflexão deslizante de cada padrão.",
+        "ru": "С калькой проверь перенос и скользящее отражение каждого узора."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Deslizamento no segundo friso (quadrículas)",
+        "label_ru": "Сдвиг во втором фризе (клетки)",
+        "value": 2
+      },
+      {
+        "label": "Período da translação (quadrículas)",
+        "label_ru": "Период переноса (клетки)",
+        "value": 4
+      }
+    ],
+    "answer": "No segundo friso, reflexão e deslocamento de 2 quadrículas trocam as setas de cima pelas de baixo. Duas aplicações dão uma translação de 4.",
+    "answer_ru": "Во втором фризе отражение и сдвиг на 2 клетки меняют верхние и нижние стрелки местами. Два применения дают перенос на 4 клетки."
+  }
+}

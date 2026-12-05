@@ -1,0 +1,84 @@
+{
+  "id": "MAT8.05.01",
+  "year": 8,
+  "subject": "matematica",
+  "title": "Teorema de Pitágoras: demonstração e aplicações",
+  "intro": "Num triângulo retângulo de catetos a e b e hipotenusa c, a² + b² = c². Para justificar, dispõe quatro cópias do triângulo num quadrado de lado a + b. Os lados interiores têm comprimento c; os ângulos internos centrais são retos porque os dois ângulos agudos do triângulo somam 90°. A área total é (a + b)² e também 4 × ab/2 + c². Igualando e retirando 2ab, obténs a² + b² = c². Para verificar se três comprimentos formam um triângulo retângulo, compara o quadrado do maior com a soma dos outros dois quadrados.",
+  "intro_ru": "В прямоугольном треугольнике с катетами a и b и гипотенузой c выполняется a² + b² = c². Чтобы это показать, уложи четыре равных треугольника в квадрат со стороной a + b. Внутри получится квадрат со стороной c: два острых угла треугольника дают 90°, поэтому углы внутренней фигуры прямые. Общая площадь равна одновременно (a + b)² и 4 × ab/2 + c². Приравняй выражения и вычти 2ab. Чтобы проверить, образуют ли три длины прямоугольный треугольник, сравни квадрат самой длинной стороны с суммой квадратов двух других.",
+  "figure": {
+    "image": "assets/math/mat8-teorema-de-pitagoras-23.svg",
+    "alt": "Quatro triângulos de catetos 3 e 4 num quadrado de lado 7. O quadrado central tem lado 5.",
+    "alt_ru": "Четыре треугольника с катетами 3 и 4 в квадрате со стороной 7. Сторона внутреннего квадрата равна 5."
+  },
+  "vocabulary": [
+    {
+      "id": "mat8-teorema-de-pitagoras-23-termo",
+      "pt": "Hipotenusa",
+      "ru": "гипотенуза",
+      "explanation_pt": "Lado oposto ao ângulo reto num triângulo retângulo.",
+      "explanation_ru": "Сторона прямоугольного треугольника напротив прямого угла."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quais são os lados de um triângulo retângulo?",
+      "prompt_ru": "Какие длины образуют прямоугольный треугольник?",
+      "options": [
+        "6, 8 e 10",
+        "6, 8 e 11",
+        "6, 9 e 10"
+      ],
+      "answer": 0,
+      "explanation": "6² + 8² = 36 + 64 = 100 = 10².",
+      "explanation_ru": "6² + 8² = 36 + 64 = 100 = 10²."
+    },
+    {
+      "prompt": "Uma escada mede 13 m e o pé fica a 5 m de uma parede vertical. A que altura chega?",
+      "prompt_ru": "Лестница длиной 13 м стоит основанием в 5 м от вертикальной стены. На какую высоту она поднимается?",
+      "options": [
+        "8 m",
+        "12 m",
+        "18 m"
+      ],
+      "answer": 1,
+      "explanation": "A altura é √(13² − 5²) = 12 m.",
+      "explanation_ru": "Высота равна √(13² − 5²) = 12 м."
+    },
+    {
+      "prompt": "Qual é a área total dos quatro triângulos da demonstração?",
+      "prompt_ru": "Чему равна суммарная площадь четырёх треугольников в доказательстве?",
+      "options": [
+        "ab",
+        "4ab",
+        "2ab"
+      ],
+      "answer": 2,
+      "explanation": "Cada triângulo tem área ab/2. Multiplica por quatro.",
+      "explanation_ru": "Площадь каждого треугольника ab/2. Умножаем на четыре."
+    }
+  ],
+  "practice": {
+    "title": "Reproduz a demonstração",
+    "title_ru": "Воспроизведи доказательство",
+    "steps": [
+      {
+        "pt": "Recorta quatro triângulos retângulos de catetos 3 cm e 4 cm. Dispõe-os nos cantos de um quadrado de lado 7 cm, como no esquema. Calcula a área que sobra no centro e confirma o lado do quadrado interior.",
+        "ru": "Вырежи четыре прямоугольных треугольника с катетами 3 и 4 см. Разложи их по углам квадрата со стороной 7 см, как на схеме. Найди площадь оставшегося квадрата и проверь его сторону."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Área interior (cm²)",
+        "label_ru": "Внутренняя площадь (см²)",
+        "value": 25
+      },
+      {
+        "label": "Lado interior (cm)",
+        "label_ru": "Внутренняя сторона (см)",
+        "value": 5
+      }
+    ],
+    "answer": "49 − 4 × 6 = 25 cm²; √25 = 5 cm.",
+    "answer_ru": "49 − 4 × 6 = 25 см²; √25 = 5 см."
+  }
+}
