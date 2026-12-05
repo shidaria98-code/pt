@@ -60,8 +60,7 @@ function renderHgpTopic() {
   const progress = load("pt-hgp-progress", {});
   return `<a href="${catalogLink("5")}">← Disciplinas · 5.º ano</a>
     ${heading(HGP_TOPIC)}
-    <p class="muted">Aulas disponíveis neste piloto.</p>
-    <ul class="word-grid">${HGP_LESSONS.map(entry => {
+    <ul class="word-grid">${HGP5_CATALOG.filter(entry => entry.topic === HGP_TOPIC).map(entry => {
       const completed = Object.keys(progress[entry.id] ?? {}).length;
       return `<li class="word"><a href="${lessonLink(entry)}">${safe(entry.title)}</a>
         ${completed ? `<p class="muted">Atividades verificadas: ${completed}</p>` : ""}</li>`;

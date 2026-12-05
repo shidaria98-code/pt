@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A Constituição de 1911 e as reformas republicanas"
 lesson_id: "HGP6.04.07"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.04.07/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -156,106 +153,3 @@ A Primeira República promoveu reformas educativas e medidas relacionadas com os
 A alfabetização, a educação e a melhoria das condições de trabalho constituíram objetivos importantes.
 
 Contudo, permaneceram desigualdades sociais e limitações à participação política.
-
-## E01 — A organização do poder em 1911
-
-Modelo simplificado da organização constitucional da Primeira República.
-
-**Relaciona cada função com o poder correspondente.**
-
-**Resultado: /3**
-
-## E02 — Interpretar os princípios constitucionais
-
-Используем адаптированные формулировки Конституции 1911 года, чтобы сначала отработать понимание содержания, а затем перейти к оригинальному юридическому тексту.
-
-Formulações adaptadas para fins didáticos
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /5**
-
-## E03 — A alfabetização da população
-
-*Imagem indisponível neste material.*
-
-**A educação no início do século XX**
-
-A expansão da escolarização exigia escolas, professores, materiais e condições que permitissem às crianças frequentar as aulas.
-
-**Laboratório da alfabetização**
-
-Modelo fictício de uma população de 100 pessoas
-
-Alfabetizadas
-
-# %
-
-Não alfabetizadas
-
-# %
-
-Número de pessoas alfabetizadas
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 0 до 100
->
-> **Шаг:** 5
-
-Nesta população fictícia,  pessoas sabem ler e escrever e  não sabem.
-
-Os valores são simulados e não representam dados históricos de Portugal.
-
-В дальнейшем добавим отдельное упражнение на интерпретацию реальных данных переписей населения. Оно будет использовать официальную статистику с указанием года, возрастной группы и определения грамотности.
-
-## E04 — Reformas educativas ou sociais?
-
-**Classifica as medidas republicanas.**
-
-**Resultado: /6**
-
-## E05 — Uma lei e os seus resultados
-
-**Distingue as medidas, a sua aplicação e os possíveis resultados.**
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Congresso da República — `hist.congresso-republica` | Конгресс республики | Parlamento português durante a Primeira República. | Парламент Португалии в период Первой республики. |
-| Câmara dos Deputados — `politics.camara-deputados` | Палата депутатов | Assembleia parlamentar constituída por deputados. | Часть парламента, в которой работают депутаты. |
-| Senado — `politics.senado` | Сенат | Uma das câmaras do parlamento em determinados sistemas políticos. | Одна из палат парламента в некоторых государствах. |
-| Igualdade perante a lei — `law.igualdade-lei` | Равенство перед законом | Princípio segundo o qual a lei deve tratar as pessoas sem discriminações injustificadas. | Принцип, по которому закон должен применяться ко всем без необоснованных различий. |
-| Liberdade religiosa — `civic.liberdade-religiosa` | Свобода вероисповедания | Direito de escolher, praticar ou não praticar uma religião. | Право человека самостоятельно выбирать религию или не исповедовать никакой. |
-| Estado laico — `politics.estado-laico` | Светское государство | Estado independente das instituições religiosas. | Государство, управление которым не подчиняется религиозным организациям. |
-| Laicização — `hist.laicizacao` | Секуляризация | Processo de separação entre instituições públicas e religiosas. | Процесс отделения государственных учреждений от религиозных организаций. |
-| Alfabetização — `education.alfabetizacao` | Обучение грамоте | Processo de aprendizagem da leitura e da escrita. | Процесс, в ходе которого человек учится читать и писать. |
-| Escolarização — `education.escolarizacao` | Охват школьным образованием | Processo de integração da população no sistema escolar. | Процесс, благодаря которому люди получают возможность учиться в школе. |
-| Ensino obrigatório — `education.ensino-obrigatorio` | Обязательное образование | Ensino cuja frequência é exigida por lei. | Образование, которое человек должен получить по закону. |
-| Ensino gratuito — `education.ensino-gratuito` | Бесплатное образование | Ensino que não exige o pagamento de propinas pela sua frequência. | Обучение, за которое не нужно платить за само посещение занятий. |
-| Greve — `labour.greve` | Забастовка | Interrupção coletiva e temporária do trabalho para defender interesses dos trabalhadores. | Временное прекращение работы группой работников, которые хотят добиться выполнения своих требований. |
-| Reivindicação laboral — `labour.reivindicacao` | Требование работников | Exigência relacionada com as condições de trabalho. | Требование работников, например повысить зарплату или сократить рабочий день. |
-| Descanso semanal — `labour.descanso-semanal` | Еженедельный отдых | Período de descanso previsto em cada semana de trabalho. | Время для отдыха от работы, которое предоставляется каждую неделю. |
-| Legislação laboral — `law.legislacao-laboral` | Трудовое законодательство | Conjunto de normas jurídicas que regulam as relações de trabalho. | Законы и правила, которые определяют отношения между работниками и работодателями. |
-
-Дополнительно подключаем существующие карточки *Constituição, soberania nacional, separação dos poderes, direito de voto, analfabetismo*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o ano da Constituição republicana | Ввод даты | 2 |
-| V02 | Identificar os princípios constitucionais | Соответствия | 4 |
-| V03 | Relacionar instituições e poderes | Интерактивная схема | 4 |
-| V04 | Distinguir reformas educativas e laborais | Классификация | 4 |
-| V05 | Definir alfabetização e greve | Ввод понятий | 4 |
-| V06 | Distinguir legislação e aplicação prática | Анализ ситуации | 2 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

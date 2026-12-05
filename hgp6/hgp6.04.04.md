@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A crise da monarquia e o regicídio de 1908"
 lesson_id: "HGP6.04.04"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.04.04/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -89,77 +86,3 @@ O governo de João Franco contribuiu para o agravamento da crise política.
 Após o regicídio de 1908, D. Manuel II tornou-se rei.
 
 A monarquia portuguesa manteve-se até outubro de 1910.
-
-## E01 — Os protagonistas da crise
-
-*Imagem indisponível neste material.*
-
-**D. Carlos I**
-
-Rei de Portugal, 1889–1908
-
-*Imagem indisponível neste material.*
-
-**João Franco**
-
-Chefe do governo, 1906–1908
-
-*Imagem indisponível neste material.*
-
-**D. Manuel II**
-
-Rei de Portugal, 1908–1910
-
-**Identifica a personalidade histórica.**
-
-**Resultado: /4**
-
-## E02 — Construir uma cronologia
-
-Da crise da monarquia à República
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 0 до 6
->
-> **Шаг:** 1
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-As distâncias entre os pontos são iguais para facilitar a leitura; não representam intervalos de tempo proporcionais.
-
-## E03 — Causa, acontecimento ou consequência?
-
-**Resultado: /4**
-
-Важно не представлять политическое насилие как неизбежное следствие общественного недовольства. Ученик должен понимать исторический контекст, не смешивая объяснение события с его оправданием.
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Regicídio — `hist.regicidio` | Цареубийство | Assassinato de um monarca. | Убийство правящего короля или королевы. |
-| Príncipe herdeiro — `politics.principe-herdeiro` | Наследный принц | Príncipe que ocupa a posição de herdeiro do trono. | Принц, который должен унаследовать королевский престол. |
-| Trono — `politics.trono` | Престол | Símbolo da autoridade de um monarca. | Символ королевской власти. |
-| Dissolução do Parlamento — `politics.dissolucao-parlamento` | Роспуск парламента | Cessação antecipada das funções de uma assembleia parlamentar. | Прекращение работы парламента до окончания срока его полномочий. |
-| Ditadura — `politics.ditadura` | Диктатура | Forma de exercício do poder caracterizada pela sua concentração e pela limitação das liberdades políticas. | Система управления, при которой власть сосредоточена в одних руках или у небольшой группы, а политические свободы ограничены. |
-| Repressão política — `politics.repressao` | Политические репрессии | Medidas destinadas a limitar ou impedir a oposição política. | Действия власти, направленные против людей и организаций, которые с ней не согласны. |
-| Sucessão dinástica — `politics.sucessao-dinastica` | Династическое наследование | Transmissão do trono segundo regras de sucessão de uma dinastia. | Передача королевской власти по правилам наследования внутри династии. |
-| Crise política — `politics.crise-politica` | Политический кризис | Situação de graves dificuldades no funcionamento das instituições políticas. | Период, когда государственные органы сталкиваются с серьёзными трудностями в управлении страной. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar D. Carlos I e D. Manuel II | Соответствия | 4 |
-| V02 | Identificar João Franco | Ввод имени | 3 |
-| V03 | Definir regicídio | Составление определения | 3 |
-| V04 | Identificar a data do regicídio | Ввод даты | 3 |
-| V05 | Ordenar acontecimentos | Хронология | 4 |
-| V06 | Relacionar a crise política com o desgaste da monarquia | Причинная связь | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

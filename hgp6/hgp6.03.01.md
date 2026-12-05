@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Portugal na segunda metade do século XIX"
 lesson_id: "HGP6.03.01"
 topic: "tema-03"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.03.01/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -107,71 +104,3 @@ Estas mudanças não eliminaram a pobreza nem as desigualdades sociais.
 Na segunda metade do século XIX, Portugal procurou modernizar a sua economia. Durante a Regeneração, foram realizados investimentos na agricultura, na indústria, nos transportes e nas comunicações.
 
 Fontes Pereira de Melo desempenhou um papel importante neste processo. A modernização foi desigual e provocou importantes transformações económicas e sociais.
-
-## Atlas visual
-
-*Imagem indisponível neste material.*
-
-**Fontes Pereira de Melo**
-
-Figura central da política de modernização portuguesa.
-
-*Imagem indisponível neste material.*
-
-**Obras públicas**
-
-Investimentos em infraestruturas e transportes.
-
-*Imagem indisponível neste material.*
-
-**Desenvolvimento industrial**
-
-Introdução de máquinas nos processos de produção.
-
-*Imagem indisponível neste material.*
-
-**Economia rural**
-
-A agricultura manteve uma grande importância.
-
-## E01 — Os setores da modernização
-
-Inovação
-
-Consequência
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-## E02 — Mudança ou permanência?
-
-**Classifica cada afirmação.**
-
-**Resultado: /6**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Regeneração — `hist.regeneracao` | Регенерация | Período político iniciado em Portugal em 1851, associado à estabilidade e à modernização. | Период истории Португалии, когда власти стремились развивать экономику и уменьшить политические конфликты. |
-| Fontismo — `hist.fontismo` | Фонтизм | Política de desenvolvimento económico associada a Fontes Pereira de Melo. | Политика развития страны через строительство дорог, железных дорог и других важных объектов. |
-| Modernização — `economy.modernizacao` | Модернизация | Processo de introdução de técnicas e formas de organização mais modernas. | Обновление способов работы с помощью новых технологий и инструментов. |
-| Infraestrutura — `economy.infraestrutura` | Инфраструктура | Estrutura necessária ao funcionamento das atividades económicas e sociais. | Объекты, необходимые для жизни людей и работы предприятий: дороги, мосты, порты и другие сооружения. |
-| Obras públicas — `economy.obras-publicas` | Общественные строительные работы | Construção de infraestruturas destinadas à utilização coletiva. | Строительство объектов, которыми пользуется общество. |
-| Investimento — `economy.investimento` | Инвестиции | Aplicação de recursos com o objetivo de obter benefícios futuros. | Вложение денег или других ресурсов для получения пользы в будущем. |
-| Dívida pública — `economy.divida-publica` | Государственный долг | Conjunto das obrigações financeiras do Estado resultantes de empréstimos. | Деньги, которые государство заняло и должно вернуть. |
-| Desenvolvimento económico — `economy.desenvolvimento` | Экономическое развитие | Transformação da economia associada à melhoria da sua capacidade produtiva. | Изменения в экономике, благодаря которым страна может производить больше товаров и услуг. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a Regeneração | Ввод понятия и даты | 3 |
-| V02 | Identificar Fontes Pereira de Melo | Ввод имени | 2 |
-| V03 | Relacionar setores e inovações | Соответствия | 4 |
-| V04 | Compreender o fontismo | Составление определения | 4 |
-| V05 | Distinguir mudanças e permanências | Классификация | 4 |
-| V06 | Interpretar o desenvolvimento desigual | Анализ ситуации | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "As eleições de 1975 e a Assembleia Constituinte"
 lesson_id: "HGP6.06.05"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.06.05/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -111,66 +108,3 @@ As eleições de 25 de abril de 1975 permitiram eleger democraticamente a Assemb
 A Assembleia Constituinte elaborou e aprovou a Constituição de 1976.
 
 O direito de voto é um instrumento fundamental da participação democrática.
-
-Исторические даты и назначение Assembleia Constituinte сверены с материалами португальского парламента. [Ссылка в исходном чате.]
-
-## E01 — Da revolução à Constituição
-
-## E02 — Compreender os princípios eleitorais
-
-**Identifica o princípio eleitoral.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /5**
-
-## E03 — Participar numa eleição
-
-Здесь вводим симуляцию голосования на нейтральном примере, без реальных политических партий.
-
-**Eleição dos representantes de uma turma**
-
-Simulação com três candidaturas fictícias.
-
----
-
-Total de votos
-
-Modelo para interpretar resultados eleitorais. Não representa o sistema português de distribuição de mandatos.
-
-Позднее этот компонент можно связать с математикой шестого класса: проценты, дроби и интерпретация диаграмм.
-
-## E04 — Distinguir os tipos de eleições
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Assembleia Constituinte — `hist.assembleia-constituinte` | Учредительное собрание | Assembleia encarregada de elaborar uma Constituição. | Собрание представителей, задача которого — разработать Конституцию. |
-| Direito de voto — `civic.direito-voto` | Избирательное право | Direito de participar numa votação política nos termos da lei. | Право человека участвовать в голосовании согласно закону. |
-| Sufrágio — `civic.sufragio` | Голосование | Expressão da escolha dos eleitores através do voto. | Способ, с помощью которого избиратели выражают свой выбор. |
-| Eleitor — `civic.eleitor` | Избиратель | Pessoa que possui capacidade eleitoral para votar. | Человек, который имеет право голосовать. |
-| Candidato — `civic.candidato` | Кандидат | Pessoa que se apresenta para ser eleita. | Человек, который участвует в выборах и претендует на определённую должность. |
-| Candidatura — `civic.candidatura` | Кандидатура | Apresentação de uma pessoa ou lista a uma eleição. | Выдвижение человека или списка людей для участия в выборах. |
-| Boletim de voto — `civic.boletim-voto` | Избирательный бюллетень | Documento utilizado para expressar uma escolha eleitoral. | Документ, в котором избиратель отмечает свой выбор. |
-| Deputado — `politics.deputado` | Депутат | Representante eleito que integra uma assembleia política. | Избранный представитель, который работает в законодательном или другом политическом собрании. |
-| Eleições legislativas — `civic.eleicoes-legislativas` | Парламентские выборы | Eleições dos deputados à Assembleia da República, em Portugal. | Выборы депутатов португальского парламента. |
-| Eleições autárquicas — `civic.eleicoes-autarquicas` | Местные выборы | Eleições dos representantes dos órgãos das autarquias locais. | Выборы представителей местной власти. |
-| Participação eleitoral — `civic.participacao-eleitoral` | Участие в выборах | Participação dos eleitores numa eleição. | Участие избирателей в голосовании. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a data das eleições constituintes | Ввод даты | 2 |
-| V02 | Identificar a função da Assembleia Constituinte | Составление определения | 3 |
-| V03 | Associar princípios eleitorais e situações | Соответствия | 5 |
-| V04 | Distinguir os tipos de eleições | Классификация | 4 |
-| V05 | Interpretar resultados eleitorais fictícios | Числовые ответы | 3 |
-| V06 | Ordenar acontecimentos de 1974 a 1976 | Хронология | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

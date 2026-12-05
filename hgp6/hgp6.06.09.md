@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Os direitos e os deveres dos cidadãos"
 lesson_id: "HGP6.06.09"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.06.09/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -156,78 +153,3 @@ A democracia protege os direitos e as liberdades fundamentais.
 Os cidadãos também possuem deveres e responsabilidades.
 
 A participação cívica permite contribuir para uma sociedade mais justa, democrática e solidária.
-
-Правовая основа урока — часть I Конституции Португалии. Объяснения адаптированы для шестого класса и не являются дословными цитатами законодательного текста. [Ссылка в исходном чате.]
-
-## E01 — Os diferentes tipos de direitos
-
-Classificação didática simplificada. Alguns direitos relacionam-se com várias dimensões da vida.
-
-## E02 — Que direito está em causa?
-
-**Identifica o direito relacionado com cada situação.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /6**
-
-## E03 — Igualdade e discriminação
-
-Для этого упражнения вводим вымышленные ситуации из школьной жизни. Важно, чтобы ученик отличал дискриминацию от обоснованного различия в условиях обучения.
-
-**Existe discriminação nesta situação?**
-
-**Resultado: /5**
-
-## E04 — Direito, dever jurídico ou responsabilidade cívica?
-
-**Resultado: /6**
-
-## E05 — Trabalhar com a Constituição
-
-| Artigo | Tema | Situação de aplicação |
-|--------|--------|--------|
-| 13.º | Igualdade | Não excluir uma pessoa devido à sua origem |
-| 37.º | Liberdade de expressão | Manifestar uma opinião |
-| 49.º | Direito de sufrágio | Participar nas eleições |
-| 64.º | Saúde | Acesso aos cuidados de saúde |
-| 65.º | Habitação | Condições adequadas de habitação |
-| 73.º | Educação e cultura | Acesso à aprendizagem e à cultura |
-
-В полноценной версии упражнения ученик получает адаптированный фрагмент статьи и должен соотнести его с конкретной ситуацией. Ссылка на оригинальную статью остаётся доступной в режиме обучения.
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Cidadania — `civic.cidadania` | Гражданство, гражданская активность | Condição e exercício dos direitos e deveres associados à participação na sociedade. | Права, обязанности и участие человека в жизни общества. |
-| Direito — `law.direito-individual` | Право | Faculdade ou proteção reconhecida pela ordem jurídica. | Возможность или защита, которую человеку предоставляет закон. |
-| Dever — `law.dever` | Обязанность | Obrigação que deve ser cumprida. | То, что человек обязан выполнять. |
-| Direitos humanos — `civic.direitos-humanos` | Права человека | Direitos inerentes a todos os seres humanos. | Основные права, которые принадлежат каждому человеку. |
-| Liberdade de expressão — `law.liberdade-expressao` | Свобода слова | Direito de manifestar ideias e opiniões dentro dos limites legais. | Право свободно выражать своё мнение в рамках закона. |
-| Liberdade religiosa — `law.liberdade-religiosa` | Свобода вероисповедания | Liberdade de escolher e praticar uma religião ou de não ter religião. | Право выбирать религию или не исповедовать никакой религии. |
-| Vida privada — `law.vida-privada` | Частная жизнь | Dimensão pessoal da vida protegida contra intromissões indevidas. | Личная жизнь человека, в которую другие не должны вмешиваться без законных оснований. |
-| Discriminação — `civic.discriminacao` | Дискриминация | Tratamento desfavorável injustificado baseado em determinadas características pessoais. | Несправедливое отношение к человеку из-за его происхождения, пола, религии или других особенностей. |
-| Igualdade de oportunidades — `civic.igualdade-oportunidades` | Равенство возможностей | Princípio que procura garantir possibilidades efetivas de acesso e participação. | Возможность учиться, работать и участвовать в жизни общества на равных условиях. |
-| Participação cívica — `civic.participacao-civica` | Гражданское участие | Intervenção dos cidadãos na vida da comunidade. | Участие человека в жизни своего города, школы или общества. |
-| Petição — `civic.peticao` | Петиция | Pedido ou exposição apresentado às autoridades nos termos da lei. | Обращение к органам власти с просьбой или предложением. |
-| Voluntariado — `civic.voluntariado` | Волонтёрство | Atividade livremente realizada em benefício de outras pessoas ou da comunidade, sem remuneração. | Добровольная помощь людям или обществу без оплаты. |
-| Imposto — `economy.imposto` | Налог | Prestação obrigatória estabelecida por lei destinada ao financiamento público. | Обязательный платёж, который используется для финансирования государственных и общественных нужд. |
-| Responsabilidade cívica — `civic.responsabilidade` | Гражданская ответственность | Comportamento responsável perante a comunidade. | Ответственное отношение к другим людям и жизни общества. |
-
-*Igualdade perante a lei, dignidade humana, direitos fundamentais, direito de voto* подключаем из предыдущих уроков. Для слова *cidadania* при дедупликации необходимо разграничить юридическое и общественное значения.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar direitos fundamentais | Соответствия | 4 |
-| V02 | Distinguir direitos e deveres | Классификация | 4 |
-| V03 | Reconhecer situações de discriminação | Анализ ситуаций | 4 |
-| V04 | Relacionar artigos da Constituição e direitos | Работа с источником | 3 |
-| V05 | Identificar formas de participação cívica | Множественный выбор | 3 |
-| V06 | Distinguir reconhecimento e concretização de um direito | Составление утверждения | 2 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

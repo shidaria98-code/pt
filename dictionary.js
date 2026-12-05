@@ -14,7 +14,7 @@ function dictionaryLessonIndex() {
   return CATALOG.map(entry => {
     const key = lessonKey(entry);
     const indexed = HGP_WORD_LESSONS[key] ?? byUrl.get(entryUrl(entry).replace(/^\.\//, ""));
-    return { ...entry, key, terms: indexed?.terms ?? [] };
+    return { ...entry, key, terms: entry.material?.terms ?? indexed?.terms ?? [] };
   });
 }
 

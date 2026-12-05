@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O Ultimato Britânico de 1890"
 lesson_id: "HGP6.04.02"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.04.02/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -91,60 +88,3 @@ O Mapa Cor-de-Rosa representava um projeto de ligação territorial entre Angola
 Os interesses portugueses entraram em conflito com os interesses britânicos.
 
 O Ultimato Britânico de 1890 contribuiu para o aumento do descontentamento com a monarquia portuguesa.
-
-## E01 — Interpretar o Mapa Cor-de-Rosa
-*Imagem indisponível neste material.*
-
-Referências visuais para seleção posterior de fontes cartográficas históricas.
-
-**Projetos coloniais em África**
-
-- Português
-- Britânico
-- Comparar
-Текущий выбор недоступен.
-
-Projeto português
-
-Projeto britânico
-
----
-
-Esquema didático, sem fronteiras históricas rigorosas e sem escala.
-
-Для публикации схематическую карту заменяем точной исторической картографической основой. Обязательно различаем территориальные притязания и фактически контролируемые территории.
-
-## E02 — Causas e consequências
-
-**Classifica cada elemento em relação ao Ultimato Britânico.**
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Potência — `politics.potencia` | Держава | Estado com grande capacidade de influência internacional. | Государство, которое обладает большим влиянием на другие страны. |
-| Expansão colonial — `hist.expansao-colonial` | Колониальная экспансия | Alargamento do domínio colonial sobre outros territórios. | Расширение власти государства над территориями за его пределами. |
-| Ocupação efetiva — `hist.ocupacao-efetiva` | Фактическое занятие территории | Exercício real de controlo sobre um território. | Ситуация, когда государство действительно контролирует территорию, а не только заявляет права на неё. |
-| Pretensão territorial — `politics.pretensao-territorial` | Территориальное притязание | Reivindicação de direitos ou controlo sobre um território. | Заявление государства о том, что оно хочет получить или контролировать определённую территорию. |
-| Mapa Cor-de-Rosa — `hist.mapa-cor-de-rosa` | Розовая карта | Representação do projeto português de ligação territorial entre Angola e Moçambique. | Карта, на которой был показан план соединения португальских владений в Анголе и Мозамбике. |
-| Ultimato — `politics.ultimato` | Ультиматум | Exigência apresentada sob ameaça de consequências em caso de recusa. | Требование, при отказе от которого другая сторона угрожает серьёзными последствиями. |
-| Pressão diplomática — `politics.pressao-diplomatica` | Дипломатическое давление | Utilização de meios diplomáticos para influenciar decisões de outro Estado. | Попытка заставить другое государство принять нужное решение с помощью международных переговоров и давления. |
-| Oposição política — `politics.oposicao` | Политическая оппозиция | Pessoas ou organizações que contestam o poder ou as suas políticas. | Люди и организации, которые не согласны с действующей властью или её решениями. |
-| Hino nacional — `civic.hino-nacional` | Государственный гимн | Composição musical que constitui um símbolo nacional. | Музыкальное произведение, которое является официальным символом страны. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o Mapa Cor-de-Rosa | Работа с картой | 3 |
-| V02 | Identificar os territórios que Portugal pretendia ligar | Два текстовых ответа | 4 |
-| V03 | Identificar a data do ultimato | Ввод даты | 3 |
-| V04 | Identificar D. Carlos I | Ввод имени | 2 |
-| V05 | Distinguir causas e consequências | Классификация | 4 |
-| V06 | Relacionar o ultimato com o desgaste da monarquia | Причинная связь | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

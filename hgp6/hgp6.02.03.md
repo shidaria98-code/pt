@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A transferência da corte portuguesa para o Brasil"
 lesson_id: "HGP6.02.03"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.02.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -58,10 +55,3 @@ A instalação da corte portuguesa contribuiu para importantes transformações 
 Foram criadas ou desenvolvidas instituições administrativas, económicas, científicas e culturais.
 
 Entre os exemplos encontram-se:
-
-- O Banco do Brasil.
-- A Impressão Régia.
-- Instituições de ensino.
-- A Real Biblioteca.
-- Serviços administrativos ligados ao
-{% endraw %}

@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A independência do Brasil"
 lesson_id: "HGP6.02.06"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.02.06/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -40,6 +37,3 @@ Em 1821, D. João VI regressou a Lisboa.
 O seu filho, D. Pedro, permaneceu no Brasil como príncipe regente.
 
 As Cortes portuguesas procuraram reorganizar a administração do Reino Unido e reforçar a autoridade das instituições sediadas em Lisboa.
-
-Algumas das medidas tomadas pelas Cortes limitavam a autonomia política e administrativa
-{% endraw %}

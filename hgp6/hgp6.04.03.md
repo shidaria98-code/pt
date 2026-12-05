@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O crescimento do republicanismo"
 lesson_id: "HGP6.04.03"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.04.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -85,59 +82,3 @@ O republicanismo defendia a substituição da monarquia pela república.
 As ideias republicanas ganharam força no contexto das dificuldades económicas, sociais e políticas do final do século XIX.
 
 A revolta de 31 de janeiro de 1891 foi uma tentativa fracassada de implantar a República em Portugal.
-
-## E01 — Monarquia ou república?
-
-**Monarquia constitucional**
-
-Rei ou rainha
-
-Chefe de Estado
-
-Sucessão normalmente hereditária
-
-**República**
-
-Presidente
-
-Exemplo português
-
-Cargo não hereditário
-
----
-
-A forma de governo e o caráter democrático de um regime são questões diferentes.
-
-## E02 — Identificar a forma de governo
-
-**Identifica a forma de governo correspondente a cada característica.**
-
-**Resultado: /5**
-
-## E03 — Facto histórico ou opinião política?
-
-Это упражнение важно для формирования исторической грамотности: ребёнок должен научиться отличать исторический факт от политической оценки.
-
-**Distingue os factos históricos das opiniões políticas.**
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| República — `politics.republica` | Республика | Forma de governo em que o cargo de chefe de Estado não é hereditário. | Форма правления, при которой должность главы государства не передаётся по наследству. |
-| Republicanismo — `politics.republicanismo` | Республиканизм | Corrente política que defende a forma republicana de governo. | Политическое направление, сторонники которого выступают за республику. |
-| Hereditário — `politics.hereditario` | Наследственный | Que é transmitido por herança. | То, что передаётся по наследству. |
-| Mandato — `politics.mandato` | Срок полномочий | Período durante o qual uma pessoa exerce determinado cargo. | Период времени, в течение которого человек занимает определённую должность. |
-| Participação cívica — `civic.participacao` | Гражданское участие | Envolvimento dos cidadãos na vida da comunidade. | Участие людей в общественной жизни. |
-| Propaganda política — `politics.propaganda` | Политическая пропаганда | Divulgação de ideias destinada a influenciar posições políticas. | Распространение политических идей с целью повлиять на мнение людей. |
-| Revolta — `hist.revolta` | Восстание | Ação coletiva de contestação contra uma autoridade ou situação. | Совместное выступление людей против власти или существующего порядка. |
-| Regime político — `politics.regime` | Политический режим | Conjunto de regras e práticas que definem o exercício do poder político. | Правила и способы, по которым в стране осуществляется власть. |
-| Facto histórico — `hist.facto` | Исторический факт | Acontecimento do passado que pode ser sustentado por evidências históricas. | Событие прошлого, которое можно подтвердить историческими источниками. |
-| Opinião — `general.opiniao` | Мнение | Juízo ou posição de uma pessoa sobre determinado assunto. | То, что человек думает о каком-либо вопросе. |
-
-## Verificar
-
-| ID | Questão | Механика | Б
-{% endraw %}

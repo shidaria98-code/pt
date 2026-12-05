@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A polícia política e a repressão"
 lesson_id: "HGP6.05.05"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.05.05/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -113,85 +110,3 @@ A PVDE, a PIDE e a DGS corresponderam a diferentes etapas da sua organização.
 A repressão limitava a oposição política e as liberdades individuais.
 
 As antigas prisões políticas e os testemunhos dos perseguidos constituem importantes fontes históricas.
-
-## E01 — PVDE, PIDE e DGS
-
-Mudança de designação e continuidade da função repressiva.
-
-**Identifica a organização criada em cada ano.**
-
-**Resultado: /3**
-
-## E02 — Lugares de memória
-
-*Imagem indisponível neste material.*
-
-****
-
-Antiga prisão política, atualmente dedicada à memória da resistência e da luta pela liberdade.
-
----
-
-*Imagem indisponível neste material.*
-
-****
-
-Antiga prisão política que acolhe o Museu Nacional Resistência e Liberdade.
-
----
-
-*Imagem indisponível neste material.*
-
-****
-
-Antigo local de detenção de presos políticos e de militantes anticoloniais.
-
-
-
-В полноценном уроке эти объекты свяжем с уже существующим географическим модулем: Portugal continental, África, arquipélago, ilha, território colonial.
-
-## E03 — Identificar a liberdade afetada
-
-Situações fictícias baseadas em características do regime
-
-**Identifica o direito ou a liberdade principalmente afetado.**
-
-**Resultado: /4**
-
-## E04 — Causas e consequências da repressão
-
-**Relaciona cada situação com uma possível consequência.**
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| PVDE — `hist.pvde` | Полиция надзора и защиты государства | Polícia política portuguesa criada em 1933. | Политическая полиция Португалии, созданная в 1933 году. |
-| PIDE — `hist.pide` | Международная полиция защиты государства | Polícia política portuguesa que existiu entre 1945 e 1969. | Политическая полиция Португалии, действовавшая с 1945 по 1969 год. |
-| DGS — `hist.dgs` | Главное управление безопасности | Organização policial que sucedeu à PIDE em 1969. | Организация, которая заменила PIDE в 1969 году. |
-| Vigilância — `politics.vigilancia` | Слежка, наблюдение | Observação sistemática de pessoas ou atividades. | Наблюдение за людьми и их действиями с целью получения информации. |
-| Repressão política — `politics.repressao` | Политические репрессии | Medidas destinadas a impedir ou limitar a atividade dos opositores políticos. | Действия власти, направленные против людей и организаций, которые выступают против политического режима. |
-| Perseguição política — `politics.perseguicao` | Политическое преследование | Ações contra pessoas devido às suas posições ou atividades políticas. | Преследование людей из-за их политических взглядов или деятельности. |
-| Preso político — `hist.preso-politico` | Политический заключённый | Pessoa privada de liberdade por motivos relacionados com as suas posições ou atividades políticas. | Человек, которого лишили свободы по причинам, связанным с его политическими взглядами или деятельностью. |
-| Detenção — `law.detencao` | Задержание | Privação temporária da liberdade de uma pessoa. | Временное лишение человека свободы. |
-| Exílio — `hist.exilio` | Изгнание, вынужденная эмиграция | Permanência fora do país por motivos de perseguição ou imposição política. | Вынужденная жизнь за пределами своей страны по политическим причинам. |
-| Autocensura — `media.autocensura` | Самоцензура | Limitação voluntária da expressão por receio de consequências. | Ситуация, когда человек сам решает не говорить о чём-либо, потому что боится последствий. |
-| Direitos humanos — `civic.direitos-humanos` | Права человека | Direitos fundamentais inerentes a todas as pessoas. | Основные права, которыми обладает каждый человек. |
-| Memória histórica — `hist.memoria-historica` | Историческая память | Preservação e transmissão de conhecimentos e testemunhos sobre o passado. | Сохранение и передача знаний и свидетельств о прошлом. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Ordenar PVDE, PIDE e DGS | Хронология | 3 |
-| V02 | Identificar a função da polícia política | Составление определения | 3 |
-| V03 | Localizar os lugares de memória | Работа с картой | 4 |
-| V04 | Identificar os direitos afetados | Анализ ситуаций | 4 |
-| V05 | Distinguir repressão, censura e autocensura | Классификация | 3 |
-| V06 | Identificar consequências da perseguição | Соответствия | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

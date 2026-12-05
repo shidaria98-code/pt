@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O crescimento da população"
 lesson_id: "HGP6.03.05"
 topic: "tema-03"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.03.05/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -105,82 +102,3 @@ Durante a segunda metade do século XIX, a população portuguesa aumentou.
 O crescimento demográfico esteve relacionado com a evolução da natalidade, da mortalidade e dos movimentos migratórios.
 
 O aumento da população também contribuiu para importantes transformações económicas e sociais.
-
-## E01 — Interpretar dados históricos
-
-**Evolução da população portuguesa, 1864–1900**
-
-
-
-| Ano | População |
-|--------|--------|
-| 1864 | 4 188 410 |
-| 1878 | 4 550 699 |
-| 1890 | 5 049 729 |
-| 1900 | 5 423 132 |
-
-Fonte: Recenseamentos Gerais da População, série histórica reproduzida em Métodos em Demografia, Ana Isabel Ribeiro. [Ссылка в исходном чате.]
-
-**Analisa o gráfico e a tabela.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-[Verificar respostas]
-
-## E02 — Laboratório demográfico
-
-Этот тренажёр будем повторно использовать в географическом блоке шестого класса. Он позволяет раздельно анализировать естественное и миграционное движение населения.
-
-Modelo de uma povoação fictícia durante um ano
-
-População inicial
-
-# 5 000 habitantes
-
----
-
-Crescimento natural
-
-−
-
-Saldo migratório
-
-−
-
-Crescimento efetivo
-
-População final
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-[Repor valores iniciais]
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Demografia — `demography.demografia` | Демография | Estudo das populações humanas e da sua evolução. | Наука, которая изучает население и изменения его численности. |
-| Recenseamento — `demography.recenseamento` | Перепись населения | Operação de recolha de informações sobre a população. | Организованный сбор сведений о жителях страны или территории. |
-| Crescimento demográfico — `demography.crescimento-populacional` | Рост населения | Aumento do número de habitantes. | Увеличение количества жителей. |
-| Natalidade — `demography.natalidade` | Рождаемость | Fenómeno demográfico relativo aos nascimentos. | Рождение детей в определённой группе населения за определённое время. |
-| Mortalidade — `demography.mortalidade` | Смертность | Fenómeno demográfico relativo aos óbitos. | Смерть людей в определённой группе населения за определённое время. |
-| Mortalidade infantil — `demography.mortalidade-infantil` | Младенческая смертность | Mortalidade de crianças com menos de um ano de idade. | Смерть детей, которым ещё не исполнился один год. |
-| Crescimento natural — `demography.crescimento-natural` | Естественный прирост | Diferença entre os nascimentos e os óbitos. | Разница между количеством родившихся и умерших людей. |
-| Saldo migratório — `demography.saldo-migratorio` | Миграционный прирост | Diferença entre a imigração e a emigração. | Разница между количеством прибывших и уехавших жителей. |
-| Crescimento efetivo — `demography.crescimento-efetivo` | Общее изменение численности населения | Soma do crescimento natural e do saldo migratório. | Изменение количества жителей с учётом рождений, смертей, приезда и отъезда людей. |
-| Higiene — `health.higiene` | Гигиена | Práticas destinadas à preservação da saúde. | Правила и действия, которые помогают сохранять здоровье. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o recenseamento de 1864 | Ввод даты и понятия | 3 |
-| V02 | Interpretar a evolução demográfica | График | 4 |
-| V03 | Identificar fatores do crescimento | Соответствия | 3 |
-| V04 | Calcular o crescimento natural | Числовой ответ | 3 |
-| V05 | Calcular o saldo migratório | Числовой ответ | 3 |
-| V06 | Calcular e interpretar o crescimento efetivo | Расчёт и интерпретация | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

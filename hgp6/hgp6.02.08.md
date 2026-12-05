@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A Guerra Civil e o triunfo do liberalismo"
 lesson_id: "HGP6.02.08"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.02.08/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -125,97 +122,3 @@ A Guerra Civil portuguesa resultou da oposição entre liberais e absolutistas. 
 A resistência liberal nos Açores, os acontecimentos do Porto e a vitória liberal conduziram à Convenção de Évora Monte, em 1834.
 
 O fim da Guerra Civil permitiu consolidar a monarquia constitucional em Portugal e desenvolver importantes reformas liberais.
-
-## Atlas histórico
-
-*Imagem indisponível neste material.*
-
-**Ilha Terceira**
-
-Centro da resistência liberal nos Açores.
-
-*Imagem indisponível neste material.*
-
-**Cerco do Porto**
-
-Um dos principais acontecimentos da Guerra Civil.
-
-*Imagem indisponível neste material.*
-
-**Évora Monte**
-
-Local associado ao acordo que terminou a Guerra Civil.
-
-*Imagem indisponível neste material.*
-
-**Mouzinho da Silveira**
-
-Figura importante das reformas liberais.
-
-## E01 — Localizar os acontecimentos
-
-Mapa esquemático. A representação dos Açores não está à mesma escala de Portugal continental.
-
-**Associa cada acontecimento ao local correspondente.**
-
-**Resultado: /4**
-
-## E02 — Os acontecimentos da Guerra Civil
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 0 до 4
->
-> **Шаг:** 1
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-## E03 — Consequências da vitória liberal
-
-**Identifica as mudanças e as permanências após a vitória liberal.**
-
-**Resultado: /6**
-
-## E04 — Compreender a experiência das populações
-
-Для этого упражнения предлагаю использовать две вымышленные учебные ситуации, отражающие разные стороны исторического периода. Это не подлинные свидетельства очевидцев.
-
-Situação A · Porto, 1833 · Texto didático fictício
-
-Uma família vive numa cidade afetada pela guerra. Os alimentos são difíceis de obter, os preços aumentaram e algumas habitações encontram-se destruídas.
-
----
-
-Situação B · Portugal, 1834 · Texto didático fictício
-
-Um funcionário acompanha as mudanças na administração do Estado. O fim da Guerra Civil permite reorganizar instituições e aplicar novas medidas liberais.
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Guerra Liberal — `hist.guerra-liberal-1828` | Либеральная война | Designação da Guerra Civil portuguesa de 1828–1834. | Название гражданской войны в Португалии между либералами и абсолютистами. |
-| Miguelista — `hist.miguelista` | Мигелист | Partidário de D. Miguel durante os conflitos políticos portugueses do século XIX. | Сторонник короля Мигела в политическом противостоянии XIX века. |
-| Exílio — `social.exilio` | Изгнание | Afastamento de uma pessoa do seu país, frequentemente por motivos políticos. | Вынужденное проживание за пределами своей страны, часто по политическим причинам. |
-| Cerco — `hist.cerco` | Осада | Isolamento militar de uma localidade ou posição. | Военное окружение города или другого места. |
-| Convenção — `law.convencao` | Соглашение | Acordo formal estabelecido entre diferentes partes. | Официальное соглашение между несколькими сторонами. |
-| Convenção de Évora Monte — `hist.convencao-evora-monte` | Соглашение в Эвора-Монте | Acordo de 26 de maio de 1834 que terminou a Guerra Civil portuguesa. | Соглашение, заключённое 26 мая 1834 года и положившее конец гражданской войне в Португалии. |
-| Reforma — `politics.reforma` | Реформа | Alteração organizada de instituições, leis ou práticas existentes. | Целенаправленное изменение законов, правил или работы учреждений. |
-| Extinção — `law.extincao-instituicao` | Упразднение | Fim legal da existência de uma instituição ou organização. | Официальное прекращение существования учреждения или организации. |
-| Consolidação — `hist.consolidacao` | Укрепление | Processo através do qual uma situação ou organização se torna mais estável. | Процесс, в ходе которого новый порядок становится более устойчивым. |
-| Triunfo do liberalismo — `hist.triunfo-liberalismo` | Победа либерализма | Vitória da monarquia constitucional sobre o absolutismo em Portugal. | Победа сторонников конституционной монархии над сторонниками абсолютной монархии в Португалии. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Definir guerra civil | Ввод понятия | 3 |
-| V02 | Identificar os grupos em conflito | Соответствия | 3 |
-| V03 | Localizar acontecimentos | Карта | 4 |
-| V04 | Identificar a Convenção de Évora Monte | Ввод даты и названия | 3 |
-| V05 | Interpretar as conseq
-{% endraw %}

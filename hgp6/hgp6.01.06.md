@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "D. João V e a monarquia absoluta"
 lesson_id: "HGP6.01.06"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.01.06/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -40,7 +37,3 @@ Não existia uma separação de poderes semelhante à das democracias constituci
 ## 3. Os poderes do rei
 
 Para compreender a concentração do poder, podemos distinguir três tipos de funções:
-
-- Função legislativa: criação de leis.
-- Função executiva: aplicação das leis e administração
-{% endraw %}

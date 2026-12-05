@@ -3,19 +3,11 @@ layout: "hgp6"
 title: "As dificuldades da Primeira República"
 lesson_id: "HGP6.04.09"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.04.09/"
 ---
-{% raw %}
 
+## As dificuldades da Primeira República
 
-## O que vais aprender?
+A Primeira República portuguesa durou de 1910 a 1926. Os governos mudaram com frequência e enfrentaram conflitos entre grupos políticos, dificuldades económicas e descontentamento social.
 
-- Identificar os principais problemas da Primeira República.
-- Compreender a instabilidade política e social.
-- Relacionar as consequências da guerra com a crise republicana.
-- Identificar o acontecimento de 28 de maio de 1926.
-- Distinguir a Primeira República da Ditadura Militar.
-
-## 1. A Primeira República Port
-{% endraw %}
+A participação portuguesa na Primeira Guerra Mundial agravou dificuldades já existentes. Os preços subiram e houve problemas de abastecimento. Em 28 de maio de 1926, um golpe militar pôs fim à Primeira República e deu início à Ditadura Militar.

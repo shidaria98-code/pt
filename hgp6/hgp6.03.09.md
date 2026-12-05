@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A abolição da escravatura"
 lesson_id: "HGP6.03.09"
 topic: "tema-03"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.03.09/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -87,56 +84,3 @@ A abolição da escravatura foi um processo gradual.
 Em Portugal, destacam-se as medidas de 1761, 1836, 1869 e 1875–1876.
 
 A abolição legal representou uma transformação importante, embora não tenha eliminado imediatamente todas as formas de exploração humana.
-
-## E01 — Uma mudança ao longo do tempo
-
-Cronologia /5
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-[Anterior] [Seguinte]
-
-## E02 — Distinguir os conceitos
-
-**Relaciona cada situação com o conceito correspondente.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /3**
-
-## E03 — Corrigir afirmações históricas
-
-**Corrige a data incorreta em cada afirmação.**
-
-**Resultado: /3**
-
-При реализации первое утверждение следует дополнительно уточнить: в 1869 году произошла именно юридическая отмена рабства, а не окончательное прекращение всех форм принудительного труда.
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Escravatura — `hist.escravatura` | Рабство | Sistema em que pessoas são privadas da liberdade e tratadas como propriedade. | Система, при которой одни люди лишены свободы и считаются собственностью других. |
-| Abolição — `law.abolicao` | Отмена | Eliminação legal de uma prática ou instituição. | Прекращение действия закона, правила или существующей системы. |
-| Abolicionismo — `hist.abolicionismo` | Аболиционизм | Movimento que defende o fim da escravatura. | Движение людей, выступавших за отмену рабства. |
-| Tráfico de pessoas escravizadas — `hist.trafico-escravos` | Работорговля | Comércio de pessoas submetidas à escravatura. | Покупка, продажа и перевозка людей, лишённых свободы. |
-| Liberto — `hist.liberto` | Освобождённый из рабства | Pessoa que deixou legalmente de ser escrava. | Человек, которого освободили из рабства, хотя в некоторых случаях он ещё не обладал полной свободой. |
-| Trabalho forçado — `law.trabalho-forcado` | Принудительный труд | Trabalho exigido sob ameaça e sem consentimento livre. | Работа, которую человека заставляют выполнять против его воли. |
-| Dignidade humana — `civic.dignidade-humana` | Человеческое достоинство | Valor inerente a todas as pessoas. | Ценность каждого человека и его право на уважение. |
-| Direitos humanos — `civic.direitos-humanos` | Права человека | Direitos fundamentais que pertencem a todas as pessoas. | Основные права, которые принадлежат каждому человеку. |
-| Decreto — `law.decreto` | Указ | Ato jurídico emitido por uma autoridade competente. | Официальное решение государственного органа, имеющее юридическую силу. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Definir escravatura | Составление определения | 3 |
-| V02 | Identificar o abolicionismo | Ввод понятия | 2 |
-| V03 | Ordenar as etapas da abolição | Хронология | 4 |
-| V04 | Distinguir tráfico e escravatura | Классификация | 4 |
-| V05 | Identificar o papel de Sá da Bandeira | Имя исторического деятеля | 3 |
-| V06 | Distinguir liberdade legal e efetiva | Анализ ситуации | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

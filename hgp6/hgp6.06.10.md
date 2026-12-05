@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Portugal e a integração europeia"
 lesson_id: "HGP6.06.10"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.06.10/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -157,70 +154,3 @@ Portugal aderiu à CEE em 1 de janeiro de 1986.
 A União Europeia desenvolveu-se a partir do processo de integração iniciado pelas comunidades europeias.
 
 A participação portuguesa na União Europeia trouxe oportunidades de cooperação, desenvolvimento e mobilidade, bem como novas responsabilidades e desafios.
-
-Даты вступления Португалии, присоединения к Шенгенской зоне и зоне евро подтверждаются официальной карточкой страны на сайте ЕС. [Ссылка в исходном чате.]
-
-## E01 — Da CEE à União Europeia
-
-## E02 — Os símbolos da União Europeia
-
-Bandeira europeia
-
-Número de estrelas
-
-# 12
-
-Estados-Membros
-
-# 27
-
-As doze estrelas não representam o número de Estados-Membros.
-
-## E03 — Europa, União Europeia e área do euro
-*Imagem indisponível neste material.*
-
-Для финальной версии портала понадобится единая интерактивная карта с переключением слоёв: Европа, ЕС, Шенген и зона евро. Здесь показываем принцип работы на небольшой группе стран, чтобы избежать перегрузки ученика.
-
-- UE
-- Schengen
-- Euro
-Текущий выбор недоступен.
-
-Exemplos selecionados de países europeus. A pertença a estes espaços pode mudar ao longo do tempo.
-
-## E04 — A integração europeia na vida quotidiana
-
-**Relaciona cada situação com uma dimensão da integração europeia.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /5**
-
-## E05 — Interpretar dados económicos reais
-
-Начинаем подготовку к географической части курса. Здесь ребёнок впервые в рамках этого раздела работает с актуальными статистическими данными, а не с условными числами.
-
-**Comércio internacional de Portugal — 2025**
-
-Distribuição das importações e exportações por parceiros comerciais
-
-
-
-Fonte: Eurostat, dados de 2025, apresentados na ficha oficial de Portugal da União Europeia.
-
-[Ссылка в исходном чате.]
-
-[Verificar respostas]
-
-Межпредметная связь с математикой: разница между *percentagem* и *pontos percentuais*. В данном примере 76,5% − 72,3% = 4,2 процентного пункта.
-
-## E06 — Benefícios e desafios da integração europeia
-
-| Situação | Classificação esperada |
-|--------|--------|
-| Acesso a novos mercados | Oportunidade |
-| Necessidade de adaptação a regras comuns | Desafio |
-| Financiamento de infraestruturas | Oportunidade |
-| Concorrência com empresas de outros países | Desafio |
-| Participação em p
-{% endraw %}

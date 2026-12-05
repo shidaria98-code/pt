@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A burguesia, a nobreza e o operariado"
 lesson_id: "HGP6.03.07"
 topic: "tema-03"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.03.07/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -116,22 +113,3 @@ Durante o século XIX, a sociedade portuguesa sofreu importantes transformaçõe
 A nobreza perdeu muitos dos seus antigos privilégios, a burguesia ganhou importância e desenvolveu-se o operariado.
 
 A industrialização influenciou a organização da sociedade e as condições de vida dos trabalhadores.
-
-## E01 — Da sociedade de ordens à sociedade de classes
-
-- Século XVIII
-- Século XIX
-Текущий выбор недоступен.
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-Esquemas conceptuais. O tamanho das áreas não representa a dimensão real dos grupos sociais.
-
-## E02 — Conhecer diferentes grupos sociais
-
-*Imagem indisponível neste material.*
-
-**Nobreza**
-
-Proprieda
-{% endraw %}

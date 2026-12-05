@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A Revolução dos Cravos"
 lesson_id: "HGP6.06.02"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.06.02/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -93,67 +90,3 @@ A Revolução dos Cravos ocorreu a 25 de abril de 1974.
 Foi organizada pelo MFA e contou com um importante apoio popular.
 
 A revolução derrubou o Estado Novo e iniciou um processo de democratização, descolonização e transformação económica e social.
-
-## E01 — Interpretar fontes visuais
-
-*Imagem indisponível neste material.*
-
-**A participação popular**
-
-A população manifesta o seu apoio à mudança política.
-
-*Imagem indisponível neste material.*
-
-**O símbolo da revolução**
-
-Os cravos ficaram associados ao 25 de Abril.
-
-В финальной версии здесь будут конкретные архивные фотографии с указанием авторства, даты, места и источника. Ученик будет работать не с абстрактной иллюстрацией, а с историческим документом.
-
-## E02 — Os três D
-
-Текущий выбор недоступен.
-
-Exemplos
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-## E03 — Aplicar os três D
-
-**A que objetivo corresponde cada medida?**
-
-**Resultado: /6**
-
-Algumas medidas podem contribuir simultaneamente para vários objetivos.
-
-## E04 — Completar a informação histórica
-
-[Verificar]
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Revolução dos Cravos — `hist.revolucao-cravos` | Революция гвоздик | Revolução portuguesa de 25 de abril de 1974 que pôs fim ao Estado Novo. | Революция 25 апреля 1974 года, которая положила конец диктатуре Estado Novo. |
-| Democratização — `politics.democratizacao` | Демократизация | Processo de construção ou aprofundamento de um regime democrático. | Процесс создания или развития демократического устройства государства. |
-| Desenvolvimento económico — `economy.desenvolvimento-economico` | Экономическое развитие | Processo de melhoria das condições e capacidades económicas de uma sociedade. | Развитие экономики, производства и возможностей для получения дохода. |
-| Desenvolvimento social — `social.desenvolvimento-social` | Социальное развитие | Processo de melhoria das condições de vida e das oportunidades da população. | Процесс улучшения условий жизни людей и их возможностей. |
-| Participação popular — `civic.participacao-popular` | Участие населения | Envolvimento da população em acontecimentos ou decisões coletivas. | Участие обычных людей в общественных событиях и принятии решений. |
-| Símbolo — `culture.simbolo` | Символ | Elemento que representa uma ideia, um acontecimento ou uma identidade. | Предмет, изображение или другой знак, который обозначает определённую идею или событие. |
-| Transição política — `politics.transicao-politica` | Политический переход | Processo de passagem de uma organização política para outra. | Переход от одного политического устройства государства к другому. |
-| Dia da Liberdade — `hist.dia-liberdade` | День свободы | Feriado nacional que assinala a Revolução de 25 de Abril. | Государственный праздник Португалии, посвящённый революции 25 апреля. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a data da revolução | Ввод даты | 2 |
-| V02 | Identificar os principais intervenientes | Соответствия | 3 |
-| V03 | Interpretar uma fotografia histórica | Анализ источника | 3 |
-| V04 | Identificar os símbolos da revolução | Ввод слов | 2 |
-| V05 | Explicar os três D | Соответствия | 6 |
-| V06 | Relacionar medidas e objetivos | Классификация | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

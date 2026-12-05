@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A organização política do Estado Novo"
 lesson_id: "HGP6.05.03"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.05.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -90,6 +87,3 @@ Durante o Estado Novo, esta liberdade era fortemente limitada.
 A censura controlava a divulgação de informações.
 
 A polícia política vigiava e perseguia opositores.
-
-## 7. A liberdade sindi
-{% endraw %}

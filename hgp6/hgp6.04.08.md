@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Portugal na Primeira Guerra Mundial"
 lesson_id: "HGP6.04.08"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.04.08/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -100,90 +97,3 @@ Portugal entrou formalmente na guerra em 1916, ao lado dos Aliados.
 A participação portuguesa ocorreu em África e na Europa.
 
 A guerra agravou as dificuldades económicas, sociais e políticas da Primeira República.
-
-## E01 — Portugal num conflito internacional
-*Imagem indisponível neste material.*
-
-Referências cartográficas para posterior seleção de mapas históricos rigorosos.
-
-**Identifica o continente de cada território.**
-
-**Resultado: /3**
-
-## E02 — A cronologia da guerra
-
-Текущий выбор недоступен.
-
-## E03 — O custo de vida durante a guerra
-
-Здесь связываем историю с математикой и экономической грамотностью. Ученик должен понять, почему рост цен при неизменной зарплате ухудшает условия жизни.
-
-Simulação económica · Valores fictícios
-
-**O orçamento de uma família**
-
-Rendimento mensal **unidades**
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 60 до 150
->
-> **Шаг:** 5
-
-Despesas essenciais **unidades**
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 40 до 160
->
-> **Шаг:** 5
-
----
-
-Saldo mensal
-
-Rendimento gasto
-
-# %
-
-## E04 — Compreender as consequências da guerra
-
-**Identifica a dimensão principal de cada consequência.**
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Guerra mundial — `hist.guerra-mundial` | Мировая война | Conflito armado que envolve numerosos países e regiões do mundo. | Война, в которой участвует большое количество стран из разных частей мира. |
-| Aliança militar — `politics.alianca-militar` | Военный союз | Acordo de cooperação militar entre Estados. | Соглашение между государствами о военном сотрудничестве. |
-| Aliados — `hist.aliados-pgm` | Союзники | Grupo de países que combateu as Potências Centrais na Primeira Guerra Mundial. | Группа стран, которые воевали против Центральных держав в Первой мировой войне. |
-| Potências Centrais — `hist.potencias-centrais` | Центральные державы | Grupo de países que incluía a Alemanha e a Áustria-Hungria. | Военный союз стран, в который входили Германия и Австро-Венгрия. |
-| Beligerante — `hist.beligerante` | Воюющая сторона | Estado ou força que participa num conflito armado. | Государство или другая сторона, которая участвует в войне. |
-| Corpo Expedicionário Português — `hist.cep` | Португальский экспедиционный корпус | Força militar portuguesa enviada para combater em França durante a Primeira Guerra Mundial. | Португальское военное соединение, направленное во Францию во время Первой мировой войны. |
-| Armistício — `hist.armisticio` | Перемирие | Acordo para suspender as operações militares. | Соглашение о прекращении боевых действий. |
-| Abastecimento — `economy.abastecimento` | Снабжение | Fornecimento dos bens necessários à população ou a uma organização. | Обеспечение людей или организаций необходимыми товарами. |
-| Escassez — `economy.escassez` | Нехватка | Insuficiência de bens ou recursos em relação às necessidades. | Ситуация, когда товаров или ресурсов не хватает на всех. |
-| Custo de vida — `economy.custo-vida` | Стоимость жизни | Despesa necessária para satisfazer as necessidades habituais. | Количество денег, необходимое для оплаты еды, жилья и других повседневных расходов. |
-| Poder de compra — `economy.poder-compra` | Покупательная способность | Quantidade de bens e serviços que um rendimento permite adquirir. | Количество товаров и услуг, которые человек может купить на свои деньги. |
-| Inflação — `economy.inflacao` | Инфляция | Aumento generalizado e persistente dos preços. | Продолжительный рост цен на многие товары и услуги. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o período da guerra | Ввод двух дат | 4 |
-| V02 | Identificar o ano da entrada portuguesa | Ввод даты | 3 |
-| V03 | Localizar os espaços de participação portuguesa | Карта и соответствия | 4 |
-| V04 | Identificar o CEP | Ввод понятия | 2 |
-| V05 | Interpretar a subida do custo de vida | Расчёт | 4 |
-| V06 | Identificar as consequências da guerra | Классификация | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A sociedade de ordens"
 lesson_id: "HGP6.01.05"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.01.05/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -122,87 +119,3 @@ As pessoas podem possuir diferentes rendimentos e exercer diferentes profissões
 ## Resumo
 
 A sociedade portuguesa do século XVIII estava organizada em três ordens: clero, nobreza e povo. O clero e a nobreza eram ordens privilegiadas. O povo constituía a maioria da população e incluía grupos com condições económicas muito diferentes, entre os quais a burguesia. A riqueza económica e a posição social não eram necessariamente equivalentes.
-
-## Atlas visual — Os grupos sociais
-
-*Imagem indisponível neste material.*
-
-**Clero**
-
-Funções religiosas.
-
-*Imagem indisponível neste material.*
-
-**Nobreza**
-
-Títulos e privilégios.
-
-*Imagem indisponível neste material.*
-
-**Povo**
-
-Diversidade de profissões e rendimentos.
-
-## E01 — Explorar a sociedade de ordens
-
-## A sociedade do século XVIII
-
-Текущий выбор недоступен.
-
-**Funções:**
-
-**Exemplos:**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-Pirâmide social convencional. A dimensão das áreas não representa percentagens reais da população.
-
-## E02 — Conhecer os habitantes de uma cidade
-
-Вместо абстрактного заучивания сословий используем вымышленных персонажей. Каждый персонаж имеет профессию, материальное положение и социальный статус.
-
-Personagens fictícias
-
-**Identifica a ordem social de cada personagem.**
-
-**Resultado: /6**
-
-[Recomeçar]
-
-## E03 — Riqueza ou privilégio?
-
-**Classifica as afirmações.**
-
-**Resultado: /6**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Antigo Regime — `hist.antigo-regime` | Старый порядок | Organização política e social anterior às transformações liberais, caracterizada, entre outros aspetos, pela sociedade de ordens. | Порядок, существовавший до либеральных революций, при котором общество делилось на сословия с разными правами. |
-| Sociedade de ordens — `social.sociedade-ordens` | Сословное общество | Sociedade organizada em ordens com diferentes direitos e deveres. | Общество, разделённое на группы, у которых разные права и обязанности. |
-| Ordem social — `social.ordem-social` | Сословие | Grupo definido por uma determinada condição jurídica e social. | Группа людей, положение и права которых определяются их принадлежностью к этой группе. |
-| Terceiro estado — `social.terceiro-estado` | Третье сословие | Ordem que abrangia a população não pertencente ao clero ou à nobreza. | Люди, которые не относились ни к духовенству, ни к дворянству. |
-| Hierarquia social — `social.hierarquia` | Социальная иерархия | Organização da sociedade em posições diferenciadas. | Устройство общества, при котором разные группы занимают разное положение. |
-| Privilégio — `social.privilegio` | Привилегия | Direito ou benefício especial atribuído a uma pessoa ou grupo. | Особое право или преимущество, которого нет у всех остальных. |
-| Burguesia — `social.burguesia` | Буржуазия | Grupo social historicamente associado ao comércio e a outras atividades económicas urbanas. | Группа людей, среди которых было много торговцев, предпринимателей и владельцев предприятий. |
-| Título de nobreza — `hist.titulo-nobreza` | Дворянский титул | Designação associada à condição nobre. | Особое звание дворянина, например граф или герцог. |
-| Mobilidade social — `social.mobilidade` | Социальная мобильность | Mudança da posição de uma pessoa ou grupo na sociedade. | Изменение положения человека или группы людей в обществе. |
-| Igualdade jurídica — `civic.igualdade-juridica` | Равенство перед законом | Princípio segundo o qual todas as pessoas são iguais perante a lei. | Принцип, согласно которому закон должен применяться ко всем людям на равных основаниях. |
-
-Повторно используем словарные записи *clero, nobreza, povo, grupo social, imposto, direito, dever, rendimento*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar as três ordens | Ввод терминов | 3 |
-| V02 | Caracterizar as ordens sociais | Соответствия | 4 |
-| V03 | Aplicar o conceito de privilégio | Составление определения | 3 |
-| V04 | Classificar personagens pela condição social | Ситуационные задания | 4 |
-| V05 | Distinguir riqueza e condição jurídica | Исправление утверждений | 3 |
-| V06 | Comparar a sociedade de ordens e a igualdade jurídica | Сравнительная таблица | 3 |
-|  | **Total** |  | **20** |
-
----
-{% endraw %}

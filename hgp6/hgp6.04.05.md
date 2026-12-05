@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A Revolução de 5 de Outubro de 1910"
 lesson_id: "HGP6.04.05"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.04.05/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -103,74 +100,3 @@ Teófilo Braga presidiu ao Governo Provisório.
 Manuel de Arriaga foi eleito primeiro Presidente da República em 1911.
 
 A implantação da República representou uma transformação profunda do sistema político português.
-
-## E01 — Interpretar uma fonte histórica
-*Imagem indisponível neste material.*
-
-Referência visual: fotografias históricas das celebrações da implantação da República em Lisboa. A imagem definitiva deverá ser identificada e documentada antes da publicação.
-
-Здесь предусматриваем работу с подлинной фотографией 1910 года. Ученик должен различать то, что непосредственно видно на изображении, и сведения, которые можно получить только из подписи или других исторических источников.
-
-| Questão | Ожидаемое действие |
-|--------|--------|
-| Que tipo de fonte estás a observar? | Определить тип источника |
-| Que elementos consegues observar diretamente? | Выбрать видимые элементы |
-| A fotografia permite conhecer todas as opiniões da população? | Определить ограничения источника |
-| Que informação adicional é necessária para identificar a data? | Выбрать необходимые сведения |
-
-Ключи заданий, зависящих от изображения, фиксируем после выбора конкретной архивной фотографии.
-
-## E02 — Quem desempenhou cada função?
-
-*Imagem indisponível neste material.*
-
-**Teófilo Braga**
-
-*Imagem indisponível neste material.*
-
-**Manuel de Arriaga**
-
-**Resultado: /3**
-
-## E03 — Mudança ou permanência?
-
-**Compara Portugal antes e depois de 5 de outubro de 1910.**
-
-**Resultado: /6**
-
-## E04 — Completar um texto histórico
-
-**Completa as frases sem consultar o texto.**
-
-[Verificar]
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Revolução — `hist.revolucao` | Революция | Processo de transformação profunda da organização de uma sociedade. | Процесс, при котором происходят глубокие изменения в устройстве государства или общества. |
-| Implantação da República — `hist.implantacao-republica` | Установление республики | Estabelecimento da forma republicana de governo. | Переход государства к республиканской форме правления. |
-| Proclamação — `politics.proclamacao` | Провозглашение | Anúncio público e formal de uma decisão ou acontecimento. | Официальное публичное объявление о важном решении или событии. |
-| Governo Provisório — `politics.governo-provisorio` | Временное правительство | Governo que exerce funções durante um período de transição. | Правительство, которое управляет страной до создания постоянных органов власти. |
-| Presidente da República — `politics.presidente-republica` | Президент республики | Chefe de Estado de uma república presidencial ou de outras repúblicas com esse cargo. | Человек, который занимает должность главы государства в республике с президентом. |
-| Exílio — `hist.exilio` | Изгнание | Permanência fora do país de origem por imposição ou circunstâncias políticas. | Ситуация, когда человек вынужден жить за пределами своей страны, например по политическим причинам. |
-| Transição política — `politics.transicao` | Политический переход | Processo de passagem entre diferentes formas de organização política. | Период, когда государство переходит от одного политического устройства к другому. |
-| Rutura — `hist.rutura` | Разрыв с прежним порядком | Mudança profunda que interrompe uma continuidade histórica. | Серьёзное изменение, после которого прежний порядок перестаёт существовать. |
-| Feriado nacional — `civic.feriado-nacional` | Государственный праздник | Dia oficialmente estabelecido como feriado em todo o país. | Официальный праздничный день, установленный для всей страны. |
-
-Понятия *proclamação* и *rutura* уже вводились в HGP6.02. Используем существующие идентификаторы и добавляем новые исторические примеры, не создавая повторных словарных карточек.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a data da implantação da República | Ввод даты | 3 |
-| V02 | Identificar as causas da revolução | Множественный выбор | 4 |
-| V03 | Distinguir Teófilo Braga e Manuel de Arriaga | Соответствия | 4 |
-| V04 | Interpretar uma fonte iconográfica | Анализ фотографии | 3 |
-| V05 | Distinguir mudanças e permanências | Классификация | 4 |
-| V06 | Identificar o significado do feriado de 5 de outubro | Соответствие | 2 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

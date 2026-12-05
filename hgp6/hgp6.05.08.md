@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A oposição ao Estado Novo"
 lesson_id: "HGP6.05.08"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.05.08/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -126,75 +123,3 @@ A oposição manifestou-se através de campanhas eleitorais, greves, movimentos 
 A censura e a repressão dificultavam a participação política.
 
 O descontentamento com o regime aumentou nas últimas décadas da ditadura.
-
-## E01 — Personalidades e movimentos
-
-*Imagem indisponível neste material.*
-
-**Humberto Delgado**
-
-Candidato da oposição nas eleições presidenciais de 1958.
-
-*Imagem indisponível neste material.*
-
-**Américo Tomás**
-
-Presidente da República entre 1958 e 1974.
-
-*Imagem indisponível neste material.*
-
-**Movimento estudantil**
-
-Contestação académica de 1969.
-
-*Imagem indisponível neste material.*
-
-**MUD**
-
-Movimento de oposição criado em 1945.
-
-## E02 — Cronologia da oposição
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 0 до 4
->
-> **Шаг:** 1
-
-## E03 — Formas de oposição
-
-**Identifica a forma de oposição predominante.**
-
-**Resultado: /5**
-
-Na realidade, uma mesma pessoa ou organização podia participar em várias formas de oposição.
-
-## E04 — Interpretar as condições eleitorais
-
-**Condições necessárias para eleições livres**
-
----
-
-Condições identificadas: /5
-
-Estas condições são fundamentais, mas não constituem uma avaliação completa de um sistema eleitoral.
-
-## E05 — Compreender a diversidade da oposição
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Resistência política — `politics.resistencia` | Политическое сопротивление | Ações destinadas a contrariar ou transformar um regime político. | Действия людей, которые выступают против политического режима или стремятся его изменить. |
-| Contestação — `politics.contestacao` | Протест | Manifestação de desacordo relativamente a uma situação ou decisão. | Выражение несогласия с каким-либо решением или ситуацией. |
-| MUD — `hist.mud` | Движение демократического единства | Movimento de oposição ao Estado Novo criado em 1945. | Движение, созданное в 1945 году для борьбы за демократические изменения в Португалии. |
-| Candidatura — `politics.candidatura` | Выдвижение кандидатуры | Apresentação de uma pessoa como candidata a determinado cargo. | Выдвижение человека для участия в выборах на определённую должность. |
-| Campanha eleitoral — `politics.campanha-eleitoral` | Избирательная кампания | Atividades de divulgação das propostas dos candidatos antes de uma eleição. | Деятельность кандидатов, которые знакомят избирателей со своими предложениями перед выборами. |
-| Movimento estudantil — `social.movimento-estudantil` | Студенческое движение | Organização e ação coletiva de estudantes em defesa de determinados objetivos. | Совместные действия студентов, которые стремятся добиться определённых изменений. |
-| Crise académica — `hist.crise-academica` | Студенческий кризис | Período de conflito entre estudantes e autoridades académicas ou políticas. | Период серьёзного конфликта между студентами и руководством учебных заведений или властями. |
-| Publicação clandestina — `media.publicacao-clandestina` | Подпольное издание | Publicação produzida ou divulgada secretamente para evitar a proibição. | Газета, книга или другой
-{% endraw %}

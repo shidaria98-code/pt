@@ -3,13 +3,8 @@ layout: "hgp6"
 title: "A Constituição de 1822"
 lesson_id: "HGP6.02.05"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.02.05/"
 ---
-{% raw %}
-
-Это центральный урок раздела. Здесь формируем понятийную основу, необходимую для дальнейшего изучения политической истории.
-
 
 ## O que vais aprender?
 
@@ -128,83 +123,3 @@ A transformação liberal foi um processo histórico que encontrou oposição e 
 A Constituição de 1822 foi a primeira Constituição portuguesa. Estabeleceu uma monarquia liberal, reconheceu a soberania nacional, distinguiu os poderes legislativo, executivo e judicial e afirmou direitos individuais.
 
 Representou uma rutura com o absolutismo, embora Portugal continuasse a ser uma monarquia e a participação política permanecesse limitada.
-
-## E01 — Como se organiza o poder?
-
-- Monarquia absoluta
-- Monarquia liberal
-Текущий выбор недоступен.
-
-Modelo didático simplificado da organização do poder em 1822.
-
-## E02 — Quem exerce cada poder?
-
-**Associa cada ação ao poder correspondente.**
-
-## E03 — Trabalhar com uma fonte histórica
-
-*Imagem indisponível neste material.*
-
-**Constituição Política da Monarquia Portuguesa**
-
-Aprovada em 23 de setembro de 1822.
-
-Fonte histórica escrita de natureza jurídica.
-
-Для шестого класса предлагаю работать с адаптированными формулировками, а оригинальный текст размещать рядом как исторический источник. Следующие три формулировки — учебные пересказы положений Конституции, а не дословные цитаты.
-
-Adaptação didática dos princípios constitucionais
-
-**Identifica o princípio representado em cada excerto adaptado.**
-
-## E04 — Mudança ou permanência?
-
-**Compara a situação anterior e posterior à Constituição de 1822.**
-
-**Resultado: /6**
-
-## Quadro comparativo
-
-| Característica | Monarquia absoluta | Monarquia liberal de 1822 |
-|--------|--------|--------|
-| Chefe de Estado | Rei | Rei |
-| Organização do poder | Concentração no monarca | Separação dos poderes |
-| Constituição | Sem Constituição liberal | Constituição escrita |
-| Soberania nacional | Não reconhecida como princípio constitucional | Reconhecida |
-| Elaboração das leis | Autoridade régia | Cortes, com participação constitucional do rei |
-| Participação política | Muito limitada | Representação política, ainda limitada |
-| Direitos individuais | Dependentes da organização jurídica do Antigo Regime | Reconhecimento constitucional |
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Constituição — `law.constituicao` | Конституция | Lei fundamental que estabelece a organização política do Estado e os direitos dos cidadãos. | Основной закон государства, который определяет устройство власти и права граждан. |
-| Monarquia liberal — `politics.monarquia-constitucional` | Либеральная монархия | Monarquia organizada segundo princípios constitucionais liberais. | Монархия, в которой власть короля ограничена конституцией. |
-| Estado — `politics.estado` | Государство | Organização política de uma população num território, dotada de instituições e autoridade. | Система организации общества на определённой территории, имеющая органы власти и законы. |
-| Nação — `politics.nacao` | Нация | Comunidade humana com uma identidade coletiva e, no contexto constitucional, titular da soberania. | Сообщество людей, которые осознают свою принадлежность к одной нации. В Конституции 1822 года нация считается источником власти. |
-| Soberania nacional — `politics.soberania-nacional` | Национальный суверенитет | Princípio segundo o qual a autoridade política pertence à Nação. | Принцип, согласно которому источником государственной власти является нация, а не лично монарх. |
-| Separação dos poderes — `politics.separacao-poderes` | Разделение властей | Distribuição das funções do Estado por diferentes poderes e instituições. | Разделение задач государственной власти между разными органами. |
-| Poder legislativo — `politics.poder-legislativo` | Законодательная власть | Poder responsável pela elaboração das leis. | Власть, которая разрабатывает и принимает законы. |
-| Poder executivo — `politics.poder-executivo` | Исполнительная власть | Poder responsável pela execução das leis e administração do Estado. | Власть, которая исполняет законы и управляет государственными службами. |
-| Poder judicial — `politics.poder-judicial` | Судебная власть | Poder responsável pela administração da justiça. | Власть, которая рассматривает судебные дела и осуществляет правосудие. |
-| Direito individual — `law.direito-individual` | Индивидуальное право | Direito reconhecido a uma pessoa pela ordem jurídica. | Право, которое закон признаёт за отдельным человеком. |
-| Direito de voto — `politics.direito-voto` | Избирательное право | Direito de participar numa eleição através do voto. | Право участвовать в выборах с помощью голосования. |
-| Rutura — `hist.rutura` | Разрыв с прежним порядком | Transformação que rompe significativamente com uma situação anterior. | Существенное изменение, при котором прежний порядок перестаёт действовать. |
-
-*Monarquia liberal* и *monarquia constitucional* в контексте этого урока связываем с одной словарной записью, не создавая дубль.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Definir Constituição | Заполнение пропусков | 3 |
-| V02 | Distinguir os dois modelos de monarquia | Сравнительная таблица | 4 |
-| V03 | Identificar os três poderes | Интерактивная схема | 3 |
-| V04 | Interpretar um princípio constitucional | Анализ источника | 4 |
-| V05 | Identificar limites da participação política | Исправление утверждений | 3 |
-| V06 | Distinguir mudança, permanência e rutura | Классификация | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

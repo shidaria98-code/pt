@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Os órgãos de soberania"
 lesson_id: "HGP6.06.07"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.06.07/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -100,6 +97,3 @@ Os tribunais garantem a aplicação do direito dentro das suas competências.
 ## Resumo
 
 Portugal possui quatro órgãos de soberania.
-
-Cada órgão desempenha fu
-{% endraw %}

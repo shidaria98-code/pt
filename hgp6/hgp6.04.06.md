@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Os símbolos da República"
 lesson_id: "HGP6.04.06"
 topic: "tema-04"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.04.06/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -96,78 +93,3 @@ A bandeira e o hino nacionais representam Portugal.
 A atual bandeira e o hino A Portuguesa foram oficialmente adotados em 1911.
 
 A bandeira portuguesa apresenta as cores verde e vermelha, a esfera armilar e o escudo português.
-
-## E01 — Comparar as bandeiras
-
-*Imagem indisponível neste material.*
-
-**Monarquia constitucional**
-
-Azul, branco, escudo e coroa real.
-
-*Imagem indisponível neste material.*
-
-**República Portuguesa**
-
-Verde, vermelho, esfera armilar e escudo.
-
-**A que bandeira pertence cada elemento?**
-
-**Resultado: /5**
-
-## E02 — Explorar a bandeira nacional
-
----
-
-Representação didática simplificada. Não constitui um modelo heráldico oficial.
-
-В рабочей версии портала используем официальный SVG флага, а интерактивные области накладываем поверх него. Это позволит сохранить точные пропорции и геральдические детали.
-
-## E03 — A Matemática na bandeira
-
-Добавляем небольшую межпредметную связь с дробями и пропорциями из курса Matemática.
-
-**A largura da bandeira**
-
-Largura total
-
-## cm
-
-> **Ползунок**
->
-> Текущее значение недоступно.
->
-> **Диапазон:** от 50 до 300
->
-> **Шаг:** 10
-
-Parte verde
-
-Parte vermelha
-
-## E04 — A história do hino nacional
-
-*Imagem indisponível neste material.*
-
-**Alfredo Keil (1850–1907)**
-
-Compositor da música de A Portuguesa.
-
----
-
-*Imagem indisponível neste material.*
-
-**Henrique Lopes de Mendonça (1856–1931)**
-
-Autor da letra de A Portuguesa.
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Símbolo nacional — `civic.simbolo-nacional` | Государственный символ | Elemento que representa oficialmente uma nação ou um Estado. | Знак, который официально представляет страну. |
-| Bandeira nacional — `civic.bandeira-nacional` | Государственный флаг | Bandeira oficialmente adotada por um Estado. | Официальный флаг страны. |
-| Haste — `civic.haste-bandeira` | Флагшток | Supo
-{% endraw %}

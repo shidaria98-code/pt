@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "António de Oliveira Salazar e a Constituição de 1933"
 lesson_id: "HGP6.05.02"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.05.02/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -114,67 +111,3 @@ A Constituição de 1933 estabeleceu a organização do Estado Novo.
 O regime caracterizava-se pela concentração do poder e pela limitação das liberdades individuais e políticas.
 
 A existência de uma Constituição não garante, por si só, a existência de democracia.
-
-## E01 — Comparar as Constituições
-
-*Imagem indisponível neste material.*
-
-**Constituição de 1911**
-
-*Imagem indisponível neste material.*
-
-**Constituição de 1933**
-
-| Forma de governo | República | República |
-|--------|--------|--------|
-| Organização política | Parlamentar | Autoritária |
-| Participação eleitoral | Limitada | Fortemente condicionada |
-| Pluralismo político | Existência de vários partidos | Fortemente restringido |
-
-Comparação didática simplificada. A Primeira República também apresentava limitações importantes à participação política.
-
-## E02 — Como se caracteriza um regime político?
-
-**Identifica a característica predominante de cada situação.**
-
-**Resultado: /6**
-
-A classificação de um regime real exige a análise conjunta de várias características.
-
-## E03 — Interpretar o vocabulário político
-
-**Escreve o conceito correspondente.**
-
-[Verificar]
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Regime político — `politics.regime-politico` | Политический режим | Forma como o poder político é organizado e exercido. | Способ, которым организована государственная власть и которым она управляет страной. |
-| Concentração do poder — `politics.concentracao-poder` | Сосредоточение власти | Acumulação de poderes num número reduzido de pessoas ou instituições. | Ситуация, когда основные полномочия находятся у одного человека или небольшой группы. |
-| Assembleia Nacional — `hist.assembleia-nacional` | Национальное собрание | Órgão legislativo português durante o Estado Novo. | Государственный орган, который выполнял законодательные функции в период Estado Novo. |
-| Ideologia — `politics.ideologia` | Идеология | Conjunto de ideias e valores sobre a organização da sociedade. | Система идей и представлений о том, как должно быть устроено общество. |
-| Nacionalismo — `politics.nacionalismo` | Национализм | Conjunto de ideias que atribui especial importância à nação e aos seus interesses. | Система взглядов, которая придаёт особое значение нации и её интересам. |
-| Conservadorismo — `politics.conservadorismo` | Консерватизм | Orientação que valoriza a preservação de tradições e instituições existentes. | Система взглядов, которая придаёт большое значение сохранению традиций и существующего порядка. |
-| Corporativismo — `politics.corporativismo` | Корпоративизм | Modelo de organização social e económica através de instituições representativas de grupos profissionais. | Способ организации общества, при котором люди объединяются по профессиям и видам деятельности. При Estado Novo эти организации контролировались государством. |
-| Direito individual — `law.direito-individual` | Индивидуальное право | Direito reconhecido a uma pessoa. | Право, которым обладает отдельный человек. |
-| Liberdade de associação — `civic.liberdade-associacao` | Свобода объединений | Direito de criar e integrar associações livremente. | Право людей создавать организации и добровольно вступать в них. |
-| Liberdade de reunião — `civic.liberdade-reuniao` | Свобода собраний | Direito de participar em reuniões pacíficas. | Право людей мирно собираться вместе. |
-
-Подключаем ранее созданные карточки *Constituição, autoritarismo, pluralismo político, ditadura*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o período de Salazar como chefe do governo | Ввод двух дат | 4 |
-| V02 | Identificar as características da Constituição de 1933 | Множественный выбор | 4 |
-| V03 | Comparar as Constituições de 1911 e 1933 | Классификация | 4 |
-| V04 | Identificar o corporativismo | Ввод понятия | 3 |
-| V05 | Distinguir direitos formais e direitos efetivos | Анализ ситуаций | 3 |
-| V06 | Identificar a concentração do poder | Составление определения | 2 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

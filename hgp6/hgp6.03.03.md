@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A industrialização e a máquina a vapor"
 lesson_id: "HGP6.03.03"
 topic: "tema-03"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.03.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -72,8 +69,3 @@ Na segunda metade do século XIX, destacaram-se duas importantes zonas de desenv
 ### Lisboa e Setúbal
 
 Nesta região desenvolveram-se atividades industriais relacionadas com a metalurgia, a transformação de produtos alimentares, as conservas e outros setores.
-
-### Porto e Guimarães
-
-No norte de Portugal, desenvolveram-se importantes ati
-{% endraw %}

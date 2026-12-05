@@ -16,7 +16,7 @@ const SUBJECTS = [
   ["tic", "TIC"],
   ["emr", "Educação Moral e Religiosa (opcional)"]
 ];
-const LESSONS = [...MATH_LESSONS, ...HGP_LESSONS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
+const LESSONS = [...MATH_LESSONS, ...HGP5_CATALOG, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
 const YEARS = ["5", "6", "7", "8", "9", "10", "11", "12"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const sessionStorageFallback = new Map();
@@ -614,7 +614,7 @@ function renderCatalog(selectedYear, selectedSubject) {
           <summary>${safe(topic)} (${lessons.length})</summary>
           ${HGP6_TIMELINES[topic] ? `<p><strong>Cronologia</strong></p><ol>${HGP6_TIMELINES[topic].map(event => `<li>${safe(event)}</li>`).join("")}</ol>` : ""}
           <ul>${lessons.map(entry => `<li><a href="${safe(entryUrl(entry))}">${safe(entry.title)}</a>
-            ${entry.url ? '<small> · Leitura</small>' : ""}</li>`).join("")}</ul>
+            ${entry.url ? '<small> · Leitura</small>' : entry.material ? '<small> · Ficha de estudo</small>' : ""}</li>`).join("")}</ul>
         </details>`).join("")}
       </article>`;
     }).join("") || "<p>Não há materiais publicados para esta seleção.</p>"}</div>`;
@@ -742,6 +742,11 @@ function renderLesson(lesson, area, entry) {
 async function openLesson(entry, currentRender) {
   const area = $("#lesson");
   try {
+    if (entry.material) {
+      rememberLessonWords(entry, entry.material.terms.map(id => ({ ...HGP_WORDS[id], id })));
+      renderHgpLesson(entry.material, HGP_WORDS, area, entry);
+      return;
+    }
     const path = `./content/lessons/${entry.year}/${entry.subject}`;
     const getJson = async name => {
       const revisedMathLessons = ["proporcionalidade-direta-tabela-e-formula-16","dos-dados-ao-relatorio-24","rotacao-no-plano-33","simetria-das-rosaceas-34"];

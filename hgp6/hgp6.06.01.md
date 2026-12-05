@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "As causas da Revolução de 25 de Abril"
 lesson_id: "HGP6.06.01"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.06.01/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -97,50 +94,3 @@ A Revolução de 25 de Abril de 1974 resultou da crise do Estado Novo.
 Entre as suas principais causas encontravam-se a ausência de liberdades, a Guerra Colonial, o descontentamento social e militar e as limitações da abertura política durante o Marcelismo.
 
 O MFA desempenhou um papel fundamental na organização da revolução.
-
-## E01 — Compreender as causas da revolução
-
-As causas históricas relacionam-se entre si.
-
-## E02 — Classificar os fatores
-
-**Identifica a dimensão predominante de cada fator.**
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-**Resultado: /4**
-
-## E03 — Causa, acontecimento ou consequência?
-
-Classifica os elementos em relação à Revolução de 25 de Abril.
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Contestação — `politics.contestacao` | Выражение несогласия | Manifestação de desacordo relativamente a uma situação ou decisão. | Действия, с помощью которых люди показывают своё несогласие. |
-| Fator político — `hist.fator-politico` | Политический фактор | Elemento relacionado com a organização e o exercício do poder. | Обстоятельство, связанное с устройством государства и действиями власти. |
-| Fator económico — `hist.fator-economico` | Экономический фактор | Elemento relacionado com a atividade económica. | Обстоятельство, связанное с экономикой, производством, доходами или расходами. |
-| Fator social — `hist.fator-social` | Социальный фактор | Elemento relacionado com a organização e as condições de vida da sociedade. | Обстоятельство, связанное с жизнью людей в обществе. |
-| Fator militar — `hist.fator-militar` | Военный фактор | Elemento relacionado com as forças armadas ou com conflitos militares. | Обстоятельство, связанное с вооружёнными силами или военными конфликтами. |
-| Crise petrolífera — `economy.crise-petrolifera` | Нефтяной кризис | Situação de dificuldades económicas associada ao abastecimento ou ao preço do petróleo. | Экономические трудности, вызванные нехваткой нефти или резким ростом её стоимости. |
-| Reivindicação — `social.reivindicacao` | Требование | Pedido ou exigência de reconhecimento de um direito ou de uma mudança. | Требование людей признать их права или изменить существующую ситуацию. |
-
-Повторно используем: *revolução, ditadura, censura, oposição, MFA, Guerra Colonial, crise política, causa, consequência*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a data da revolução | Ввод даты | 3 |
-| V02 | Identificar as causas políticas | Множественный выбор | 3 |
-| V03 | Classificar os fatores históricos | Классификация | 4 |
-| V04 | Relacionar a guerra com a crise do regime | Причинная связь | 3 |
-| V05 | Identificar o MFA | Ввод понятия | 2 |
-| V06 | Distinguir causas e consequências | Классификация | 5 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

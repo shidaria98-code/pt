@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "As migrações e o tráfico de pessoas escravizadas"
 lesson_id: "HGP6.01.03"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.01.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -71,6 +68,3 @@ A produção de açúcar exigia uma grande quantidade de trabalho.
 A exploração mineira também necessitava de trabalhadores.
 
 Os interesses económicos dos proprietários e dos comerciantes contribuíram para a manutenção do tráfico e da escravatura.
-
-As pessoas escravizadas não eram mercadorias, embora fossem tratadas
-{% endraw %}

@@ -3,13 +3,8 @@ layout: "hgp6"
 title: "O legado africano em Portugal e no Brasil"
 lesson_id: "HGP6.01.08"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.01.08/"
 ---
-{% raw %}
-
-Здесь важно не сводить историю африканских народов исключительно к рабству. Ученик должен понимать самостоятельную культурную роль этих народов и различать принудительное перемещение людей и распространение культурных практик.
-
 
 ## O que vais aprender?
 
@@ -108,71 +103,3 @@ Todas as pessoas têm direito à liberdade, à dignidade e ao respeito pela sua 
 ## Resumo
 
 As migrações livres e forçadas contribuíram para a presença de populações africanas e afrodescendentes em diferentes territórios. Estas populações preservaram e transformaram práticas culturais, contribuindo para a diversidade das sociedades portuguesa e brasileira. O legado africano manifesta-se na língua, na alimentação, na música, na religião e noutras dimensões da vida cultural.
-
-## Atlas visual — Manifestações culturais
-
-*Imagem indisponível neste material.*
-
-**Capoeira**
-
-Movimento, música e resistência cultural.
-
-*Imagem indisponível neste material.*
-
-**Samba de roda**
-
-Tradição musical e comunitária afro-brasileira.
-
-*Imagem indisponível neste material.*
-
-**Acarajé**
-
-Legado culinário.
-
-*Imagem indisponível neste material.*
-
-**Irmandades religiosas**
-
-Testemunhos da organização religiosa e comunitária afrodescendente.
-
-## E01 — Identificar manifestações do legado cultural
-
-**Associa cada exemplo à dimensão cultural mais diretamente representada.**
-
-**Resultado: /6**
-
-## E02 — Corrigir ideias incorretas
-
-**Substitui cada afirmação incorreta por uma afirmação historicamente adequada.**
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Legado cultural — `culture.legado` | Культурное наследие | Conhecimentos, práticas e elementos culturais transmitidos ao longo do tempo. | Знания, традиции и другие элементы культуры, которые передаются следующим поколениям. |
-| Afrodescendente — `social.afrodescendente` | Потомок выходцев из Африки | Pessoa com ascendência africana. | Человек, предки которого происходят из Африки. |
-| Preservação cultural — `culture.preservacao` | Сохранение культуры | Manutenção e transmissão de elementos culturais. | Сохранение традиций, языка и других элементов культуры. |
-| Resistência cultural — `culture.resistencia` | Культурное сопротивление | Defesa de práticas e identidades culturais perante pressões ou imposições. | Стремление сохранить свою культуру, когда людям навязывают чужие правила или традиции. |
-| Quilombo — `hist.quilombo` | Киломбу | Comunidade historicamente associada à resistência à escravidão no Brasil. | Поселение в Бразилии, созданное прежде всего людьми, бежавшими из рабства. |
-| Capoeira — `culture.capoeira` | Капоэйра | Prática cultural afro-brasileira que combina movimento, música e luta. | Афробразильское искусство, объединяющее движения, музыку и элементы борьбы. |
-| Candomblé — `culture.candomble` | Кандомбле | Religião afro-brasileira com raízes em tradições africanas. | Религия, сформировавшаяся в Бразилии на основе африканских религиозных традиций. |
-| Racismo — `civic.racismo` | Расизм | Ideias ou práticas de discriminação baseadas na racialização das pessoas. | Предвзятое или несправедливое отношение к людям из-за цвета кожи, происхождения или приписываемой им расовой принадлежности. |
-
-Повторно используем *escravização, pessoa escravizada, migração forçada, diversidade cultural, identidade cultural, dignidade humana*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Aplicar o conceito de legado cultural | Ввод понятия | 3 |
-| V02 | Identificar manifestações culturais | Соответствия | 4 |
-| V03 | Distinguir migração livre e forçada | Классификация | 3 |
-| V04 | Identificar formas de resistência | Множественный выбор | 4 |
-| V05 | Interpretar exemplos de legado linguístico | Контекстные задания | 3 |
-| V06 | Corrigir generalizações incorretas | Исправление утверждений | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

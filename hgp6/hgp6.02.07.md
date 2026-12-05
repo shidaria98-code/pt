@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O conflito entre liberais e absolutistas"
 lesson_id: "HGP6.02.07"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.02.07/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -119,99 +116,3 @@ Uma guerra civil é um conflito armado entre grupos pertencentes ao mesmo país.
 A implantação do liberalismo em Portugal encontrou forte oposição. Após a morte de D. João VI, D. Pedro IV concedeu a Carta Constitucional de 1826 e abdicou a favor de D. Maria II.
 
 Em 1828, D. Miguel tornou-se rei e restabeleceu o absolutismo. A divisão entre liberais e absolutistas conduziu à Guerra Civil.
-
-## Atlas histórico — A família real
-
-*Imagem indisponível neste material.*
-
-**D. Pedro IV**
-
-Defensor da monarquia constitucional.
-
-*Imagem indisponível neste material.*
-
-**D. Miguel**
-
-Defensor da monarquia absoluta.
-
-*Imagem indisponível neste material.*
-
-**D. Maria II**
-
-Filha de D. Pedro IV e herdeira do trono.
-
-## E01 — Compreender as relações familiares
-
-```svg
-<svg viewBox="0 0 340 240" width="100%" xmlns="http://www.w3.org/2000/svg"><rect x="110" y="12" width="120" height="48" rx="6" fill="#c6b28d" /><text x="170" y="32" font-size="14" font-weight="bold" text-anchor="middle" fill="#3c3020">D. João VI</text><text x="170" y="47" font-size="10" text-anchor="middle" fill="#3c3020">Rei de Portugal</text><path d="M170 60V80H85V100M170 80H255V100" fill="none" stroke="#999" stroke-width="1.7" /><rect x="20" y="100" width="130" height="55" rx="6" fill="#c0d8c9" stroke="#709783" /><text x="85" y="122" font-size="13" font-weight="bold" text-anchor="middle" fill="#304e3c">D. Pedro IV</text><text x="85" y="140" font-size="11" text-anchor="middle" fill="#304e3c">Liberalismo</text><rect x="190" y="100" width="130" height="55" rx="6" fill="#ddc9ae" stroke="#a78b66" /><text x="255" y="122" font-size="13" font-weight="bold" text-anchor="middle" fill="#594329">D. Miguel</text><text x="255" y="140" font-size="11" text-anchor="middle" fill="#594329">Absolutismo</text><path d="M85 155V180" stroke="#999" stroke-width="1.7" /><rect x="20" y="180" width="130" height="48" rx="6" fill="#c0d8c9" stroke="#709783" /><text x="85" y="200" font-size="13" font-weight="bold" text-anchor="middle" fill="#304e3c">D. Maria II</text><text x="85" y="216" font-size="11" text-anchor="middle" fill="#304e3c">Filha de D. Pedro</text></svg>
-```
-
-Árvore genealógica simplificada. Representa apenas as relações familiares relevantes para este conflito.
-
-## E02 — Constituição ou Carta Constitucional?
-
-Здесь добавляем новый тип сравнительного тренажёра: ученик переключается между двумя историческими документами и наблюдает, как меняется устройство власти.
-
-- Constituição de 1822
-- Carta de 1826
-Текущий выбор недоступен.
-
----
-
-Organização dos poderes
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-## E03 — Identificar as diferenças
-
-**Associa cada característica ao documento correspondente.**
-
-**Resultado: /6**
-
-## E04 — Construir uma explicação histórica
-
-**Completa a relação de causa e consequência.**
-
-A Constituição de 1822 limitou o poder do monarca.
-
-Identifica a reação
-
-Текущий выбор недоступен.
-
-Identifica o acontecimento de 1828
-
-Текущий выбор недоступен.
-
-Identifica a consequência
-
-Текущий выбор недоступен.
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Absolutista — `politics.absolutista` | Сторонник абсолютизма | Defensor da monarquia absoluta. | Человек, который выступает за сосредоточение власти в руках монарха. |
-| Liberal — `politics.liberal` | Либерал | Defensor dos princípios do liberalismo. | Человек, который выступает за ограничение власти правителей и защиту свобод людей. |
-| Vigência — `law.vigencia` | Действие закона | Período ou condição em que uma norma jurídica está em vigor. | Период, в течение которого закон действует и должен соблюдаться. |
-| Abdicação — `politics.abdicacao` | Отречение от престола | Renúncia de um monarca ao trono. | Отказ монарха от престола. |
-| Carta Constitucional — `law.carta-constitucional` | Конституционная хартия | Documento constitucional concedido pelo monarca. | Документ, который устанавливает основные правила управления государством и даруется монархом. |
-| Poder moderador — `politics.poder-moderador` | Уравновешивающая власть | Poder atribuído ao monarca para intervir no funcionamento das instituições políticas. | Особые полномочия монарха, позволяющие ему влиять на работу других органов власти. |
-| Câmara parlamentar — `politics.camara-parlamentar` | Палата парламента | Assembleia que constitui uma parte do parlamento. | Одна из частей парламента, в которой обсуждают и принимают политические решения. |
-| Regência — `politics.regencia` | Регентство | Exercício temporário das funções do monarca por outra pessoa. | Временное управление государством другим человеком вместо монарха. |
-| Perseguição política — `politics.perseguicao` | Политическое преследование | Ações repressivas contra pessoas devido às suas posições políticas. | Преследование людей из-за их политических взглядов. |
-| Guerra civil — `hist.guerra-civil` | Гражданская война | Conflito armado entre grupos pertencentes ao mesmo país. | Вооружённый конфликт между группами людей внутри одной страны. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Distinguir liberais e absolutistas | Классификация | 3 |
-| V02 | Identificar as relações familiares | Генеалогическая схема | 3 |
-| V03 | Identificar a Carta Constitucional | Ввод понятия и даты | 3 |
-| V04 | Comparar os documentos de 1822 e 1826 | Сравнительная таблица | 4 |
-| V05 | Explicar o poder moderador | Составление определения | 3 |
-| V06 | Relacionar a oposição política com a Guerra Civil | Причинно-следственная цепочка | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

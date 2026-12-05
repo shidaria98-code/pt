@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A censura e a propaganda"
 lesson_id: "HGP6.05.04"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.05.04/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -123,99 +120,3 @@ Durante o Estado Novo, a censura limitava a divulgação de informações e opin
 A propaganda procurava divulgar uma imagem favorável do regime.
 
 A análise crítica das fontes históricas permite compreender os objetivos das mensagens e o contexto em que foram produzidas.
-
-## E01 — O lápis azul
-
-*Imagem indisponível neste material.*
-
-**Documento de censura**
-
-Marcas e cortes em textos destinados à publicação.
-
-*Imagem indisponível neste material.*
-
-**Cartaz de propaganda**
-
-Divulgação dos valores defendidos pelo regime.
-
-Изображения здесь используются как предварительные визуальные референсы. Для портала необходимо выбрать конкретные архивные документы с установленным авторством, датировкой и условиями использования.
-
-## E02 — Antes e depois da censura
-
-Интерактивная модель позволяет увидеть, как удаление отдельных фрагментов меняет содержание сообщения.
-
-Jornal fictício · Simulação didática
-
-- Texto original
-- Texto após censura
-Текущий выбор недоступен.
-
-# NOTÍCIAS DA VILA
-
----
-
-**A vida na nossa localidade**
-
-Informações disponíveis **/5**
-
-Exemplo inventado para compreender o mecanismo da censura. Não reproduz um jornal histórico.
-
-## E03 — Censura ou propaganda?
-
-**Identifica o mecanismo utilizado em cada situação.**
-
-**Resultado: /6**
-
-## E04 — Facto ou opinião?
-
-**Distingue afirmações factuais de opiniões.**
-
-**Resultado: /6**
-
-При реализации отдельно объясняем, что утверждение, которое можно проверить, не обязательно является истинным. В данном упражнении все фактические утверждения верны, но в последующих заданиях появятся и ошибочные проверяемые утверждения.
-
-## E05 — Analisar uma fonte histórica
-
-*Imagem indisponível neste material.*
-
-**Exposição do Mundo Português**
-
-Lisboa, 1940.
-
-Material de divulgação de uma exposição organizada durante o Estado Novo.
-
-**Resultado: /3**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Censura prévia — `politics.censura-previa` | Предварительная цензура | Controlo de conteúdos antes da sua divulgação. | Проверка материалов до их публикации с возможностью запретить или изменить содержание. |
-| Censor — `politics.censor` | Цензор | Pessoa encarregada de exercer a censura. | Человек, который проверяет материалы и решает, что можно публиковать. |
-| Lápis azul — `hist.lapis-azul` | Синий карандаш | Símbolo dos cortes efetuados pela censura do Estado Novo. | Символ цензуры при Estado Novo. Таким карандашом отмечали фрагменты текста, которые нужно было удалить. |
-| Propaganda — `media.propaganda` | Пропаганда | Divulgação organizada de mensagens destinadas a influenciar opiniões ou comportamentos. | Распространение сообщений, которые должны повлиять на взгляды или поведение людей. |
-| SPN — `hist.spn` | Национальный секретариат пропаганды | Organismo de propaganda do Estado Novo criado em 1933. | Государственная организация, созданная в 1933 году для распространения пропаганды режима. |
-| SNI — `hist.sni` | Национальный секретариат информации | Organismo que sucedeu ao SPN em 1944. | Организация, которая с 1944 года продолжала работу SPN. |
-| Cartaz — `media.cartaz` | Плакат | Suporte visual utilizado para divulgar uma mensagem. | Изображение с текстом или рисунком, предназначенное для передачи сообщения. |
-| Facto — `epistemology.facto` | Факт | Acontecimento ou situação cuja existência pode ser comprovada. | То, что действительно произошло или существует и может быть подтверждено. |
-| Opinião — `epistemology.opiniao` | Мнение | Posição ou avaliação pessoal sobre determinado assunto. | То, что человек думает о каком-либо вопросе. |
-| Omissão — `media.omissao` | Умолчание | Ausência de determinada informação numa mensagem. | Ситуация, когда часть информации не сообщается. |
-| Público-alvo — `media.publico-alvo` | Целевая аудитория | Grupo de pessoas a quem uma mensagem se destina. | Люди, для которых предназначено сообщение. |
-| Análise crítica — `education.analise-critica` | Критический анализ | Exame fundamentado da informação, das suas fontes e do seu contexto. | Изучение информации, при котором мы проверяем её происхождение, содержание и достоверность. |
-
-Повторно используем существующие карточки *censura, liberdade de expressão, liberdade de imprensa, fonte histórica*.
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar o conceito de censura | Ввод понятия | 3 |
-| V02 | Distinguir censura e propaganda | Классификация | 4 |
-| V03 | Identificar os organismos de propaganda | Соответствия | 3 |
-| V04 | Distinguir factos e opiniões | Классификация | 4 |
-| V05 | Interpretar um documento histórico | Анализ источника | 4 |
-| V06 | Identificar uma consequência da censura | Выбор причинно-следственной связи | 2 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

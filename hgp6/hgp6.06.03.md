@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O fim da ditadura e a conquista das liberdades"
 lesson_id: "HGP6.06.03"
 topic: "tema-06"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.06.03/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -105,45 +102,3 @@ O 25 de Abril permitiu restabelecer importantes liberdades políticas.
 A construção da democracia foi um processo gradual, durante o qual foram criadas novas instituições e formas de participação dos cidadãos.
 
 A democracia exige liberdade, pluralismo político, respeito pelos direitos fundamentais e instituições que funcionem de acordo com a lei.
-
-## E01 — Antes e depois do 25 de Abril
-
-- Estado Novo
-- Democratização
-Текущий выбор недоступен.
-
-## E02 — Direitos e liberdades na vida quotidiana
-
-Здесь переходим от запоминания определений к распознаванию прав в конкретных ситуациях.
-
-**Identifica a liberdade mais diretamente relacionada com cada situação.**
-
-**Resultado: /5**
-
-## E03 — A democracia constrói-se
-
-1. **1974 — Queda da ditadura**
-   
-   Restabelecimento das liberdades e início da transição política.
-2. **1975 — Eleições constituintes**
-   
-   Eleição dos representantes responsáveis pela elaboração da Constituição.
-3. **1976 — Constituição e eleições**
-   
-   Organização constitucional das instituições democráticas.
-4. **1982 — Revisão constitucional**
-   
-   Alterações na organização do poder político.
-
-## E04 — Identificar afirmações incorretas
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Democracia — `politics.democracia` | Демократия | Regime político em que o poder tem origem no povo, com participação política, direitos e liberdades garantidos. | Устройство государства, при котором власть исходит от народа, а права и свободы людей защищены законом. |
-| Pluralismo político — `politics.pluralismo` | Политический плюрализм | Existência e expressão de diferentes ideias, organizações e alternativas políticas. | Возможность существования разных политических взглядов, организаций и предложений. |
-| Liberdade de imprensa — `
-{% endraw %}

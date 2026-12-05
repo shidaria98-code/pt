@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "Marcelismo e crise do regime"
 lesson_id: "HGP6.05.11"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.05.11/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -130,73 +127,3 @@ A Primavera Marcelista criou expectativas de abertura política, mas as caracter
 A continuação da Guerra Colonial e o crescente descontentamento contribuíram para a crise do regime.
 
 O Movimento das Forças Armadas desempenhou um papel decisivo na mudança política de 1974.
-
-## E01 — Salazar e Marcelo Caetano
-
-*Imagem indisponível neste material.*
-
-**António de Oliveira Salazar**
-
-Presidente do Conselho de Ministros: 1932–1968.
-
-*Imagem indisponível neste material.*
-
-**Marcelo Caetano**
-
-Presidente do Conselho de Ministros: 1968–1974.
-
-| Aspeto | Governo de Salazar | Governo de Marcelo Caetano |
-|--------|--------|--------|
-| Regime político | Estado Novo | Estado Novo |
-| Polícia política | PVDE e PIDE | PIDE e DGS |
-| Organização política oficial | União Nacional | União Nacional e ANP |
-| Guerra Colonial | Início em 1961 | Continuação |
-| Liberdades políticas | Fortemente limitadas | Continuaram limitadas |
-| Educação | Expansão gradual | Novas reformas |
-
-## E02 — Mudança ou permanência?
-
-**Distingue mudanças de permanências.**
-
-**Resultado: /6**
-
-## E03 — Compreender a crise do Estado Novo
-
-A queda do regime resultou da interação de diferentes fatores históricos.
-
-**Seleciona os fatores que contribuíram para a crise do Estado Novo.**
-
-[Verificar]
-
-## E04 — Organizar os acontecimentos
-
-**Associa cada acontecimento ao ano correspondente.**
-
-**Resultado: /5**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Marcelismo — `hist.marcelismo` | Период правления Марселу Каэтану | Última etapa do Estado Novo, correspondente ao governo de Marcelo Caetano. | Последний период Estado Novo, когда правительство возглавлял Марселу Каэтану, с 1968 по 1974 год. |
-| Primavera Marcelista — `hist.primavera-marcelista` | Марселистская весна | Período inicial do Marcelismo marcado por expectativas de abertura política. | Начальный период правления Каэтану, когда многие люди надеялись на политические изменения. |
-| Abertura política — `politics.abertura-politica` | Политическая либерализация | Processo de redução de determinadas restrições à participação política. | Процесс, при котором власть уменьшает ограничения на участие людей в политической жизни. |
-| Proteção social — `social.protecao-social` | Социальная защита | Medidas destinadas a proteger as pessoas perante dificuldades sociais e económicas. | Меры помощи людям, которые столкнулись с болезнью, потерей дохода или другими трудностями. |
-| ANP — `hist.anp` | Национальное народное действие | Organização política oficial que sucedeu à União Nacional em 1970. | Политическая организация режима, которая в 1970 году заменила União Nacional. |
-| Reforma educativa — `education.reforma-educativa` | Образовательная реформа | Alteração organizada do funcionamento ou da estrutura do sistema educativo. | Изменение правил, содержания или устройства системы образования. |
-| Carreira militar — `hist.carreira-militar` | Военная карьера | Percurso profissional de uma pessoa nas forças armadas. | Профессиональный путь человека, который служит в вооружённых силах. |
-| MFA — `hist.mfa` | Движение вооружённых сил | Movimento militar que desempenhou um papel decisivo na Revolução de 25 de Abril de 1974. | Движение военных, сыгравшее решающую роль в революции 25 апреля 1974 года. |
-| Crise política — `politics.crise-politica` | Политический кризис | Situação de dificuldades graves no funcionamento ou na manutenção de um sistema político. | Ситуация, когда политическая система сталкивается с серьёзными трудностями. |
-| Descontentamento — `social.descontentamento` | Недовольство | Insatisfação relativamente a uma situação ou decisão. | Состояние, когда люди не удовлетворены существующей ситуацией или принятыми решениями. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar Marcelo Caetano e o período do Marcelismo | Ввод имени и дат | 3 |
-| V02 | Explicar a Primavera Marcelista | Составление определения | 3 |
-| V03 | Distinguir mudanças e permanências | Классификация | 4 |
-| V04 | Identificar as instituições do regime | Соответствия | 3 |
-| V05 | Identificar os fatores da crise | Множественный выбор | 4 |
-| V06 | Identificar o MFA e o seu significado histórico | Ввод п
-{% endraw %}

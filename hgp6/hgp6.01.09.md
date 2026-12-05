@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "O terramoto de 1755 e a reconstrução de Lisboa"
 lesson_id: "HGP6.01.09"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.01.09/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -48,6 +45,3 @@ Entre as principais consequências encontravam-se:
 - A destruição de edifícios religiosos e administrativos.
 - A interrupção de atividades económicas.
 - A necessidade de alojar e alimentar a população afetada.
-
-A reconstrução exigia não apenas recursos materiais, mas também organização e planeame
-{% endraw %}

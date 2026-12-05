@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A Revolução Liberal de 1820"
 lesson_id: "HGP6.02.04"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.02.04/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -125,69 +122,3 @@ A transformação consistia, portanto, na passagem de uma monarquia absoluta par
 A Revolução Liberal de 1820 resultou de vários fatores: as consequências das invasões francesas, as dificuldades económicas, a ausência da corte, a influência britânica e a divulgação das ideias liberais.
 
 Iniciou-se no Porto, a 24 de agosto de 1820. Conduziu à reunião das Cortes Constituintes, ao regresso de D. João VI e à elaboração da Constituição de 1822.
-
-## Atlas histórico
-
-*Imagem indisponível neste material.*
-
-**Manuel Fernandes Tomás (1771–1822)**
-
-Um dos principais membros do Sinédrio e protagonistas da Revolução Liberal de 1820.
-
-*Imagem indisponível neste material.*
-
-**24 de agosto de 1820**
-
-O movimento revolucionário iniciou-se no Porto e estendeu-se posteriormente a Lisboa.
-
-*Imagem indisponível neste material.*
-
-**Cortes Constituintes**
-
-Assembleia de deputados encarregada de elaborar uma Constituição.
-
-## E01 — As causas da revolução
-
-Интерактивная причинно-следственная схема. Ученик выбирает отдельные факторы и изучает их влияние на общество.
-
-## Revolução Liberal de 1820
-
-Resultado da combinação de diferentes fatores
-
-- [ ] Apoio em russo \(Текущий выбор недоступен.)
-
-## E02 — Objetivos dos revolucionários
-
-**Seleciona os quatro objetivos da Revolução Liberal de 1820.**
-
-## E03 — Organizar os acontecimentos
-
-**Ordena os acontecimentos do mais antigo para o mais recente.**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Revolução liberal — `hist.revolucao-liberal` | Либеральная революция | Transformação política orientada por princípios liberais. | Изменение системы власти, направленное на ограничение власти правителей и защиту свобод людей. |
-| Sinédrio — `hist.sinedrio` | Синедрион | Organização secreta criada no Porto em 1818, ligada à preparação da revolução. | Тайная организация, созданная в Порту для подготовки политических изменений. |
-| Burguesia — `social.burguesia` | Буржуазия | Grupo social que incluía comerciantes, empresários e outros setores urbanos. | Социальная группа, к которой относились купцы, предприниматели и представители ряда городских профессий. |
-| Deputado — `politics.deputado` | Депутат | Representante eleito para uma assembleia política. | Человек, которого избирают для участия в работе представительного органа власти. |
-| Cortes Constituintes — `hist.cortes-constituintes` | Учредительные кортесы | Assembleia encarregada de elaborar uma Constituição. | Собрание представителей, задачей которого является разработка конституции. |
-| Eleição — `politics.eleicao` | Выборы | Processo de escolha de representantes através do voto. | Процесс выбора представителей с помощью голосования. |
-| Movimento revolucionário — `hist.movimento-revolucionario` | Революционное движение | Ação coletiva que procura transformar a organização política ou social. | Совместные действия людей, которые хотят изменить существующую систему власти или устройство общества. |
-| Monarquia constitucional — `politics.monarquia-constitucional` | Конституционная монархия | Monarquia em que o poder do monarca é limitado pela Constituição. | Форма правления, при которой власть монарха ограничена конституцией. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar a data e o local da revolução | Ввод даты и города | 3 |
-| V02 | Relacionar causas e consequências | Соответствия | 4 |
-| V03 | Identificar o Sinédrio | Ввод понятия | 2 |
-| V04 | Reconhecer os objetivos dos revolucionários | Множественный выбор | 4 |
-| V05 | Explicar a função das Cortes Constituintes | Составление утверждения | 4 |
-| V06 | Ordenar acontecimentos de 1818 a 1822 | Хронология | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

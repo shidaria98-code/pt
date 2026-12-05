@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "As invasões francesas"
 lesson_id: "HGP6.02.02"
 topic: "tema-02"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.02.02/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -123,82 +120,3 @@ As três invasões devem ser compreendidas como parte de um conflito europeu mai
 ## Resumo
 
 Portugal sofreu três invasões francesas entre 1807 e 1811. A resistência portuguesa e a participação britânica contribuíram para a retirada das tropas francesas. A guerra provocou graves consequências económicas e sociais e aumentou a influência britânica em Portugal. Esta situação contribuiu para o descontentamento que antecedeu a Revolução Liberal de 1820.
-
-## Atlas histórico — As três invasões
-
-*Imagem indisponível neste material.*
-
-**1807–1808 — Primeira invasão**
-
-Junot. Ocupação de Lisboa, resistência e intervenção britânica.
-
----
-
-*Imagem indisponível neste material.*
-
-**1809 — Segunda invasão**
-
-Soult. Ocupação do Porto e resistência anglo-portuguesa.
-
----
-
-*Imagem indisponível neste material.*
-
-**1810–1811 — Terceira invasão**
-
-Masséna. Buçaco e Linhas de Torres Vedras.
-
-## E01 — Localizar acontecimentos históricos
-
-- 1.ª invasão
-- 2.ª invasão
-- 3.ª invasão
-Текущий выбор недоступен.
-
-## —
-
-Mapa esquemático para aprendizagem da localização relativa. Não representa itinerários militares.
-
-## E02 — Comparar as três invasões
-
-**Associa cada acontecimento ou período ao comandante francês correspondente.**
-
-**Resultado: /6**
-
-## E03 — As consequências da guerra
-
-**Identifica a dimensão principal de cada consequência.**
-
-**Resultado: /6**
-
-Uma consequência histórica pode afetar simultaneamente várias dimensões da sociedade.
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Ocupação militar — `hist.ocupacao-militar` | Военная оккупация | Controlo de um território por forças militares estrangeiras. | Установление контроля над территорией вооружёнными силами другого государства. |
-| Resistência — `hist.resistencia` | Сопротивление | Ações de oposição a uma ocupação ou imposição. | Действия людей, которые противостоят захвату территории или навязанной власти. |
-| Retirada — `hist.retirada-militar` | Отступление | Afastamento de forças militares de uma posição ou território. | Уход войск с территории, на которой они находились. |
-| General — `hist.general` | Генерал | Oficial militar de elevada graduação. | Военнослужащий высокого звания, который может руководить крупными подразделениями. |
-| Marechal — `hist.marechal` | Маршал | Título ou graduação militar de nível elevado. | Высокое воинское звание или почётный военный титул. |
-| Fortificação — `hist.fortificacao` | Укрепление | Construção destinada à defesa de um local. | Сооружение, предназначенное для защиты определённого места. |
-| Deslocação de populações — `social.deslocacao-populacoes` | Перемещение населения | Movimento de pessoas para outros locais, frequentemente devido a situações de perigo. | Переезд людей в другое место, часто из-за опасности или войны. |
-| Meios de subsistência — `economy.meios-subsistencia` | Средства к существованию | Recursos necessários para satisfazer necessidades básicas. | Всё, что помогает человеку обеспечивать себя едой, жильём и другими необходимыми вещами. |
-| Influência política — `politics.influencia` | Политическое влияние | Capacidade de influenciar decisões políticas. | Возможность воздействовать на решения государственной власти. |
-| Tutela — `politics.tutela` | Опека, внешний контроль | Situação de dependência ou controlo exercido por outra autoridade. | Ситуация, при которой решения одной власти во многом зависят от другой. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar as datas das invasões | Хронология | 3 |
-| V02 | Associar comandantes e invasões | Соответствия | 3 |
-| V03 | Localizar acontecimentos | Карта | 4 |
-| V04 | Reconhecer formas de resistência | Классификация | 3 |
-| V05 | Identificar a participação britânica | Контекстные задания | 3 |
-| V06 | Interpretar as consequências da guerra | Причины и последствия | 4 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

@@ -3,11 +3,8 @@ layout: "hgp6"
 title: "A corte, a arte barroca e as construções monumentais"
 lesson_id: "HGP6.01.07"
 topic: "tema-01"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página."
 permalink: "/hgp6/hgp6.01.07/"
 ---
-{% raw %}
-
 
 ## O que vais aprender?
 
@@ -122,77 +119,3 @@ Contudo, a riqueza destes monumentos não significa que toda a população portu
 ## Resumo
 
 D. João V utilizou o fausto da corte, as cerimónias públicas e as construções monumentais para representar o poder e o prestígio da monarquia. A arte barroca destacou-se pela grandiosidade e pela riqueza decorativa. O conjunto monumental de Mafra, a Biblioteca Joanina e o Aqueduto das Águas Livres são importantes testemunhos do período joanino, embora tenham desempenhado funções diferentes.
-
-## Atlas visual — O património joanino
-
-*Imagem indisponível neste material.*
-
-**Palácio Nacional de Mafra**
-
-Residência régia, espaço religioso e cultural. A monumentalidade representa o poder do monarca.
-
----
-
-*Imagem indisponível neste material.*
-
-**Biblioteca Joanina**
-
-Espaço dedicado à conservação de livros e ao conhecimento, com uma rica decoração barroca.
-
----
-
-*Imagem indisponível neste material.*
-
-**Aqueduto das Águas Livres**
-
-Infraestrutura destinada ao abastecimento de água à cidade de Lisboa.
-
----
-
-*Imagem indisponível neste material.*
-
-**Coche dos Oceanos**
-
-Exemplo da representação do prestígio português através de objetos utilizados em cerimónias diplomáticas.
-
-## E01 — Identificar a arte barroca
-
-*Imagem indisponível neste material.*
-
-**Seleciona as características frequentemente associadas à arte barroca.**
-
-## E02 — Monumentos e funções
-
-**Associa cada elemento do património à sua função.**
-
-**Resultado: /4**
-
-## Conceitos-chave
-
-| Português / ID | Перевод | Definição PT | Объяснение RU |
-|--------|--------|--------|--------|
-| Fausto — `hist.fausto` | Роскошь, великолепие | Manifestação de riqueza e grandiosidade. | Демонстрация богатства и роскоши. |
-| Cerimónia pública — `hist.cerimonia-publica` | Публичная церемония | Ato solene realizado perante outras pessoas. | Торжественное мероприятие, проходящее в присутствии других людей. |
-| Embaixada — `hist.embaixada-missao` | Дипломатическая миссия | Missão de representação junto de outro Estado ou autoridade. | Поездка представителей государства для общения с властями другой страны. |
-| Coche — `hist.coche` | Карета | Carruagem utilizada no transporte de pessoas. | Экипаж, запряжённый лошадьми, для перевозки людей. |
-| Barroco — `art.barroco` | Барокко | Estilo artístico marcado frequentemente pela ornamentação e pelo movimento. | Художественный стиль, для которого характерны богатые украшения, сложные формы и ощущение движения. |
-| Ornamentação — `art.ornamentacao` | Декоративное оформление | Conjunto de elementos utilizados para decorar. | Украшения, которые используются при оформлении предметов и зданий. |
-| Talha dourada — `art.talha-dourada` | Позолоченная резьба по дереву | Madeira esculpida e revestida com folhas de ouro. | Вырезанные из дерева украшения, покрытые тонким слоем золота. |
-| Monumentalidade — `art.monumentalidade` | Монументальность | Característica associada à grande dimensão ou imponência de uma obra. | Внушительный размер или внешний вид сооружения. |
-| Aqueduto — `infra.aqueduto` | Акведук | Estrutura destinada ao transporte de água. | Сооружение, по которому вода поступает из одного места в другое. |
-| Obra pública — `infra.obra-publica` | Общественное сооружение | Obra realizada para responder a necessidades coletivas. | Сооружение, построенное для удовлетворения общественных потребностей. |
-
-## Verificar
-
-| ID | Questão | Механика | Баллы |
-|--------|--------|--------|--------|
-| V01 | Identificar manifestações do fausto | Классификация | 3 |
-| V02 | Reconhecer características barrocas | Множественный выбор | 4 |
-| V03 | Identificar monumentos | Изображение → название | 4 |
-| V04 | Distinguir as funções das construções | Соответствия | 3 |
-| V05 | Interpretar uma fonte iconográfica | Анализ изображения | 3 |
-| V06 | Relacionar riqueza e representação do poder | Составление причинно-следственной связи | 3 |
-|  | Total |  | **20** |
-
----
-{% endraw %}

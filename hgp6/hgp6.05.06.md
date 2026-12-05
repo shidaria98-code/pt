@@ -3,17 +3,13 @@ layout: "hgp6"
 title: "A educação e a vida quotidiana durante o Estado Novo"
 lesson_id: "HGP6.05.06"
 topic: "tema-05"
-notice: "Este material está disponível para leitura. Alguns exercícios referem recursos ainda indisponíveis. As respostas não são guardadas nem corrigidas nesta página. O texto disponível termina antes do fim da aula."
 permalink: "/hgp6/hgp6.05.06/"
 ---
-{% raw %}
 
+## A escola e a sociedade
 
-## O que vais aprender?
+Durante o Estado Novo, a escola primária valorizava a disciplina, a religião católica e o respeito pela autoridade. Os manuais transmitiam valores defendidos pelo regime. O acesso à escolaridade prolongada variava com a situação económica das famílias e com o lugar onde viviam.
 
-- Conhecer algumas características da escola durante o Estado Novo.
-- Compreender o papel da educação na transmissão dos valores do regime.
-- Identificar diferenças nas condições de vida da população.
-- Compreender as desigualdades entre homens e mulheres.
-- Comparar aspetos da vida quotidiana no passado e
-{% endraw %}
+## A vida quotidiana
+
+Muitas famílias viviam da agricultura ou de outros trabalhos manuais. As condições de habitação, saúde e acesso a serviços variavam entre o campo e a cidade. As mulheres tinham menos direitos e oportunidades do que os homens. Muitas trabalhavam na agricultura, na indústria ou nos serviços, além do trabalho doméstico.
