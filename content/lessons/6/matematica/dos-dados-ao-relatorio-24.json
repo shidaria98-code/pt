@@ -1,0 +1,149 @@
+{
+  "id": "MAT6.04.08",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Dos dados ao relatório: comparar e comunicar",
+  "intro": "Num estudo simulado, dois grupos registaram o tempo até à escola numa manhã. Demoraram pelo menos 15 minutos 4 dos 10 alunos da turma A e 5 dos 20 da turma B. Para comparar grupos de tamanhos diferentes, dividimos a contagem pelo total da turma: 40% na A e 25% na B. Para saber quantos alunos precisariam de um lugar num transporte escolar, interessa a contagem. Num relatório curto, apresenta a pergunta, como recolheste os dados, o resultado com números e o que queres investigar a seguir. Podes escrever: «Nessa manhã, 40% da turma A e 25% da turma B demoraram pelo menos 15 minutos. Vamos repetir a recolha noutras manhãs.» No infográfico, indica o período, os totais e a fonte e usa a mesma escala para as duas turmas.",
+  "intro_ru": "В учебном исследовании два класса записали время пути до школы в одно утро. Не менее 15 минут добирались 4 из 10 учеников класса A и 5 из 20 учеников класса B. Чтобы сравнить группы разного размера, делим число подходящих результатов на общее число учеников в каждой группе: получаем 40% и 25%. Для оценки числа мест в школьном транспорте пригодится число учеников. В коротком отчёте запиши вопрос, способ сбора данных, результат с числами и вопрос для следующего исследования. Например: «В то утро не менее 15 минут добирались 40% учеников класса A и 25% класса B. Повторим измерения в другие дни». В инфографике укажи период, число учеников и источник, а для обеих групп используй одну шкалу.",
+  "figure": {
+    "image": "assets/math/dos-dados-ao-relatorio-24.svg",
+    "alt": "Numa manhã: turma A, 4 em 10 alunos (40%); turma B, 5 em 20 alunos (25%). O limiar é de 15 minutos de viagem até à escola.",
+    "alt_ru": "В одно утро не менее 15 минут до школы добирались 4 из 10 учеников класса A (40%) и 5 из 20 учеников класса B (25%)."
+  },
+  "vocabulary": [
+    {
+      "id": "medida-resumo-dados",
+      "pt": "medida-resumo",
+      "ru": "сводный показатель",
+      "explanation_pt": "Valor que destaca um aspeto de um conjunto de dados, como a média ou a percentagem acima de um limite.",
+      "explanation_ru": "Число, которое показывает одну из особенностей набора данных, например среднее или долю значений выше порога."
+    },
+    {
+      "id": "relatorio-estatistico",
+      "pt": "relatório estatístico",
+      "ru": "статистический отчёт",
+      "explanation_pt": "Texto que apresenta a pergunta do estudo, os dados usados, os resultados e as conclusões.",
+      "explanation_ru": "Текст, в котором указаны вопрос исследования, использованные данные, результаты и выводы."
+    },
+    {
+      "id": "infografico-estatistico",
+      "pt": "infográfico",
+      "ru": "инфографика",
+      "explanation_pt": "Apresentação visual que combina números, texto e elementos gráficos para comunicar resultados.",
+      "explanation_ru": "Наглядное представление результатов с помощью чисел, текста и графических элементов."
+    },
+    {
+      "id": "frequencia-relativa-classe",
+      "pt": "frequência relativa de uma classe",
+      "ru": "относительная частота интервала",
+      "explanation_pt": "Frequência absoluta da classe dividida pelo número total de observações. Pode ser expressa como percentagem.",
+      "explanation_ru": "Доля наблюдений в интервале. Чтобы её найти, делим число наблюдений в интервале на общее число наблюдений."
+    },
+    {
+      "id": "fonte-dados-grafico",
+      "pt": "fonte dos dados",
+      "ru": "источник данных",
+      "explanation_pt": "Indicação de onde vieram os dados usados num gráfico ou numa tabela.",
+      "explanation_ru": "Указание, откуда взяты данные для графика или таблицы."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é a percentagem de alunos da turma A que demoraram pelo menos 15 minutos?",
+      "prompt_ru": "Какой процент учеников класса A добирался не менее 15 минут?",
+      "options": [
+        "4%",
+        "25%",
+        "40%"
+      ],
+      "answer": 2,
+      "explanation": "São 4 de 10 alunos: 4 ÷ 10 = 40%.",
+      "explanation_ru": "Это 4 из 10 учеников: 4 ÷ 10 = 40%."
+    },
+    {
+      "prompt": "Em qual das turmas foi maior a proporção de percursos de pelo menos 15 minutos?",
+      "prompt_ru": "В каком классе выше доля учеников, которые добирались не менее 15 минут?",
+      "options": [
+        "Na turma A",
+        "Na turma B",
+        "A proporção foi igual"
+      ],
+      "options_ru": [
+        "В классе A",
+        "В классе B",
+        "Доли равны"
+      ],
+      "answer": 0,
+      "explanation": "A turma A tem 40% e a turma B tem 25%. A diferença é de 15 pontos percentuais.",
+      "explanation_ru": "В классе A — 40%, в классе B — 25%. Разница составляет 15 процентных пунктов."
+    },
+    {
+      "prompt": "Se a direção quiser saber quantos alunos teriam lugar num transporte escolar para quem demora pelo menos 15 minutos, que indicador deve consultar primeiro?",
+      "prompt_ru": "Если администрации нужно оценить, сколько мест понадобится в школьном транспорте для учеников, добирающихся не менее 15 минут, какой показатель посмотреть первым?",
+      "options": [
+        "A percentagem de cada turma",
+        "O número de alunos que atingiram o limite",
+        "O tempo médio da viagem"
+      ],
+      "options_ru": [
+        "Процент по каждому классу",
+        "Число учеников, которые достигли порога",
+        "Среднее время пути"
+      ],
+      "answer": 1,
+      "explanation": "Para estimar lugares, interessa a contagem: 4 + 5 = 9 alunos, se todos os elegíveis quiserem usar o transporte.",
+      "explanation_ru": "Для оценки числа мест важен подсчёт: 4 + 5 = 9 учеников, если все, кто подходит по условию, захотят пользоваться транспортом."
+    },
+    {
+      "prompt": "Que conclusão é sustentada por este levantamento de uma manhã?",
+      "prompt_ru": "Какой вывод подтверждают данные за одно утро?",
+      "options": [
+        "Na turma A, todos moram mais longe.",
+        "Em todas as semanas, a turma A tem mais viagens longas.",
+        "Nessa manhã, a percentagem de percursos de pelo menos 15 minutos foi maior na turma A."
+      ],
+      "options_ru": [
+        "В классе A все живут дальше от школы.",
+        "Каждую неделю в классе A больше долгих поездок.",
+        "В то утро доля поездок не менее 15 минут была выше в классе A."
+      ],
+      "answer": 2,
+      "explanation": "A recolha permite comparar os tempos nessa manhã. A distância e o padrão de outras semanas exigem outros dados.",
+      "explanation_ru": "Мы можем сравнить время пути в это утро. Для выводов о расстоянии и других неделях нужны дополнительные данные."
+    },
+    {
+      "prompt": "Que elementos devemos manter no infográfico para que a comparação seja verificável?",
+      "prompt_ru": "Какие элементы нужно оставить в инфографике, чтобы сравнение можно было проверить?",
+      "options": [
+        "O limite de 15 minutos, os totais por turma, as percentagens e a fonte",
+        "Só as duas barras e as respetivas cores",
+        "A barra maior e um título a dizer «Grande diferença»"
+      ],
+      "options_ru": [
+        "Порог в 15 минут, число учеников в каждом классе, проценты и источник",
+        "Только две полосы и их цвета",
+        "Только более длинную полосу и заголовок «Большая разница»"
+      ],
+      "answer": 0,
+      "explanation": "O leitor precisa de saber o que se contou, em que grupos e de onde vieram os números.",
+      "explanation_ru": "Читателю нужно знать, что считали, в каких группах и откуда взялись числа."
+    },
+    {
+      "prompt": "Que nova pergunta permite verificar se o resultado se repete?",
+      "prompt_ru": "Какой новый вопрос поможет проверить, повторяется ли результат?",
+      "options": [
+        "Qual é a cor favorita da turma A?",
+        "Como variam estas percentagens se repetirmos a recolha durante cinco manhãs?",
+        "Quantos dias tem uma semana?"
+      ],
+      "options_ru": [
+        "Какой цвет любимый у класса A?",
+        "Как меняются эти доли, если повторить сбор данных в течение пяти утр?",
+        "Сколько дней в неделе?"
+      ],
+      "answer": 1,
+      "explanation": "Repetir a medição permite comparar manhãs diferentes e verificar se a diferença é habitual.",
+      "explanation_ru": "Повторные измерения позволяют сравнить разные дни и проверить, сохраняется ли разница."
+    }
+  ]
+}

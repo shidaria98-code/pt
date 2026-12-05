@@ -1680,3 +1680,47 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push({
+  "year": "6",
+  "subject": "matematica",
+  "slug": "dos-dados-ao-relatorio-24",
+  "title": "Dos dados ao relatório: comparar e comunicar",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=50",
+    "target": "Selecionar medidas-resumo, interpretar resultados e comunicá-los em relatórios e infográficos."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "medida-resumo-dados": {
+    "pt": "medida-resumo",
+    "ru": "сводный показатель",
+    "explanation_pt": "Valor que destaca um aspeto de um conjunto de dados, como a média ou a percentagem acima de um limite.",
+    "explanation_ru": "Число, которое показывает одну из особенностей набора данных, например среднее или долю значений выше порога."
+  },
+  "relatorio-estatistico": {
+    "pt": "relatório estatístico",
+    "ru": "статистический отчёт",
+    "explanation_pt": "Texto que apresenta a pergunta do estudo, os dados usados, os resultados e as conclusões.",
+    "explanation_ru": "Текст, в котором указаны вопрос исследования, использованные данные, результаты и выводы."
+  },
+  "infografico-estatistico": {
+    "pt": "infográfico",
+    "ru": "инфографика",
+    "explanation_pt": "Apresentação visual que combina números, texto e elementos gráficos para comunicar resultados.",
+    "explanation_ru": "Наглядное представление результатов с помощью чисел, текста и графических элементов."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.04.08": {
+    "title": "Dos dados ao relatório: comparar e comunicar",
+    "url": "#aula/6/matematica/dos-dados-ao-relatorio-24",
+    "terms": [
+      "medida-resumo-dados",
+      "relatorio-estatistico",
+      "infografico-estatistico",
+      "frequencia-relativa-classe",
+      "fonte-dados-grafico"
+    ]
+  }
+});
