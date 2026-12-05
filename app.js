@@ -685,9 +685,10 @@ function connectLessonPractice(practice, area) {
 
 function renderLesson(lesson, area, entry) {
   const previous = load("pt-progress", {})[lesson.id];
+  const fractionVisual = ["fractions", "fraction-line"].includes(lesson.visual);
   area.innerHTML = `<p>${safe(lesson.intro)}</p>
     ${russian(lesson.intro_ru)}
-    ${lesson.visual ? fractionModel(lesson.visual === "fraction-line") : ""}
+    ${fractionVisual ? fractionModel(lesson.visual === "fraction-line") : ""}
     ${lesson.figure ? `<figure style="max-width: 600px; margin: 1rem 0">
       <img src="./${safe(lesson.figure.image)}" alt="${safe(lesson.figure.alt)}" width="600" height="382" style="width: 100%; height: auto; display: block">
       ${russian(lesson.figure.alt_ru, "figcaption")}
@@ -720,7 +721,7 @@ function renderLesson(lesson, area, entry) {
     </form>`;
 
 
-  if (lesson.visual) connectFractionModel(area, lesson.visual === "fraction-line");
+  if (fractionVisual) connectFractionModel(area, lesson.visual === "fraction-line");
   if (lesson.practice) connectLessonPractice(lesson.practice, area);
 
   $("#quiz").addEventListener("submit", event => {
