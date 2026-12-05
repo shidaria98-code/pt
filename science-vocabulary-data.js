@@ -2301,3 +2301,158 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+SCIENCE_LESSONS.push(...[
+  {
+    "id": "CN5.02.01",
+    "slug": "ciclo-e-disponibilidade-da-agua-04",
+    "title": "O ciclo e a disponibilidade da água",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Interpretar a circulação e a disponibilidade de água na Terra"
+    }
+  },
+  {
+    "id": "CN5.02.02",
+    "slug": "propriedades-e-funcoes-da-agua-05",
+    "title": "Propriedades da água e funções nos seres vivos",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Relacionar propriedades da água com funções nos seres vivos"
+    }
+  },
+  {
+    "id": "CN5.02.03",
+    "slug": "agua-potavel-e-uso-sustentavel-06",
+    "title": "Água potável e uso sustentável",
+    "year": "5",
+    "subject": "ciencias",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ciencias_naturais.pdf#page=13",
+      "target": "Distinguir tipos de água, ler rótulos e avaliar medidas de proteção"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.ciclo-da-agua": {
+    "pt": "Ciclo da água",
+    "ru": "Круговорот воды",
+    "explanation_pt": "Circulação contínua da água entre a superfície, o subsolo e a atmosfera.",
+    "explanation_ru": "Постоянное перемещение воды между поверхностью Земли, подземными слоями и атмосферой."
+  },
+  "science.condensacao-agua": {
+    "pt": "Condensação",
+    "ru": "Конденсация",
+    "explanation_pt": "Passagem do vapor de água ao estado líquido.",
+    "explanation_ru": "Переход водяного пара в жидкость."
+  },
+  "science.precipitacao-agua": {
+    "pt": "Precipitação",
+    "ru": "Осадки",
+    "explanation_pt": "Queda de água da atmosfera, por exemplo sob a forma de chuva ou neve.",
+    "explanation_ru": "Вода, выпадающая из атмосферы, например в виде дождя или снега."
+  },
+  "science.infiltracao-agua": {
+    "pt": "Infiltração",
+    "ru": "Просачивание воды",
+    "explanation_pt": "Entrada da água no solo ou nas rochas.",
+    "explanation_ru": "Проникновение воды в почву или горные породы."
+  },
+  "science.escoamento-superficial": {
+    "pt": "Escoamento superficial",
+    "ru": "Поверхностный сток",
+    "explanation_pt": "Deslocação da água sobre a superfície do terreno.",
+    "explanation_ru": "Движение воды по поверхности земли."
+  },
+  "science.solvente": {
+    "pt": "Solvente",
+    "ru": "Растворитель",
+    "explanation_pt": "Líquido que dissolve outra substância numa solução.",
+    "explanation_ru": "Жидкость, в которой растворяется другое вещество."
+  },
+  "science.solucao-aquosa": {
+    "pt": "Solução aquosa",
+    "ru": "Водный раствор",
+    "explanation_pt": "Mistura homogénea em que a água é o solvente.",
+    "explanation_ru": "Однородная смесь, в которой вода служит растворителем."
+  },
+  "science.dissolucao": {
+    "pt": "Dissolução",
+    "ru": "Растворение",
+    "explanation_pt": "Processo em que uma substância se distribui num solvente, formando uma solução.",
+    "explanation_ru": "Процесс, при котором вещество распределяется в растворителе и образует однородную смесь."
+  },
+  "science.agua-potavel": {
+    "pt": "Água potável",
+    "ru": "Питьевая вода",
+    "explanation_pt": "Água que cumpre os requisitos de qualidade para consumo humano.",
+    "explanation_ru": "Вода, которая соответствует требованиям безопасности для питья."
+  },
+  "science.agua-mineral": {
+    "pt": "Água mineral natural",
+    "ru": "Природная минеральная вода",
+    "explanation_pt": "Água de origem subterrânea com composição mineral característica.",
+    "explanation_ru": "Подземная вода с характерным составом растворённых минеральных веществ."
+  },
+  "science.agua-salobra": {
+    "pt": "Água salobra",
+    "ru": "Солоноватая вода",
+    "explanation_pt": "Água com salinidade intermédia entre a água doce e a água do mar.",
+    "explanation_ru": "Вода, в которой соли больше, чем в пресной, но меньше, чем в морской."
+  },
+  "science.agua-contaminada": {
+    "pt": "Água contaminada",
+    "ru": "Загрязнённая вода",
+    "explanation_pt": "Água que contém microrganismos ou substâncias que comprometem a sua qualidade.",
+    "explanation_ru": "Вода, в которой есть микроорганизмы или вещества, ухудшающие её качество."
+  },
+  "science.captacao-agua": {
+    "pt": "Captação de água",
+    "ru": "Водозабор",
+    "explanation_pt": "Recolha de água numa origem superficial ou subterrânea.",
+    "explanation_ru": "Забор воды из поверхностного или подземного источника."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN5.02.01": {
+    "title": "O ciclo e a disponibilidade da água",
+    "url": "#aula/5/ciencias/ciclo-e-disponibilidade-da-agua-04",
+    "terms": [
+      "science.ciclo-da-agua",
+      "science.condensacao-agua",
+      "science.precipitacao-agua",
+      "science.infiltracao-agua",
+      "science.escoamento-superficial",
+      "science.hidrosfera",
+      "science.evaporacao"
+    ]
+  },
+  "CN5.02.02": {
+    "title": "Propriedades da água e funções nos seres vivos",
+    "url": "#aula/5/ciencias/propriedades-e-funcoes-da-agua-05",
+    "terms": [
+      "science.solvente",
+      "science.solucao-aquosa",
+      "science.dissolucao",
+      "science.agua",
+      "science.hidratacao",
+      "science.evaporacao"
+    ]
+  },
+  "CN5.02.03": {
+    "title": "Água potável e uso sustentável",
+    "url": "#aula/5/ciencias/agua-potavel-e-uso-sustentavel-06",
+    "terms": [
+      "science.agua-potavel",
+      "science.agua-mineral",
+      "science.agua-salobra",
+      "science.agua-contaminada",
+      "science.captacao-agua",
+      "science.rotulo"
+    ]
+  }
+});

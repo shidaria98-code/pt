@@ -1,0 +1,130 @@
+{
+  "id": "CN5.02.01",
+  "title": "O ciclo e a disponibilidade da água",
+  "theory": [
+    {
+      "title": "Onde está a água?",
+      "blocks": [
+        "A maior parte da água da Terra está nos oceanos e é salgada. Uma parte muito menor é água doce. Muita água doce está armazenada em gelo ou no subsolo, pelo que apenas uma parte está facilmente acessível em rios e lagos. A quantidade disponível numa região varia com a chuva, as reservas e a utilização."
+      ]
+    },
+    {
+      "title": "Segue o caminho de uma gota",
+      "blocks": [
+        "A energia do Sol favorece a evaporação: parte da água líquida passa a vapor. Ao arrefecer, o vapor pode condensar em pequenas gotas que formam nuvens. A água regressa à superfície por precipitação, por exemplo como chuva ou neve. À superfície pode escoar para rios e lagos ou infiltrar-se no solo e nas rochas."
+      ]
+    },
+    {
+      "title": "Lê dois registos",
+      "blocks": [
+        "Numa região imaginária choveram 120 mm num mês de inverno e 15 mm num mês de verão. A diferença mostra que a precipitação pode variar ao longo do ano. Estes valores, por si só, não indicam quanta água há nos reservatórios."
+      ]
+    }
+  ],
+  "terms": [
+    "science.ciclo-da-agua",
+    "science.condensacao-agua",
+    "science.precipitacao-agua",
+    "science.infiltracao-agua",
+    "science.escoamento-superficial",
+    "science.hidrosfera",
+    "science.evaporacao"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Escolhe a resposta.",
+      "prompt_ru": "Выбери ответ.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Onde se encontra a maior parte da água da Terra?",
+          "options": [
+            "Nos oceanos",
+            "Nos rios",
+            "Nas nuvens"
+          ],
+          "answers": [
+            "Nos oceanos"
+          ],
+          "explanation": "Os oceanos contêm a maior parte da água do planeta."
+        },
+        {
+          "id": "p2",
+          "prompt": "Que processo forma gotas quando o vapor arrefece?",
+          "options": [
+            "Escoamento",
+            "Infiltração",
+            "Condensação"
+          ],
+          "answers": [
+            "Condensação"
+          ],
+          "explanation": "Na condensação, o vapor passa ao estado líquido.",
+          "term": "science.condensacao-agua"
+        },
+        {
+          "id": "p3",
+          "prompt": "A água da chuva entra no solo. Que processo ocorreu?",
+          "options": [
+            "Precipitação",
+            "Infiltração",
+            "Evaporação"
+          ],
+          "answers": [
+            "Infiltração"
+          ],
+          "explanation": "Entrar no solo é infiltrar-se.",
+          "term": "science.infiltracao-agua"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Aplica o que aprendeste.",
+      "prompt_ru": "Примени то, что ты узнал(а).",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que sequência representa um percurso possível no ciclo?",
+          "options": [
+            "Condensação → infiltração → formação imediata de nuvens",
+            "Precipitação → formação de gelo em todos os locais",
+            "Evaporação → condensação → precipitação"
+          ],
+          "answers": [
+            "Evaporação → condensação → precipitação"
+          ],
+          "explanation": "A água pode evaporar, condensar nas nuvens e cair como precipitação."
+        },
+        {
+          "id": "p2",
+          "prompt": "Em que mês choveu mais no exemplo?",
+          "options": [
+            "No de verão",
+            "No de inverno",
+            "Choveu o mesmo"
+          ],
+          "answers": [
+            "No de inverno"
+          ],
+          "explanation": "O registo de inverno foi de 120 mm e o de verão de 15 mm."
+        },
+        {
+          "id": "p3",
+          "prompt": "É possível saber o volume de água no reservatório só com esses dois registos?",
+          "options": [
+            "Não, faltam dados sobre o reservatório.",
+            "Sim, basta somá-los.",
+            "Sim, basta escolher o maior valor."
+          ],
+          "answers": [
+            "Não, faltam dados sobre o reservatório."
+          ],
+          "explanation": "O registo de chuva não mede a água disponível no reservatório."
+        }
+      ]
+    }
+  ],
+  "supportRu": "Вода испаряется, водяной пар охлаждается и образует облака. Осадки возвращают воду на поверхность. Часть воды просачивается в почву, а часть стекает в реки и озёра."
+}
