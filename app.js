@@ -191,7 +191,7 @@ async function openLesson(entry, currentRender) {
   try {
     const path = `./content/lessons/${entry.year}/${entry.subject}`;
     const getJson = async name => {
-      const response = await fetch(`${path}/${name}.json${entry.subject === "ciencias" && name === "constituintes-do-sangue-12" ? "?v=2" : ""}`);
+      const response = await fetch(`${path}/${name}.json${entry.subject === "ciencias" && ["constituintes-do-sangue-12", "solo-formacao-e-propriedades-02"].includes(name) ? "?v=2" : ""}`);
       if (!response.ok) throw new Error("Ficheiro indisponível");
       return response.json();
     };
@@ -258,7 +258,7 @@ function renderRoute(focus = true) {
       <article class="panel">
         <p class="tag">${safe(subjectName)} · ${yearLabel(year)}${year === "5" && !entry.curriculum ? " · demonstração" : ""}</p>
         ${heading(entry.title)}
-        ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">Aprendizagens Essenciais, DGE</a></p>` : ""}
+        ${entry.curriculum ? `<p class="muted">${safe(entry.curriculum.target)} · <a href="${safe(entry.curriculum.url)}">${safe(entry.curriculum.label ?? "Aprendizagens Essenciais, DGE")}</a></p>` : ""}
         <div id="lesson"><p role="status">A carregar…</p></div>
       </article>`;
     openLesson(entry, currentRender);

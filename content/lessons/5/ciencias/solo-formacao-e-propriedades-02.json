@@ -25,6 +25,14 @@
       "blocks": [
         "O solo suporta as raízes e fornece água e sais minerais às plantas. Também serve de habitat a muitos seres vivos. Na agricultura, manter o solo coberto com vegetação pode ajudar a reduzir a erosão causada pela chuva."
       ]
+    },
+    {
+      "title": "Experiência: compara a passagem da água",
+      "blocks": [
+        "Materiais: dois funis iguais, dois filtros de papel iguais, dois copos graduados, um cronómetro, água e duas amostras secas de solo de origem conhecida. Prepara os materiais com a ajuda do professor ou de um adulto. Não uses terra de origem desconhecida nem bebas a água do ensaio.",
+        "- Coloca o mesmo volume de cada solo num funil, sem apertar o solo. Usa o mesmo tipo de filtro e coloca um copo graduado debaixo de cada funil.\n- Verte 50 mL de água num funil e inicia o cronómetro quando começas a verter. Ao fim de dois minutos, regista quantos mL chegaram ao copo. Repete com o outro solo, usando a mesma quantidade de água e o mesmo tempo.\n- Regista o nome da amostra e os mL recolhidos. Se puderes, repete com novas porções de solo seco e filtros iguais. Compara os registos.",
+        "Se, nas mesmas condições, o copo da amostra A recolher mais água do que o da amostra B, a água atravessou A mais facilmente neste ensaio. O resultado depende da quantidade de solo, do modo como enchemos o funil e do filtro. Por isso mantemos essas condições semelhantes."
+      ]
     }
   ],
   "terms": [
@@ -128,7 +136,40 @@
           "term": "science.materia-organica-solo"
         }
       ]
+    },
+    {
+      "id": "V02",
+      "prompt": "Interpreta o ensaio de permeabilidade.",
+      "prompt_ru": "Разбери результаты опыта по водопроницаемости.",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "O que é preciso manter igual para comparar as duas amostras?",
+          "options": [
+            "O volume de água vertida e o tempo de medição.",
+            "O volume final recolhido.",
+            "O tipo de solo."
+          ],
+          "answers": [
+            "O volume de água vertida e o tempo de medição."
+          ],
+          "explanation": "Queremos comparar o solo, mantendo iguais as condições de medição."
+        },
+        {
+          "id": "p2",
+          "prompt": "Recolheste 31 mL de A e 14 mL de B no mesmo tempo. O que podes concluir?",
+          "options": [
+            "A amostra B deixou passar mais água.",
+            "A água atravessou mais facilmente A neste ensaio.",
+            "A amostra A será sempre igual em todos os outros ensaios."
+          ],
+          "answers": [
+            "A água atravessou mais facilmente A neste ensaio."
+          ],
+          "explanation": "Chegou mais água ao copo A durante os mesmos dois minutos."
+        }
+      ]
     }
   ],
-  "supportRu": "Почва формируется постепенно. Вода, изменения температуры и живые организмы воздействуют на породы. В почве есть минеральные частицы, органическое вещество, вода и воздух."
+  "supportRu": "Почва формируется постепенно. Вода, изменения температуры и живые организмы воздействуют на породы. В почве есть минеральные частицы, органическое вещество, вода и воздух. В опыте возьми одинаковые объёмы сухой почвы, налей по 50 мл воды и через две минуты сравни объёмы воды в мерных стаканах."
 }
