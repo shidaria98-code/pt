@@ -939,3 +939,109 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.push(...[
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "decomposicao-em-fatores-primos-01",
+    "title": "Decomposição em fatores primos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=34",
+      "target": "Decompor números naturais em fatores primos e reconhecer a unicidade da decomposição"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "maximo-divisor-comum-02",
+    "title": "Máximo divisor comum",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=35",
+      "target": "Determinar o m.d.c. e aplicá-lo a problemas de agrupamento"
+    }
+  },
+  {
+    "year": "6",
+    "subject": "matematica",
+    "slug": "minimo-multiplo-comum-03",
+    "title": "Mínimo múltiplo comum",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_matematica.pdf#page=35",
+      "target": "Determinar o m.m.c. e distinguir problemas de coincidência e de agrupamento"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "fator-primo": {
+    "pt": "fator primo",
+    "ru": "простой множитель",
+    "explanation_pt": "Número primo que aparece na decomposição de um número em produto.",
+    "explanation_ru": "Простое число, которое входит в разложение числа на множители."
+  },
+  "decomposicao-fatores-primos": {
+    "pt": "decomposição em fatores primos",
+    "ru": "разложение на простые множители",
+    "explanation_pt": "Escrita de um número natural maior do que 1 como produto de números primos.",
+    "explanation_ru": "Запись натурального числа больше 1 в виде произведения простых чисел."
+  },
+  "divisor-comum": {
+    "pt": "divisor comum",
+    "ru": "общий делитель",
+    "explanation_pt": "Divisor positivo de dois ou mais números ao mesmo tempo.",
+    "explanation_ru": "Положительное число, на которое без остатка делится каждое из данных чисел."
+  },
+  "maximo-divisor-comum": {
+    "pt": "máximo divisor comum",
+    "ru": "наибольший общий делитель",
+    "explanation_pt": "Maior divisor positivo comum a dois ou mais números.",
+    "explanation_ru": "Наибольшее число, которое является делителем каждого из данных чисел."
+  },
+  "multiplo-comum": {
+    "pt": "múltiplo comum",
+    "ru": "общее кратное",
+    "explanation_pt": "Número que é múltiplo de dois ou mais números ao mesmo tempo.",
+    "explanation_ru": "Число, которое кратно каждому из данных чисел."
+  },
+  "minimo-multiplo-comum": {
+    "pt": "mínimo múltiplo comum",
+    "ru": "наименьшее общее кратное",
+    "explanation_pt": "Menor múltiplo positivo comum a dois ou mais números.",
+    "explanation_ru": "Самое маленькое положительное число, которое кратно каждому из данных чисел."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT6.01.01": {
+    "title": "Decomposição em fatores primos",
+    "url": "#aula/6/matematica/decomposicao-em-fatores-primos-01",
+    "terms": [
+      "numero-primo",
+      "numero-composto",
+      "potencia",
+      "fator-primo",
+      "decomposicao-fatores-primos"
+    ]
+  },
+  "MAT6.01.02": {
+    "title": "Máximo divisor comum",
+    "url": "#aula/6/matematica/maximo-divisor-comum-02",
+    "terms": [
+      "divisor",
+      "decomposicao-fatores-primos",
+      "expoente",
+      "divisor-comum",
+      "maximo-divisor-comum"
+    ]
+  },
+  "MAT6.01.03": {
+    "title": "Mínimo múltiplo comum",
+    "url": "#aula/6/matematica/minimo-multiplo-comum-03",
+    "terms": [
+      "multiplo-denominador",
+      "maximo-divisor-comum",
+      "decomposicao-fatores-primos",
+      "multiplo-comum",
+      "minimo-multiplo-comum"
+    ]
+  }
+});
