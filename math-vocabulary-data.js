@@ -3980,3 +3980,52 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+MATH_LESSONS.splice(MATH_LESSONS.findIndex(entry => entry.year === "7" && entry.slug === "revisao-final-matematica-27"), 0, {
+  "year": "7",
+  "subject": "matematica",
+  "slug": "angulos-verticais-e-alternos-internos-28",
+  "title": "Ângulos verticalmente opostos e alternos internos",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/7_matematica.pdf#page=60",
+    "target": "Justificar a igualdade de ângulos verticalmente opostos e reconhecer ângulos alternos internos iguais em paralelas cortadas por uma secante."
+  }
+});
+Object.assign(HGP_WORDS, {
+  "mat7-angulos-verticalmente-opostos": {
+    "pt": "ângulos verticalmente opostos",
+    "ru": "вертикальные углы",
+    "explanation_pt": "Ângulos situados um em frente do outro quando duas retas se cruzam. Têm a mesma amplitude.",
+    "explanation_ru": "Углы, расположенные напротив друг друга при пересечении двух прямых. Они равны."
+  },
+  "mat7-angulos-alternos-internos": {
+    "pt": "ângulos alternos internos",
+    "ru": "накрест лежащие углы",
+    "explanation_pt": "Ângulos situados entre duas retas, em lados opostos da secante. São iguais quando as duas retas são paralelas.",
+    "explanation_ru": "Углы между двумя прямыми по разные стороны от секущей. При параллельных прямых они равны."
+  },
+  "mat7-formula-de-euler": {
+    "pt": "fórmula de Euler",
+    "ru": "формула Эйлера",
+    "explanation_pt": "Relação V − E + F = 2 entre os números de vértices, arestas e faces de um poliedro convexo.",
+    "explanation_ru": "Равенство V − E + F = 2, связывающее число вершин, рёбер и граней выпуклого многогранника."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "MAT7.02.23": {
+    "title": "Ângulos verticalmente opostos e alternos internos",
+    "url": "#aula/7/matematica/angulos-verticais-e-alternos-internos-28",
+    "terms": [
+      "mat7-angulos-verticalmente-opostos",
+      "mat7-angulos-alternos-internos"
+    ]
+  },
+  "MAT7.02.22": {
+    "title": "Poliedros regulares e planificações",
+    "url": "#aula/7/matematica/poliedros-regulares-e-planificacoes-26",
+    "terms": [
+      "mat7-poliedros-regulares-e-planificacoes-termo",
+      "mat7-formula-de-euler"
+    ]
+  }
+});

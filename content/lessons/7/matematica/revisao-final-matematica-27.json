@@ -368,6 +368,38 @@
         "slug": "poliedros-regulares-e-planificacoes-26",
         "title": "Poliedros regulares e planificações"
       }
+    },
+    {
+      "prompt": "Duas retas paralelas são cortadas por uma secante. Se um ângulo interno mede 67°, quanto mede o seu alterno interno?",
+      "prompt_ru": "Две параллельные прямые пересечены секущей. Один внутренний угол равен 67°. Чему равен накрест лежащий с ним угол?",
+      "options": [
+        "113°",
+        "67°",
+        "23°"
+      ],
+      "answer": 1,
+      "explanation": "Os ângulos alternos internos são iguais quando as retas cortadas são paralelas.",
+      "explanation_ru": "Накрест лежащие углы при параллельных прямых равны.",
+      "review": {
+        "slug": "angulos-verticais-e-alternos-internos-28",
+        "title": "Ângulos verticalmente opostos e alternos internos"
+      }
+    },
+    {
+      "prompt": "Um poliedro convexo tem 10 vértices e 15 arestas. Quantas faces tem?",
+      "prompt_ru": "У выпуклого многогранника 10 вершин и 15 рёбер. Сколько у него граней?",
+      "options": [
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "10 − 15 + F = 2, logo F = 7.",
+      "explanation_ru": "10 − 15 + F = 2, значит F = 7.",
+      "review": {
+        "slug": "poliedros-regulares-e-planificacoes-26",
+        "title": "Poliedros regulares e planificações"
+      }
     }
   ]
 }

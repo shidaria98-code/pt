@@ -3,8 +3,8 @@
   "year": 7,
   "subject": "matematica",
   "title": "Poliedros regulares e planificações",
-  "intro": "Há cinco poliedros regulares convexos: tetraedro, cubo, octaedro, dodecaedro e icosaedro. Num vértice têm de caber pelo menos três faces e a soma dos seus ângulos tem de ser menor do que 360°. Triângulos equiláteros (60°) permitem três, quatro ou cinco faces; quadrados (90°) e pentágonos regulares (108°) permitem três. Para hexágonos (120°), três já dão 360°, e para lados em maior número a soma é superior. Testa uma planificação com quatro triângulos equiláteros, três ligados aos três lados do quarto.",
-  "intro_ru": "Существует пять выпуклых правильных многогранников: тетраэдр, куб, октаэдр, додекаэдр и икосаэдр. В вершине сходятся минимум три грани, а сумма углов при вершине меньше 360°. Равносторонние треугольники по 60° дают три случая: по три, четыре или пять граней. Квадраты по 90° и пятиугольники по 108° допускают по три. Три шестиугольника уже дают 360°, а у многоугольников с большим числом сторон сумма ещё больше. Проверь развёртку из четырёх равносторонних треугольников: три прикреплены к сторонам четвёртого.",
+  "intro": "Há cinco poliedros regulares convexos: tetraedro, cubo, octaedro, dodecaedro e icosaedro. Num vértice têm de caber pelo menos três faces e a soma dos seus ângulos tem de ser menor do que 360°. Triângulos equiláteros (60°) permitem três, quatro ou cinco faces; quadrados (90°) e pentágonos regulares (108°) permitem três. Para hexágonos (120°), três já dão 360°, e para lados em maior número a soma é superior. Testa uma planificação com quatro triângulos equiláteros, três ligados aos três lados do quarto. Compara os triplos (V; E; F), isto é, vértices, arestas e faces: tetraedro (4; 6; 4), cubo (8; 12; 6) e octaedro (6; 12; 8). Nos três casos, V − E + F = 2. É a fórmula de Euler para poliedros convexos. Podes usá-la para prever um valor e conferir contando no modelo.",
+  "intro_ru": "Существует пять выпуклых правильных многогранников: тетраэдр, куб, октаэдр, додекаэдр и икосаэдр. В вершине сходятся минимум три грани, а сумма углов при вершине меньше 360°. Равносторонние треугольники по 60° дают три случая: по три, четыре или пять граней. Квадраты по 90° и пятиугольники по 108° допускают по три. Три шестиугольника уже дают 360°, а у многоугольников с большим числом сторон сумма ещё больше. Проверь развёртку из четырёх равносторонних треугольников: три прикреплены к сторонам четвёртого. Сравни тройки (V; E; F), то есть число вершин, рёбер и граней: тетраэдр (4; 6; 4), куб (8; 12; 6), октаэдр (6; 12; 8). Во всех трёх случаях V − E + F = 2. Это формула Эйлера для выпуклых многогранников. По ней можно найти недостающее число и проверить его подсчётом на модели.",
   "figure": {
     "image": "assets/math/mat7-poliedros-regulares-e-planificacoes-26.svg",
     "alt": "Quatro triângulos equiláteros, três ligados aos lados do triângulo central.",
@@ -17,6 +17,13 @@
       "ru": "правильный многогранник",
       "explanation_pt": "Poliedro convexo com faces regulares congruentes e a mesma configuração de faces em todos os vértices.",
       "explanation_ru": "Выпуклый многогранник с одинаковыми правильными гранями и одним и тем же расположением граней в каждой вершине."
+    },
+    {
+      "id": "mat7-formula-de-euler",
+      "pt": "fórmula de Euler",
+      "ru": "формула Эйлера",
+      "explanation_pt": "Relação V − E + F = 2 entre os números de vértices, arestas e faces de um poliedro convexo.",
+      "explanation_ru": "Равенство V − E + F = 2, связывающее число вершин, рёбер и граней выпуклого многогранника."
     }
   ],
   "questions": [
@@ -53,6 +60,18 @@
         "Потому что сумма равна 270°.",
         "Потому что 3 × 120° = 360°."
       ]
+    },
+    {
+      "prompt": "Um poliedro convexo tem 12 vértices e 8 faces. Quantas arestas tem?",
+      "prompt_ru": "У выпуклого многогранника 12 вершин и 8 граней. Сколько у него рёбер?",
+      "options": [
+        "18",
+        "20",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "E = V + F − 2 = 12 + 8 − 2 = 18.",
+      "explanation_ru": "E = V + F − 2 = 12 + 8 − 2 = 18."
     }
   ],
   "practice": {
@@ -62,6 +81,10 @@
       {
         "pt": "Desenha um triângulo equilátero de lado 4 cm. Acrescenta um triângulo igual junto a cada lado. Recorta o contorno e dobra pelos lados do triângulo central. Conta faces e arestas no sólido montado.",
         "ru": "Начерти равносторонний треугольник со стороной 4 см. Пристрой к каждой стороне такой же треугольник. Вырежи контур и согни по сторонам центрального треугольника. Сосчитай грани и рёбра."
+      },
+      {
+        "pt": "Calcula V − E + F no tetraedro e compara com os triplos do cubo e do octaedro. Depois usa a relação para descobrir quantas arestas tem um prisma triangular com 6 vértices e 5 faces.",
+        "ru": "Вычисли V − E + F у тетраэдра и сравни с результатом для куба и октаэдра. Затем найди число рёбер треугольной призмы с 6 вершинами и 5 гранями."
       }
     ],
     "fields": [
@@ -74,9 +97,19 @@
         "label": "Arestas",
         "label_ru": "Рёбра",
         "value": 6
+      },
+      {
+        "label": "V − E + F no tetraedro",
+        "label_ru": "V − E + F у тетраэдра",
+        "value": 2
+      },
+      {
+        "label": "Arestas do prisma triangular",
+        "label_ru": "Рёбра треугольной призмы",
+        "value": 9
       }
     ],
-    "answer": "O tetraedro tem 4 faces, 6 arestas e 4 vértices.",
-    "answer_ru": "У тетраэдра 4 грани, 6 рёбер и 4 вершины."
+    "answer": "O tetraedro tem 4 faces, 6 arestas e 4 vértices. Em todos os exemplos convexos, V − E + F = 2. No prisma triangular, E = 6 + 5 − 2 = 9.",
+    "answer_ru": "У тетраэдра 4 грани, 6 рёбер и 4 вершины. Во всех выпуклых примерах V − E + F = 2. У треугольной призмы E = 6 + 5 − 2 = 9."
   }
 }
