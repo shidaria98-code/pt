@@ -1,0 +1,88 @@
+{
+  "id": "MAT6.02.02",
+  "year": 6,
+  "subject": "matematica",
+  "title": "Somar e subtrair frações com denominadores diferentes",
+  "intro": "Para somar 2/3 e 1/4, precisamos de partes com a mesma medida. O m.m.c.(3, 4) é 12. Então 2/3 = 8/12 e 1/4 = 3/12; a soma é 11/12. O mesmo princípio aplica-se à subtração: 5/6 − 1/4 = 10/12 − 3/12 = 7/12. Pode usar-se qualquer denominador comum, mas o menor ajuda a trabalhar com números mais pequenos.",
+  "intro_ru": "Приведи дроби к общему знаменателю. Для 2/3 и 1/4 НОК знаменателей равен 12, поэтому 2/3 = 8/12, а 1/4 = 3/12. Складываем числители и сохраняем знаменатель. При вычитании поступаем так же, сохраняя порядок дробей.",
+  "vocabulary": [
+    {
+      "id": "denominador-comum",
+      "pt": "denominador comum",
+      "ru": "общий знаменатель",
+      "explanation_pt": "Denominador igual usado para escrever duas ou mais frações equivalentes às originais.",
+      "explanation_ru": "Одинаковый знаменатель, к которому приводят несколько дробей, сохраняя их значения."
+    },
+    {
+      "id": "minimo-multiplo-comum",
+      "pt": "mínimo múltiplo comum",
+      "ru": "наименьшее общее кратное",
+      "explanation_pt": "Menor múltiplo positivo comum a dois ou mais números.",
+      "explanation_ru": "Самое маленькое положительное число, которое кратно каждому из данных чисел."
+    },
+    {
+      "id": "adicao-fracoes",
+      "pt": "adição de frações",
+      "ru": "сложение дробей",
+      "explanation_pt": "Operação que reúne quantidades fracionárias da mesma unidade.",
+      "explanation_ru": "Действие, при котором складывают дробные количества, выраженные в одной единице."
+    },
+    {
+      "id": "subtracao-fracoes",
+      "pt": "subtração de frações",
+      "ru": "вычитание дробей",
+      "explanation_pt": "Operação usada para retirar ou comparar quantidades representadas por frações.",
+      "explanation_ru": "Действие, которое показывает остаток или разницу между дробными количествами."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual é o menor denominador comum de 1/6 e 1/8?",
+      "prompt_ru": "Какой наименьший общий знаменатель у 1/6 и 1/8?",
+      "options": [
+        "14",
+        "48",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "24 é o menor múltiplo positivo comum a 6 e 8.",
+      "explanation_ru": "24 — наименьшее положительное общее кратное 6 и 8."
+    },
+    {
+      "prompt": "Calcula 2/3 + 1/4.",
+      "prompt_ru": "Вычисли 2/3 + 1/4.",
+      "options": [
+        "11/12",
+        "3/7",
+        "3/12"
+      ],
+      "answer": 0,
+      "explanation": "8/12 + 3/12 = 11/12.",
+      "explanation_ru": "8/12 + 3/12 = 11/12."
+    },
+    {
+      "prompt": "Calcula 5/6 − 1/4.",
+      "prompt_ru": "Вычисли 5/6 − 1/4.",
+      "options": [
+        "4/2",
+        "7/12",
+        "4/12"
+      ],
+      "answer": 1,
+      "explanation": "10/12 − 3/12 = 7/12.",
+      "explanation_ru": "10/12 − 3/12 = 7/12."
+    },
+    {
+      "prompt": "A Joana percorreu 1/4 km de manhã e 2/5 km à tarde. Qual é a distância total?",
+      "prompt_ru": "Жуана прошла 1/4 км утром и 2/5 км после обеда. Сколько она прошла всего?",
+      "options": [
+        "3/9 km",
+        "3/20 km",
+        "13/20 km"
+      ],
+      "answer": 2,
+      "explanation": "5/20 km + 8/20 km = 13/20 km.",
+      "explanation_ru": "5/20 км + 8/20 км = 13/20 км."
+    }
+  ]
+}
