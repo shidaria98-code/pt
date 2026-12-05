@@ -1,0 +1,88 @@
+{
+  "id": "MAT5.03.03",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Expressões com letras",
+  "intro": "Uma letra pode representar um número que varia. Se alugar uma bicicleta custar 3 € fixos mais 2 € por hora, e h representar o número de horas, o preço em euros escreve-se 3 + 2h. A escrita 2h significa 2 × h. Para três horas, substitui h por 3: 3 + 2 × 3 = 9. Faz primeiro a multiplicação e depois a adição. A letra não precisa de representar horas: num outro problema, n pode representar caixas, livros ou qualquer outra quantidade definida.",
+  "intro_ru": "Буква может обозначать меняющееся число. Если прокат стоит 3 € плюс 2 € за час, то при h часах цена равна 3 + 2h. Запись 2h означает 2 × h. Для трёх часов подставь 3 вместо h и сначала выполни умножение: 3 + 2 × 3 = 9.",
+  "vocabulary": [
+    {
+      "id": "produto",
+      "pt": "produto",
+      "ru": "произведение",
+      "explanation_pt": "Resultado de uma multiplicação.",
+      "explanation_ru": "Результат умножения."
+    },
+    {
+      "id": "expressao-algebrica",
+      "pt": "expressão algébrica",
+      "ru": "алгебраическое выражение",
+      "explanation_pt": "Expressão que combina números, letras e operações.",
+      "explanation_ru": "Запись, в которой есть числа, буквы и математические действия."
+    },
+    {
+      "id": "variavel-algebra",
+      "pt": "variável",
+      "ru": "переменная",
+      "explanation_pt": "Letra que representa um número que pode assumir valores diferentes.",
+      "explanation_ru": "Буква, которая может принимать разные числовые значения."
+    },
+    {
+      "id": "substituicao-algebra",
+      "pt": "substituição",
+      "ru": "подстановка",
+      "explanation_pt": "Troca de uma letra por um valor na expressão.",
+      "explanation_ru": "Замена буквы её числовым значением в выражении."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "O que significa 4n?",
+      "prompt_ru": "Что означает запись 4n?",
+      "options": [
+        "4 + n",
+        "4 × n",
+        "n ÷ 4"
+      ],
+      "answer": 1,
+      "explanation": "Um número ao lado de uma letra indica multiplicação.",
+      "explanation_ru": "Число рядом с буквой означает умножение."
+    },
+    {
+      "prompt": "Quanto vale 3 + 2h para h = 4?",
+      "prompt_ru": "Чему равно 3 + 2h при h = 4?",
+      "options": [
+        "11",
+        "20",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Calcula primeiro 2 × 4 = 8 e depois 3 + 8 = 11.",
+      "explanation_ru": "Сначала 2 × 4 = 8, затем 3 + 8 = 11."
+    },
+    {
+      "prompt": "Há n caixas de seis lápis e ainda dois lápis soltos. Qual é o total?",
+      "prompt_ru": "Есть n коробок по шесть карандашей и ещё два отдельных карандаша. Сколько всего?",
+      "options": [
+        "6 + 2n",
+        "8n",
+        "6n + 2"
+      ],
+      "answer": 2,
+      "explanation": "As caixas contêm 6n lápis. Somam-se dois lápis soltos.",
+      "explanation_ru": "В коробках 6n карандашей. Прибавляем ещё два."
+    },
+    {
+      "prompt": "Qual expressão significa «o dobro de x, menos 1»?",
+      "prompt_ru": "Какое выражение означает «удвоенное x минус 1»?",
+      "options": [
+        "2(x − 1)",
+        "2x − 1",
+        "x − 2"
+      ],
+      "answer": 1,
+      "explanation": "Primeiro duplica-se x. Depois subtrai-se 1.",
+      "explanation_ru": "Сначала удваиваем x, потом вычитаем 1."
+    }
+  ]
+}

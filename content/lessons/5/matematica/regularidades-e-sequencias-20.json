@@ -1,0 +1,88 @@
+{
+  "id": "MAT5.03.01",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Regularidades e sequências",
+  "intro": "Numa sequência, cada termo ocupa uma posição. Em 4, 7, 10, 13, … uma regra possível é começar em 4 e somar 3 para obter o termo seguinte. Assim, o quinto termo é 16. Já em 2, 4, 8, 16, … uma regra possível é multiplicar por 2. Quando só conhecemos alguns termos, pode haver mais de uma regra possível. Se o enunciado indicar a regra, usa-a para completar a sequência.",
+  "intro_ru": "Каждый член последовательности стоит на своём месте. Если начать с 4 и каждый раз прибавлять 3, получится 4, 7, 10, 13, 16. В последовательности 2, 4, 8, 16 можно каждый раз умножать на 2. У нескольких первых членов может быть больше одного объяснения, поэтому учитывай правило в условии.",
+  "vocabulary": [
+    {
+      "id": "duplicacao",
+      "pt": "duplicação",
+      "ru": "удвоение",
+      "explanation_pt": "Multiplicação de uma quantidade por 2.",
+      "explanation_ru": "Умножение количества на 2."
+    },
+    {
+      "id": "sequencia-numerica",
+      "pt": "sequência numérica",
+      "ru": "числовая последовательность",
+      "explanation_pt": "Lista ordenada de números, em que cada número ocupa uma posição.",
+      "explanation_ru": "Числа, записанные в определённом порядке. У каждого числа есть своё место."
+    },
+    {
+      "id": "termo-sequencia",
+      "pt": "termo de uma sequência",
+      "ru": "член последовательности",
+      "explanation_pt": "Elemento que ocupa uma posição numa sequência.",
+      "explanation_ru": "Элемент, который стоит на определённом месте в последовательности."
+    },
+    {
+      "id": "lei-formacao",
+      "pt": "lei de formação",
+      "ru": "правило построения",
+      "explanation_pt": "Regra que indica como obter os termos de uma sequência.",
+      "explanation_ru": "Правило, по которому можно получить члены последовательности."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Começa em 4 e soma 3 a cada passo. Que número vem depois de 13?",
+      "prompt_ru": "Начни с 4 и прибавляй по 3 на каждом шаге. Какое число идёт после 13?",
+      "options": [
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": 1,
+      "explanation": "O passo seguinte é 13 + 3 = 16.",
+      "explanation_ru": "Следующий шаг: 13 + 3 = 16."
+    },
+    {
+      "prompt": "Qual é o terceiro termo da sequência 2, 4, 8, 16, …?",
+      "prompt_ru": "Какой третий член последовательности 2, 4, 8, 16, …?",
+      "options": [
+        "8",
+        "4",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "As três primeiras posições são 2, 4 e 8.",
+      "explanation_ru": "На первых трёх местах стоят 2, 4 и 8."
+    },
+    {
+      "prompt": "Se a regra for duplicar, completa 3, 6, __, 24.",
+      "prompt_ru": "Если правило — удваивать число, заполни пропуск: 3, 6, __, 24.",
+      "options": [
+        "9",
+        "18",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "O dobro de 6 é 12. O dobro de 12 é 24.",
+      "explanation_ru": "Удвоенное 6 — это 12. Удвоенное 12 — это 24."
+    },
+    {
+      "prompt": "Começa em 0,5 e soma 0,5 a cada passo. Qual é o quarto termo?",
+      "prompt_ru": "Начни с 0,5 и прибавляй по 0,5. Какой член будет четвёртым?",
+      "options": [
+        "1,5",
+        "2",
+        "2,5"
+      ],
+      "answer": 1,
+      "explanation": "Os primeiros quatro termos são 0,5; 1; 1,5; 2.",
+      "explanation_ru": "Первые четыре члена: 0,5; 1; 1,5; 2."
+    }
+  ]
+}

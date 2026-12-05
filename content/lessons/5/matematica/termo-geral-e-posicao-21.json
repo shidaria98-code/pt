@@ -1,0 +1,107 @@
+{
+  "id": "MAT5.03.02",
+  "year": 5,
+  "subject": "matematica",
+  "title": "Da posição ao termo geral",
+  "intro": "Na figura 1 há uma peça fixa e um grupo de 3, num total de 4. Na figura 2 há a peça fixa e dois grupos de 3, num total de 7. Na figura 3 há três grupos de 3 e a peça fixa, num total de 10. Se n for a posição, começando em 1, o número de peças é 3n + 1. Esta regra permite calcular diretamente um termo distante: na figura 10 há 31 peças. Para saber se 25 é termo da sequência, retira 1 e divide por 3: 24 ÷ 3 = 8. Logo, 25 é o oitavo termo.",
+  "intro_ru": "В каждой фигуре есть одна постоянная деталь и по три детали на каждый номер фигуры. Поэтому для номера n число деталей равно 3n + 1. Если проверить, есть ли где-то 25 деталей, вычти 1 и раздели остаток на 3: 24 ÷ 3 = 8. Это восьмая фигура.",
+  "vocabulary": [
+    {
+      "id": "sequencia-numerica",
+      "pt": "sequência numérica",
+      "ru": "числовая последовательность",
+      "explanation_pt": "Lista ordenada de números, em que cada número ocupa uma posição.",
+      "explanation_ru": "Числа, записанные в определённом порядке. У каждого числа есть своё место."
+    },
+    {
+      "id": "termo-sequencia",
+      "pt": "termo de uma sequência",
+      "ru": "член последовательности",
+      "explanation_pt": "Elemento que ocupa uma posição numa sequência.",
+      "explanation_ru": "Элемент, который стоит на определённом месте в последовательности."
+    },
+    {
+      "id": "lei-formacao",
+      "pt": "lei de formação",
+      "ru": "правило построения",
+      "explanation_pt": "Regra que indica como obter os termos de uma sequência.",
+      "explanation_ru": "Правило, по которому можно получить члены последовательности."
+    },
+    {
+      "id": "divisao-exata",
+      "pt": "divisão exata",
+      "ru": "деление без остатка",
+      "explanation_pt": "Divisão inteira cujo resto é zero.",
+      "explanation_ru": "Деление, при котором остаток равен нулю."
+    },
+    {
+      "id": "posicao-sequencia",
+      "pt": "posição",
+      "ru": "номер члена",
+      "explanation_pt": "Lugar ocupado por um termo na sequência.",
+      "explanation_ru": "Место члена в последовательности."
+    },
+    {
+      "id": "termo-geral",
+      "pt": "termo geral",
+      "ru": "формула общего члена",
+      "explanation_pt": "Regra que permite calcular um termo a partir da sua posição.",
+      "explanation_ru": "Правило, по которому можно вычислить член по его номеру."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quanto vale 3n + 1 quando n = 5?",
+      "prompt_ru": "Чему равно 3n + 1 при n = 5?",
+      "options": [
+        "15",
+        "19",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "3 × 5 + 1 = 16.",
+      "explanation_ru": "3 × 5 + 1 = 16."
+    },
+    {
+      "prompt": "Em que posição aparece o termo 22 na sequência dada por 3n + 1?",
+      "prompt_ru": "Какой номер у члена 22 в последовательности с формулой 3n + 1?",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "22 − 1 = 21 e 21 ÷ 3 = 7.",
+      "explanation_ru": "22 − 1 = 21, а 21 ÷ 3 = 7."
+    },
+    {
+      "prompt": "Qual destes números não é termo da sequência que começa em 4 e soma 3?",
+      "prompt_ru": "Какого числа нет в последовательности, где начинают с 4 и прибавляют по 3?",
+      "options": [
+        "19",
+        "20",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "20 − 1 = 19, que não é múltiplo de 3. Já 19 e 22 correspondem às posições 6 e 7.",
+      "explanation_ru": "20 − 1 = 19, а 19 не делится на 3. Числа 19 и 22 стоят на шестом и седьмом местах."
+    },
+    {
+      "prompt": "Qual é uma vantagem de conhecer a regra 3n + 1 para calcular o termo na posição 50?",
+      "prompt_ru": "Чем помогает правило 3n + 1, если надо найти 50-й член?",
+      "options": [
+        "Obriga a escrever os 49 termos anteriores.",
+        "Dá sempre 50 como resultado.",
+        "Permite substituir n por 50 e calcular diretamente."
+      ],
+      "answer": 2,
+      "explanation": "A expressão relaciona diretamente o número da posição com o valor do termo.",
+      "explanation_ru": "Формула связывает номер члена с его значением напрямую.",
+      "options_ru": [
+        "Нужно выписать предыдущие 49 членов.",
+        "Результат всегда равен 50.",
+        "Можно подставить 50 вместо n и сразу вычислить результат."
+      ]
+    }
+  ]
+}
