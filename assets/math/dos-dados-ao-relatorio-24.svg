@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" font-family="system-ui, sans-serif">
+<rect width="600" height="382" rx="14" fill="#f3f8fc"/>
+<g fill="#173e59">
+<text x="40" y="42" font-size="24" font-weight="600">Quem demorou pelo menos 15 minutos?</text>
+<text x="40" y="71" font-size="17">Tempo de viagem até à escola numa manhã</text>
+<text x="40" y="123" font-size="19">Turma A — 4 de 10 alunos</text>
+<rect x="40" y="135" width="500" height="28" rx="4" fill="#dbe7ee"/>
+<rect x="40" y="135" width="200" height="28" rx="4" fill="#1462a0"/>
+<text x="251" y="156" font-size="17">40%</text>
+<text x="40" y="216" font-size="19">Turma B — 5 de 20 alunos</text>
+<rect x="40" y="228" width="500" height="28" rx="4" fill="#dbe7ee"/>
+<rect x="40" y="228" width="125" height="28" rx="4" fill="#1462a0"/>
+<text x="176" y="249" font-size="17">25%</text>
+<path d="M40 266V278M165 266V278M290 266V278M415 266V278M540 266V278M40 272H540" stroke="#173e59"/>
+<g font-size="16" text-anchor="middle"><text x="40" y="302">0%</text><text x="165" y="302">25%</text><text x="290" y="302">50%</text><text x="415" y="302">75%</text><text x="540" y="302">100%</text></g>
+<text x="40" y="352" font-size="16">Fonte: dados simulados para a aula</text>
+</g>
+</svg>
