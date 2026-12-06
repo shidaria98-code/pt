@@ -1,0 +1,84 @@
+{
+  "id": "CN7.01.17",
+  "year": 7,
+  "subject": "ciencias",
+  "title": "Trabalho de campo: observar, registar e interpretar",
+  "theory": [
+    {
+      "title": "Observa e compara",
+      "blocks": [
+        "Escolhe dois pontos de observação acessíveis com o professor. Regista local, data, posição no mapa, aspeto da rocha e relação com o relevo ou a drenagem. Usa um esboço ou uma fotografia com referência de escala obtida em segurança. Distingue o que viste de uma interpretação."
+      ]
+    },
+    {
+      "title": "Interpreta os dados",
+      "blocks": [
+        "Dados de treino: no ponto A distinguem-se camadas de areia consolidada com grãos visíveis; no ponto B há uma rocha com cristais encaixados, sem camadas visíveis. A hipótese de origem sedimentar é mais forte em A. Em B, a textura justifica investigar uma origem magmática, mas é útil comparar minerais e contexto antes de concluir."
+      ]
+    }
+  ],
+  "supportRu": "В журнале отделяй наблюдение от вывода. «Видны слои с зёрнами» — наблюдение. «Порода осадочная» — гипотеза, которую можно проверить по карте и другим признакам.",
+  "terms": [
+    "science.cn7-17-1"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Experimenta",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é uma observação direta?",
+          "options": [
+            "O local já foi um deserto, sem outra evidência.",
+            "Veem-se camadas com grãos.",
+            "A rocha formou-se há exatamente 100 milhões de anos."
+          ],
+          "answers": [
+            "Veem-se camadas com grãos."
+          ],
+          "explanation": "A presença de camadas e grãos é visível; idade e ambiente exigem evidência adicional."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Verifica a tua interpretação",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que registo ajuda outro grupo a comparar os dois pontos?",
+          "options": [
+            "Localização, fotografia com escala e os mesmos critérios de descrição",
+            "Só uma fotografia sem indicação do local",
+            "Apenas a conclusão do primeiro grupo"
+          ],
+          "answers": [
+            "Localização, fotografia com escala e os mesmos critérios de descrição"
+          ],
+          "explanation": "Um registo comparável permite verificar e repetir a observação."
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "caption": "Registo de treino",
+    "headers": [
+      "Ponto",
+      "Observação",
+      "Hipótese a testar"
+    ],
+    "rows": [
+      [
+        "A",
+        "Camadas e grãos visíveis",
+        "Origem sedimentar"
+      ],
+      [
+        "B",
+        "Cristais encaixados, sem camadas visíveis",
+        "Investigar origem magmática"
+      ]
+    ]
+  }
+}
