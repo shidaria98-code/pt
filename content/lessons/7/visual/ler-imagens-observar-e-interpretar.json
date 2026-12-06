@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.04",
+  "year": 7,
+  "subject": "visual",
+  "title": "Ler imagens: descrição, contexto e interpretação",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Escolhe uma imagem de uma coleção de museu ou um cartaz local. Anota autor, data e suporte se estiverem identificados. Separa o que observas («há duas figuras à esquerda») do que interpretas («parecem afastadas do grupo»). Sustenta a interpretação com um pormenor visível."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Compara duas imagens do mesmo tipo, por exemplo dois cartazes de épocas diferentes. Identifica o público e o propósito provável com pistas de texto e imagem. Confirma no catálogo se a informação de contexto apoia a hipótese."
+      ]
+    }
+  ],
+  "supportRu": "Описание фиксирует то, что видно. Интерпретация предлагает объяснение. Подкрепи её деталью изображения и проверь контекст.",
+  "terms": [
+    "visual7.ler-imagens-observar-e-interpretar"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Qual frase é uma observação direta?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "O autor quis mostrar solidão.",
+            "Todos os visitantes sentiram tristeza.",
+            "Há duas figuras à esquerda."
+          ],
+          "answers": [
+            "Há duas figuras à esquerda."
+          ],
+          "explanation": "A posição das figuras pode ser verificada na imagem."
+        }
+      ]
+    }
+  ]
+}
