@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.09",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Tempos verbais, conjuntivo e pronomes átonos",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Compara «eu estudo» (presente do indicativo), «estudei» (pretérito perfeito), «estudava» (imperfeito), «estudarei» (futuro) e «estudaria» (condicional). «Espero que estudes» pede presente do conjuntivo; «se estudasses» pede imperfeito; «quando estudares» pode pedir futuro do conjuntivo. No imperativo, «estuda» dá uma instrução direta. Pratica também um irregular: «fiz», «fazia», «farei», «faria», «faça», «fizesse», «fizer»."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Em português europeu, «Vi-o» exemplifica a posição após o verbo numa frase afirmativa simples. «Não o vi», «Já o vi» e «Quem o viu?» ilustram contextos que atraem o pronome para antes do verbo. Compara também «tinha estudado» e «tenho estudado»: a mudança de auxiliar altera o enquadramento temporal."
+      ]
+    }
+  ],
+  "supportRu": "После espero que употребляется conjuntivo. В европейском португальском безударное местоимение часто стоит после глагола, но после não, já или вопросительного quem оно обычно стоит перед ним.",
+  "terms": [
+    "portugues7.verbos-conjuntivo-e-pronomes"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.09.E9",
+      "prompt": "Qual completa «Espero que ele ___ a ficha»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "faça",
+            "faz",
+            "fez"
+          ],
+          "answers": [
+            "faça"
+          ],
+          "explanation": "«Espero que» seleciona o presente do conjuntivo neste contexto."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.09.V10",
+      "prompt": "Qual frase coloca corretamente o pronome com «já»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Já vi-o.",
+            "O já vi.",
+            "Já o vi."
+          ],
+          "answers": [
+            "Já o vi."
+          ],
+          "explanation": "«Já» favorece a colocação pré-verbal na construção apresentada."
+        }
+      ]
+    }
+  ]
+}
