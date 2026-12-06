@@ -259,61 +259,61 @@ Object.assign(HGP_WORDS, {
     "pt": "Inferência",
     "ru": "вывод по косвенным признакам",
     "explanation_pt": "Conclusão construída a partir de pistas.",
-    "explanation_ru": "На слух запиши тему и числа."
+    "explanation_ru": "Вывод, сделанный по косвенным подсказкам."
   },
   "portugues7.apresentacao-e-interacao": {
     "pt": "Prosódia",
     "ru": "просодия",
     "explanation_pt": "Conjunto de aspetos da fala como entoação, ritmo e pausas.",
-    "explanation_ru": "В устном выступлении назови тему, приведи пример и сделай вывод."
+    "explanation_ru": "Интонация, ритм, громкость и паузы в речи."
   },
   "portugues7.ler-noticias-entrevistas-e-exposicoes": {
     "pt": "Ideia principal",
     "ru": "главная мысль",
     "explanation_pt": "Informação que melhor sintetiza o essencial de um texto ou parte dele.",
-    "explanation_ru": "Тема — о чём текст."
+    "explanation_ru": "То, что текст сообщает о своей теме в первую очередь."
   },
   "portugues7.publicidade-intencao-e-provas": {
     "pt": "Persuasão",
     "ru": "убеждение",
     "explanation_pt": "Tentativa de levar alguém a aceitar uma ideia ou tomar uma decisão.",
-    "explanation_ru": "Слоган привлекает внимание."
+    "explanation_ru": "Попытка убедить человека принять мысль или совершить действие."
   },
   "portugues7.narrativa-narrador-e-personagens": {
     "pt": "Narrador participante",
     "ru": "рассказчик-участник",
     "explanation_pt": "Narrador que faz parte da história que conta.",
-    "explanation_ru": "Рассказчик и автор — разные понятия."
+    "explanation_ru": "Рассказчик, который сам участвует в событиях."
   },
   "portugues7.poesia-teatro-e-recursos-expressivos": {
     "pt": "Hipérbole",
     "ru": "гипербола",
     "explanation_pt": "Exagero intencional que reforça um efeito expressivo.",
-    "explanation_ru": "Строка стихотворения — verso, группа строк — estrofe."
+    "explanation_ru": "Намеренное преувеличение для выразительности."
   },
   "portugues7.resumo-exposicao-e-comentario": {
     "pt": "Coerência",
     "ru": "связность смысла",
     "explanation_pt": "Organização de ideias que permite compreender o texto como um todo.",
-    "explanation_ru": "В кратком изложении сохрани главное."
+    "explanation_ru": "Смысловая связь частей текста, благодаря которой его легко понять."
   },
   "portugues7.classes-palavras-e-oracoes": {
     "pt": "Oração subordinada",
     "ru": "придаточное предложение",
     "explanation_pt": "Oração dependente de outra estrutura da frase.",
-    "explanation_ru": "Quando указывает на время, porque — на причину, se — на условие."
+    "explanation_ru": "Часть сложного предложения, которая зависит от другой его части."
   },
   "portugues7.verbos-conjuntivo-e-pronomes": {
     "pt": "Conjuntivo",
     "ru": "сослагательное наклонение",
     "explanation_pt": "Modo usado em estruturas como desejo, dúvida ou condição, conforme o contexto.",
-    "explanation_ru": "После espero que употребляется conjuntivo."
+    "explanation_ru": "Наклонение, употребляемое, например, при выражении желания, сомнения или условия."
   },
   "portugues7.modificadores-formacao-e-pontuacao": {
     "pt": "Derivação",
     "ru": "словообразование с помощью аффиксов",
     "explanation_pt": "Processo de formação de palavras, por exemplo, acrescentando um prefixo ou sufixo a uma base.",
-    "explanation_ru": "Модификатор уточняет существительное или действие."
+    "explanation_ru": "Образование нового слова с помощью приставки или суффикса."
   }
 });
 Object.assign(HGP_WORD_LESSONS, {
