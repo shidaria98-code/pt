@@ -1,0 +1,98 @@
+{
+  "id": "EN7.REV",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Final review: English in everyday situations",
+  "theory": [
+    {
+      "title": "Check the context",
+      "blocks": [
+        "Look for the detail that matters: the person, the place, the time or the action. Read the whole message before choosing your answer."
+      ]
+    }
+  ],
+  "supportRu": "Сначала прочитай сообщение целиком. Затем найди, что нужно уточнить: человека, место, время или действие.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Your classmate says «I usually walk home, but today I’m taking the bus». What is the usual routine?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Taking the bus.",
+            "Waiting at school.",
+            "Walking home."
+          ],
+          "answers": [
+            "Walking home."
+          ],
+          "explanation": "Usually marks the regular activity."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "A notice says «The library opens at nine, but the reading club starts at half past nine». When does the club start?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "8:30.",
+            "9:30.",
+            "9:00."
+          ],
+          "answers": [
+            "9:30."
+          ],
+          "explanation": "Half past nine means thirty minutes after nine."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Complete «Yesterday we ___ to the park».",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "went",
+            "go",
+            "are going"
+          ],
+          "answers": [
+            "went"
+          ],
+          "explanation": "Yesterday and the completed event require the past simple."
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "prompt": "Which reply accepts «Would you like to meet at four?» and confirms the time?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "No, I can’t come today.",
+            "Where did you go yesterday?",
+            "Yes, thanks! See you at four."
+          ],
+          "answers": [
+            "Yes, thanks! See you at four."
+          ],
+          "explanation": "The reply both accepts and repeats the time."
+        }
+      ]
+    }
+  ]
+}
