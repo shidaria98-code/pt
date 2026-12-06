@@ -1,0 +1,72 @@
+{
+  "id": "FQ7.03.14",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Energia: fontes, transferências e calor",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Uma fonte fornece energia a um sistema recetor. Uma pilha transfere energia eletricamente para uma lâmpada; a lâmpada transfere energia para o meio por radiação e aquecimento. Luz solar e vento são fontes renováveis, e carvão e gás natural são não renováveis à escala humana. Compara disponibilidade, emissões, uso do solo e regularidade da produção."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "A temperatura descreve o estado térmico. Calor é energia que se transfere devido a uma diferença de temperatura. Uma colher dentro de água quente aquece por condução; numa corrente de água ou ar, a convecção transporta energia com o movimento do fluido. A radiação transfere energia mesmo no vazio, como acontece entre o Sol e a Terra."
+      ]
+    },
+    {
+      "title": "A energia conserva-se",
+      "blocks": [
+        "Ao contabilizar o sistema e o meio, a energia total conserva-se. A energia dispersa no ambiente pode tornar-se menos útil para a finalidade pretendida. Isolar um recipiente quente reduz a transferência indesejada para o exterior."
+      ]
+    }
+  ],
+  "supportRu": "Температура показывает тепловое состояние. Теплота — энергия, переходящая от более тёплого тела к более холодному. Солнце передаёт энергию излучением.",
+  "terms": [
+    "fq7.fontes-transferencias-e-calor"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.03.14.E11",
+      "prompt": "Que processo permite transferir energia do Sol através do vazio?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Condução através de metal",
+            "Radiação",
+            "Convecção do ar"
+          ],
+          "answers": [
+            "Radiação"
+          ],
+          "explanation": "A radiação não exige meio material."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.03.14.V12",
+      "prompt": "Uma colher fria entra em contacto com água quente. Para onde ocorre a transferência de energia por diferença de temperatura?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Da água para a colher",
+            "Da colher para a água",
+            "Não há transferência"
+          ],
+          "answers": [
+            "Da água para a colher"
+          ],
+          "explanation": "A energia flui espontaneamente do sistema mais quente para o mais frio."
+        }
+      ]
+    }
+  ]
+}
