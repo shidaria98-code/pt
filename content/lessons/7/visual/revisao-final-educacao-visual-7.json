@@ -1,0 +1,78 @@
+{
+  "id": "EV7.REV",
+  "year": 7,
+  "subject": "visual",
+  "title": "Revisão final de Educação Visual",
+  "theory": [
+    {
+      "title": "Revê uma produção tua",
+      "blocks": [
+        "Escolhe um desenho ou cartaz que tenhas feito. Identifica o público e o objetivo. Assinala no trabalho uma decisão de composição, uma de contraste e uma alteração que fizeste depois de testar."
+      ]
+    }
+  ],
+  "supportRu": "Выбери свою работу. Назови цель и объясни одно решение о композиции, одно о контрасте и одно изменение после проверки.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Como verificas se o símbolo se distingue do fundo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Conta as cores da impressão.",
+            "Verifica só a data do trabalho.",
+            "Compara os valores tonais e testa a leitura à distância."
+          ],
+          "answers": [
+            "Compara os valores tonais e testa a leitura à distância."
+          ],
+          "explanation": "O teste ajuda a perceber se o símbolo é legível."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Qual frase liga interpretação e evidência?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Toda a gente deve achar o cartaz bonito.",
+            "A figura parece isolada porque há muito espaço vazio à sua volta.",
+            "A imagem tem trinta anos, sem consultar a data."
+          ],
+          "answers": [
+            "A figura parece isolada porque há muito espaço vazio à sua volta."
+          ],
+          "explanation": "A interpretação é acompanhada por um pormenor observável."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Qual é a melhor ação após perceber que ninguém encontra a data de um cartaz?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Rever o tamanho ou posição da data e voltar a testar.",
+            "Remover a data.",
+            "Mudar apenas a marca do lápis."
+          ],
+          "answers": [
+            "Rever o tamanho ou posição da data e voltar a testar."
+          ],
+          "explanation": "A revisão atua na dificuldade encontrada e permite verificar se ficou resolvida."
+        }
+      ]
+    }
+  ]
+}
