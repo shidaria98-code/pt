@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.03.09",
+  "year": 7,
+  "subject": "historia",
+  "title": "A Europa entre os séculos VI e IX",
+  "theory": [
+    {
+      "title": "Depois da fragmentação imperial",
+      "blocks": [
+        "No Ocidente formaram-se reinos de origem germânica, como o dos Francos. No Oriente persistiu o Império Romano do Oriente. Guerras e insegurança, combinadas com mudanças económicas, reduziram o peso de muitas cidades ocidentais."
+      ]
+    },
+    {
+      "title": "Uma sociedade mais rural",
+      "blocks": [
+        "A agricultura ganhou peso. Muitas comunidades produziram sobretudo para consumo local. O comércio e o uso de moeda continuaram, com intensidade variável conforme a região."
+      ]
+    },
+    {
+      "title": "O papel da Igreja",
+      "blocks": [
+        "Dioceses, paróquias e mosteiros ligavam comunidades. Monges copiavam manuscritos; instituições religiosas prestavam assistência. A coroação imperial de Carlos Magno em 800 mostra uma aproximação entre poder político e Igreja."
+      ]
+    }
+  ],
+  "supportRu": "После распада Западной Римской империи возникли разные королевства. Во многих местах возросла роль деревни. Церковные учреждения связывали общины.",
+  "terms": [
+    "historia.europa-medieval-seculos-vi-ix"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.03.09.E6",
+      "prompt": "Que afirmação descreve a ruralização?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Nunca mais se usou moeda.",
+            "A produção rural ganhou peso em muitas regiões.",
+            "Todas as cidades desapareceram."
+          ],
+          "answers": [
+            "A produção rural ganhou peso em muitas regiões."
+          ],
+          "explanation": "A ruralização descreve uma mudança de peso relativo."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.03.09.V7",
+      "prompt": "Que exemplo mostra continuidade cultural através de mosteiros?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "A cópia de manuscritos",
+            "A fundação da assembleia ateniense",
+            "A criação de uma província romana"
+          ],
+          "answers": [
+            "A cópia de manuscritos"
+          ],
+          "explanation": "Copiar manuscritos permitiu preservar e transmitir textos."
+        }
+      ]
+    }
+  ]
+}
