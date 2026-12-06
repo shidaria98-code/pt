@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.08",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Classes de palavras e orações subordinadas",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "«Quando chegou, abriu o livro» usa uma temporal. «Ficou em casa porque chovia» usa uma causal. «Se tiveres tempo, lê» usa uma condicional. «Por causa de» é uma locução prepositiva e introduz um grupo nominal em «por causa da chuva»."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Em «As alunas que chegaram leram», «que» é pronome relativo e restringe o grupo. Em «A Ana, que já tinha chegado, leu», as vírgulas isolam uma explicação. Em «O escritor cujo livro li veio à escola», «cujo» é determinante relativo, acompanha «livro» e concorda com o nome que determina."
+      ]
+    }
+  ],
+  "supportRu": "Quando указывает на время, porque — на причину, se — на условие. Запятые у относительного придаточного помогают понять, ограничивает ли оно группу или добавляет пояснение.",
+  "terms": [
+    "portugues7.classes-palavras-e-oracoes"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.08.E8",
+      "prompt": "Que relação expressa «porque chovia»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Tempo",
+            "Causa",
+            "Condição"
+          ],
+          "answers": [
+            "Causa"
+          ],
+          "explanation": "A chuva apresenta a razão para ficar em casa."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.08.V9",
+      "prompt": "Que expressão contém um determinante relativo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A autora cujas cartas li",
+            "A autora que encontrei",
+            "A autora e as suas cartas"
+          ],
+          "answers": [
+            "A autora cujas cartas li"
+          ],
+          "explanation": "«Cujas» determina «cartas» e concorda com esse nome."
+        }
+      ]
+    }
+  ]
+}
