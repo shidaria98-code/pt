@@ -1,0 +1,64 @@
+{
+  "id": "GEO7.01.06",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Portugal na Europa e na União Europeia",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Localiza Portugal no sudoeste da Europa: o continente faz fronteira com Espanha e os arquipélagos dos Açores e da Madeira situam-se no Atlântico. Um mapa europeu ajuda a ver as relações regionais; um mapa atlântico mostra a posição das ilhas."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "Portugal entrou nas Comunidades Europeias em 1986. Exemplos de cidadania europeia incluem estudar noutro país da UE e votar nas eleições autárquicas do Estado-membro de residência, nas condições aplicáveis. Um mapa político da Europa e um mapa de Estados-membros da UE respondem a perguntas diferentes."
+      ]
+    }
+  ],
+  "supportRu": "Португалия включает материковую часть, Азорские острова и Мадейру. Европа — географический регион, а ЕС — объединение стран. Португалия вступила в Европейские сообщества в 1986 году.",
+  "terms": [
+    "geografia.portugal-e-uniao-europeia"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.01.06.E3",
+      "prompt": "Que mapa responde a «que países participam na UE»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Um mapa de Estados-membros",
+            "Um mapa de precipitação",
+            "Um mapa de altitude"
+          ],
+          "answers": [
+            "Um mapa de Estados-membros"
+          ],
+          "explanation": "A pertença é uma característica política."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.06.V4",
+      "prompt": "Qual é um exemplo de cidadania europeia?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Medir a latitude dos Açores",
+            "Comparar a altura de montanhas",
+            "Participar em eleições autárquicas no país da UE onde se reside, nas condições aplicáveis"
+          ],
+          "answers": [
+            "Participar em eleições autárquicas no país da UE onde se reside, nas condições aplicáveis"
+          ],
+          "explanation": "A participação política local pode decorrer da cidadania da UE."
+        }
+      ]
+    }
+  ]
+}
