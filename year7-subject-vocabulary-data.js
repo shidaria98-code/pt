@@ -456,3 +456,353 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+Object.assign(HGP_WORDS, {
+  "historia.hominizacao-e-tecnicas": {
+    "pt": "Hominização",
+    "ru": "антропогенез",
+    "explanation_pt": "Processo evolutivo de que resultaram os humanos atuais.",
+    "explanation_ru": "Эволюционный процесс, в результате которого появились современные люди."
+  },
+  "historia.primeiras-civilizacoes-escrita-e-crencas": {
+    "pt": "Núcleo urbano",
+    "ru": "городской центр",
+    "explanation_pt": "Centro de concentração de população e atividades.",
+    "explanation_ru": "Место, где сосредоточены население и разные виды деятельности."
+  },
+  "historia.atenas-democracia-e-cultura": {
+    "pt": "Pólis",
+    "ru": "полис",
+    "explanation_pt": "Cidade-estado grega com território e instituições próprias.",
+    "explanation_ru": "Греческий город-государство со своей территорией и учреждениями."
+  },
+  "historia.imperio-romano-e-romanizacao": {
+    "pt": "Romanização",
+    "ru": "романизация",
+    "explanation_pt": "Adoção e transformação local de práticas de origem romana.",
+    "explanation_ru": "Распространение и местное освоение римских обычаев, языка и учреждений."
+  },
+  "historia.origem-e-difusao-do-cristianismo": {
+    "pt": "Cristianismo",
+    "ru": "христианство",
+    "explanation_pt": "Religião monoteísta centrada na vida e ensinamentos de Jesus.",
+    "explanation_ru": "Монотеистическая религия, основанная на жизни и учении Иисуса."
+  },
+  "historia.europa-medieval-seculos-vi-ix": {
+    "pt": "Ruralização",
+    "ru": "рурализация",
+    "explanation_pt": "Aumento do peso da vida rural na economia e na sociedade.",
+    "explanation_ru": "Рост роли деревни в экономике и обществе."
+  },
+  "historia.islao-e-mundo-muculmano": {
+    "pt": "Hégira",
+    "ru": "хиджра",
+    "explanation_pt": "Migração de Maomé de Meca para Medina em 622.",
+    "explanation_ru": "Переселение Мухаммеда из Мекки в Медину в 622 году."
+  },
+  "historia.senhorios-e-vassalidade": {
+    "pt": "Vassalidade",
+    "ru": "вассалитет",
+    "explanation_pt": "Relação de compromisso entre um senhor e um vassalo.",
+    "explanation_ru": "Отношения взаимных обязательств между сеньором и вассалом."
+  },
+  "historia.formacao-do-reino-de-portugal": {
+    "pt": "Moçárabe",
+    "ru": "мосараб",
+    "explanation_pt": "Cristão que vivia sob domínio muçulmano na Península Ibérica.",
+    "explanation_ru": "Христианин, живший под мусульманской властью на Пиренейском полуострове."
+  },
+  "historia.crescimento-urbano-e-poder-regio": {
+    "pt": "Foral",
+    "ru": "грамота форал",
+    "explanation_pt": "Documento que regista regras, direitos e deveres de uma comunidade ou concelho.",
+    "explanation_ru": "Грамота, закреплявшая местные правила, права и обязанности."
+  },
+  "historia.cultura-medieval-romanico-e-gotico": {
+    "pt": "Gótico",
+    "ru": "готика",
+    "explanation_pt": "Estilo medieval associado a arcos quebrados, abóbadas de ogivas e maior abertura à luz.",
+    "explanation_ru": "Средневековый стиль со стрельчатыми арками, нервюрными сводами и большими окнами."
+  },
+  "historia.crise-do-seculo-xiv-e-1383-1385": {
+    "pt": "Crise dinástica",
+    "ru": "династический кризис",
+    "explanation_pt": "Conflito ou incerteza quanto à sucessão ao trono.",
+    "explanation_ru": "Спор или неопределённость по поводу наследования престола."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "HIS7.01.04": {
+    "title": "Da hominização às primeiras técnicas",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/hominizacao-e-tecnicas",
+    "terms": [
+      "historia.hominizacao-e-tecnicas"
+    ]
+  },
+  "HIS7.01.05": {
+    "title": "Primeiras civilizações: cidades, escrita e crenças",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/primeiras-civilizacoes-escrita-e-crencas",
+    "terms": [
+      "historia.primeiras-civilizacoes-escrita-e-crencas"
+    ]
+  },
+  "HIS7.02.06": {
+    "title": "Atenas no século V a.C.: democracia e cultura",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/atenas-democracia-e-cultura",
+    "terms": [
+      "historia.atenas-democracia-e-cultura"
+    ]
+  },
+  "HIS7.02.07": {
+    "title": "O Império Romano: território, sociedade e romanização",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/imperio-romano-e-romanizacao",
+    "terms": [
+      "historia.imperio-romano-e-romanizacao"
+    ]
+  },
+  "HIS7.02.08": {
+    "title": "Origem e difusão do cristianismo",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/origem-e-difusao-do-cristianismo",
+    "terms": [
+      "historia.origem-e-difusao-do-cristianismo"
+    ]
+  },
+  "HIS7.03.09": {
+    "title": "A Europa entre os séculos VI e IX",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/europa-medieval-seculos-vi-ix",
+    "terms": [
+      "historia.europa-medieval-seculos-vi-ix"
+    ]
+  },
+  "HIS7.03.10": {
+    "title": "O Islão e a expansão do mundo muçulmano",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/islao-e-mundo-muculmano",
+    "terms": [
+      "historia.islao-e-mundo-muculmano"
+    ]
+  },
+  "HIS7.03.11": {
+    "title": "Sociedade medieval: senhorios e vassalidade",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/senhorios-e-vassalidade",
+    "terms": [
+      "historia.senhorios-e-vassalidade"
+    ]
+  },
+  "HIS7.03.12": {
+    "title": "Península Ibérica e formação do reino de Portugal",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/formacao-do-reino-de-portugal",
+    "terms": [
+      "historia.formacao-do-reino-de-portugal"
+    ]
+  },
+  "HIS7.04.13": {
+    "title": "Economia urbana, concelhos e poder régio",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/crescimento-urbano-e-poder-regio",
+    "terms": [
+      "historia.crescimento-urbano-e-poder-regio"
+    ]
+  },
+  "HIS7.04.14": {
+    "title": "Cultura medieval: do românico ao gótico",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/cultura-medieval-romanico-e-gotico",
+    "terms": [
+      "historia.cultura-medieval-romanico-e-gotico"
+    ]
+  },
+  "HIS7.04.15": {
+    "title": "Da crise do século XIV à revolução de 1383–1385",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/crise-do-seculo-xiv-e-1383-1385",
+    "terms": [
+      "historia.crise-do-seculo-xiv-e-1383-1385"
+    ]
+  }
+});
+
+const history7Original = YEAR7_SUBJECT_LESSONS.filter(lesson => lesson.subject === "historia");
+const history7New = [
+  {
+    "id": "HIS7.01.04",
+    "year": "7",
+    "subject": "historia",
+    "slug": "hominizacao-e-tecnicas",
+    "title": "Da hominização às primeiras técnicas",
+    "topic": "Das sociedades recoletoras às primeiras civilizações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=10",
+      "target": "Da hominização às primeiras técnicas"
+    }
+  },
+  {
+    "id": "HIS7.01.05",
+    "year": "7",
+    "subject": "historia",
+    "slug": "primeiras-civilizacoes-escrita-e-crencas",
+    "title": "Primeiras civilizações: cidades, escrita e crenças",
+    "topic": "Das sociedades recoletoras às primeiras civilizações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=11",
+      "target": "Primeiras civilizações: cidades, escrita e crenças"
+    }
+  },
+  {
+    "id": "HIS7.02.06",
+    "year": "7",
+    "subject": "historia",
+    "slug": "atenas-democracia-e-cultura",
+    "title": "Atenas no século V a.C.: democracia e cultura",
+    "topic": "A herança do Mediterrâneo antigo",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=12",
+      "target": "Atenas no século V a.C.: democracia e cultura"
+    }
+  },
+  {
+    "id": "HIS7.02.07",
+    "year": "7",
+    "subject": "historia",
+    "slug": "imperio-romano-e-romanizacao",
+    "title": "O Império Romano: território, sociedade e romanização",
+    "topic": "A herança do Mediterrâneo antigo",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=13",
+      "target": "O Império Romano: território, sociedade e romanização"
+    }
+  },
+  {
+    "id": "HIS7.02.08",
+    "year": "7",
+    "subject": "historia",
+    "slug": "origem-e-difusao-do-cristianismo",
+    "title": "Origem e difusão do cristianismo",
+    "topic": "A herança do Mediterrâneo antigo",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=14",
+      "target": "Origem e difusão do cristianismo"
+    }
+  },
+  {
+    "id": "HIS7.03.09",
+    "year": "7",
+    "subject": "historia",
+    "slug": "europa-medieval-seculos-vi-ix",
+    "title": "A Europa entre os séculos VI e IX",
+    "topic": "A formação da cristandade ocidental",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=14",
+      "target": "A Europa entre os séculos VI e IX"
+    }
+  },
+  {
+    "id": "HIS7.03.10",
+    "year": "7",
+    "subject": "historia",
+    "slug": "islao-e-mundo-muculmano",
+    "title": "O Islão e a expansão do mundo muçulmano",
+    "topic": "A formação da cristandade ocidental",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=15",
+      "target": "O Islão e a expansão do mundo muçulmano"
+    }
+  },
+  {
+    "id": "HIS7.03.11",
+    "year": "7",
+    "subject": "historia",
+    "slug": "senhorios-e-vassalidade",
+    "title": "Sociedade medieval: senhorios e vassalidade",
+    "topic": "A formação da cristandade ocidental",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=15",
+      "target": "Sociedade medieval: senhorios e vassalidade"
+    }
+  },
+  {
+    "id": "HIS7.03.12",
+    "year": "7",
+    "subject": "historia",
+    "slug": "formacao-do-reino-de-portugal",
+    "title": "Península Ibérica e formação do reino de Portugal",
+    "topic": "A formação da cristandade ocidental",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=16",
+      "target": "Península Ibérica e formação do reino de Portugal"
+    }
+  },
+  {
+    "id": "HIS7.04.13",
+    "year": "7",
+    "subject": "historia",
+    "slug": "crescimento-urbano-e-poder-regio",
+    "title": "Economia urbana, concelhos e poder régio",
+    "topic": "A Europa dos séculos XII a XIV e o caso português",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=17",
+      "target": "Economia urbana, concelhos e poder régio"
+    }
+  },
+  {
+    "id": "HIS7.04.14",
+    "year": "7",
+    "subject": "historia",
+    "slug": "cultura-medieval-romanico-e-gotico",
+    "title": "Cultura medieval: do românico ao gótico",
+    "topic": "A Europa dos séculos XII a XIV e o caso português",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=18",
+      "target": "Cultura medieval: do românico ao gótico"
+    }
+  },
+  {
+    "id": "HIS7.04.15",
+    "year": "7",
+    "subject": "historia",
+    "slug": "crise-do-seculo-xiv-e-1383-1385",
+    "title": "Da crise do século XIV à revolução de 1383–1385",
+    "topic": "A Europa dos séculos XII a XIV e o caso português",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=18",
+      "target": "Da crise do século XIV à revolução de 1383–1385"
+    }
+  },
+  {
+    "id": "HIS7.REV",
+    "year": "7",
+    "subject": "historia",
+    "slug": "revisao-final-historia-7",
+    "title": "Revisão final de História",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf"
+    }
+  }
+];
+for (const lesson of history7Original) {
+  lesson.topic = "Das sociedades recoletoras às primeiras civilizações";
+  lesson.curriculum.url = "https://www.dge.mec.pt/sites/default/files/7_historia.pdf#page=" + (lesson.id === "HIS7.01.03" ? 11 : 10);
+}
+const history7Ordered = [history7New[0], ...history7Original, ...history7New.slice(1)];
+YEAR7_SUBJECT_LESSONS.splice(0, YEAR7_SUBJECT_LESSONS.length,
+  ...history7Ordered, ...YEAR7_SUBJECT_LESSONS.filter(lesson => lesson.subject !== "historia"));
