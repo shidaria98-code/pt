@@ -1264,3 +1264,211 @@ Object.assign(HGP_WORDS, {
   }
 });
 Object.assign(HGP_WORD_LESSONS, []);
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "EN7.01.01",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "introductions-and-school",
+    "title": "Introducing yourself at school",
+    "topic": "School and everyday life",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=14",
+      "target": "Introducing yourself at school"
+    }
+  },
+  {
+    "id": "EN7.01.02",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "routines-free-time-and-frequency",
+    "title": "Routines, free time and frequency",
+    "topic": "School and everyday life",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=16",
+      "target": "Routines, free time and frequency"
+    }
+  },
+  {
+    "id": "EN7.01.03",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "home-neighbourhood-and-directions",
+    "title": "Home, neighbourhood and directions",
+    "topic": "School and everyday life",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=17",
+      "target": "Home, neighbourhood and directions"
+    }
+  },
+  {
+    "id": "EN7.01.04",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "past-events-and-short-stories",
+    "title": "Past events and short stories",
+    "topic": "Stories and plans",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=16",
+      "target": "Past events and short stories"
+    }
+  },
+  {
+    "id": "EN7.01.05",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "future-plans-and-invitations",
+    "title": "Future plans, invitations and replies",
+    "topic": "Stories and plans",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=16",
+      "target": "Future plans, invitations and replies"
+    }
+  },
+  {
+    "id": "EN7.01.06",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "notices-listening-and-mediation",
+    "title": "Notices, listening and passing on a message",
+    "topic": "Communication and culture",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=18",
+      "target": "Notices, listening and passing on a message"
+    }
+  },
+  {
+    "id": "EN7.01.07",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "cities-culture-and-online-posts",
+    "title": "Cities, cultural experiences and online posts",
+    "topic": "Communication and culture",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=17",
+      "target": "Cities, cultural experiences and online posts"
+    }
+  },
+  {
+    "id": "EN7.REV",
+    "year": "7",
+    "subject": "ingles",
+    "slug": "revisao-final-ingles-7",
+    "title": "Final review: English in everyday situations",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ingles.pdf#page=14",
+      "target": "Final review: English in everyday situations"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "ingles7.introductions-and-school": {
+    "pt": "classmate",
+    "ru": "одноклассник",
+    "explanation_pt": "Colega da mesma turma.",
+    "explanation_ru": "Ученик из того же класса."
+  },
+  "ingles7.routines-free-time-and-frequency": {
+    "pt": "once a week",
+    "ru": "раз в неделю",
+    "explanation_pt": "Uma vez por semana.",
+    "explanation_ru": "Действие происходит один раз в неделю."
+  },
+  "ingles7.home-neighbourhood-and-directions": {
+    "pt": "opposite",
+    "ru": "напротив",
+    "explanation_pt": "Mesmo em frente, do outro lado.",
+    "explanation_ru": "Прямо напротив, с другой стороны."
+  },
+  "ingles7.past-events-and-short-stories": {
+    "pt": "last weekend",
+    "ru": "в прошлые выходные",
+    "explanation_pt": "No fim de semana anterior.",
+    "explanation_ru": "В выходные перед текущей неделей."
+  },
+  "ingles7.future-plans-and-invitations": {
+    "pt": "That sounds great!",
+    "ru": "Звучит здорово!",
+    "explanation_pt": "Resposta positiva a uma sugestão.",
+    "explanation_ru": "Положительный ответ на предложение."
+  },
+  "ingles7.notices-listening-and-mediation": {
+    "pt": "cancelled",
+    "ru": "отменён",
+    "explanation_pt": "Que deixou de estar marcado para acontecer.",
+    "explanation_ru": "Запланированное событие больше не состоится."
+  },
+  "ingles7.cities-culture-and-online-posts": {
+    "pt": "both",
+    "ru": "оба, и тот и другой",
+    "explanation_pt": "Usa-se para falar de dois elementos em conjunto.",
+    "explanation_ru": "Слово, которое объединяет два предмета или места."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "EN7.01.01": {
+    "title": "Introducing yourself at school",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/introductions-and-school",
+    "terms": [
+      "ingles7.introductions-and-school"
+    ]
+  },
+  "EN7.01.02": {
+    "title": "Routines, free time and frequency",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/routines-free-time-and-frequency",
+    "terms": [
+      "ingles7.routines-free-time-and-frequency"
+    ]
+  },
+  "EN7.01.03": {
+    "title": "Home, neighbourhood and directions",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/home-neighbourhood-and-directions",
+    "terms": [
+      "ingles7.home-neighbourhood-and-directions"
+    ]
+  },
+  "EN7.01.04": {
+    "title": "Past events and short stories",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/past-events-and-short-stories",
+    "terms": [
+      "ingles7.past-events-and-short-stories"
+    ]
+  },
+  "EN7.01.05": {
+    "title": "Future plans, invitations and replies",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/future-plans-and-invitations",
+    "terms": [
+      "ingles7.future-plans-and-invitations"
+    ]
+  },
+  "EN7.01.06": {
+    "title": "Notices, listening and passing on a message",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/notices-listening-and-mediation",
+    "terms": [
+      "ingles7.notices-listening-and-mediation"
+    ]
+  },
+  "EN7.01.07": {
+    "title": "Cities, cultural experiences and online posts",
+    "year": "7",
+    "subject": "ingles",
+    "url": "#aula/7/ingles/cities-culture-and-online-posts",
+    "terms": [
+      "ingles7.cities-culture-and-online-posts"
+    ]
+  }
+});
