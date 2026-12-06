@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.07",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Cities, cultural experiences and online posts",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Lê duas publicações de treino. Alex (Dublin): «At weekends I often visit the library with my sister.» Kim (Toronto): «I play basketball at a community centre. I live in a flat near a park.» Dublin is in Ireland; Toronto is in Canada. Os relatos descrevem pessoas concretas e permitem comparar vivências sem tirar conclusões sobre todos os habitantes."
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Escreve um comentário de duas frases para ligar experiências: «I live near a park too. How often do you play basketball?» Num trabalho em pares, escolhe um local e apresenta onde fica e o que se pode fazer lá. Usa um mapa para confirmar o país e evita incluir moradas privadas."
+      ]
+    }
+  ],
+  "supportRu": "Сравнивай конкретные истории. Для общего признака подойдут both и too. В комментарии можно назвать сходство и задать вопрос.",
+  "terms": [
+    "ingles7.cities-culture-and-online-posts"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "Which comparison is supported by the posts?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "All people in Dublin go to the library.",
+            "Kim lives in Ireland.",
+            "Alex and Kim describe different activities in their free time."
+          ],
+          "answers": [
+            "Alex and Kim describe different activities in their free time."
+          ],
+          "explanation": "The posts describe two personal routines only."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Which comment connects to Kim’s post and invites a reply?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Dublin is my favourite word.",
+            "I live near a park too. How often do you play basketball?",
+            "You never play basketball."
+          ],
+          "answers": [
+            "I live near a park too. How often do you play basketball?"
+          ],
+          "explanation": "It shares a relevant detail and asks a clear question."
+        }
+      ]
+    }
+  ]
+}
