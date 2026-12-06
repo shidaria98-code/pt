@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.01.05",
+  "year": 7,
+  "subject": "historia",
+  "title": "Primeiras civilizações: cidades, escrita e crenças",
+  "theory": [
+    {
+      "title": "Rios e cidades",
+      "blocks": [
+        "Na Mesopotâmia, entre os rios Tigre e Eufrates, desenvolveram-se cidades que concentravam comércio, administração e culto. A irrigação e o armazenamento facilitavam o abastecimento, mas exigiam coordenação."
+      ]
+    },
+    {
+      "title": "Hierarquias e crenças",
+      "blocks": [
+        "A sociedade era estratificada: grupos diferentes tinham poderes e direitos desiguais. Havia pessoas escravizadas. Egípcios e mesopotâmicos tinham cultos politeístas; o monoteísmo, associado à tradição hebraica, afirma a existência de um único Deus."
+      ]
+    },
+    {
+      "title": "Escritas e suportes",
+      "blocks": [
+        "Os escribas mesopotâmicos usavam sinais cuneiformes em argila; no Egito havia hieróglifos e textos em papiro. A escrita alfabética, difundida no Mediterrâneo pelos fenícios, organiza a notação em torno de sinais que representam sons. Arquivos e registos são práticas que continuam hoje."
+      ]
+    }
+  ],
+  "supportRu": "В городах возникли управление и письменный учёт. Одни общества почитали многих богов, а монотеизм предполагает веру в одного Бога. Глина и папирус — разные материалы для письма.",
+  "terms": [
+    "historia.primeiras-civilizacoes-escrita-e-crencas"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.01.05.E2",
+      "prompt": "Que comparação distingue suporte e escrita?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "O papiro é um alfabeto.",
+            "O cuneiforme é um material.",
+            "A argila é suporte; o cuneiforme é escrita."
+          ],
+          "answers": [
+            "A argila é suporte; o cuneiforme é escrita."
+          ],
+          "explanation": "O suporte é o material onde se escreve; o sistema define os sinais."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.05.V3",
+      "prompt": "Que fonte ajuda a estudar as trocas de uma cidade?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Um mapa atual sem informação histórica",
+            "Uma tábua com quantidades entregues e nomes de comerciantes",
+            "Uma pedra sem contexto"
+          ],
+          "answers": [
+            "Uma tábua com quantidades entregues e nomes de comerciantes"
+          ],
+          "explanation": "Um registo comercial permite identificar operações e participantes."
+        }
+      ]
+    }
+  ]
+}
