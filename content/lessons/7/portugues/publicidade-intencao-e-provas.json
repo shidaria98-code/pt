@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.04",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Publicidade: intenção, público e provas",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Cartaz de treino: «A tua escola, sem desperdício! Traz uma garrafa reutilizável. Este mês, há dois pontos de enchimento junto ao pavilhão.» O imperativo «traz» pede uma ação; «a tua escola» identifica o público. Os dois pontos de enchimento são uma informação concreta que se pode verificar."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Num anúncio, distingue slogan, convite à ação e prova. A frase «a melhor do mercado» é uma alegação enquanto faltarem critérios e comparação. Para analisar um cartaz, regista também o suporte, o público e o modo como imagem e texto orientam a atenção."
+      ]
+    }
+  ],
+  "supportRu": "Слоган привлекает внимание. Призыв говорит, что сделать. Доказательство должно подтверждать утверждение.",
+  "terms": [
+    "portugues7.publicidade-intencao-e-provas"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.04.E4",
+      "prompt": "Que parte indica a ação pretendida?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Este mês.",
+            "Junto ao pavilhão.",
+            "Traz uma garrafa reutilizável."
+          ],
+          "answers": [
+            "Traz uma garrafa reutilizável."
+          ],
+          "explanation": "O imperativo dirige a ação ao leitor."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.04.V5",
+      "prompt": "O que permitiria avaliar «a melhor do mercado»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "O tamanho do slogan.",
+            "Critérios e resultados de uma comparação verificável.",
+            "A cor mais viva do anúncio."
+          ],
+          "answers": [
+            "Critérios e resultados de uma comparação verificável."
+          ],
+          "explanation": "Uma avaliação comparativa precisa de critérios e evidência."
+        }
+      ]
+    }
+  ]
+}
