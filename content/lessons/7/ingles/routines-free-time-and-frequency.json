@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.02",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Routines, free time and frequency",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Usa o present simple para hábitos. I play; she plays. Diz «I usually walk to school», mas «I am usually early»: com be, o advérbio vem depois do verbo. Pergunta «How often do you swim?» e responde «Once a week»."
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Leo usually walks to school. On Tuesdays he takes the bus because he has basketball practice after class. His sister Mia doesn’t play basketball; she goes to choir on Thursdays.» Compara os horários e prepara duas frases sobre a tua semana."
+      ]
+    }
+  ],
+  "supportRu": "Present simple описывает привычки. С he/she в утвердительном предложении часто добавляется -s. После doesn’t основной глагол идёт без -s.",
+  "terms": [
+    "ingles7.routines-free-time-and-frequency"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "Why does Leo take the bus on Tuesdays?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "He has choir before school.",
+            "He never walks to school.",
+            "He has basketball practice after class."
+          ],
+          "answers": [
+            "He has basketball practice after class."
+          ],
+          "explanation": "The text gives basketball practice as the reason."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Choose the correct sentence.",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Mia don’t play basketball.",
+            "Mia doesn’t play basketball.",
+            "Mia doesn’t plays basketball."
+          ],
+          "answers": [
+            "Mia doesn’t play basketball."
+          ],
+          "explanation": "After doesn’t, use the base form play."
+        }
+      ]
+    }
+  ]
+}
