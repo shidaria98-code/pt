@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.02.07",
+  "year": 7,
+  "subject": "historia",
+  "title": "O Império Romano: território, sociedade e romanização",
+  "theory": [
+    {
+      "title": "Um império mediterrânico",
+      "blocks": [
+        "Nos séculos II e III, Roma governava territórios em torno do Mediterrâneo e para lá dele. Estradas, portos e cidades ligavam as províncias; vinho, azeite e cereal circulavam com recurso à moeda. O trabalho escravizado sustentava parte da economia."
+      ]
+    },
+    {
+      "title": "Poder, cidadania e sociedade",
+      "blocks": [
+        "O imperador concentrava autoridade militar e política e o culto imperial associava-o à religião pública. Em 212, a cidadania foi alargada à maioria dos habitantes livres. Mulheres romanas não exerciam cargos políticos; algumas administravam património, com condições dependentes do estatuto e da época."
+      ]
+    },
+    {
+      "title": "Mudanças nas províncias",
+      "blocks": [
+        "Latim, direito, moeda e urbanismo facilitaram a integração. Pontes, aquedutos e anfiteatros exploravam arcos, abóbadas e materiais variados. Em Conímbriga, as ruínas permitem estudar a vida urbana. A romanização variava de lugar para lugar."
+      ]
+    }
+  ],
+  "supportRu": "Рим связывал провинции дорогами, торговлей, законами и языком. Римские порядки распространялись по-разному, а местные обычаи сохранялись и менялись.",
+  "terms": [
+    "historia.imperio-romano-e-romanizacao"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.02.07.E4",
+      "prompt": "Que conjunto ajuda a investigar as ligações económicas do império?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Ânforas de proveniências diferentes, moedas e vestígios de portos",
+            "Uma única estátua sem contexto",
+            "Apenas uma planta moderna"
+          ],
+          "answers": [
+            "Ânforas de proveniências diferentes, moedas e vestígios de portos"
+          ],
+          "explanation": "Os objetos e locais documentam circulação e troca."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.02.07.V5",
+      "prompt": "Que efeito teve a decisão imperial de 212?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Acabou com a escravatura.",
+            "Deu a todas as mulheres acesso a cargos públicos.",
+            "Alargou a cidadania à maioria dos habitantes livres."
+          ],
+          "answers": [
+            "Alargou a cidadania à maioria dos habitantes livres."
+          ],
+          "explanation": "A medida alargou um estatuto jurídico sem eliminar outras desigualdades."
+        }
+      ]
+    }
+  ]
+}
