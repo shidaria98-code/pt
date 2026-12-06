@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.02.10",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Transformações físicas, químicas e mudanças de estado",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Na fusão, o sólido passa a líquido; na solidificação ocorre o inverso. A vaporização produz vapor e a condensação produz líquido. Na sublimação há passagem do sólido ao gasoso; na deposição ocorre o inverso. Na mudança de estado da água, a substância continua a ser água."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Na ferrugem formam-se novas substâncias. Cor, gás ou precipitado podem fornecer pistas, mas bolhas na ebulição de água são vapor da própria água. Certas transformações são favorecidas por luz, calor, contacto entre materiais ou corrente elétrica. Transformações químicas permitem obter materiais e medicamentos e podem também produzir resíduos."
+      ]
+    }
+  ],
+  "supportRu": "При плавлении льда вещество остаётся водой. При ржавлении образуются новые вещества. Пузырьки при кипении сами по себе не доказывают химическую реакцию.",
+  "terms": [
+    "fq7.transformacoes-fisicas-e-quimicas"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.02.10.E7",
+      "prompt": "Que exemplo envolve formação de novas substâncias?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Fusão do gelo",
+            "Condensação do vapor de água",
+            "Ferrugem no ferro"
+          ],
+          "answers": [
+            "Ferrugem no ferro"
+          ],
+          "explanation": "Na corrosão formam-se produtos diferentes dos reagentes."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.10.V8",
+      "prompt": "Que mudança ocorre do gasoso para o líquido?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Solidificação",
+            "Condensação",
+            "Sublimação"
+          ],
+          "answers": [
+            "Condensação"
+          ],
+          "explanation": "Na condensação forma-se líquido a partir do gás."
+        }
+      ]
+    }
+  ]
+}
