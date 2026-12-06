@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.04.15",
+  "year": 7,
+  "subject": "historia",
+  "title": "Da crise do século XIV à revolução de 1383–1385",
+  "theory": [
+    {
+      "title": "Uma crise europeia",
+      "blocks": [
+        "Más colheitas, guerras e epidemias agravaram a instabilidade. A Peste Negra atingiu Portugal em 1348. Quebras de população perturbaram a produção e alteraram a disponibilidade de trabalhadores; as consequências variaram de região para região."
+      ]
+    },
+    {
+      "title": "O problema sucessório português",
+      "blocks": [
+        "D. Fernando morreu em 1383. D. Beatriz, sua filha, era casada com o rei de Castela. A sucessão dividiu grupos em Portugal. O Mestre de Avis reuniu apoios entre setores do povo, da burguesia e da nobreza; não havia uma posição única em cada grupo."
+      ]
+    },
+    {
+      "title": "De Coimbra a Aljubarrota",
+      "blocks": [
+        "Em 1385, as Cortes de Coimbra escolheram o Mestre de Avis como D. João I. A vitória de Aljubarrota, com papel decisivo de Nuno Álvares Pereira, reforçou a nova dinastia e a independência. Uma crónica escrita mais tarde pode apoiar uma leitura e deve ser cruzada com outras fontes."
+      ]
+    }
+  ],
+  "supportRu": "Неурожаи, войны и чума усилили кризис XIV века. После смерти Фернанду возник спор о престоле. В 1385 году кортесы избрали Жуана I, а победа при Алжубарроте укрепила новую династию.",
+  "terms": [
+    "historia.crise-do-seculo-xiv-e-1383-1385"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.04.15.E12",
+      "prompt": "Qual enunciado distingue a crise geral da causa imediata de 1383?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Aljubarrota provocou a morte de D. Fernando.",
+            "Epidemias e escassez formam o contexto; a morte de D. Fernando desencadeou a disputa sucessória.",
+            "A peste começou quando morreu D. Fernando."
+          ],
+          "answers": [
+            "Epidemias e escassez formam o contexto; a morte de D. Fernando desencadeou a disputa sucessória."
+          ],
+          "explanation": "A crise sucessória teve um desencadeador próprio num contexto mais amplo."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.04.15.V13",
+      "prompt": "Que ordem está correta?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Morte de D. Fernando → Cortes de Coimbra → Aljubarrota",
+            "Aljubarrota → morte de D. Fernando → Cortes de Coimbra",
+            "Cortes de Coimbra → Aljubarrota → morte de D. Fernando"
+          ],
+          "answers": [
+            "Morte de D. Fernando → Cortes de Coimbra → Aljubarrota"
+          ],
+          "explanation": "A morte ocorreu em 1383 e os dois momentos decisivos em 1385."
+        }
+      ]
+    }
+  ]
+}
