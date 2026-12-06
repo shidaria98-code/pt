@@ -1,0 +1,86 @@
+{
+  "id": "FQ7.01.06",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Forças, gravidade, massa e peso",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Uma força é representada por uma seta: ponto de aplicação, direção, sentido e intensidade. Um dinamómetro mede forças em newtons (N). Próximo da superfície terrestre, o peso aponta aproximadamente para o centro da Terra."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "A massa mede-se em quilogramas (kg) e não muda ao levar um corpo para a Lua. O peso depende da intensidade da gravidade local: P = m × g. Um objeto de 2 kg pesa cerca de 19,6 N na Terra (g ≈ 9,8 N/kg). A atração exercida pela Terra diminui com a distância ao seu centro."
+      ]
+    }
+  ],
+  "supportRu": "Масса измеряется в килограммах, вес как сила — в ньютонах. На Луне масса предмета та же, а сила притяжения меньше.",
+  "terms": [
+    "fq7.gravidade-peso-e-massa"
+  ],
+  "comparison": {
+    "caption": "Massa e peso de um corpo",
+    "headers": [
+      "Grandeza",
+      "Unidade",
+      "Instrumento"
+    ],
+    "rows": [
+      [
+        "Massa",
+        "kg",
+        "Balança"
+      ],
+      [
+        "Peso",
+        "N",
+        "Dinamómetro"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "FQ7.01.06.E3",
+      "prompt": "Na Lua, o que acontece a um objeto levado da Terra?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Mantém a massa e tem menor peso.",
+            "Mantém o peso e perde massa.",
+            "Perde massa e peso na mesma proporção."
+          ],
+          "answers": [
+            "Mantém a massa e tem menor peso."
+          ],
+          "explanation": "A massa mantém-se e a gravidade lunar é menor."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.06.V4",
+      "prompt": "Que instrumento mede uma força?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Proveta",
+            "Termómetro",
+            "Dinamómetro"
+          ],
+          "answers": [
+            "Dinamómetro"
+          ],
+          "explanation": "A escala do dinamómetro é marcada em newtons."
+        }
+      ]
+    }
+  ]
+}
