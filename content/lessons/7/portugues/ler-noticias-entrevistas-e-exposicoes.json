@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.03",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Ler notícias, entrevistas e textos informativos",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Notícia de treino: «A biblioteca municipal abriu uma sala de estudo na segunda-feira. A abertura começou como projeto-piloto para responder à procura durante os testes. Ao fim de um mês, a equipa avaliará os horários.» Identifica o acontecimento, o lugar, o momento e a razão dada. Se o título omitir uma condição, recupera-a no texto."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Numa entrevista, distingue pergunta, resposta e responsabilidade por cada afirmação. Num texto expositivo, observa como a definição, o exemplo e a explicação se ligam. «Projeto-piloto» permite inferir que haverá avaliação antes de uma decisão definitiva, sobretudo quando o texto menciona a revisão dos horários."
+      ]
+    }
+  ],
+  "supportRu": "Тема — о чём текст. Главная мысль — что именно о теме сообщается. Вывод должен опираться на слова или факты из текста.",
+  "terms": [
+    "portugues7.ler-noticias-entrevistas-e-exposicoes"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.03.E3",
+      "prompt": "Que título sintetiza melhor a notícia?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Biblioteca testa nova sala de estudo.",
+            "Escola altera datas de todos os testes.",
+            "Biblioteca encerra sala de estudo."
+          ],
+          "answers": [
+            "Biblioteca testa nova sala de estudo."
+          ],
+          "explanation": "A novidade é a abertura da sala em regime experimental."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.03.V4",
+      "prompt": "Que expressão sustenta a ideia de que o horário pode mudar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Na segunda-feira.",
+            "Biblioteca municipal.",
+            "A equipa avaliará os horários."
+          ],
+          "answers": [
+            "A equipa avaliará os horários."
+          ],
+          "explanation": "A revisão anunciada permite inferir que o horário ainda pode ser alterado."
+        }
+      ]
+    }
+  ]
+}
