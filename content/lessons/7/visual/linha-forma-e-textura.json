@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.01",
+  "year": 7,
+  "subject": "visual",
+  "title": "Linha, forma e textura",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Observa uma folha, uma embalagem e um tecido. Distingue contorno, linhas internas e textura. Uma textura visual pode ser sugerida por marcas mesmo quando o papel é liso."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Divide uma folha em três quadrados. Sugere tecido, casca e metal usando apenas lápis. Muda direção, espaçamento e pressão das marcas. Escreve junto de cada quadrado qual foi a decisão que tornou a superfície reconhecível."
+      ]
+    }
+  ],
+  "supportRu": "Контур показывает границу формы. Фактуру можно передать штрихами, даже если бумага гладкая.",
+  "terms": [
+    "visual7.linha-forma-e-textura"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Que decisão permite comparar o efeito da densidade dos traços?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Mudar papel, lápis e desenho ao mesmo tempo.",
+            "Apagar todos os traços.",
+            "Usar o mesmo lápis e variar apenas o espaçamento."
+          ],
+          "answers": [
+            "Usar o mesmo lápis e variar apenas o espaçamento."
+          ],
+          "explanation": "Variar uma característica ajuda a identificar o seu efeito."
+        }
+      ]
+    }
+  ]
+}
