@@ -1,0 +1,118 @@
+{
+  "id": "FQ7.REV",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Revisão final de Físico-Química",
+  "theory": [
+    {
+      "title": "Relaciona evidências e modelos",
+      "blocks": [
+        "Verifica as unidades antes de calcular. Em cada pergunta, distingue a observação da explicação. Revê o tema em que tiveste dúvidas."
+      ]
+    }
+  ],
+  "supportRu": "Перед расчётом проверь единицы. Отличай то, что можно непосредственно наблюдать, от объяснения явления.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "FQ7.REV.V1",
+      "prompt": "Porque ocorre a alternância entre dia e noite num lugar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Devido à dissolução da luz no ar",
+            "Porque a Terra completa uma órbita em 24 h",
+            "Devido à rotação da Terra"
+          ],
+          "answers": [
+            "Devido à rotação da Terra"
+          ],
+          "explanation": "A rotação leva o lugar da metade iluminada para a metade escura."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.REV.V2",
+      "prompt": "Um corpo tem massa de 3 kg num lugar onde g = 10 N/kg. Qual é o seu peso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "0,3 N",
+            "30 N",
+            "3 N"
+          ],
+          "answers": [
+            "30 N"
+          ],
+          "explanation": "P = m × g = 3 × 10 = 30 N."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.REV.V3",
+      "prompt": "Que massa de sal é necessária para 0,5 L de solução a 8 g/L?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "4 g",
+            "16 g",
+            "0,0625 g"
+          ],
+          "answers": [
+            "4 g"
+          ],
+          "explanation": "Multiplica 8 g/L pelo volume de 0,5 L."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.REV.V4",
+      "prompt": "Uma mistura contém água, areia e sal dissolvido. Como recolher água separadamente?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Filtrar duas vezes com o mesmo filtro",
+            "Usar um íman",
+            "Filtrar a areia e destilar o filtrado"
+          ],
+          "answers": [
+            "Filtrar a areia e destilar o filtrado"
+          ],
+          "explanation": "A filtração retém a areia; a destilação separa a água do sal."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.REV.V5",
+      "prompt": "Porque ajuda um isolante a manter uma bebida quente?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Aumenta a temperatura do ar exterior sem receber energia.",
+            "Reduz a transferência de energia para o exterior.",
+            "Produz energia sem fonte."
+          ],
+          "answers": [
+            "Reduz a transferência de energia para o exterior."
+          ],
+          "explanation": "Ao dificultar a transferência, a bebida arrefece mais lentamente."
+        }
+      ]
+    }
+  ]
+}
