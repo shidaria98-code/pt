@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.06",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Poesia, teatro e recursos expressivos",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Num poema de treino, «A chuva bate no telhado / e o vento risca o chão», cada linha é um verso. Um conjunto separado de versos é uma estrofe. Observa repetições sonoras, rima e ritmo sem pressupor que todos os poemas rimam. «Esperei mil anos» pode ser hipérbole; «cadernos, lápis, mapas» é enumeração; «vi com os meus próprios olhos» pode realçar a experiência por pleonasmo."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Numa cena de treino, «RUI — Já voltaste? (Esconde a carta.)», a pergunta é fala e a instrução entre parênteses é uma didascália. A divisão em atos e cenas organiza o texto dramático; o conflito pode crescer quando as palavras e os gestos sugerem intenções diferentes. Compara este exemplo com uma obra escolhida na escola e regista uma passagem e o efeito que te parece produzir."
+      ]
+    }
+  ],
+  "supportRu": "Строка стихотворения — verso, группа строк — estrofe. В пьесе didascália — ремарка об игре актёров или сцене. Гипербола усиливает мысль преувеличением.",
+  "terms": [
+    "portugues7.poesia-teatro-e-recursos-expressivos"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.06.E6",
+      "prompt": "Que recurso predomina em «esperei mil anos» num diálogo sobre um atraso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Hipérbole",
+            "Enumeração",
+            "Rima"
+          ],
+          "answers": [
+            "Hipérbole"
+          ],
+          "explanation": "O exagero reforça a impressão de uma espera longa."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.06.V7",
+      "prompt": "Que informação é dada pela didascália «Esconde a carta»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Uma fala dirigida a outra personagem.",
+            "O título da obra.",
+            "Uma ação para representar em cena."
+          ],
+          "answers": [
+            "Uma ação para representar em cena."
+          ],
+          "explanation": "A didascália orienta a representação."
+        }
+      ]
+    }
+  ]
+}
