@@ -1,0 +1,64 @@
+{
+  "id": "CN7.01.18",
+  "year": 7,
+  "subject": "ciencias",
+  "title": "Recursos geológicos: avaliar usos e impactos",
+  "theory": [
+    {
+      "title": "Observa e compara",
+      "blocks": [
+        "Uma pedreira pode fornecer matéria-prima para construção e emprego local. Pode também alterar a paisagem, aumentar a poeira e o ruído ou afetar a drenagem. A geologia, a engenharia e o ordenamento do território ajudam a prever impactos e comparar alternativas."
+      ]
+    },
+    {
+      "title": "Interpreta os dados",
+      "blocks": [
+        "Num caso de treino, uma escola fica perto de uma estrada usada por camiões da pedreira e há uma linha de água próxima. Compara trajetos, horários, dados de poeiras e ruído, zonas protegidas e um plano de reabilitação. A reutilização de materiais de construção pode reduzir a procura de rocha nova em certos usos. Uma proposta tem de indicar de que dados depende e quem pode ser afetado."
+      ]
+    }
+  ],
+  "supportRu": "При выборе решения сопоставь пользу добычи с влиянием на людей, воду и ландшафт. Проверь, что именно измерено и в каких условиях. План восстановления территории нужен заранее.",
+  "terms": [
+    "science.cn7-18-1"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Experimenta",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que informação é mais útil para investigar um impacto do transporte perto da escola?",
+          "options": [
+            "Medições de ruído em horários comparáveis com e sem passagem de camiões",
+            "Apenas o preço da pedra",
+            "A cor dos camiões"
+          ],
+          "answers": [
+            "Medições de ruído em horários comparáveis com e sem passagem de camiões"
+          ],
+          "explanation": "A comparação em condições semelhantes ajuda a avaliar a contribuição do transporte."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Verifica a tua interpretação",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que proposta considera tanto a extração como o que acontece depois?",
+          "options": [
+            "Avaliar só o volume extraído",
+            "Esperar pelo encerramento para pensar na recuperação",
+            "Definir limites, acompanhar impactos e preparar a reabilitação da área"
+          ],
+          "answers": [
+            "Definir limites, acompanhar impactos e preparar a reabilitação da área"
+          ],
+          "explanation": "A monitorização e a preparação da reabilitação fazem parte do planeamento."
+        }
+      ]
+    }
+  ]
+}
