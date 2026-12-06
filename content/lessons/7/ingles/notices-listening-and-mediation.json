@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.06",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Notices, listening and passing on a message",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Pede a alguém que leia o anúncio duas vezes, enquanto não olhas para o texto. «Attention, please. Today’s football practice is cancelled. The art club will meet in Room Four, not Room Six. Please bring a pencil.» Na primeira escuta, identifica as atividades. Na segunda, anota as alterações e o material necessário."
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Transmitir uma mensagem é escolher o que o outro precisa. Para alguém do clube de arte: «Art club is in Room Four today. Bring a pencil.» Confirma a compreensão: «Which room are we meeting in?» Compara a mensagem curta com o anúncio e verifica se preserva a informação necessária."
+      ]
+    }
+  ],
+  "supportRu": "При первом прослушивании определи тему, при втором запиши изменившийся номер кабинета и нужный предмет. Передавая сообщение, оставь то, что нужно адресату.",
+  "terms": [
+    "ingles7.notices-listening-and-mediation"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "What changed for the art club?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "The day.",
+            "The activity.",
+            "The room."
+          ],
+          "answers": [
+            "The room."
+          ],
+          "explanation": "The announcement changes the room from Six to Four."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Which message gives an art club member the essential information?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Room Six today. Bring paint.",
+            "Room Four today. Bring a pencil.",
+            "Football is cancelled. Bring a ball."
+          ],
+          "answers": [
+            "Room Four today. Bring a pencil."
+          ],
+          "explanation": "This short message preserves the new room and the item to bring."
+        }
+      ]
+    }
+  ]
+}
