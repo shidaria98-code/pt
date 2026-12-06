@@ -794,6 +794,7 @@ const history7New = [
     "subject": "historia",
     "slug": "revisao-final-historia-7",
     "title": "Revisão final de História",
+    "topic": "Revisão final",
     "curriculum": {
       "url": "https://www.dge.mec.pt/sites/default/files/7_historia.pdf"
     }
