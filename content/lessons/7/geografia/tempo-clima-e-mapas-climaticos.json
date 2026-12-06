@@ -1,0 +1,85 @@
+{
+  "id": "GEO7.02.07",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Tempo, clima e mapas climáticos",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "O estado do tempo descreve a atmosfera num lugar e momento. O clima resume padrões de longo prazo. Consulta no IPMA uma previsão e uma normal climatológica: repara no período a que cada uma se refere."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "As isotérmicas ligam pontos de igual temperatura. As isoietas ligam pontos de igual precipitação. Um mapa hipsométrico representa classes de altitude. Para relacionar altitude e temperatura compara mapas da mesma região e verifica período e legenda. Outros fatores, como latitude e proximidade do mar, também influenciam os padrões."
+      ]
+    }
+  ],
+  "supportRu": "Погода — состояние атмосферы сейчас или в конкретный день. Климат описывает закономерности за долгий период. Изотерма соединяет точки с равной температурой, изогиета — с равным количеством осадков.",
+  "terms": [
+    "geografia.tempo-clima-e-mapas-climaticos"
+  ],
+  "comparison": {
+    "caption": "Cruzar mapas da mesma região",
+    "headers": [
+      "Mapa",
+      "O que procurar"
+    ],
+    "rows": [
+      [
+        "Temperatura",
+        "Isotérmicas ou classes térmicas"
+      ],
+      [
+        "Precipitação",
+        "Isoietas ou classes de precipitação"
+      ],
+      [
+        "Relevo",
+        "Altitude e formas de relevo"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "GEO7.02.07.E4",
+      "prompt": "O gráfico indica médias mensais de 30 anos. O que descreve?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "A previsão para amanhã",
+            "A altitude da estação",
+            "O clima do lugar"
+          ],
+          "answers": [
+            "O clima do lugar"
+          ],
+          "explanation": "Uma série longa descreve padrões climáticos."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.02.07.V5",
+      "prompt": "Que camada cruzarias com a temperatura para investigar o efeito da altitude?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Um mapa de línguas",
+            "Um mapa hipsométrico",
+            "Um mapa de linhas de autocarro"
+          ],
+          "answers": [
+            "Um mapa hipsométrico"
+          ],
+          "explanation": "A hipsometria mostra a distribuição das altitudes."
+        }
+      ]
+    }
+  ]
+}
