@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.04.13",
+  "year": 7,
+  "subject": "historia",
+  "title": "Economia urbana, concelhos e poder régio",
+  "theory": [
+    {
+      "title": "Da agricultura aos mercados",
+      "blocks": [
+        "Entre os séculos XII e XIV, em várias regiões, técnicas como melhor aproveitamento dos solos e moinhos favoreceram a produção. O crescimento demográfico e as trocas estimularam cidades, mercados regulares e feiras periódicas. A moeda ganhou peso; a produção para consumo próprio continuou."
+      ]
+    },
+    {
+      "title": "Burguesia e Lisboa",
+      "blocks": [
+        "Mercadores e artesãos urbanos contribuíram para a formação da burguesia. Lisboa cresceu pela ligação do seu porto a rotas atlânticas e mediterrânicas, articulando o comércio marítimo com as trocas do interior."
+      ]
+    },
+    {
+      "title": "Concelhos, senhorios e Cortes",
+      "blocks": [
+        "Em Portugal coexistiam senhorios laicos, senhorios eclesiásticos e concelhos. Os forais fixavam regras locais. A Coroa reforçou a justiça e a administração régias e convocou Cortes para reunir representantes de grupos do reino; em Leiria, em 1254, participaram representantes de concelhos."
+      ]
+    }
+  ],
+  "supportRu": "Рост сельского хозяйства и торговли поддерживал развитие городов. Порт Лиссабона связывал дальние торговые пути с внутренними районами. Форал закреплял правила общины, а кортесы собирали представителей королевства.",
+  "terms": [
+    "historia.crescimento-urbano-e-poder-regio"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.04.13.E10",
+      "prompt": "Que informação permite investigar um foral?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Direitos, deveres e regras locais",
+            "O número de cidadãos em Atenas",
+            "A origem da escrita no Egito"
+          ],
+          "answers": [
+            "Direitos, deveres e regras locais"
+          ],
+          "explanation": "Um foral regista a organização jurídica de uma comunidade."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.04.13.V11",
+      "prompt": "Como podia uma feira favorecer o crescimento urbano?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Impunha o fim do comércio.",
+            "Eliminava o uso de moeda.",
+            "Concentrava mercadorias, comerciantes e compradores em datas previstas."
+          ],
+          "answers": [
+            "Concentrava mercadorias, comerciantes e compradores em datas previstas."
+          ],
+          "explanation": "A concentração de trocas podia atrair população e atividade."
+        }
+      ]
+    }
+  ]
+}
