@@ -1,0 +1,85 @@
+{
+  "id": "GEO7.02.10",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Rios e litoral: erosão, transporte e deposição",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Segue uma partícula desde uma encosta até um rio: pode ser removida, transportada e depositada quando a corrente perde capacidade de transporte. Num meandro, a margem exterior tende a sofrer mais erosão e a margem interior tende a acumular sedimentos."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "No litoral, ondas e correntes desgastam algumas arribas e transportam areia. A areia pode acumular-se em praias ou ser retirada durante temporais. Compara fotografias do mesmo local em datas diferentes e verifica maré, estação e posição da câmara antes de concluir que a linha de costa recuou."
+      ]
+    }
+  ],
+  "supportRu": "Вода разрушает породу, переносит частицы и откладывает их там, где течение ослабевает. Сравнивая берег на фото, учитывай прилив и точку съёмки.",
+  "terms": [
+    "geografia.erosao-fluvial-e-costeira"
+  ],
+  "comparison": {
+    "caption": "O percurso de um sedimento",
+    "headers": [
+      "Processo",
+      "O que acontece"
+    ],
+    "rows": [
+      [
+        "Erosão",
+        "O material é removido"
+      ],
+      [
+        "Transporte",
+        "O material desloca-se"
+      ],
+      [
+        "Deposição",
+        "O material acumula-se"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "GEO7.02.10.E7",
+      "prompt": "Onde tende a acumular-se sedimento num meandro?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Só na margem exterior",
+            "Nunca dentro do canal",
+            "Na margem interior"
+          ],
+          "answers": [
+            "Na margem interior"
+          ],
+          "explanation": "Na margem interior a corrente tende a ser mais lenta."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.02.10.V8",
+      "prompt": "Duas fotos mostram larguras diferentes de uma praia. Que dado deves verificar primeiro?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Só a cor do céu",
+            "A maré e a posição da câmara em cada foto",
+            "Só a resolução da imagem"
+          ],
+          "answers": [
+            "A maré e a posição da câmara em cada foto"
+          ],
+          "explanation": "Diferenças na maré ou no enquadramento podem afetar a largura aparente."
+        }
+      ]
+    }
+  ]
+}
