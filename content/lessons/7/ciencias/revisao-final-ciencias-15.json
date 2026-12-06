@@ -301,6 +301,63 @@
           }
         }
       ]
+    },
+    {
+      "id": "V05",
+      "prompt": "Aplicação: geologia no território",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual associação é compatível com as paisagens portuguesas?",
+          "options": [
+            "Grutas em calcário — evaporação de lava",
+            "Grutas em calcário — formação de granito",
+            "Grutas em calcário — dissolução pela água"
+          ],
+          "answers": [
+            "Grutas em calcário — dissolução pela água"
+          ],
+          "explanation": "A dissolução abre e alarga cavidades em certos calcários.",
+          "review": {
+            "url": "#aula/7/ciencias/rochas-e-paisagens-de-portugal-16",
+            "title": "Rochas e paisagens de Portugal: ler um mapa geológico"
+          }
+        },
+        {
+          "id": "p2",
+          "prompt": "Que registo distingue melhor observação e hipótese?",
+          "options": [
+            "Qualquer conclusão é observação desde que apareça numa fotografia.",
+            "«Há grãos visíveis» é observação; «a rocha poderá ser sedimentar» é hipótese.",
+            "«A rocha poderá ser sedimentar» é observação direta."
+          ],
+          "answers": [
+            "«Há grãos visíveis» é observação; «a rocha poderá ser sedimentar» é hipótese."
+          ],
+          "explanation": "O que se vê e o significado atribuído ao que se vê devem ser registados separadamente.",
+          "review": {
+            "url": "#aula/7/ciencias/trabalho-de-campo-e-registo-geologico-17",
+            "title": "Trabalho de campo: observar, registar e interpretar"
+          }
+        },
+        {
+          "id": "p3",
+          "prompt": "Que proposta permite avaliar uma pedreira a longo prazo?",
+          "options": [
+            "Medir impactos ao longo da exploração e acompanhar a reabilitação.",
+            "Medir apenas a produção no primeiro dia.",
+            "Ignorar a drenagem após o encerramento."
+          ],
+          "answers": [
+            "Medir impactos ao longo da exploração e acompanhar a reabilitação."
+          ],
+          "explanation": "Uma avaliação inclui efeitos durante e depois da exploração.",
+          "review": {
+            "url": "#aula/7/ciencias/recursos-geologicos-e-decisoes-18",
+            "title": "Recursos geológicos: avaliar usos e impactos"
+          }
+        }
+      ]
     }
   ]
 }
