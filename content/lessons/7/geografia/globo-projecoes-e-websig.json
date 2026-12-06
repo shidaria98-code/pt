@@ -1,0 +1,64 @@
+{
+  "id": "GEO7.01.05",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Do globo ao mapa: projeções e mapas digitais",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Um globo mantém melhor a forma geral do planeta; um planisfério é mais fácil de consultar em simultâneo. Ao achatar a superfície, a projeção distorce áreas, formas, distâncias ou direções. Mercator conserva ângulos locais, mas amplia muito as áreas próximas dos polos. Uma projeção equivalente preserva a proporção entre áreas."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "O centro de um planisfério e o ponto onde é cortado dependem da finalidade. Compara um mapa centrado no Atlântico com outro centrado no Pacífico: as ligações entre lugares permanecem, mas algumas aparecem junto à margem. Num WebSIG, liga e desliga as camadas e verifica fonte, data, escala e legenda."
+      ]
+    }
+  ],
+  "supportRu": "Проекция переносит поверхность Земли на плоскость и создаёт искажения. Для сравнения площадей нужна равновеликая проекция. В цифровой карте сравни слои и проверь дату данных.",
+  "terms": [
+    "geografia.globo-projecoes-e-websig"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.01.05.E2",
+      "prompt": "Que projeção escolherias para comparar a área da Gronelândia e a de África?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Uma fotografia de um só continente",
+            "Uma projeção equivalente",
+            "Qualquer projeção, porque todas conservam as áreas"
+          ],
+          "answers": [
+            "Uma projeção equivalente"
+          ],
+          "explanation": "Uma projeção equivalente preserva a proporção entre áreas."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.05.V3",
+      "prompt": "Dois mapas têm centros diferentes. Que conclusão podes tirar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "A escolha do centro altera o enquadramento.",
+            "Os continentes mudaram de posição.",
+            "Um dos mapas deixou de ter escala."
+          ],
+          "answers": [
+            "A escolha do centro altera o enquadramento."
+          ],
+          "explanation": "O enquadramento muda o modo de mostrar o território."
+        }
+      ]
+    }
+  ]
+}
