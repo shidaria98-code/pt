@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.02",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Apresentação oral e participação num debate",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Planeia uma intervenção de um minuto sobre um livro: apresenta a obra, formula uma avaliação, dá um exemplo sem estragar o final e fecha com uma recomendação justificada. Se usares um diapositivo, resume a ideia numa linha. Olha para quem escuta e faz uma pausa antes do exemplo."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Num debate, identifica a ideia a que respondes: «Concordo com a proposta de alargar o horário, mas o inquérito só ouviu uma turma.» Dá a palavra depois de concluir. Ao ensaiar, avalia clareza, volume, duração e adequação dos exemplos."
+      ]
+    }
+  ],
+  "supportRu": "В устном выступлении назови тему, приведи пример и сделай вывод. В обсуждении сначала укажи, на какую мысль отвечаешь.",
+  "terms": [
+    "portugues7.apresentacao-e-interacao"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.02.E2",
+      "prompt": "Qual é a melhor ordem para uma apreciação oral breve?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Dar apenas o nome da obra e terminar.",
+            "Apresentar a obra → avaliar → justificar com um exemplo.",
+            "Ler exemplos sem identificar a obra."
+          ],
+          "answers": [
+            "Apresentar a obra → avaliar → justificar com um exemplo."
+          ],
+          "explanation": "O ouvinte precisa de contexto, posição e fundamento."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.02.V3",
+      "prompt": "Que resposta desenvolve o debate?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Reconhecer a proposta e explicar a limitação do inquérito.",
+            "Interromper e mudar de assunto.",
+            "Dizer «discordo» sem dar razão."
+          ],
+          "answers": [
+            "Reconhecer a proposta e explicar a limitação do inquérito."
+          ],
+          "explanation": "É possível discordar de forma ligada ao argumento e com justificação."
+        }
+      ]
+    }
+  ]
+}
