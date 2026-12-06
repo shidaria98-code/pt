@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.02.06",
+  "year": 7,
+  "subject": "historia",
+  "title": "Atenas no século V a.C.: democracia e cultura",
+  "theory": [
+    {
+      "title": "Geografia da Grécia",
+      "blocks": [
+        "Montanhas, ilhas e costas recortadas favoreceram comunidades com centros políticos próprios e contactos por mar. As pólis, como Atenas, tinham instituições distintas; comércio e moeda ligavam muitas delas."
+      ]
+    },
+    {
+      "title": "Quem decidia em Atenas?",
+      "blocks": [
+        "Na assembleia os cidadãos homens podiam participar diretamente nas decisões. Mulheres, metecos (estrangeiros residentes) e pessoas escravizadas não tinham cidadania política. A igualdade entre cidadãos coexistia com estas exclusões."
+      ]
+    },
+    {
+      "title": "Religião, arte e legado",
+      "blocks": [
+        "Festas religiosas como as Panateneias reforçavam a identidade cívica. O Parténon, dedicado a Atena, permite estudar proporção e escultura clássica. Teatro, filosofia e debate público integram os contributos que influenciaram épocas posteriores."
+      ]
+    }
+  ],
+  "supportRu": "Афины были полисом. Граждане-мужчины голосовали лично. Женщины, переселенцы и порабощённые люди не имели политических прав. Праздники и храмы объединяли город.",
+  "terms": [
+    "historia.atenas-democracia-e-cultura"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.02.06.E3",
+      "prompt": "Porque se diz que a democracia ateniense era direta e limitada?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "A cidadania política era universal.",
+            "Os cidadãos votavam pessoalmente, mas muitos habitantes eram excluídos.",
+            "Todos elegiam representantes para votar em seu lugar."
+          ],
+          "answers": [
+            "Os cidadãos votavam pessoalmente, mas muitos habitantes eram excluídos."
+          ],
+          "explanation": "A participação direta aplicava-se a um grupo restrito."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.02.06.V4",
+      "prompt": "Que uso de uma imagem do Parténon é mais rigoroso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Estudar arquitetura e procurar outras fontes sobre festas e participantes",
+            "Deduzir que todos votavam",
+            "Concluir que todas as cidades gregas tinham as mesmas leis"
+          ],
+          "answers": [
+            "Estudar arquitetura e procurar outras fontes sobre festas e participantes"
+          ],
+          "explanation": "Um edifício permite estudar formas arquitetónicas, mas não responde sozinho a questões políticas."
+        }
+      ]
+    }
+  ]
+}
