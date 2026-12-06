@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.03.10",
+  "year": 7,
+  "subject": "historia",
+  "title": "O Islão e a expansão do mundo muçulmano",
+  "theory": [
+    {
+      "title": "Origem",
+      "blocks": [
+        "O Islão surgiu na Arábia no século VII. Os muçulmanos consideram Maomé profeta e o Corão o seu livro sagrado. A Hégira, em 622, é o ponto de partida do calendário islâmico."
+      ]
+    },
+    {
+      "title": "Expansão",
+      "blocks": [
+        "Após a morte de Maomé, califas dirigiram comunidades e territórios que se expandiram para o Próximo Oriente, o norte de África e a Península Ibérica. A expansão política e a conversão religiosa ocorreram a ritmos diferentes."
+      ]
+    },
+    {
+      "title": "Um mundo urbano e cosmopolita",
+      "blocks": [
+        "Cidades como Bagdade e Córdova ligavam comércio e produção intelectual. O árabe e o Islão favoreceram contactos em extensos territórios onde coexistiam outras línguas e crenças."
+      ]
+    }
+  ],
+  "supportRu": "Ислам возник в Аравии. Хиджра — переселение Мухаммеда в Медину. Завоевание территории не означает мгновенного обращения всех жителей.",
+  "terms": [
+    "historia.islao-e-mundo-muculmano"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.03.10.E7",
+      "prompt": "O domínio de um califa prova que todos os habitantes se converteram de imediato?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Não, o domínio político e a conversão seguiram ritmos diferentes.",
+            "Sim, sempre.",
+            "Só se o território fosse urbano."
+          ],
+          "answers": [
+            "Não, o domínio político e a conversão seguiram ritmos diferentes."
+          ],
+          "explanation": "A mudança política não permite deduzir a religião de todos os habitantes."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.03.10.V8",
+      "prompt": "Que fator facilitava trocas entre cidades distantes?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "O desaparecimento dos mercados",
+            "O isolamento das cidades",
+            "Uma língua de comunicação comum usada no comércio e na administração"
+          ],
+          "answers": [
+            "Uma língua de comunicação comum usada no comércio e na administração"
+          ],
+          "explanation": "O árabe facilitava a circulação de pessoas, textos e mercadorias."
+        }
+      ]
+    }
+  ]
+}
