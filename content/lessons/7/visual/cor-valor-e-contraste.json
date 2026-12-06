@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.02",
+  "year": 7,
+  "subject": "visual",
+  "title": "Cor, valor tonal e contraste",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Matiz é a família da cor; valor tonal é o grau de claro ou escuro; saturação refere-se à intensidade cromática. Duas cores diferentes podem ter valores tonais próximos. Uma cópia a preto e branco ajuda a observar esse efeito."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Faz cinco amostras de lápis do claro ao escuro. Desenha o mesmo símbolo duas vezes: primeiro com pouco contraste sobre o fundo, depois com muito contraste. Compara qual se lê mais rapidamente a uma distância de dois passos."
+      ]
+    }
+  ],
+  "supportRu": "Цветовой тон, светлота и насыщенность — разные свойства. Для читаемости проверь, насколько светлее или темнее знак по сравнению с фоном.",
+  "terms": [
+    "visual7.cor-valor-e-contraste"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Qual par tende a dar maior contraste tonal?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Dois cinzentos com o mesmo valor tonal.",
+            "Preto e branco.",
+            "Cinzento médio e um cinzento quase igual."
+          ],
+          "answers": [
+            "Preto e branco."
+          ],
+          "explanation": "Preto e branco estão em extremos da escala tonal."
+        }
+      ]
+    }
+  ]
+}
