@@ -1,0 +1,64 @@
+{
+  "id": "GEO7.02.11",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Gestão sustentável da água e do litoral",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Numa bacia, agricultura, abastecimento urbano, produção elétrica e ecossistemas dependem da mesma água. Durante uma seca, captar mais a montante pode reduzir a água disponível a jusante. Portugal e Espanha cooperam na gestão de rios partilhados, como o Tejo, no quadro da Convenção de Albufeira."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "No litoral, urbanização próxima das dunas aumenta a exposição à erosão e às inundações. Recuperar vegetação dunar, orientar acessos e limitar construção em áreas expostas pode reduzir riscos. Num caso local, cruza mapas de zonas inundáveis, usos do solo e infraestruturas; consulta dados públicos e identifica quem ganha ou perde com cada medida."
+      ]
+    }
+  ],
+  "supportRu": "Города, сельское хозяйство и природа зависят от одной воды. В бассейне Тежу решения выше по течению затрагивают территории ниже по течению. На побережье сравни карты риска и застройки.",
+  "terms": [
+    "geografia.gestao-da-agua-e-do-litoral"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.02.11.E8",
+      "prompt": "Porque precisam Portugal e Espanha de coordenar a gestão do Tejo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Porque todos os usos exigem o mesmo volume no mesmo momento",
+            "Porque as decisões a montante afetam usos e habitats a jusante",
+            "Porque cada troço funciona sem ligação aos restantes"
+          ],
+          "answers": [
+            "Porque as decisões a montante afetam usos e habitats a jusante"
+          ],
+          "explanation": "A água atravessa fronteiras e liga os territórios da bacia."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.02.11.V9",
+      "prompt": "Que medida reduz a exposição à erosão costeira?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Evitar nova construção nas zonas mais expostas e proteger as dunas",
+            "Construir sobre todas as dunas",
+            "Retirar a vegetação dunar para abrir acessos"
+          ],
+          "answers": [
+            "Evitar nova construção nas zonas mais expostas e proteger as dunas"
+          ],
+          "explanation": "A medida reduz a exposição e ajuda a conservar a proteção natural."
+        }
+      ]
+    }
+  ]
+}
