@@ -1,0 +1,64 @@
+{
+  "id": "GEO7.01.04",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Paisagens: observar, esboçar e comparar",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "A Geografia pergunta onde se localizam os fenómenos, como se distribuem e porquê. Observa a paisagem a partir de um ponto identificado e anota a data, a direção do olhar e o que consegues ver."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "Num esboço, traça primeiro as linhas principais e depois delimita áreas com características comuns. Uma várzea com campos, uma zona de armazéns e um bairro de habitação têm funções predominantes diferentes. Confirma a localização num mapa ou numa imagem aérea datada."
+      ]
+    }
+  ],
+  "supportRu": "Для эскиза отметь точку наблюдения и направление взгляда. Выдели участки с похожими признаками, затем сверь их с картой.",
+  "terms": [
+    "geografia.paisagens-e-trabalho-de-campo"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.01.04.E1",
+      "prompt": "Que informação permite repetir a observação?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Só a cor do lápis",
+            "Só o nome do observador",
+            "O local, a data e a direção do olhar"
+          ],
+          "answers": [
+            "O local, a data e a direção do olhar"
+          ],
+          "explanation": "Esses dados permitem comparar observações no mesmo lugar."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.04.V2",
+      "prompt": "Uma zona tem armazéns, fábricas e cais de carga. Qual é a função predominante?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Agrícola",
+            "Industrial e logística",
+            "Residencial"
+          ],
+          "answers": [
+            "Industrial e logística"
+          ],
+          "explanation": "Os edifícios e infraestruturas apontam para produção, armazenamento e transporte."
+        }
+      ]
+    }
+  ]
+}
