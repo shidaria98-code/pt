@@ -319,3 +319,140 @@ Object.assign(HGP_WORDS, {
 });
 HGP_WORD_LESSONS["HIS7.01.01"].terms = ["historia.recolecao","historia.nomadismo","historia.vestigio","historia.arqueologia","historia.fonte-historica","historia.paleolitico","historia.periodizacao","historia.milenio","historia.arte-rupestre","historia.ritos-magicos"];
 HGP_WORD_LESSONS["HIS7.01.02"].terms = ["historia.sociedade-produtora","historia.domesticacao","historia.sedentarizacao","historia.neolitico","historia.megalitismo","historia.fonte-historica"];
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "HIS7.01.03",
+    "year": "7",
+    "subject": "historia",
+    "slug": "egito-nilo-e-primeiras-civilizacoes",
+    "title": "O Egito antigo: o Nilo, o poder e a escrita",
+    "topic": "As primeiras civilizações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/historia_3c_7a_ff.pdf#page=7",
+      "target": "Relacionar recursos, organização social e usos da escrita no Egito antigo"
+    }
+  },
+  {
+    "id": "GEO7.01.03",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "localizacao-relativa-e-pontos-cardeais",
+    "title": "Localização relativa: os pontos cardeais",
+    "topic": "Representação da Terra e localização",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=9",
+      "target": "Localizar lugares de forma relativa e usar pontos cardeais e colaterais"
+    }
+  },
+  {
+    "id": "FQ7.01.03",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "terra-rotacao-translacao-estacoes",
+    "title": "A Terra em movimento: dias, noites e estações",
+    "topic": "Espaço",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=12",
+      "target": "Explicar a alternância entre dia e noite e as estações a partir dos movimentos da Terra"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "historia.excedente": {
+    "pt": "Excedente",
+    "ru": "излишек",
+    "explanation_pt": "Parte da produção que sobra depois de satisfeitas certas necessidades.",
+    "explanation_ru": "Часть произведённого, которая остаётся после удовлетворения потребностей."
+  },
+  "historia.poder-sacralizado": {
+    "pt": "Poder sacralizado",
+    "ru": "сакрализованная власть",
+    "explanation_pt": "Autoridade política legitimada por crenças religiosas.",
+    "explanation_ru": "Власть, которую обосновывают религиозными верованиями."
+  },
+  "historia.hieroglifo": {
+    "pt": "Hieróglifo",
+    "ru": "иероглиф",
+    "explanation_pt": "Sinal da escrita egípcia que pode representar um som, uma palavra ou ajudar a indicar um sentido.",
+    "explanation_ru": "Знак египетского письма, который может передавать звук, слово или помогать уточнить смысл."
+  },
+  "historia.papiro": {
+    "pt": "Papiro",
+    "ru": "папирус",
+    "explanation_pt": "Suporte de escrita feito a partir de uma planta que crescia junto do Nilo.",
+    "explanation_ru": "Материал для письма из растения, которое росло у Нила."
+  },
+  "geografia.localizacao-relativa": {
+    "pt": "Localização relativa",
+    "ru": "относительное положение",
+    "explanation_pt": "Posição de um lugar em relação a um ponto de referência.",
+    "explanation_ru": "Положение места по отношению к другой точке."
+  },
+  "geografia.ponto-de-referencia": {
+    "pt": "Ponto de referência",
+    "ru": "точка отсчёта",
+    "explanation_pt": "Lugar a partir do qual descrevemos a posição de outro.",
+    "explanation_ru": "Место, относительно которого описывают положение другого места."
+  },
+  "geografia.ponto-colateral": {
+    "pt": "Ponto colateral",
+    "ru": "промежуточная сторона горизонта",
+    "explanation_pt": "Direção entre dois pontos cardeais consecutivos, como nordeste ou sudoeste.",
+    "explanation_ru": "Направление между соседними сторонами горизонта, например северо-восток."
+  },
+  "fisico-quimica.rotacao": {
+    "pt": "Rotação",
+    "ru": "вращение вокруг оси",
+    "explanation_pt": "Movimento da Terra em torno do seu próprio eixo.",
+    "explanation_ru": "Движение Земли вокруг собственной оси."
+  },
+  "fisico-quimica.translacao": {
+    "pt": "Translação",
+    "ru": "обращение вокруг Солнца",
+    "explanation_pt": "Movimento da Terra ao longo da sua órbita em torno do Sol.",
+    "explanation_ru": "Движение Земли по орбите вокруг Солнца."
+  },
+  "fisico-quimica.inclinacao-do-eixo": {
+    "pt": "Inclinação do eixo",
+    "ru": "наклон оси",
+    "explanation_pt": "Inclinação do eixo de rotação em relação à perpendicular ao plano da órbita.",
+    "explanation_ru": "Наклон оси вращения относительно перпендикуляра к плоскости орбиты."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "HIS7.01.03": {
+    "title": "O Egito antigo: o Nilo, o poder e a escrita",
+    "year": "7",
+    "subject": "historia",
+    "url": "#aula/7/historia/egito-nilo-e-primeiras-civilizacoes",
+    "terms": [
+      "historia.excedente",
+      "historia.poder-sacralizado",
+      "historia.hieroglifo",
+      "historia.papiro"
+    ]
+  },
+  "GEO7.01.03": {
+    "title": "Localização relativa: os pontos cardeais",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/localizacao-relativa-e-pontos-cardeais",
+    "terms": [
+      "geografia.localizacao-relativa",
+      "geografia.ponto-de-referencia",
+      "geografia.ponto-colateral"
+    ]
+  },
+  "FQ7.01.03": {
+    "title": "A Terra em movimento: dias, noites e estações",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "url": "#aula/7/fisico-quimica/terra-rotacao-translacao-estacoes",
+    "terms": [
+      "fisico-quimica.rotacao",
+      "fisico-quimica.translacao",
+      "fisico-quimica.inclinacao-do-eixo"
+    ]
+  }
+});
