@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.07",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Escrever resumo, exposição e comentário",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Resumo: mantém a ideia central e corta pormenores sem mudar o sentido. Para «A horta abriu em abril. Duas turmas cultivaram alfaces e recolheram dados de crescimento», uma síntese possível é «Duas turmas investigaram o crescimento de plantas na nova horta». Uma exposição organiza informação e exemplos; um comentário sustenta uma apreciação com razões."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Antes de escrever, define propósito, leitor e ordem. Na resposta de leitura, responde e cita uma passagem curta pertinente. Ao rever, confirma se os pronomes têm referência clara e se conectores como «por isso» ou «no entanto» expressam a relação certa. Revê também concordância, ortografia e pontuação."
+      ]
+    }
+  ],
+  "supportRu": "В кратком изложении сохрани главное. В комментарии обоснуй оценку. В ответе на вопрос по тексту приведи подходящий фрагмент в подтверждение.",
+  "terms": [
+    "portugues7.resumo-exposicao-e-comentario"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.07.E7",
+      "prompt": "Qual frase funciona como comentário fundamentado?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A cena é boa e pronto.",
+            "O texto tem letras.",
+            "A cena cria suspense porque o gesto de esconder a carta contradiz a fala calma."
+          ],
+          "answers": [
+            "A cena cria suspense porque o gesto de esconder a carta contradiz a fala calma."
+          ],
+          "explanation": "A avaliação é acompanhada de uma razão apoiada no texto."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.07.V8",
+      "prompt": "Que conector indica consequência em «Choveu muito. ___, a visita foi adiada»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Por exemplo",
+            "Por isso",
+            "No entanto"
+          ],
+          "answers": [
+            "Por isso"
+          ],
+          "explanation": "O adiamento é apresentado como resultado da chuva."
+        }
+      ]
+    }
+  ]
+}
