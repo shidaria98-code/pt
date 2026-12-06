@@ -1031,7 +1031,7 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
       return response.json();
     };
     const isHgp = entry.subject === "hgp";
-    const structured = isHgp || ["ciencias", "portugues", "historia", "geografia", "fisico-quimica", "ingles"].includes(entry.subject);
+    const structured = isHgp || ["ciencias", "portugues", "historia", "geografia", "fisico-quimica", "ingles", "visual"].includes(entry.subject);
     const [lesson, dictionary] = await Promise.all([
       getJson(entry.slug),
       isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null
