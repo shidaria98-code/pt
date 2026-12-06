@@ -1,0 +1,85 @@
+{
+  "id": "GEO7.02.09",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Relevo, perfis topográficos e bacias hidrográficas",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Num atlas, localiza os Andes na América do Sul e os Himalaias na Ásia. Segue o Amazonas até ao Atlântico e o Nilo até ao Mediterrâneo. Depois aproxima o mapa da Península Ibérica para seguir o Douro e o Tejo. A comparação de escalas deixa ver elementos diferentes."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "As curvas de nível ligam pontos de igual altitude; linhas próximas sugerem declive acentuado. Para construir um perfil, marca ao longo de uma linha as distâncias e altitudes e liga os pontos no gráfico. Exemplo de percurso: 0 km/350 m, 1 km/120 m, 2 km/320 m. O ponto baixo pode representar o fundo de um vale; confirma a presença do rio no mapa. As divisórias de águas separam áreas que drenam para bacias diferentes."
+      ]
+    }
+  ],
+  "supportRu": "Горизонтали соединяют точки одной высоты. По высотам вдоль линии строят профиль. Водораздел разделяет бассейны, из которых вода стекает в разные реки.",
+  "terms": [
+    "geografia.relevo-perfis-e-bacias"
+  ],
+  "comparison": {
+    "caption": "Dados de um perfil esquemático",
+    "headers": [
+      "Distância",
+      "Altitude"
+    ],
+    "rows": [
+      [
+        "0 km",
+        "350 m"
+      ],
+      [
+        "1 km",
+        "120 m"
+      ],
+      [
+        "2 km",
+        "320 m"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "GEO7.02.09.E6",
+      "prompt": "Em que troço do exemplo a altitude diminui mais?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Entre 0 e 1 km",
+            "Entre 1 e 2 km",
+            "Em nenhum troço"
+          ],
+          "answers": [
+            "Entre 0 e 1 km"
+          ],
+          "explanation": "No primeiro quilómetro, a altitude desce de 350 para 120 metros."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.02.09.V7",
+      "prompt": "O que identifica uma divisória de águas?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "A foz de qualquer rio",
+            "A totalidade da planície litoral",
+            "O limite entre áreas que drenam para bacias diferentes"
+          ],
+          "answers": [
+            "O limite entre áreas que drenam para bacias diferentes"
+          ],
+          "explanation": "Em lados diferentes da divisória, a água escoa para sistemas diferentes."
+        }
+      ]
+    }
+  ]
+}
