@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.02.12",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Massa volúmica e identificação de materiais",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Calcula ρ = m/V. Uma amostra de 54 g com volume de 20 cm³ tem ρ = 2,7 g/cm³. Para um sólido irregular que não reaja com a água nem se dissolva nela, mede a subida do nível da água na proveta após a imersão completa. Uma subida de 30 para 50 mL corresponde a 20 cm³."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "A massa volúmica é uma pista para identificar materiais, em condições comparáveis, mas pode coincidir para materiais diferentes. Em laboratório, o teste da água de cal permite obter uma evidência da presença de dióxido de carbono: a água de cal pode ficar turva. Compara com uma amostra de controlo e realiza o teste sob orientação do professor."
+      ]
+    }
+  ],
+  "supportRu": "Плотность равна массе, делённой на объём. Объём погружённого тела можно найти по повышению уровня воды. Для определения вещества иногда нужны дополнительные признаки.",
+  "terms": [
+    "fq7.massa-volumica-e-testes"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.02.12.E9",
+      "prompt": "Qual a massa volúmica de uma amostra de 36 g e 12 cm³?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "3 g/cm³",
+            "0,33 g/cm³",
+            "432 g/cm³"
+          ],
+          "answers": [
+            "3 g/cm³"
+          ],
+          "explanation": "Divide 36 g por 12 cm³."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.12.V10",
+      "prompt": "A proveta passa de 20 para 35 mL. Qual é o volume do sólido totalmente imerso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "35 cm³",
+            "55 cm³",
+            "15 cm³"
+          ],
+          "answers": [
+            "15 cm³"
+          ],
+          "explanation": "O volume deslocado é 35 − 20 = 15 mL, igual a 15 cm³."
+        }
+      ]
+    }
+  ]
+}
