@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.01",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Escutar e tomar notas: factos, opiniões e argumentos",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Pede a alguém que leia uma vez, sem mostrares o texto: «Na semana passada, 24 alunos usaram a sala de estudo depois das aulas. Proponho abri-la também à sexta-feira, pois quatro alunos disseram que nesse dia não têm onde trabalhar em grupo.» Regista apenas o assunto e dois dados. Na segunda escuta, confirma se as tuas notas mantêm os números e a proposta."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Um facto é verificável; uma opinião expressa uma avaliação. O argumento é a razão usada para sustentar uma proposta. «Quatro alunos disseram...» dá uma razão para considerar a abertura. Para avaliar a força dessa razão, pergunta quem foi ouvido e o que ainda falta saber."
+      ]
+    }
+  ],
+  "supportRu": "На слух запиши тему и числа. Факт можно проверить, мнение выражает оценку, а аргумент объясняет, почему предлагается решение.",
+  "terms": [
+    "portugues7.escuta-factos-e-argumentos"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.01.E1",
+      "prompt": "Qual é a intenção principal de quem fala?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Contar a história da escola.",
+            "Descrever a decoração da sala.",
+            "Propor que a sala também abra à sexta-feira."
+          ],
+          "answers": [
+            "Propor que a sala também abra à sexta-feira."
+          ],
+          "explanation": "O verbo «proponho» indica uma intenção persuasiva."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.01.V2",
+      "prompt": "Que nota mantém uma informação verificável?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A escola nunca ouviu os alunos.",
+            "24 alunos usaram a sala na semana passada.",
+            "A sala é perfeita para todos."
+          ],
+          "answers": [
+            "24 alunos usaram a sala na semana passada."
+          ],
+          "explanation": "O número está associado a uma observação situada no tempo."
+        }
+      ]
+    }
+  ]
+}
