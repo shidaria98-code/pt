@@ -1,0 +1,142 @@
+{
+  "id": "FQ7.01.03",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "A Terra em movimento: dias, noites e estações",
+  "theory": [
+    {
+      "title": "Porque alternam o dia e a noite?",
+      "blocks": [
+        "O Sol ilumina aproximadamente metade da Terra de cada vez. Durante a rotação, um lugar passa pela metade iluminada e pela metade escura. Entre dois meios-dias solares consecutivos passam, em média, cerca de 24 horas."
+      ]
+    },
+    {
+      "title": "Como se formam as estações?",
+      "blocks": [
+        "A Terra leva cerca de 365 dias e um quarto a completar uma translação. Durante a órbita, o eixo mantém aproximadamente a mesma orientação no espaço. Quando o hemisfério norte está inclinado para o Sol, tem, em geral, dias mais longos e recebe luz mais diretamente. No hemisfério sul acontece o inverso."
+      ]
+    },
+    {
+      "title": "Experimenta com uma lanterna",
+      "blocks": [
+        "Marca Portugal numa bola. Mantém uma lanterna fixa e roda a bola para acompanhar a passagem do ponto da luz para a sombra. Para comparar estações, desloca a bola para lados opostos da lanterna, mantendo o eixo inclinado para a mesma parede. O modelo ajuda a pensar na iluminação. Os tamanhos e as distâncias do modelo são diferentes dos reais."
+      ]
+    }
+  ],
+  "supportRu": "Земля вращается вокруг оси, поэтому место то освещено Солнцем, то оказывается на ночной стороне. Земля также движется вокруг Солнца. Из-за наклона оси летом в нашем полушарии дни длиннее, а солнечные лучи падают более прямо. В другом полушарии в это время зима.",
+  "terms": [
+    "fisico-quimica.rotacao",
+    "fisico-quimica.translacao",
+    "fisico-quimica.inclinacao-do-eixo"
+  ],
+  "comparison": {
+    "caption": "Dois movimentos da Terra",
+    "headers": [
+      "Movimento",
+      "Duração aproximada",
+      "O que ajuda a explicar"
+    ],
+    "rows": [
+      [
+        "Rotação",
+        "24 horas",
+        "Alternância entre dia e noite"
+      ],
+      [
+        "Translação",
+        "365 dias e um quarto",
+        "Estações do ano, em conjunto com a inclinação do eixo"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "FQ7.01.03.E1",
+      "prompt": "Porque é que Portugal e a Argentina podem ter estações opostas na mesma data?",
+      "prompt_ru": "Почему в Португалии и Аргентине в один день могут быть противоположные сезоны?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Porque estão em hemisférios diferentes e o eixo está inclinado.",
+            "Porque a Argentina gira mais depressa.",
+            "Porque a distância ao Sol só muda em Portugal."
+          ],
+          "answers": [
+            "Porque estão em hemisférios diferentes e o eixo está inclinado."
+          ],
+          "explanation": "A inclinação favorece a iluminação de um hemisfério enquanto reduz a do outro.",
+          "explanation_ru": "Наклон оси усиливает освещение одного полушария и ослабляет освещение другого."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.03.V1",
+      "prompt": "Na experiência, o ponto marcado passa da luz para a sombra sem a bola mudar de lugar. Que movimento foi representado?",
+      "prompt_ru": "Метка перешла из света в тень, шар остался на месте. Какое движение показали?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A translação.",
+            "A rotação.",
+            "O movimento de um satélite."
+          ],
+          "answers": [
+            "A rotação."
+          ],
+          "explanation": "A bola girou em torno do seu eixo e o ponto passou para a metade escura.",
+          "explanation_ru": "Шар повернулся вокруг оси, и метка оказалась на тёмной стороне."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.03.V2",
+      "prompt": "No verão em Portugal, que combinação favorece o aquecimento à superfície?",
+      "prompt_ru": "Что способствует нагреву поверхности летом в Португалии?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Dias mais curtos e luz mais oblíqua.",
+            "Dias mais longos e luz mais direta.",
+            "Dias mais longos e ausência de rotação."
+          ],
+          "answers": [
+            "Dias mais longos e luz mais direta."
+          ],
+          "explanation": "Há mais horas de iluminação e os raios incidem mais diretamente.",
+          "explanation_ru": "Световой день длиннее, и лучи падают более прямо."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.03.V3",
+      "prompt": "Para testar o efeito da inclinação no modelo, o que deve manter a mesma orientação enquanto a bola muda de posição?",
+      "prompt_ru": "Что должно сохранять направление при перемещении шара, чтобы проверить влияние наклона?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A marca de Portugal.",
+            "A sombra na parede.",
+            "O eixo de rotação."
+          ],
+          "answers": [
+            "O eixo de rotação."
+          ],
+          "explanation": "Mantém o eixo apontado para a mesma direção do espaço ao deslocar a bola.",
+          "explanation_ru": "Когда перемещаешь шар, оставляй ось направленной в ту же сторону."
+        }
+      ]
+    }
+  ]
+}
