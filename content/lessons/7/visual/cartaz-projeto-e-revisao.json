@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.06",
+  "year": 7,
+  "subject": "visual",
+  "title": "Projeto visual: criar e rever um cartaz",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Cria um cartaz para uma troca de livros na escola. Usa dados de treino: quarta-feira, 14h, biblioteca. Antes de desenhar, define público, mensagem principal e ação pedida. Faz dois esboços pequenos com hierarquias diferentes."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Escolhe uma versão, testa a leitura a dois passos e pede a alguém que identifique o evento, o dia e o local. Revê o cartaz com base no que a pessoa conseguiu localizar. Guarda os dois esboços e a versão final com uma frase sobre a decisão que alteraste."
+      ]
+    }
+  ],
+  "supportRu": "Сделай два эскиза, проверь читаемость и попроси другого человека назвать событие, время и место. Исправь то, что не удалось найти.",
+  "terms": [
+    "visual7.cartaz-projeto-e-revisao"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Qual teste mostra se o cartaz comunica o essencial?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Pedir que alguém identifique evento, data e local sem explicação prévia.",
+            "Perguntar apenas se gosta da cor.",
+            "Contar o número de lápis usados."
+          ],
+          "answers": [
+            "Pedir que alguém identifique evento, data e local sem explicação prévia."
+          ],
+          "explanation": "O teste verifica se a informação foi compreendida."
+        }
+      ]
+    }
+  ]
+}
