@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.01.05",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Fases da Lua, eclipses e sombras",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "O Sol ilumina aproximadamente metade da Lua. Ao longo da órbita vemos diferentes frações dessa metade: Lua nova, quarto crescente, Lua cheia e quarto minguante. As fases resultam da posição relativa, não da sombra da Terra."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Num eclipse solar, a Lua passa entre o Sol e a Terra e a sua sombra atinge uma região terrestre. Num eclipse lunar, a Lua entra na sombra da Terra. A inclinação da órbita lunar explica por que não há eclipses todos os meses. Para investigar sombras, mede de uma haste vertical às 10h, 12h e 14h, regista a hora e o comprimento e traça um gráfico. Observa a sombra no chão, sem olhar para o Sol."
+      ]
+    }
+  ],
+  "supportRu": "Фазы зависят от того, какую часть освещённой Луны мы видим. При лунном затмении Луна попадает в тень Земли. При солнечном тень Луны падает на Землю.",
+  "terms": [
+    "fq7.lua-fases-e-eclipses"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.01.05.E2",
+      "prompt": "Qual é a ordem num eclipse lunar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Terra → Sol → Lua",
+            "Sol → Terra → Lua",
+            "Sol → Lua → Terra"
+          ],
+          "answers": [
+            "Sol → Terra → Lua"
+          ],
+          "explanation": "A Terra bloqueia parte ou toda a luz solar que chegaria à Lua."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.05.V3",
+      "prompt": "Porque não ocorre um eclipse solar em cada Lua nova?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A órbita lunar está inclinada em relação ao plano da órbita terrestre.",
+            "A Lua deixa de receber luz em todas as fases.",
+            "A Terra para de rodar."
+          ],
+          "answers": [
+            "A órbita lunar está inclinada em relação ao plano da órbita terrestre."
+          ],
+          "explanation": "O alinhamento necessário só ocorre em certas passagens."
+        }
+      ]
+    }
+  ]
+}
