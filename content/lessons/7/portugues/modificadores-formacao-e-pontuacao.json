@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.10",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Modificadores, formação de palavras e pontuação",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Em «A mochila azul caiu ontem», «azul» modifica o nome «mochila» e «ontem» modifica o grupo verbal. Observa como a frase mantém a estrutura básica sem esses elementos. Na formação de palavras, «infeliz» resulta de prefixação; «guarda-chuva» resulta de composição."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "Em «Ana, lê o parágrafo», a vírgula separa o vocativo. Em «A Ana lê o parágrafo», não se separa o sujeito do predicado por vírgula. Dois pontos podem anunciar uma enumeração. Para rever, identifica primeiro a estrutura e só depois decide o sinal."
+      ]
+    }
+  ],
+  "supportRu": "Модификатор уточняет существительное или действие. В infeliz добавлена приставка, а guarda-chuva образовано соединением основ. Запятая отделяет обращение.",
+  "terms": [
+    "portugues7.modificadores-formacao-e-pontuacao"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.10.E10",
+      "prompt": "Que palavra modifica o grupo verbal em «A mochila azul caiu ontem»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "azul",
+            "mochila",
+            "ontem"
+          ],
+          "answers": [
+            "ontem"
+          ],
+          "explanation": "«Ontem» localiza no tempo o acontecimento expresso pelo verbo."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.10.V11",
+      "prompt": "Que frase pontua corretamente um vocativo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Ana lê, o parágrafo.",
+            "Ana, lê o parágrafo.",
+            "A Ana, lê o parágrafo todos os dias."
+          ],
+          "answers": [
+            "Ana, lê o parágrafo."
+          ],
+          "explanation": "O nome usado para chamar a pessoa é separado por vírgula."
+        }
+      ]
+    }
+  ]
+}
