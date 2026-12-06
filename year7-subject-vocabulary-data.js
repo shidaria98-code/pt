@@ -807,3 +807,241 @@ for (const lesson of history7Original) {
 const history7Ordered = [history7New[0], ...history7Original, ...history7New.slice(1)];
 YEAR7_SUBJECT_LESSONS.splice(0, YEAR7_SUBJECT_LESSONS.length,
   ...history7Ordered, ...YEAR7_SUBJECT_LESSONS.filter(lesson => lesson.subject !== "historia"));
+
+for (const lesson of YEAR7_SUBJECT_LESSONS) {
+  if (lesson.subject === "geografia") lesson.topic = "A Terra: estudos e representações";
+}
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "GEO7.01.04",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "paisagens-e-trabalho-de-campo",
+    "title": "Paisagens: observar, esboçar e comparar",
+    "topic": "A Terra: estudos e representações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=16",
+      "target": "Paisagens: observar, esboçar e comparar"
+    }
+  },
+  {
+    "id": "GEO7.01.05",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "globo-projecoes-e-websig",
+    "title": "Do globo ao mapa: projeções e mapas digitais",
+    "topic": "A Terra: estudos e representações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=17",
+      "target": "Do globo ao mapa: projeções e mapas digitais"
+    }
+  },
+  {
+    "id": "GEO7.01.06",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "portugal-e-uniao-europeia",
+    "title": "Portugal na Europa e na União Europeia",
+    "topic": "A Terra: estudos e representações",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=18",
+      "target": "Portugal na Europa e na União Europeia"
+    }
+  },
+  {
+    "id": "GEO7.02.07",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "tempo-clima-e-mapas-climaticos",
+    "title": "Tempo, clima e mapas climáticos",
+    "topic": "Meio natural",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=18",
+      "target": "Tempo, clima e mapas climáticos"
+    }
+  },
+  {
+    "id": "GEO7.02.08",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "zonas-climaticas-e-biomas",
+    "title": "Zonas climáticas e biomas",
+    "topic": "Meio natural",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=18",
+      "target": "Zonas climáticas e biomas"
+    }
+  },
+  {
+    "id": "GEO7.02.09",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "relevo-perfis-e-bacias",
+    "title": "Relevo, perfis topográficos e bacias hidrográficas",
+    "topic": "Meio natural",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=19",
+      "target": "Relevo, perfis topográficos e bacias hidrográficas"
+    }
+  },
+  {
+    "id": "GEO7.02.10",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "erosao-fluvial-e-costeira",
+    "title": "Rios e litoral: erosão, transporte e deposição",
+    "topic": "Meio natural",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=19",
+      "target": "Rios e litoral: erosão, transporte e deposição"
+    }
+  },
+  {
+    "id": "GEO7.02.11",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "gestao-da-agua-e-do-litoral",
+    "title": "Gestão sustentável da água e do litoral",
+    "topic": "Meio natural",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=20",
+      "target": "Gestão sustentável da água e do litoral"
+    }
+  },
+  {
+    "id": "GEO7.REV",
+    "year": "7",
+    "subject": "geografia",
+    "slug": "revisao-final-geografia-7",
+    "title": "Revisão final de Geografia",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_geografia.pdf#page=16",
+      "target": "Revisão final de Geografia"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "geografia.paisagens-e-trabalho-de-campo": {
+    "pt": "Unidade de paisagem",
+    "ru": "единица ландшафта",
+    "explanation_pt": "Área com um conjunto reconhecível de elementos e usos.",
+    "explanation_ru": "Территория с узнаваемым сочетанием природных элементов и способов использования."
+  },
+  "geografia.globo-projecoes-e-websig": {
+    "pt": "Projeção cartográfica",
+    "ru": "картографическая проекция",
+    "explanation_pt": "Método de representar a superfície curva da Terra num plano.",
+    "explanation_ru": "Способ изобразить изогнутую поверхность Земли на плоскости."
+  },
+  "geografia.portugal-e-uniao-europeia": {
+    "pt": "União Europeia",
+    "ru": "Европейский союз",
+    "explanation_pt": "União de países europeus com instituições e políticas comuns.",
+    "explanation_ru": "Объединение европейских стран с общими институтами и политикой."
+  },
+  "geografia.tempo-clima-e-mapas-climaticos": {
+    "pt": "Isoieta",
+    "ru": "изогиета",
+    "explanation_pt": "Linha que liga pontos com igual precipitação num dado período.",
+    "explanation_ru": "Линия, соединяющая места с одинаковым количеством осадков за период."
+  },
+  "geografia.zonas-climaticas-e-biomas": {
+    "pt": "Bioma",
+    "ru": "биом",
+    "explanation_pt": "Grande conjunto ecológico com vegetação característica, associado a condições ambientais.",
+    "explanation_ru": "Крупная природная система с характерной растительностью и условиями среды."
+  },
+  "geografia.relevo-perfis-e-bacias": {
+    "pt": "Bacia hidrográfica",
+    "ru": "речной бассейн",
+    "explanation_pt": "Área a partir da qual a água escoa para um rio principal e os seus afluentes.",
+    "explanation_ru": "Территория, с которой вода стекает в реку и её притоки."
+  },
+  "geografia.erosao-fluvial-e-costeira": {
+    "pt": "Deposição",
+    "ru": "накопление наносов",
+    "explanation_pt": "Acumulação de materiais que a água, o vento ou outro agente transportou.",
+    "explanation_ru": "Накопление материала, перенесённого водой, ветром или другим агентом."
+  },
+  "geografia.gestao-da-agua-e-do-litoral": {
+    "pt": "Caudal ecológico",
+    "ru": "экологический расход воды",
+    "explanation_pt": "Regime de escoamento necessário para sustentar os ecossistemas de um curso de água.",
+    "explanation_ru": "Режим стока, необходимый для сохранения речной экосистемы."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "GEO7.01.04": {
+    "title": "Paisagens: observar, esboçar e comparar",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/paisagens-e-trabalho-de-campo",
+    "terms": [
+      "geografia.paisagens-e-trabalho-de-campo"
+    ]
+  },
+  "GEO7.01.05": {
+    "title": "Do globo ao mapa: projeções e mapas digitais",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/globo-projecoes-e-websig",
+    "terms": [
+      "geografia.globo-projecoes-e-websig"
+    ]
+  },
+  "GEO7.01.06": {
+    "title": "Portugal na Europa e na União Europeia",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/portugal-e-uniao-europeia",
+    "terms": [
+      "geografia.portugal-e-uniao-europeia"
+    ]
+  },
+  "GEO7.02.07": {
+    "title": "Tempo, clima e mapas climáticos",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/tempo-clima-e-mapas-climaticos",
+    "terms": [
+      "geografia.tempo-clima-e-mapas-climaticos"
+    ]
+  },
+  "GEO7.02.08": {
+    "title": "Zonas climáticas e biomas",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/zonas-climaticas-e-biomas",
+    "terms": [
+      "geografia.zonas-climaticas-e-biomas"
+    ]
+  },
+  "GEO7.02.09": {
+    "title": "Relevo, perfis topográficos e bacias hidrográficas",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/relevo-perfis-e-bacias",
+    "terms": [
+      "geografia.relevo-perfis-e-bacias"
+    ]
+  },
+  "GEO7.02.10": {
+    "title": "Rios e litoral: erosão, transporte e deposição",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/erosao-fluvial-e-costeira",
+    "terms": [
+      "geografia.erosao-fluvial-e-costeira"
+    ]
+  },
+  "GEO7.02.11": {
+    "title": "Gestão sustentável da água e do litoral",
+    "year": "7",
+    "subject": "geografia",
+    "url": "#aula/7/geografia/gestao-da-agua-e-do-litoral",
+    "terms": [
+      "geografia.gestao-da-agua-e-do-litoral"
+    ]
+  }
+});
