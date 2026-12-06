@@ -1472,3 +1472,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "EV7.01.01",
+    "year": "7",
+    "subject": "visual",
+    "slug": "linha-forma-e-textura",
+    "title": "Linha, forma e textura",
+    "topic": "Apropriação e reflexão",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Linha, forma e textura"
+    }
+  },
+  {
+    "id": "EV7.01.02",
+    "year": "7",
+    "subject": "visual",
+    "slug": "cor-valor-e-contraste",
+    "title": "Cor, valor tonal e contraste",
+    "topic": "Apropriação e reflexão",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Cor, valor tonal e contraste"
+    }
+  },
+  {
+    "id": "EV7.01.03",
+    "year": "7",
+    "subject": "visual",
+    "slug": "composicao-e-hierarquia",
+    "title": "Composição, enquadramento e hierarquia visual",
+    "topic": "Interpretação e comunicação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Composição, enquadramento e hierarquia visual"
+    }
+  },
+  {
+    "id": "EV7.01.04",
+    "year": "7",
+    "subject": "visual",
+    "slug": "ler-imagens-observar-e-interpretar",
+    "title": "Ler imagens: descrição, contexto e interpretação",
+    "topic": "Interpretação e comunicação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Ler imagens: descrição, contexto e interpretação"
+    }
+  },
+  {
+    "id": "EV7.01.05",
+    "year": "7",
+    "subject": "visual",
+    "slug": "desenho-observacao-proporcao-e-volume",
+    "title": "Desenho de observação: proporção, luz e volume",
+    "topic": "Experimentação e criação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Desenho de observação: proporção, luz e volume"
+    }
+  },
+  {
+    "id": "EV7.01.06",
+    "year": "7",
+    "subject": "visual",
+    "slug": "cartaz-projeto-e-revisao",
+    "title": "Projeto visual: criar e rever um cartaz",
+    "topic": "Experimentação e criação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Projeto visual: criar e rever um cartaz"
+    }
+  },
+  {
+    "id": "EV7.REV",
+    "year": "7",
+    "subject": "visual",
+    "slug": "revisao-final-educacao-visual-7",
+    "title": "Revisão final de Educação Visual",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+      "target": "Revisão final de Educação Visual"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "visual7.linha-forma-e-textura": {
+    "pt": "Textura",
+    "ru": "фактура",
+    "explanation_pt": "Aspeto visual ou tátil de uma superfície.",
+    "explanation_ru": "Зрительное или осязаемое качество поверхности."
+  },
+  "visual7.cor-valor-e-contraste": {
+    "pt": "Valor tonal",
+    "ru": "тональная светлота",
+    "explanation_pt": "Grau de claro ou escuro de uma área.",
+    "explanation_ru": "Степень светлоты или темноты участка изображения."
+  },
+  "visual7.composicao-e-hierarquia": {
+    "pt": "Hierarquia visual",
+    "ru": "визуальная иерархия",
+    "explanation_pt": "Organização que orienta a ordem em que os elementos são notados.",
+    "explanation_ru": "Организация, которая направляет внимание зрителя от главного к второстепенному."
+  },
+  "visual7.ler-imagens-observar-e-interpretar": {
+    "pt": "Enquadramento",
+    "ru": "кадрирование",
+    "explanation_pt": "Seleção do que entra e fica fora dos limites de uma imagem.",
+    "explanation_ru": "Выбор того, что попадает в границы изображения."
+  },
+  "visual7.desenho-observacao-proporcao-e-volume": {
+    "pt": "Proporção",
+    "ru": "пропорция",
+    "explanation_pt": "Relação de tamanho entre partes de um objeto ou imagem.",
+    "explanation_ru": "Соотношение размеров частей предмета или изображения."
+  },
+  "visual7.cartaz-projeto-e-revisao": {
+    "pt": "Esboço",
+    "ru": "эскиз",
+    "explanation_pt": "Versão rápida usada para experimentar uma ideia antes da execução final.",
+    "explanation_ru": "Быстрый предварительный рисунок для проверки идеи."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "EV7.01.01": {
+    "title": "Linha, forma e textura",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/linha-forma-e-textura",
+    "terms": [
+      "visual7.linha-forma-e-textura"
+    ]
+  },
+  "EV7.01.02": {
+    "title": "Cor, valor tonal e contraste",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/cor-valor-e-contraste",
+    "terms": [
+      "visual7.cor-valor-e-contraste"
+    ]
+  },
+  "EV7.01.03": {
+    "title": "Composição, enquadramento e hierarquia visual",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/composicao-e-hierarquia",
+    "terms": [
+      "visual7.composicao-e-hierarquia"
+    ]
+  },
+  "EV7.01.04": {
+    "title": "Ler imagens: descrição, contexto e interpretação",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/ler-imagens-observar-e-interpretar",
+    "terms": [
+      "visual7.ler-imagens-observar-e-interpretar"
+    ]
+  },
+  "EV7.01.05": {
+    "title": "Desenho de observação: proporção, luz e volume",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/desenho-observacao-proporcao-e-volume",
+    "terms": [
+      "visual7.desenho-observacao-proporcao-e-volume"
+    ]
+  },
+  "EV7.01.06": {
+    "title": "Projeto visual: criar e rever um cartaz",
+    "year": "7",
+    "subject": "visual",
+    "url": "#aula/7/visual/cartaz-projeto-e-revisao",
+    "terms": [
+      "visual7.cartaz-projeto-e-revisao"
+    ]
+  }
+});
