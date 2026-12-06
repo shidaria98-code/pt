@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.04",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Past events and short stories",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Para acontecimentos concluídos, usa o past simple: visit → visited, go → went, see → saw. Depois de did ou didn’t, usa a forma base: «Did you go?» e «We didn’t see it». Organiza a história com first, then e finally."
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Last Saturday, we went to the market. First, we bought some bread. Then it started to rain, so we went home. Finally, we made sandwiches.» Conta novamente a história a partir de quatro palavras-chave: market, bread, rain, sandwiches."
+      ]
+    }
+  ],
+  "supportRu": "Past simple описывает завершившиеся события. После did или didn’t ставь начальную форму глагола. First, then и finally показывают порядок событий.",
+  "terms": [
+    "ingles7.past-events-and-short-stories"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "Why did they go home?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "They lost their bread.",
+            "The market had no food.",
+            "It started to rain."
+          ],
+          "answers": [
+            "It started to rain."
+          ],
+          "explanation": "The word so connects the rain to the decision."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Choose the correct question about Saturday.",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Do you went to the market?",
+            "Did you go to the market?",
+            "Did you went to the market?"
+          ],
+          "answers": [
+            "Did you go to the market?"
+          ],
+          "explanation": "Did already marks the past, so use go."
+        }
+      ]
+    }
+  ]
+}
