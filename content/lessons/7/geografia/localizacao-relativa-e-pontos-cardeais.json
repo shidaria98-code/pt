@@ -1,0 +1,147 @@
+{
+  "id": "GEO7.01.03",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Localização relativa: os pontos cardeais",
+  "theory": [
+    {
+      "title": "Escolhe a referência",
+      "blocks": [
+        "Em «a escola fica a oeste da biblioteca», a biblioteca é a referência. Lê primeiro de onde parte a descrição. Se trocares os dois lugares, inverte a direção: a biblioteca fica a este da escola."
+      ]
+    },
+    {
+      "title": "Orienta o mapa",
+      "blocks": [
+        "Confirma a seta do norte. Num mapa orientado com o norte para cima, o sul fica para baixo, o este à direita e o oeste à esquerda. Entre o norte e o este fica o nordeste. Num mapa rodado, usa a seta, pois o norte pode não coincidir com o topo da página."
+      ]
+    },
+    {
+      "title": "Direção, distância e coordenadas",
+      "blocks": [
+        "A indicação «a nordeste» dá uma direção. Para estimar uma distância usa a escala. Para indicar uma posição absoluta usa a latitude e a longitude. Por exemplo, numa grelha com norte para cima, uma praça duas casas acima e uma à direita da escola fica a nordeste da escola."
+      ]
+    }
+  ],
+  "supportRu": "Относительное положение описывает место по отношению к другому. Сначала найди точку отсчёта, затем проверь стрелку севера. Если B к востоку от A, то A к западу от B. Координаты дают абсолютное положение, а направление само по себе не сообщает расстояние.",
+  "terms": [
+    "geografia.localizacao-relativa",
+    "geografia.ponto-de-referencia",
+    "geografia.ponto-colateral"
+  ],
+  "comparison": {
+    "caption": "Trocar o ponto de referência",
+    "headers": [
+      "De A para B",
+      "De B para A"
+    ],
+    "rows": [
+      [
+        "Norte",
+        "Sul"
+      ],
+      [
+        "Este",
+        "Oeste"
+      ],
+      [
+        "Nordeste",
+        "Sudoeste"
+      ],
+      [
+        "Noroeste",
+        "Sudeste"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "GEO7.01.03.E1",
+      "prompt": "Num mapa com norte para cima, o parque está acima e à direita da estação. Onde fica o parque em relação à estação?",
+      "prompt_ru": "Север вверху. Парк выше и правее станции. Где парк относительно станции?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A sudoeste.",
+            "A nordeste.",
+            "A noroeste."
+          ],
+          "answers": [
+            "A nordeste."
+          ],
+          "explanation": "Acima corresponde a norte e à direita a este. Juntos dão nordeste.",
+          "explanation_ru": "Вверх — север, вправо — восток. Вместе это северо-восток."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.03.V1",
+      "prompt": "A escola fica a oeste do mercado. Onde fica o mercado em relação à escola?",
+      "prompt_ru": "Школа к западу от рынка. Где рынок относительно школы?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A este.",
+            "A oeste.",
+            "A sul."
+          ],
+          "answers": [
+            "A este."
+          ],
+          "explanation": "Ao trocar a referência, a direção fica oposta.",
+          "explanation_ru": "При смене точки отсчёта направление меняется на противоположное."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.03.V2",
+      "prompt": "A seta do norte aponta para a direita. Um ponto está diretamente à direita da escola. Em que direção fica?",
+      "prompt_ru": "Стрелка севера направлена вправо. Точка строго справа от школы. Какое это направление?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Este.",
+            "Oeste.",
+            "Norte."
+          ],
+          "answers": [
+            "Norte."
+          ],
+          "explanation": "A seta define a orientação do mapa. Neste mapa, direita corresponde a norte.",
+          "explanation_ru": "Стороны определяем по стрелке. Здесь справа находится север."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.01.03.V3",
+      "prompt": "Que informação falta para estimar a distância real entre dois pontos separados por 3 cm no mapa?",
+      "prompt_ru": "Между двумя точками на карте 3 см. Что нужно, чтобы оценить расстояние на местности?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A cor do papel.",
+            "A escala.",
+            "O nome dos pontos colaterais."
+          ],
+          "answers": [
+            "A escala."
+          ],
+          "explanation": "A escala relaciona a distância no mapa com a distância real.",
+          "explanation_ru": "Масштаб связывает расстояние на карте с расстоянием на местности."
+        }
+      ]
+    }
+  ]
+}
