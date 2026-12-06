@@ -119,3 +119,292 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+PORTUGUESE_LESSONS.push(...[
+  {
+    "id": "PT7.01.01",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "escuta-factos-e-argumentos",
+    "title": "Escutar e tomar notas: factos, opiniões e argumentos",
+    "topic": "Oralidade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=16",
+      "target": "Escutar e tomar notas: factos, opiniões e argumentos"
+    }
+  },
+  {
+    "id": "PT7.01.02",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "apresentacao-e-interacao",
+    "title": "Apresentação oral e participação num debate",
+    "topic": "Oralidade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=17",
+      "target": "Apresentação oral e participação num debate"
+    }
+  },
+  {
+    "id": "PT7.01.03",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "ler-noticias-entrevistas-e-exposicoes",
+    "title": "Ler notícias, entrevistas e textos informativos",
+    "topic": "Leitura",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=17",
+      "target": "Ler notícias, entrevistas e textos informativos"
+    }
+  },
+  {
+    "id": "PT7.01.04",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "publicidade-intencao-e-provas",
+    "title": "Publicidade: intenção, público e provas",
+    "topic": "Leitura",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=18",
+      "target": "Publicidade: intenção, público e provas"
+    }
+  },
+  {
+    "id": "PT7.01.05",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "narrativa-narrador-e-personagens",
+    "title": "Narrativa: narrador, ação, tempo e espaço",
+    "topic": "Educação literária",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=19",
+      "target": "Narrativa: narrador, ação, tempo e espaço"
+    }
+  },
+  {
+    "id": "PT7.01.06",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "poesia-teatro-e-recursos-expressivos",
+    "title": "Poesia, teatro e recursos expressivos",
+    "topic": "Educação literária",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=20",
+      "target": "Poesia, teatro e recursos expressivos"
+    }
+  },
+  {
+    "id": "PT7.01.07",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "resumo-exposicao-e-comentario",
+    "title": "Escrever resumo, exposição e comentário",
+    "topic": "Escrita",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=21",
+      "target": "Escrever resumo, exposição e comentário"
+    }
+  },
+  {
+    "id": "PT7.01.08",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "classes-palavras-e-oracoes",
+    "title": "Classes de palavras e orações subordinadas",
+    "topic": "Gramática",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=23",
+      "target": "Classes de palavras e orações subordinadas"
+    }
+  },
+  {
+    "id": "PT7.01.09",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "verbos-conjuntivo-e-pronomes",
+    "title": "Tempos verbais, conjuntivo e pronomes átonos",
+    "topic": "Gramática",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=23",
+      "target": "Tempos verbais, conjuntivo e pronomes átonos"
+    }
+  },
+  {
+    "id": "PT7.01.10",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "modificadores-formacao-e-pontuacao",
+    "title": "Modificadores, formação de palavras e pontuação",
+    "topic": "Gramática",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=23",
+      "target": "Modificadores, formação de palavras e pontuação"
+    }
+  },
+  {
+    "id": "PT7.REV",
+    "year": "7",
+    "subject": "portugues",
+    "slug": "revisao-final-portugues-7",
+    "title": "Revisão final de Português",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_portugues.pdf#page=16",
+      "target": "Revisão final de Português"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "portugues7.escuta-factos-e-argumentos": {
+    "pt": "Inferência",
+    "ru": "вывод по косвенным признакам",
+    "explanation_pt": "Conclusão construída a partir de pistas.",
+    "explanation_ru": "На слух запиши тему и числа."
+  },
+  "portugues7.apresentacao-e-interacao": {
+    "pt": "Prosódia",
+    "ru": "просодия",
+    "explanation_pt": "Conjunto de aspetos da fala como entoação, ritmo e pausas.",
+    "explanation_ru": "В устном выступлении назови тему, приведи пример и сделай вывод."
+  },
+  "portugues7.ler-noticias-entrevistas-e-exposicoes": {
+    "pt": "Ideia principal",
+    "ru": "главная мысль",
+    "explanation_pt": "Informação que melhor sintetiza o essencial de um texto ou parte dele.",
+    "explanation_ru": "Тема — о чём текст."
+  },
+  "portugues7.publicidade-intencao-e-provas": {
+    "pt": "Persuasão",
+    "ru": "убеждение",
+    "explanation_pt": "Tentativa de levar alguém a aceitar uma ideia ou tomar uma decisão.",
+    "explanation_ru": "Слоган привлекает внимание."
+  },
+  "portugues7.narrativa-narrador-e-personagens": {
+    "pt": "Narrador participante",
+    "ru": "рассказчик-участник",
+    "explanation_pt": "Narrador que faz parte da história que conta.",
+    "explanation_ru": "Рассказчик и автор — разные понятия."
+  },
+  "portugues7.poesia-teatro-e-recursos-expressivos": {
+    "pt": "Hipérbole",
+    "ru": "гипербола",
+    "explanation_pt": "Exagero intencional que reforça um efeito expressivo.",
+    "explanation_ru": "Строка стихотворения — verso, группа строк — estrofe."
+  },
+  "portugues7.resumo-exposicao-e-comentario": {
+    "pt": "Coerência",
+    "ru": "связность смысла",
+    "explanation_pt": "Organização de ideias que permite compreender o texto como um todo.",
+    "explanation_ru": "В кратком изложении сохрани главное."
+  },
+  "portugues7.classes-palavras-e-oracoes": {
+    "pt": "Oração subordinada",
+    "ru": "придаточное предложение",
+    "explanation_pt": "Oração dependente de outra estrutura da frase.",
+    "explanation_ru": "Quando указывает на время, porque — на причину, se — на условие."
+  },
+  "portugues7.verbos-conjuntivo-e-pronomes": {
+    "pt": "Conjuntivo",
+    "ru": "сослагательное наклонение",
+    "explanation_pt": "Modo usado em estruturas como desejo, dúvida ou condição, conforme o contexto.",
+    "explanation_ru": "После espero que употребляется conjuntivo."
+  },
+  "portugues7.modificadores-formacao-e-pontuacao": {
+    "pt": "Derivação",
+    "ru": "словообразование с помощью аффиксов",
+    "explanation_pt": "Processo de formação de palavras, por exemplo, acrescentando um prefixo ou sufixo a uma base.",
+    "explanation_ru": "Модификатор уточняет существительное или действие."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "PT7.01.01": {
+    "title": "Escutar e tomar notas: factos, opiniões e argumentos",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/escuta-factos-e-argumentos",
+    "terms": [
+      "portugues7.escuta-factos-e-argumentos"
+    ]
+  },
+  "PT7.01.02": {
+    "title": "Apresentação oral e participação num debate",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/apresentacao-e-interacao",
+    "terms": [
+      "portugues7.apresentacao-e-interacao"
+    ]
+  },
+  "PT7.01.03": {
+    "title": "Ler notícias, entrevistas e textos informativos",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/ler-noticias-entrevistas-e-exposicoes",
+    "terms": [
+      "portugues7.ler-noticias-entrevistas-e-exposicoes"
+    ]
+  },
+  "PT7.01.04": {
+    "title": "Publicidade: intenção, público e provas",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/publicidade-intencao-e-provas",
+    "terms": [
+      "portugues7.publicidade-intencao-e-provas"
+    ]
+  },
+  "PT7.01.05": {
+    "title": "Narrativa: narrador, ação, tempo e espaço",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/narrativa-narrador-e-personagens",
+    "terms": [
+      "portugues7.narrativa-narrador-e-personagens"
+    ]
+  },
+  "PT7.01.06": {
+    "title": "Poesia, teatro e recursos expressivos",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/poesia-teatro-e-recursos-expressivos",
+    "terms": [
+      "portugues7.poesia-teatro-e-recursos-expressivos"
+    ]
+  },
+  "PT7.01.07": {
+    "title": "Escrever resumo, exposição e comentário",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/resumo-exposicao-e-comentario",
+    "terms": [
+      "portugues7.resumo-exposicao-e-comentario"
+    ]
+  },
+  "PT7.01.08": {
+    "title": "Classes de palavras e orações subordinadas",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/classes-palavras-e-oracoes",
+    "terms": [
+      "portugues7.classes-palavras-e-oracoes"
+    ]
+  },
+  "PT7.01.09": {
+    "title": "Tempos verbais, conjuntivo e pronomes átonos",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/verbos-conjuntivo-e-pronomes",
+    "terms": [
+      "portugues7.verbos-conjuntivo-e-pronomes"
+    ]
+  },
+  "PT7.01.10": {
+    "title": "Modificadores, formação de palavras e pontuação",
+    "year": "7",
+    "subject": "portugues",
+    "url": "#aula/7/portugues/modificadores-formacao-e-pontuacao",
+    "terms": [
+      "portugues7.modificadores-formacao-e-pontuacao"
+    ]
+  }
+});
