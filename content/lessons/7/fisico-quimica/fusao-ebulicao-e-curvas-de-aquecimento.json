@@ -1,0 +1,91 @@
+{
+  "id": "FQ7.02.11",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Pontos de fusão e ebulição: ler um gráfico",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "À pressão atmosférica normal, a água pura funde aproximadamente a 0 °C e entra em ebulição a 100 °C. Num gráfico temperatura-tempo, uma substância pura pode apresentar um patamar enquanto dois estados coexistem, se a pressão se mantiver constante."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Numa tabela simplificada de aquecimento: 0 min → 80 °C, 2 min → 92 °C, 4 min → 100 °C, 6 min → 100 °C. Durante o patamar, a energia fornecida favorece a mudança de estado. À mesma pressão, menor ponto de ebulição aponta geralmente para maior volatilidade. Compara valores tabelados e condições antes de inferir pureza."
+      ]
+    }
+  ],
+  "supportRu": "На графике нагревания чистой воды при нормальном давлении 100 °C — участок кипения. Температура не растёт, пока подводимая энергия идёт на переход в пар.",
+  "terms": [
+    "fq7.fusao-ebulicao-e-curvas-de-aquecimento"
+  ],
+  "comparison": {
+    "caption": "Aquecimento da água: dados ilustrativos",
+    "headers": [
+      "Tempo (min)",
+      "Temperatura (°C)"
+    ],
+    "rows": [
+      [
+        "0",
+        "80"
+      ],
+      [
+        "2",
+        "92"
+      ],
+      [
+        "4",
+        "100"
+      ],
+      [
+        "6",
+        "100"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "FQ7.02.11.E8",
+      "prompt": "Que intervalo contém o patamar nos dados apresentados?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "De 2 a 4 min",
+            "De 4 a 6 min",
+            "De 0 a 2 min"
+          ],
+          "answers": [
+            "De 4 a 6 min"
+          ],
+          "explanation": "A temperatura registada fica em 100 °C entre 4 e 6 minutos."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.11.V9",
+      "prompt": "O que é necessário indicar ao comparar pontos de ebulição?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A pressão",
+            "A cor do recipiente",
+            "A hora em que começa a experiência"
+          ],
+          "answers": [
+            "A pressão"
+          ],
+          "explanation": "O ponto de ebulição depende da pressão."
+        }
+      ]
+    }
+  ]
+}
