@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.01.04",
+  "year": 7,
+  "subject": "historia",
+  "title": "Da hominização às primeiras técnicas",
+  "theory": [
+    {
+      "title": "A origem comum",
+      "blocks": [
+        "A evolução humana teve vários ramos. Homo sapiens surgiu em África e as populações humanas atuais têm uma origem comum; uma espécie atual de primata não é antepassada direta dos humanos."
+      ]
+    },
+    {
+      "title": "Instrumentos e fogo",
+      "blocks": [
+        "A pedra talhada serviu para cortar e raspar. O uso controlado do fogo permitiu cozinhar, aquecer e iluminar. Estes conhecimentos foram sendo adquiridos em épocas distintas."
+      ]
+    },
+    {
+      "title": "Ler a evidência",
+      "blocks": [
+        "Ossos ajudam a estudar a anatomia; instrumentos e restos de fogueiras ajudam a investigar técnicas. Uma pedra isolada exige contexto para ser identificada como instrumento."
+      ]
+    }
+  ],
+  "supportRu": "У всех современных людей общее происхождение. Каменные орудия и следы очагов помогают понять, какие технологии использовали древние люди.",
+  "terms": [
+    "historia.hominizacao-e-tecnicas"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.01.04.E1",
+      "prompt": "Que achado apoia mais diretamente o uso do fogo num acampamento?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Cinzas e carvão num mesmo local, associados a ossos queimados",
+            "Um dente isolado",
+            "Uma pedra lisa sem contexto"
+          ],
+          "answers": [
+            "Cinzas e carvão num mesmo local, associados a ossos queimados"
+          ],
+          "explanation": "A concentração de vestígios ligados à combustão apoia a hipótese de uma fogueira."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.04.V2",
+      "prompt": "Qual a melhor imagem para pensar a evolução humana?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Uma escada em que cada espécie atual deriva da anterior",
+            "Um ciclo anual",
+            "Uma árvore com vários ramos"
+          ],
+          "answers": [
+            "Uma árvore com vários ramos"
+          ],
+          "explanation": "A evolução teve várias linhagens, muitas das quais desapareceram."
+        }
+      ]
+    }
+  ]
+}
