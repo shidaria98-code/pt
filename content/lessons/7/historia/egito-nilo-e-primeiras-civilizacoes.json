@@ -1,0 +1,144 @@
+{
+  "id": "HIS7.01.03",
+  "year": 7,
+  "subject": "historia",
+  "title": "O Egito antigo: o Nilo, o poder e a escrita",
+  "theory": [
+    {
+      "title": "O Nilo e a agricultura",
+      "blocks": [
+        "As cheias sazonais deixavam sedimentos férteis junto do rio. Canais e bacias permitiam gerir a distribuição da água. A disponibilidade de água e as técnicas de irrigação ajudam a explicar a concentração de povoações no vale e no delta."
+      ]
+    },
+    {
+      "title": "Da colheita à organização do Estado",
+      "blocks": [
+        "Parte do cereal podia ser armazenada, trocada ou entregue como imposto. O armazenamento ajudava a abastecer pessoas com outros ofícios e a enfrentar períodos de escassez. O faraó governava com a ajuda de funcionários. A religião legitimava a sua autoridade numa sociedade com grupos de estatuto e poder diferentes."
+      ]
+    },
+    {
+      "title": "Escrever para administrar e recordar",
+      "blocks": [
+        "Os escribas registavam entregas, bens e decisões. Escrevia-se em papiro e gravavam-se inscrições na pedra. Os hieróglifos podiam representar sons e palavras. Uma inscrição encomendada pelo faraó informa sobre a imagem que o poder queria transmitir. Para estudar a vida quotidiana, convém cruzá-la com outros vestígios."
+      ]
+    }
+  ],
+  "supportRu": "Нил давал воду и плодородную почву, но для земледелия людям нужно было организовывать орошение. Излишки зерна можно было хранить, собирать как налог и распределять. Письмо помогало вести учёт. По одному документу нельзя узнать, как жили все жители Египта.",
+  "terms": [
+    "historia.excedente",
+    "historia.poder-sacralizado",
+    "historia.hieroglifo",
+    "historia.papiro"
+  ],
+  "comparison": {
+    "caption": "Como interpretar os vestígios",
+    "headers": [
+      "Vestígio",
+      "O que ajuda a investigar"
+    ],
+    "rows": [
+      [
+        "Lista de entregas",
+        "A recolha e o armazenamento de cereais"
+      ],
+      [
+        "Inscrição real",
+        "Como o poder se apresentava"
+      ],
+      [
+        "Restos de alimentos",
+        "O que se consumia em determinado local"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "HIS7.01.03.E1",
+      "prompt": "Que conclusão é sustentada por uma lista de entregas de cereal a um armazém?",
+      "prompt_ru": "Какой вывод подтверждает список поставок зерна на склад?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Havia registo de parte da produção.",
+            "Todos tinham o mesmo estatuto.",
+            "A população não praticava agricultura."
+          ],
+          "answers": [
+            "Havia registo de parte da produção."
+          ],
+          "explanation": "O documento regista entregas. Por si só, não descreve o estatuto de toda a população.",
+          "explanation_ru": "Документ подтверждает учёт поставок, но не равенство жителей."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.03.V1",
+      "prompt": "Porque era importante controlar a água?",
+      "prompt_ru": "Почему было важно управлять водоснабжением?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Para garantir que o rio nunca transbordava.",
+            "Para levar água às áreas cultivadas.",
+            "Para substituir a recolha de cereais."
+          ],
+          "answers": [
+            "Para levar água às áreas cultivadas."
+          ],
+          "explanation": "A irrigação permitia distribuir água pelas áreas cultivadas.",
+          "explanation_ru": "Орошение помогало доставлять воду на поля."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.03.V2",
+      "prompt": "Qual é um exemplo de poder sacralizado?",
+      "prompt_ru": "Какой пример показывает связь власти и религии?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Um escriba conta sacos.",
+            "Um oleiro fabrica vasos.",
+            "A autoridade do faraó é ligada aos deuses."
+          ],
+          "answers": [
+            "A autoridade do faraó é ligada aos deuses."
+          ],
+          "explanation": "A ligação aos deuses dava legitimidade religiosa à autoridade do faraó.",
+          "explanation_ru": "Связь с богами обосновывала власть фараона."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.01.03.V3",
+      "prompt": "Que fonte ajudaria a investigar a alimentação de uma família?",
+      "prompt_ru": "Какой источник поможет изучить питание семьи?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona uma resposta.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Apenas uma inscrição de vitória militar.",
+            "Restos de alimentos e recipientes encontrados numa casa.",
+            "Uma lista de títulos reais sem referência a alimentos."
+          ],
+          "answers": [
+            "Restos de alimentos e recipientes encontrados numa casa."
+          ],
+          "explanation": "Os restos e recipientes constituem indícios diretos do consumo e da preparação de alimentos.",
+          "explanation_ru": "Остатки еды и посуда дают прямые подсказки о питании."
+        }
+      ]
+    }
+  ]
+}
