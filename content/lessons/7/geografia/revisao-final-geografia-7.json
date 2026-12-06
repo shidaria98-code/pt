@@ -1,0 +1,94 @@
+{
+  "id": "GEO7.REV",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Revisão final de Geografia",
+  "theory": [
+    {
+      "title": "Escolhe a evidência",
+      "blocks": [
+        "Antes de responder, identifica o que queres localizar, comparar ou explicar. Confirma a escala, a legenda e o período dos dados. Para propor uma medida, pensa também nos seus efeitos noutros lugares."
+      ]
+    }
+  ],
+  "supportRu": "Перед ответом проверь масштаб, легенду и период наблюдений. Предлагая меру, учти её последствия для соседних районов.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "GEO7.REV.V1",
+      "prompt": "Num mapa à escala 1:100 000, dois locais distam 4 cm em linha reta. Qual é a distância real?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "400 m",
+            "40 km",
+            "4 km"
+          ],
+          "answers": [
+            "4 km"
+          ],
+          "explanation": "Cada centímetro no mapa corresponde a 1 km no terreno."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.REV.V2",
+      "prompt": "Que dados permitem comparar o clima de duas cidades?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Apenas a latitude de uma das cidades",
+            "Séries de temperatura e precipitação para o mesmo período de longo prazo",
+            "Apenas a previsão de um dia"
+          ],
+          "answers": [
+            "Séries de temperatura e precipitação para o mesmo período de longo prazo"
+          ],
+          "explanation": "Séries comparáveis permitem identificar padrões."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.REV.V3",
+      "prompt": "Que informação ajuda a testar se uma obra pode afetar um rio a jusante?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "A posição da obra na bacia e os dados de caudal antes e depois",
+            "Só o nome do concelho",
+            "Só um mapa de zonas climáticas"
+          ],
+          "answers": [
+            "A posição da obra na bacia e os dados de caudal antes e depois"
+          ],
+          "explanation": "A rede e as medições permitem construir e testar uma hipótese."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.REV.V4",
+      "prompt": "Para avaliar uma medida de proteção costeira, o que deves comparar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Só a dimensão da obra",
+            "Só o preço inicial",
+            "Efeitos no local e em troços vizinhos do litoral"
+          ],
+          "answers": [
+            "Efeitos no local e em troços vizinhos do litoral"
+          ],
+          "explanation": "Uma medida pode deslocar impactos para outros troços."
+        }
+      ]
+    }
+  ]
+}
