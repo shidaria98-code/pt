@@ -1,0 +1,98 @@
+{
+  "id": "HIS7.REV",
+  "year": 7,
+  "subject": "historia",
+  "title": "Revisão final de História",
+  "theory": [
+    {
+      "title": "Cruza tempo, espaço e fontes",
+      "blocks": [
+        "Antes de responder, localiza o acontecimento no tempo e no espaço. Decide se a pergunta pede uma causa, uma consequência ou uma conclusão apoiada numa fonte. Revê o tema em que hesitaste."
+      ]
+    }
+  ],
+  "supportRu": "Сначала определи время и место события. Затем проверь, что спрашивают: причину, последствие или вывод, подтверждённый источником.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "HIS7.REV.V1",
+      "prompt": "Que comparação explica uma mudança do Paleolítico para o Neolítico?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "A produção de alimentos tornou possível a fixação de muitas comunidades.",
+            "Os grupos deixaram de usar utensílios.",
+            "A escrita surgiu em todas as aldeias neolíticas."
+          ],
+          "answers": [
+            "A produção de alimentos tornou possível a fixação de muitas comunidades."
+          ],
+          "explanation": "A agricultura e a criação de animais favoreceram a sedentarização; estes processos tiveram ritmos diferentes."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.REV.V2",
+      "prompt": "Uma inscrição romana foi produzida para celebrar o imperador. Como deve ser usada?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Aceita-a como relato completo de toda a população.",
+            "Ignora-a, pois um documento oficial nunca informa.",
+            "Identifica a mensagem oficial e compara-a com outras fontes."
+          ],
+          "answers": [
+            "Identifica a mensagem oficial e compara-a com outras fontes."
+          ],
+          "explanation": "Uma inscrição oficial documenta a perspetiva do poder e pode ser cruzada com outros testemunhos."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.REV.V3",
+      "prompt": "Qual associação distingue instituição e função na Europa medieval?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Feira: assembleia de cidadãos atenienses.",
+            "Mosteiro: vida religiosa e transmissão de textos.",
+            "Foral: relação pessoal de vassalidade."
+          ],
+          "answers": [
+            "Mosteiro: vida religiosa e transmissão de textos."
+          ],
+          "explanation": "Os mosteiros eram centros religiosos e podiam copiar e conservar manuscritos."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.REV.V4",
+      "prompt": "Que sequência respeita a cronologia portuguesa?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Reconhecimento papal de Portugal → Cortes de Coimbra → Aljubarrota",
+            "Cortes de Coimbra → reconhecimento papal de Portugal → Aljubarrota",
+            "Aljubarrota → Cortes de Coimbra → reconhecimento papal de Portugal"
+          ],
+          "answers": [
+            "Reconhecimento papal de Portugal → Cortes de Coimbra → Aljubarrota"
+          ],
+          "explanation": "O reconhecimento papal foi em 1179; em 1385 reuniram-se as Cortes e depois ocorreu a batalha."
+        }
+      ]
+    }
+  ]
+}
