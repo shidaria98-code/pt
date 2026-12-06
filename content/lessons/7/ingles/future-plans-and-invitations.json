@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.05",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Future plans, invitations and replies",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Já tens um plano? Usa «I’m going to visit my cousin». Para convidar, diz «Would you like to come?» Podes aceitar com «That sounds great!» ou recusar de forma cortês: «Sorry, I can’t on Saturday. How about Sunday?»"
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Mensagem: «Hi Jo, I’m going to visit the science museum on Saturday. Would you like to come? Let’s meet at 10 outside the station. Bring a snack. — Sara» Para responder, confirma o dia, a hora e o lugar ou sugere uma alteração clara."
+      ]
+    }
+  ],
+  "supportRu": "Going to помогает говорить о планах. В ответе на приглашение подтверди время и место или предложи другой вариант.",
+  "terms": [
+    "ingles7.future-plans-and-invitations"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "Where does Sara suggest meeting?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Inside the museum.",
+            "At the school gate.",
+            "Outside the station."
+          ],
+          "answers": [
+            "Outside the station."
+          ],
+          "explanation": "The meeting place comes after «Let’s meet at 10»."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Choose the reply that politely suggests a different day.",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "I went on Saturday last week.",
+            "Sorry, I can’t on Saturday. How about Sunday?",
+            "The museum is outside."
+          ],
+          "answers": [
+            "Sorry, I can’t on Saturday. How about Sunday?"
+          ],
+          "explanation": "The reply declines Saturday and offers Sunday."
+        }
+      ]
+    }
+  ]
+}
