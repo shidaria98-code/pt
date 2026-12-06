@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.03",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Home, neighbourhood and directions",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Usa «There’s a park» para uma coisa e «There are two cafés» para mais de uma. Para dizer onde fica um lugar, usa «next to», «between» ou «opposite». Para pedir o caminho: «Excuse me, how do I get to the library?»"
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«You are at the school gate. Go straight along King Street. Turn left at the café. The library is opposite the park.» Desenha o percurso com setas. Depois escreve uma indicação alternativa para voltar da biblioteca ao portão."
+      ]
+    }
+  ],
+  "supportRu": "There is — для одного предмета, there are — для нескольких. В маршруте сначала найди точку старта, затем отмечай повороты.",
+  "terms": [
+    "ingles7.home-neighbourhood-and-directions"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "Where is the library?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Inside the café.",
+            "Next to the school gate.",
+            "Opposite the park."
+          ],
+          "answers": [
+            "Opposite the park."
+          ],
+          "explanation": "The last instruction gives the exact position."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Which sentence describes two cafés?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "There are a café near the school.",
+            "There are two cafés near the school.",
+            "There is two cafés near the school."
+          ],
+          "answers": [
+            "There are two cafés near the school."
+          ],
+          "explanation": "Use there are before a plural noun phrase."
+        }
+      ]
+    }
+  ]
+}
