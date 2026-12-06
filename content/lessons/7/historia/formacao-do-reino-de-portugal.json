@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.03.12",
+  "year": 7,
+  "subject": "historia",
+  "title": "Península Ibérica e formação do reino de Portugal",
+  "theory": [
+    {
+      "title": "Contactos e conflitos",
+      "blocks": [
+        "A expansão dos reinos cristãos alterou a fronteira de al-Andalus. Cristãos, muçulmanos e judeus partilharam espaços de comércio e conhecimento, com desigualdades jurídicas e períodos de conflito. Os moçárabes ajudaram a transmitir práticas e vocabulário entre comunidades."
+      ]
+    },
+    {
+      "title": "Do condado ao reino",
+      "blocks": [
+        "O Condado Portucalense integrava o reino leonês. Em 1128, São Mamede reforçou o poder de D. Afonso Henriques. O acordo de Zamora de 1143 marcou a afirmação política do reino; a conquista de Lisboa em 1147 inseriu-se na expansão territorial."
+      ]
+    },
+    {
+      "title": "Reconhecimento e território",
+      "blocks": [
+        "A bula Manifestis Probatum (1179) reconheceu D. Afonso Henriques como rei e Portugal como reino. A independência política construiu-se por etapas, envolvendo afirmação militar, negociação e reconhecimento externo."
+      ]
+    }
+  ],
+  "supportRu": "Португалия сформировалась постепенно. Сан-Мамеде укрепила власть Афонсу Энрикеша, Самора связана с политическим признанием, а папская булла 1179 года признала королевство.",
+  "terms": [
+    "historia.formacao-do-reino-de-portugal"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.03.12.E9",
+      "prompt": "Que documento demonstra reconhecimento papal?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Um registo de colheitas",
+            "A bula Manifestis Probatum",
+            "Uma carta de feira"
+          ],
+          "answers": [
+            "A bula Manifestis Probatum"
+          ],
+          "explanation": "A bula é o ato pontifício de 1179."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.03.12.V10",
+      "prompt": "Que descrição explica melhor as relações entre comunidades na Península?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Houve intercâmbios e também antagonismos.",
+            "Viveram sempre em paz e igualdade.",
+            "Nunca houve contacto entre comunidades."
+          ],
+          "answers": [
+            "Houve intercâmbios e também antagonismos."
+          ],
+          "explanation": "Trocas culturais coexistiram com conflitos, coerção e desigualdades."
+        }
+      ]
+    }
+  ]
+}
