@@ -1,0 +1,118 @@
+{
+  "id": "PT7.REV",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Revisão final de Português",
+  "theory": [
+    {
+      "title": "Confirma a tua resposta",
+      "blocks": [
+        "Procura uma pista concreta em cada texto ou frase. Se duas opções parecem possíveis, verifica qual responde exatamente ao que foi pedido."
+      ]
+    }
+  ],
+  "supportRu": "Ищи конкретную подсказку в тексте. Если подходят два варианта, проверь, какой точнее отвечает на вопрос.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "PT7.REV.V1",
+      "prompt": "Ouves «Acho esta sessão útil, porque houve tempo para perguntas». Que trecho apresenta a razão?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Acho esta sessão útil.",
+            "Esta sessão.",
+            "Houve tempo para perguntas."
+          ],
+          "answers": [
+            "Houve tempo para perguntas."
+          ],
+          "explanation": "A conjunção «porque» introduz a razão apresentada."
+        }
+      ]
+    },
+    {
+      "id": "PT7.REV.V2",
+      "prompt": "Num cartaz, «Inscreve-te até sexta-feira» cumpre que função?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Descreve o local em pormenor.",
+            "Indica a ação e o prazo.",
+            "Apresenta a opinião de um leitor."
+          ],
+          "answers": [
+            "Indica a ação e o prazo."
+          ],
+          "explanation": "O imperativo e a expressão temporal dão uma instrução."
+        }
+      ]
+    },
+    {
+      "id": "PT7.REV.V3",
+      "prompt": "Em «(Baixa a voz.) — Alguém te viu?», que elemento é uma didascália?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Baixa a voz.",
+            "Alguém te viu?",
+            "A pergunta inteira."
+          ],
+          "answers": [
+            "Baixa a voz."
+          ],
+          "explanation": "A indicação entre parênteses orienta a representação."
+        }
+      ]
+    },
+    {
+      "id": "PT7.REV.V4",
+      "prompt": "Que revisão elimina a ambiguidade de «A Rita falou com a Sara quando ela chegou», se foi Sara que chegou?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A Rita falou com a Sara quando ela chegou.",
+            "Ela falou com ela quando chegou.",
+            "A Rita falou com a Sara quando a Sara chegou."
+          ],
+          "answers": [
+            "A Rita falou com a Sara quando a Sara chegou."
+          ],
+          "explanation": "Nomear Sara identifica quem chegou."
+        }
+      ]
+    },
+    {
+      "id": "PT7.REV.V5",
+      "prompt": "Qual frase contém uma oração subordinada condicional?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Estudámos quando chegaste.",
+            "Se vieres cedo, estudamos juntos.",
+            "Estudámos juntos porque vieste cedo."
+          ],
+          "answers": [
+            "Se vieres cedo, estudamos juntos."
+          ],
+          "explanation": "A conjunção «se» introduz uma condição."
+        }
+      ]
+    }
+  ]
+}
