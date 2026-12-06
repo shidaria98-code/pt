@@ -3841,3 +3841,93 @@ SCIENCE_LESSONS.push({
   "year": "7",
   "subject": "ciencias"
 });
+
+const science7Final = SCIENCE_LESSONS.find(lesson => lesson.year === "7" && lesson.slug === "revisao-final-ciencias-15");
+science7Final.topic = "Revisão final";
+SCIENCE_LESSONS.splice(SCIENCE_LESSONS.indexOf(science7Final), 0, ...[
+  {
+    "id": "CN7.01.16",
+    "year": "7",
+    "subject": "ciencias",
+    "slug": "rochas-e-paisagens-de-portugal-16",
+    "title": "Rochas e paisagens de Portugal: ler um mapa geológico",
+    "topic": "Rochas e história da Terra",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=15",
+      "target": "Rochas e paisagens de Portugal: ler um mapa geológico"
+    }
+  },
+  {
+    "id": "CN7.01.17",
+    "year": "7",
+    "subject": "ciencias",
+    "slug": "trabalho-de-campo-e-registo-geologico-17",
+    "title": "Trabalho de campo: observar, registar e interpretar",
+    "topic": "Rochas e história da Terra",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=15",
+      "target": "Trabalho de campo: observar, registar e interpretar"
+    }
+  },
+  {
+    "id": "CN7.01.18",
+    "year": "7",
+    "subject": "ciencias",
+    "slug": "recursos-geologicos-e-decisoes-18",
+    "title": "Recursos geológicos: avaliar usos e impactos",
+    "topic": "Dinâmica interna e história da Terra",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_ciencias_naturais.pdf#page=16",
+      "target": "Recursos geológicos: avaliar usos e impactos"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "science.cn7-16-1": {
+    "pt": "Carta geológica",
+    "ru": "геологическая карта",
+    "explanation_pt": "Mapa que representa a distribuição de unidades geológicas e outras informações, como falhas.",
+    "explanation_ru": "Карта, показывающая, где залегают разные геологические образования."
+  },
+  "science.cn7-17-1": {
+    "pt": "Afloramento",
+    "ru": "обнажение горной породы",
+    "explanation_pt": "Parte de uma rocha ou unidade geológica visível à superfície.",
+    "explanation_ru": "Место, где горная порода выходит на поверхность."
+  },
+  "science.cn7-18-1": {
+    "pt": "Reabilitação",
+    "ru": "восстановление территории",
+    "explanation_pt": "Conjunto de medidas para melhorar as condições e os usos possíveis de uma área afetada.",
+    "explanation_ru": "Восстановление территории после деятельности, которая её изменила."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CN7.01.16": {
+    "title": "Rochas e paisagens de Portugal: ler um mapa geológico",
+    "year": "7",
+    "subject": "ciencias",
+    "url": "#aula/7/ciencias/rochas-e-paisagens-de-portugal-16",
+    "terms": [
+      "science.cn7-16-1"
+    ]
+  },
+  "CN7.01.17": {
+    "title": "Trabalho de campo: observar, registar e interpretar",
+    "year": "7",
+    "subject": "ciencias",
+    "url": "#aula/7/ciencias/trabalho-de-campo-e-registo-geologico-17",
+    "terms": [
+      "science.cn7-17-1"
+    ]
+  },
+  "CN7.01.18": {
+    "title": "Recursos geológicos: avaliar usos e impactos",
+    "year": "7",
+    "subject": "ciencias",
+    "url": "#aula/7/ciencias/recursos-geologicos-e-decisoes-18",
+    "terms": [
+      "science.cn7-18-1"
+    ]
+  }
+});
