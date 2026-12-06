@@ -1,0 +1,66 @@
+{
+  "id": "PT7.01.05",
+  "year": 7,
+  "subject": "portugues",
+  "title": "Narrativa: narrador, ação, tempo e espaço",
+  "theory": [
+    {
+      "title": "Lê ou experimenta",
+      "blocks": [
+        "Texto criado para o bloco: «Cheguei ao cais antes de amanhecer. O banco ainda guardava o frio da noite. A Leonor aproximou-se, olhou para o barco vazio e apertou a carta contra o peito. Só então percebi por que tinha vindo.» «Cheguei» mostra que quem conta participa na ação. O cais e o amanhecer dão pistas de espaço e tempo."
+      ]
+    },
+    {
+      "title": "Como aplicar",
+      "blocks": [
+        "A ação avança com a chegada de Leonor. A descrição do banco abranda o ritmo e cria ambiente. O gesto da personagem permite interpretar apreensão, mas não diz o que a carta contém. Autor é quem escreve a obra; narrador é a voz que conta a história."
+      ]
+    }
+  ],
+  "supportRu": "Рассказчик и автор — разные понятия. Форма «cheguei» показывает, что рассказчик участвовал в событиях. Жест героини подсказывает её состояние, но не раскрывает содержание письма.",
+  "terms": [
+    "portugues7.narrativa-narrador-e-personagens"
+  ],
+  "activities": [
+    {
+      "id": "PT7.01.05.E5",
+      "prompt": "Que palavra identifica o narrador como participante?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Vazio",
+            "Cheguei",
+            "Banco"
+          ],
+          "answers": [
+            "Cheguei"
+          ],
+          "explanation": "A primeira pessoa indica participação do narrador."
+        }
+      ]
+    },
+    {
+      "id": "PT7.01.05.V6",
+      "prompt": "O que podemos inferir sobre Leonor sem inventar o conteúdo da carta?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A carta parece importante para ela.",
+            "A carta contém um bilhete de barco.",
+            "A carta foi escrita pelo narrador."
+          ],
+          "answers": [
+            "A carta parece importante para ela."
+          ],
+          "explanation": "A forma como segura a carta é uma pista; o conteúdo não é revelado."
+        }
+      ]
+    }
+  ]
+}
