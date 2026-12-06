@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.01.04",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Sistema Solar: corpos, órbitas e escalas",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Os planetas rochosos ficam na região interior. Júpiter e Saturno são gigantes gasosos, e Úrano e Neptuno são gigantes gelados. Planetas anões, satélites naturais, asteroides e cometas também pertencem ao Sistema Solar. Um meteoro é o fenómeno luminoso na atmosfera; um fragmento que chega ao solo é um meteorito."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Em geral, quanto mais distante do Sol, maior o período orbital de um planeta. Se 1 UA for 10 cm, a Terra fica a 10 cm e Júpiter a cerca de 52 cm do Sol. Para as dimensões dos planetas pode ser útil outra escala, claramente identificada. Água líquida e condições atmosféricas adequadas ajudam a explicar a vida na Terra. Encontrar um exoplaneta não confirma que tenha vida."
+      ]
+    }
+  ],
+  "supportRu": "Масштаб расстояний и масштаб размеров можно выбрать отдельно. Чем дальше орбита планеты от Солнца, тем обычно дольше её период обращения.",
+  "terms": [
+    "fq7.sistema-solar-e-escalas"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.01.04.E1",
+      "prompt": "No modelo 1 UA = 10 cm, onde colocas um planeta a 1,5 UA?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A 1,5 cm do Sol",
+            "A 150 cm do Sol",
+            "A 15 cm do Sol"
+          ],
+          "answers": [
+            "A 15 cm do Sol"
+          ],
+          "explanation": "Multiplica 1,5 por 10 cm."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.01.04.V2",
+      "prompt": "Que observação distingue um meteorito de um meteoro?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Um meteorito é apenas um clarão no céu.",
+            "Um meteorito é material que chegou ao solo.",
+            "Um meteoro é sempre um planeta anão."
+          ],
+          "answers": [
+            "Um meteorito é material que chegou ao solo."
+          ],
+          "explanation": "O clarão é o meteoro; a matéria que atinge o solo é o meteorito."
+        }
+      ]
+    }
+  ]
+}
