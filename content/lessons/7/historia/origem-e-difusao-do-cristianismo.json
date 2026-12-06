@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.02.08",
+  "year": 7,
+  "subject": "historia",
+  "title": "Origem e difusão do cristianismo",
+  "theory": [
+    {
+      "title": "Origens na Palestina",
+      "blocks": [
+        "No século I, em território sob domínio romano, Jesus pregou numa sociedade de tradição judaica. Os seus seguidores formaram comunidades. O Antigo Testamento reúne textos anteriores a Jesus; o Novo Testamento contém, entre outros textos, os Evangelhos."
+      ]
+    },
+    {
+      "title": "Como se difundiu",
+      "blocks": [
+        "Missionários como Paulo e redes urbanas, marítimas e terrestres favoreceram a circulação das ideias. Cartas permitiam manter contacto entre comunidades distantes. A expansão foi gradual e variou conforme o local."
+      ]
+    },
+    {
+      "title": "Mudança na política imperial",
+      "blocks": [
+        "Ocorreram perseguições em períodos diferentes. Em 313, o acordo conhecido como Édito de Milão permitiu a liberdade de culto; em 380, o cristianismo niceno tornou-se religião oficial do império."
+      ]
+    }
+  ],
+  "supportRu": "Христианство возникло в Палестине. Города и дороги помогли распространить его. В 313 году разрешили свободу вероисповедания, в 380 христианство никейской традиции стало официальной религией.",
+  "terms": [
+    "historia.origem-e-difusao-do-cristianismo"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.02.08.E5",
+      "prompt": "Qual a ordem correta?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Oficialização → origens → difusão",
+            "Liberdade de culto → origens → perseguições iniciais",
+            "Origens na Palestina → difusão → liberdade de culto → oficialização"
+          ],
+          "answers": [
+            "Origens na Palestina → difusão → liberdade de culto → oficialização"
+          ],
+          "explanation": "As origens são do século I, a liberdade de culto de 313 e a oficialização de 380."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.02.08.V6",
+      "prompt": "O que uma carta entre comunidades permite investigar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "A aparência de todos os templos romanos",
+            "Formas de manter contacto e transmitir ensinamentos",
+            "O número exato de cristãos em todo o império"
+          ],
+          "answers": [
+            "Formas de manter contacto e transmitir ensinamentos"
+          ],
+          "explanation": "Cartas testemunham ligações e mensagens entre determinados destinatários."
+        }
+      ]
+    }
+  ]
+}
