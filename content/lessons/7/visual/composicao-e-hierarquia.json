@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.03",
+  "year": 7,
+  "subject": "visual",
+  "title": "Composição, enquadramento e hierarquia visual",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Uma composição distribui elementos no espaço. Tamanho, posição, contraste e espaço vazio ajudam a destacar o que deve ser visto primeiro. Alterar o enquadramento muda o que aparece e o que fica de fora."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Desenha duas versões de uma capa para a mesma história. Coloca primeiro a figura no centro; na segunda, aproxima-a de um bordo e deixa espaço para o título. Mostra as duas versões a alguém e pergunta o que viu primeiro. Regista uma mudança que farias."
+      ]
+    }
+  ],
+  "supportRu": "Композиция распределяет элементы. Размер, расположение и контраст помогают показать, куда смотреть сначала.",
+  "terms": [
+    "visual7.composicao-e-hierarquia"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Se o título deve ser lido primeiro, que alteração ajuda a testá-lo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Aumentar a sua diferença de tamanho ou valor tonal.",
+            "Tornar todos os elementos idênticos.",
+            "Colocar texto e imagem exatamente sobrepostos."
+          ],
+          "answers": [
+            "Aumentar a sua diferença de tamanho ou valor tonal."
+          ],
+          "explanation": "Diferenças visíveis orientam a atenção para o elemento prioritário."
+        }
+      ]
+    }
+  ]
+}
