@@ -1,0 +1,64 @@
+{
+  "id": "GEO7.02.08",
+  "year": 7,
+  "subject": "geografia",
+  "title": "Zonas climáticas e biomas",
+  "theory": [
+    {
+      "title": "Compreende o fenómeno",
+      "blocks": [
+        "Compara temperatura e precipitação ao longo do ano. A floresta equatorial associa-se a calor e humidade persistentes. Nas savanas, o calor combina-se com uma estação seca marcada. Nos desertos, a falta de precipitação limita a vegetação. Nas regiões polares, o frio restringe o crescimento das plantas."
+      ]
+    },
+    {
+      "title": "Aplica a um caso",
+      "blocks": [
+        "Os biomas distribuem-se em grandes faixas, mas altitude, relevo, correntes marítimas e distância ao oceano introduzem variações. Em Portugal, o verão seco favorece adaptações à falta de água. Incêndios recorrentes e fragmentação de habitats podem alterar a vegetação: compara imagens datadas e procura informação sobre usos do solo."
+      ]
+    }
+  ],
+  "supportRu": "Биом зависит от тепла и влаги. Для саванны характерен сухой сезон. Широта задаёт общую зональность, но высота и близость океана меняют местные условия.",
+  "terms": [
+    "geografia.zonas-climaticas-e-biomas"
+  ],
+  "activities": [
+    {
+      "id": "GEO7.02.08.E5",
+      "prompt": "Uma região é quente o ano inteiro e tem uma estação seca marcada. Qual formação é mais compatível?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Floresta equatorial sempre húmida",
+            "Savana",
+            "Tundra polar"
+          ],
+          "answers": [
+            "Savana"
+          ],
+          "explanation": "A savana combina calor com marcada sazonalidade das chuvas."
+        }
+      ]
+    },
+    {
+      "id": "GEO7.02.08.V6",
+      "prompt": "Duas regiões da mesma latitude têm biomas diferentes. Que hipótese vale testar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe a opção mais adequada.",
+          "options": [
+            "Diferenças de altitude ou de precipitação",
+            "A latitude é o único fator",
+            "Os mapas nunca permitem comparação"
+          ],
+          "answers": [
+            "Diferenças de altitude ou de precipitação"
+          ],
+          "explanation": "Fatores regionais podem modificar o padrão latitudinal."
+        }
+      ]
+    }
+  ]
+}
