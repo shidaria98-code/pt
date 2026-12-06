@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.02.09",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Concentração e preparação de soluções",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "A concentração mássica é c = m/V. Se a massa estiver em gramas e o volume final da solução em litros, o resultado fica em g/L. Exemplo: 5 g em 250 mL de solução dão 5/0,250 = 20 g/L."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Para preparar uma solução aquosa de sal na escola, calcula a massa necessária, pesa-a, dissolve-a em parte da água e completa até ao volume final num balão volumétrico. Lê a marca ao nível dos olhos, na parte inferior do menisco da água. Ao juntar água sem acrescentar soluto, a solução fica mais diluída."
+      ]
+    }
+  ],
+  "supportRu": "Раздели массу растворённого вещества на объём готового раствора. Перед расчётом переведи миллилитры в литры.",
+  "terms": [
+    "fq7.concentracao-e-preparacao-de-solucoes"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.02.09.E6",
+      "prompt": "Qual a concentração de 4 g de soluto em 200 mL de solução?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "20 g/L",
+            "0,02 g/L",
+            "800 g/L"
+          ],
+          "answers": [
+            "20 g/L"
+          ],
+          "explanation": "200 mL = 0,2 L, logo 4 ÷ 0,2 = 20 g/L."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.09.V7",
+      "prompt": "Que volume entra na fórmula?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Só a água usada antes de dissolver",
+            "O volume do sólido isolado",
+            "O volume final da solução"
+          ],
+          "answers": [
+            "O volume final da solução"
+          ],
+          "explanation": "A concentração é definida com o volume total da solução."
+        }
+      ]
+    }
+  ]
+}
