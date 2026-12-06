@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.02.07",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Laboratório: segurança e propriedades dos materiais",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "A balança mede massa, a proveta mede volume e o termómetro mede temperatura. Um copo de precipitação é útil para misturar, mas as suas marcas não servem para medir volumes com a mesma precisão de uma proveta adequada. Lê rótulos e trabalha sob orientação do professor."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Uma chama num losango assinala, entre outros, perigos relacionados com inflamabilidade. O símbolo da corrosão avisa para materiais que podem atacar metais ou provocar lesões. Identifica propriedades como condutividade, flexibilidade e dureza para escolher materiais. Reutilizar e reciclar pode diminuir o consumo de matérias-primas."
+      ]
+    }
+  ],
+  "supportRu": "Весы измеряют массу, мерный цилиндр — объём. Пиктограмма обозначает тип опасности. Подбирай материал по его свойствам и назначению.",
+  "terms": [
+    "fq7.laboratorio-e-classificacao-de-materiais"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.02.07.E4",
+      "prompt": "Que instrumento é adequado para medir aproximadamente 30 mL de água?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Balança",
+            "Dinamómetro",
+            "Proveta"
+          ],
+          "answers": [
+            "Proveta"
+          ],
+          "explanation": "A proveta tem escala graduada de volume."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.07.V5",
+      "prompt": "Porque se usa plástico em muitos revestimentos de cabos?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Mede a intensidade da corrente.",
+            "Pode funcionar como isolante elétrico.",
+            "Todos os plásticos conduzem muito bem."
+          ],
+          "answers": [
+            "Pode funcionar como isolante elétrico."
+          ],
+          "explanation": "O revestimento deve dificultar a passagem de corrente para o exterior."
+        }
+      ]
+    }
+  ]
+}
