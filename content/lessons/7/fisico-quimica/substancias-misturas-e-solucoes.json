@@ -1,0 +1,66 @@
+{
+  "id": "FQ7.02.08",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Substâncias, misturas e soluções",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Uma substância tem composição definida. Uma mistura reúne componentes. Numa mistura homogénea, como água com sal todo dissolvido, observa-se uma fase; numa heterogénea, como água e areia, distinguem-se componentes ou fases. Uma dispersão coloidal pode parecer uniforme, como o leite, sem ser uma solução."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Numa solução aquosa, a água é o solvente. O sal dissolvido é um soluto. Observa componentes, rótulos e evidências. A transparência por si só não demonstra que um líquido é uma substância pura."
+      ]
+    }
+  ],
+  "supportRu": "Однородная смесь выглядит одинаково во всём объёме. В воде с растворённой солью вода — растворитель, соль — растворённое вещество.",
+  "terms": [
+    "fq7.substancias-misturas-e-solucoes"
+  ],
+  "activities": [
+    {
+      "id": "FQ7.02.08.E5",
+      "prompt": "Na água salgada, qual é o solvente?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Ar",
+            "Água",
+            "Sal"
+          ],
+          "answers": [
+            "Água"
+          ],
+          "explanation": "A água é o meio em que o sal está dissolvido."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.08.V6",
+      "prompt": "Que amostra é uma mistura heterogénea?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Água e areia num copo",
+            "Água com açúcar todo dissolvido",
+            "Água destilada ideal"
+          ],
+          "answers": [
+            "Água e areia num copo"
+          ],
+          "explanation": "A areia distingue-se da água."
+        }
+      ]
+    }
+  ]
+}
