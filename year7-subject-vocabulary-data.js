@@ -1045,3 +1045,222 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+for (const lesson of YEAR7_SUBJECT_LESSONS) {
+  if (lesson.subject === "fisico-quimica") lesson.topic = "Espaço";
+}
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "FQ7.01.04",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "sistema-solar-e-escalas",
+    "title": "Sistema Solar: corpos, órbitas e escalas",
+    "topic": "Espaço",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=12",
+      "target": "Sistema Solar: corpos, órbitas e escalas"
+    }
+  },
+  {
+    "id": "FQ7.01.05",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "lua-fases-e-eclipses",
+    "title": "Fases da Lua, eclipses e sombras",
+    "topic": "Espaço",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=12",
+      "target": "Fases da Lua, eclipses e sombras"
+    }
+  },
+  {
+    "id": "FQ7.01.06",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "gravidade-peso-e-massa",
+    "title": "Forças, gravidade, massa e peso",
+    "topic": "Espaço",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=13",
+      "target": "Forças, gravidade, massa e peso"
+    }
+  },
+  {
+    "id": "FQ7.02.07",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "laboratorio-e-classificacao-de-materiais",
+    "title": "Laboratório: segurança e propriedades dos materiais",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=13",
+      "target": "Laboratório: segurança e propriedades dos materiais"
+    }
+  },
+  {
+    "id": "FQ7.02.08",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "substancias-misturas-e-solucoes",
+    "title": "Substâncias, misturas e soluções",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=14",
+      "target": "Substâncias, misturas e soluções"
+    }
+  },
+  {
+    "id": "FQ7.02.09",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "concentracao-e-preparacao-de-solucoes",
+    "title": "Concentração e preparação de soluções",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=15",
+      "target": "Concentração e preparação de soluções"
+    }
+  },
+  {
+    "id": "FQ7.02.10",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "transformacoes-fisicas-e-quimicas",
+    "title": "Transformações físicas, químicas e mudanças de estado",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=15",
+      "target": "Transformações físicas, químicas e mudanças de estado"
+    }
+  },
+  {
+    "id": "FQ7.02.11",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "fusao-ebulicao-e-curvas-de-aquecimento",
+    "title": "Pontos de fusão e ebulição: ler um gráfico",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=16",
+      "target": "Pontos de fusão e ebulição: ler um gráfico"
+    }
+  },
+  {
+    "id": "FQ7.02.12",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "massa-volumica-e-testes",
+    "title": "Massa volúmica e identificação de materiais",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=16",
+      "target": "Massa volúmica e identificação de materiais"
+    }
+  },
+  {
+    "id": "FQ7.02.13",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "separacao-de-misturas",
+    "title": "Separação de misturas: escolher a técnica",
+    "topic": "Materiais",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=17",
+      "target": "Separação de misturas: escolher a técnica"
+    }
+  },
+  {
+    "id": "FQ7.03.14",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "fontes-transferencias-e-calor",
+    "title": "Energia: fontes, transferências e calor",
+    "topic": "Energia",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=17",
+      "target": "Energia: fontes, transferências e calor"
+    }
+  },
+  {
+    "id": "FQ7.REV",
+    "year": "7",
+    "subject": "fisico-quimica",
+    "slug": "revisao-final-fisico-quimica-7",
+    "title": "Revisão final de Físico-Química",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_fisico_quimica.pdf#page=11",
+      "target": "Revisão final de Físico-Química"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "fq7.sistema-solar-e-escalas": {
+    "pt": "Período de translação",
+    "ru": "период обращения",
+    "explanation_pt": "Tempo necessário para completar uma órbita.",
+    "explanation_ru": "Время одного полного оборота по орбите."
+  },
+  "fq7.lua-fases-e-eclipses": {
+    "pt": "Eclipse",
+    "ru": "затмение",
+    "explanation_pt": "Fenómeno em que um astro bloqueia a luz que chega a outro ou impede a sua observação.",
+    "explanation_ru": "Явление, при котором одно небесное тело заслоняет другое или перекрывает падающий на него свет."
+  },
+  "fq7.gravidade-peso-e-massa": {
+    "pt": "Peso",
+    "ru": "вес",
+    "explanation_pt": "Força gravítica exercida sobre um corpo.",
+    "explanation_ru": "Сила, с которой небесное тело притягивает предмет."
+  },
+  "fq7.laboratorio-e-classificacao-de-materiais": {
+    "pt": "Pictograma de perigo",
+    "ru": "пиктограмма опасности",
+    "explanation_pt": "Símbolo de um rótulo que identifica um tipo de perigo.",
+    "explanation_ru": "Символ на этикетке, который указывает тип опасности."
+  },
+  "fq7.substancias-misturas-e-solucoes": {
+    "pt": "Soluto",
+    "ru": "растворённое вещество",
+    "explanation_pt": "Componente dissolvido num solvente.",
+    "explanation_ru": "Вещество, растворённое в растворителе."
+  },
+  "fq7.concentracao-e-preparacao-de-solucoes": {
+    "pt": "Concentração mássica",
+    "ru": "массовая концентрация",
+    "explanation_pt": "Massa de soluto por unidade de volume de solução.",
+    "explanation_ru": "Масса растворённого вещества на единицу объёма раствора."
+  },
+  "fq7.transformacoes-fisicas-e-quimicas": {
+    "pt": "Transformação química",
+    "ru": "химическое превращение",
+    "explanation_pt": "Processo em que se formam novas substâncias.",
+    "explanation_ru": "Процесс, при котором образуются новые вещества."
+  },
+  "fq7.fusao-ebulicao-e-curvas-de-aquecimento": {
+    "pt": "Ponto de ebulição",
+    "ru": "температура кипения",
+    "explanation_pt": "Temperatura à qual ocorre ebulição a uma determinada pressão.",
+    "explanation_ru": "Температура, при которой жидкость кипит при заданном давлении."
+  },
+  "fq7.massa-volumica-e-testes": {
+    "pt": "Massa volúmica",
+    "ru": "плотность",
+    "explanation_pt": "Quociente entre a massa de um corpo e o seu volume.",
+    "explanation_ru": "Отношение массы тела к его объёму."
+  },
+  "fq7.separacao-de-misturas": {
+    "pt": "Filtração",
+    "ru": "фильтрование",
+    "explanation_pt": "Separação de partículas em suspensão passando uma mistura por um filtro.",
+    "explanation_ru": "Отделение взвешенных частиц с помощью фильтра."
+  },
+  "fq7.fontes-transferencias-e-calor": {
+    "pt": "Calor",
+    "ru": "теплота",
+    "explanation_pt": "Energia transferida em virtude de uma diferença de temperatura.",
+    "explanation_ru": "Энергия, передаваемая из-за разности температур."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, []);
