@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.04.14",
+  "year": 7,
+  "subject": "historia",
+  "title": "Cultura medieval: do românico ao gótico",
+  "theory": [
+    {
+      "title": "Onde circulava o conhecimento?",
+      "blocks": [
+        "Mosteiros e escolas catedrais conservaram e ensinaram saberes. Universidades europeias reuniram mestres e estudantes. Em Portugal, o Estudo Geral foi instituído em 1290 no reinado de D. Dinis."
+      ]
+    },
+    {
+      "title": "Ler um edifício românico",
+      "blocks": [
+        "Arcos de volta perfeita, paredes espessas e aberturas relativamente pequenas são indícios frequentes. A Sé de Braga conserva elementos românicos, embora tenha sido alterada noutras épocas."
+      ]
+    },
+    {
+      "title": "Ler um edifício gótico",
+      "blocks": [
+        "Arcos quebrados e abóbadas de ogivas distribuem cargas de outro modo. Em conjunto com contrafortes, podem permitir espaços altos e vãos maiores. O Mosteiro de Alcobaça ilustra a presença do gótico em Portugal. Classifica um elemento pelo conjunto de indícios, pois há edifícios com fases diferentes."
+      ]
+    }
+  ],
+  "supportRu": "Романские постройки часто имеют круглые арки и толстые стены. В готике характерны стрельчатые арки и конструкции, позволяющие делать большие окна. Одно здание может соединять черты разных эпох.",
+  "terms": [
+    "historia.cultura-medieval-romanico-e-gotico"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.04.14.E11",
+      "prompt": "Que combinação aponta para o gótico?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Apenas uma parede espessa",
+            "Arcos de volta perfeita com aberturas pequenas",
+            "Arcos quebrados, abóbadas de ogivas e grandes vãos"
+          ],
+          "answers": [
+            "Arcos quebrados, abóbadas de ogivas e grandes vãos"
+          ],
+          "explanation": "A combinação de estruturas e vãos é mais informativa do que um elemento isolado."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.04.14.V12",
+      "prompt": "Porque é arriscado classificar todo um edifício por uma só janela?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Todos os edifícios conservam a forma original.",
+            "Pode ter sido alterado em épocas e estilos diferentes.",
+            "As janelas nunca têm valor histórico."
+          ],
+          "answers": [
+            "Pode ter sido alterado em épocas e estilos diferentes."
+          ],
+          "explanation": "A construção pode incluir intervenções posteriores."
+        }
+      ]
+    }
+  ]
+}
