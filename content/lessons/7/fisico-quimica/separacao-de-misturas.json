@@ -1,0 +1,87 @@
+{
+  "id": "FQ7.02.13",
+  "year": 7,
+  "subject": "fisico-quimica",
+  "title": "Separação de misturas: escolher a técnica",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Escolhe a técnica pela diferença entre propriedades. A filtração retém partículas sólidas não dissolvidas. A decantação pode separar fases por diferença de densidade, como água e óleo. A separação magnética depende da atração de um componente pelo íman."
+      ]
+    },
+    {
+      "title": "Aplica",
+      "blocks": [
+        "Para obter sal de água salgada, pode usar-se evaporação ou cristalização; para recolher água, usa-se destilação em laboratório, com vaporização e condensação do vapor. A cromatografia separa componentes que interagem de modo diferente com o suporte e o solvente. Numa estação de tratamento, várias técnicas são combinadas para lidar com diferentes impurezas."
+      ]
+    }
+  ],
+  "supportRu": "Метод зависит от свойств компонентов. Фильтр задержит песок, но растворённая соль пройдёт. При перегонке водяной пар охлаждают и собирают в виде жидкости.",
+  "terms": [
+    "fq7.separacao-de-misturas"
+  ],
+  "comparison": {
+    "caption": "Escolher pela propriedade",
+    "headers": [
+      "Mistura",
+      "Propriedade e técnica"
+    ],
+    "rows": [
+      [
+        "Areia e água",
+        "Tamanho das partículas: filtração"
+      ],
+      [
+        "Água e óleo",
+        "Fases imiscíveis de diferentes densidades: decantação"
+      ],
+      [
+        "Sal dissolvido em água",
+        "Volatilidade: destilação para recolher água"
+      ]
+    ]
+  },
+  "activities": [
+    {
+      "id": "FQ7.02.13.E10",
+      "prompt": "Como retiras areia em suspensão da água?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Separação magnética",
+            "Cromatografia",
+            "Filtração"
+          ],
+          "answers": [
+            "Filtração"
+          ],
+          "explanation": "O filtro deixa passar a água e retém as partículas de areia."
+        }
+      ]
+    },
+    {
+      "id": "FQ7.02.13.V11",
+      "prompt": "Como recolhes a água de uma solução de água e sal em laboratório?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Separação magnética",
+            "Destilação",
+            "Filtração simples"
+          ],
+          "answers": [
+            "Destilação"
+          ],
+          "explanation": "O vapor de água condensa e é recolhido separadamente."
+        }
+      ]
+    }
+  ]
+}
