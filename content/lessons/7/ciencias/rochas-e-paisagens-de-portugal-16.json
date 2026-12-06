@@ -1,0 +1,70 @@
+{
+  "id": "CN7.01.16",
+  "year": 7,
+  "subject": "ciencias",
+  "title": "Rochas e paisagens de Portugal: ler um mapa geológico",
+  "theory": [
+    {
+      "title": "Observa e compara",
+      "blocks": [
+        "Abre o mapa do LNEG e começa pela legenda. No continente, o Maciço Antigo reúne extensas áreas de rochas magmáticas e metamórficas. Nas Orlas Mesocenozóicas afloram muitas rochas sedimentares. As bacias do Tejo e do Sado incluem depósitos mais recentes. Nos arquipélagos dos Açores e da Madeira são frequentes materiais de origem vulcânica."
+      ]
+    },
+    {
+      "title": "Interpreta os dados",
+      "blocks": [
+        "Relaciona formas e processos, sem tomar a forma como prova isolada. Em calcários, a dissolução pela água pode formar grutas e algares. Em granitos, a meteorização ao longo de fraturas pode contribuir para blocos arredondados. Para testar a hipótese, cruza o mapa com observações do afloramento. Considera também o declive, a drenagem e a escala."
+      ]
+    }
+  ],
+  "supportRu": "Сначала прочитай легенду. Известняк может растворяться водой, образуя карст. Округлые гранитные глыбы часто связаны с выветриванием вдоль трещин. Сверь наблюдения с картой.",
+  "terms": [
+    "science.cn7-16-1"
+  ],
+  "activities": [
+    {
+      "id": "E01",
+      "prompt": "Experimenta",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Que processo é mais compatível com grutas em calcário?",
+          "options": [
+            "Solidificação de lava no interior",
+            "Acumulação de cinza vulcânica",
+            "Dissolução da rocha pela água"
+          ],
+          "answers": [
+            "Dissolução da rocha pela água"
+          ],
+          "explanation": "A água pode dissolver gradualmente o calcário."
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "prompt": "Verifica a tua interpretação",
+      "parts": [
+        {
+          "id": "p1",
+          "prompt": "Qual é a melhor forma de testar a hipótese de que um afloramento é granítico?",
+          "options": [
+            "Usar apenas a altitude",
+            "Cruzar a legenda da carta geológica com a textura observada no local",
+            "Usar apenas a cor da vegetação"
+          ],
+          "answers": [
+            "Cruzar a legenda da carta geológica com a textura observada no local"
+          ],
+          "explanation": "O cruzamento de evidências permite testar uma hipótese que a paisagem, por si só, não resolve."
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "LNEG — Breve história geológica de Portugal continental",
+      "url": "https://geoportal.lneg.pt/rop/fo/app/components/intro.html"
+    }
+  ]
+}
