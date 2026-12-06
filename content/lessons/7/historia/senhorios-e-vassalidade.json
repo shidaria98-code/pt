@@ -1,0 +1,72 @@
+{
+  "id": "HIS7.03.11",
+  "year": 7,
+  "subject": "historia",
+  "title": "Sociedade medieval: senhorios e vassalidade",
+  "theory": [
+    {
+      "title": "Poder e proteção",
+      "blocks": [
+        "Entre os séculos IX e XII, ameaças e fragmentação política reforçaram o papel de guerreiros locais. O clero controlava terras e desempenhava funções religiosas e culturais. A sociedade era muitas vezes descrita por três ordens: clero, nobreza e povo."
+      ]
+    },
+    {
+      "title": "O senhorio",
+      "blocks": [
+        "O senhorio podia incluir terras exploradas para o senhor e parcelas trabalhadas por famílias camponesas. Conforme o lugar e o estatuto, havia rendas em géneros, dinheiro ou trabalho. Famílias camponesas não tinham todas a mesma condição."
+      ]
+    },
+    {
+      "title": "Vassalidade",
+      "blocks": [
+        "Numa relação de vassalidade, um vassalo prometia auxílio e conselho a um senhor, que lhe devia proteção e podia conceder um feudo. O pagamento camponês pelo uso da terra é uma obrigação diferente."
+      ]
+    }
+  ],
+  "supportRu": "Сеньор владел землёй и получал доход с неё. Вассал обещал помощь, а сеньор — защиту. Крестьянская рента и вассальная присяга — разные отношения.",
+  "terms": [
+    "historia.senhorios-e-vassalidade"
+  ],
+  "activities": [
+    {
+      "id": "HIS7.03.11.E8",
+      "prompt": "Que situação representa vassalidade?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Uma família entrega parte da colheita como renda.",
+            "Um artesão vende uma peça numa feira.",
+            "Um cavaleiro promete auxílio militar e recebe proteção."
+          ],
+          "answers": [
+            "Um cavaleiro promete auxílio militar e recebe proteção."
+          ],
+          "explanation": "O auxílio e a proteção pertencem à relação entre senhor e vassalo."
+        }
+      ]
+    },
+    {
+      "id": "HIS7.03.11.V9",
+      "prompt": "Que dado demonstra uma obrigação camponesa?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Seleciona a interpretação sustentada.",
+          "prompt_ru": "Выбери ответ, который подтверждается историческими сведениями.",
+          "options": [
+            "Uma carta sobre o comércio marítimo",
+            "Um registo de dias de trabalho prestados nas terras do senhor",
+            "O desenho de uma igreja sem legenda"
+          ],
+          "answers": [
+            "Um registo de dias de trabalho prestados nas terras do senhor"
+          ],
+          "explanation": "O registo documenta uma prestação em trabalho."
+        }
+      ]
+    }
+  ]
+}
