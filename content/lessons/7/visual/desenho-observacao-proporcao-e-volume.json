@@ -1,0 +1,46 @@
+{
+  "id": "EV7.01.05",
+  "year": 7,
+  "subject": "visual",
+  "title": "Desenho de observação: proporção, luz e volume",
+  "theory": [
+    {
+      "title": "Observa",
+      "blocks": [
+        "Escolhe uma caneca com asa. Marca primeiro altura e largura totais e compara as proporções entre a asa e o corpo. Fixa a posição da caneca e observa a abertura: vista um pouco de cima, costuma parecer uma elipse."
+      ]
+    },
+    {
+      "title": "Experimenta no papel",
+      "blocks": [
+        "Usa uma fonte de luz lateral e distingue área iluminada, sombra no objeto e sombra projetada. Faz um primeiro esboço em três valores. Depois compara com o objeto e corrige uma proporção e uma transição de luz, assinalando o que alteraste."
+      ]
+    }
+  ],
+  "supportRu": "Сначала сравни общую высоту и ширину, затем части. Собственная тень находится на предмете, падающая — на поверхности рядом.",
+  "terms": [
+    "visual7.desenho-observacao-proporcao-e-volume"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Que estratégia ajuda a corrigir uma asa demasiado grande?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Mudar a direção da luz.",
+            "Comparar a altura da asa com a altura total da caneca.",
+            "Carregar mais no lápis sem medir."
+          ],
+          "answers": [
+            "Comparar a altura da asa com a altura total da caneca."
+          ],
+          "explanation": "Uma comparação proporcional ajuda a ajustar a dimensão."
+        }
+      ]
+    }
+  ]
+}
