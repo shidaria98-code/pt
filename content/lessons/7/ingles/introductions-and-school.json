@@ -1,0 +1,66 @@
+{
+  "id": "EN7.01.01",
+  "year": 7,
+  "subject": "ingles",
+  "title": "Introducing yourself at school",
+  "theory": [
+    {
+      "title": "Como usar",
+      "blocks": [
+        "Num primeiro encontro, diz o teu nome, de onde és e em que ano andas. Exemplo: «Hi, I’m Inês. I’m from Faro and I’m in Year 7.» Pergunta «What’s your name?» ou «Which class are you in?» Se não perceberes a resposta, podes pedir «Could you repeat that, please?»"
+      ]
+    },
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Lê o diálogo. Maya: «Hi, I’m Maya. Are you new here?» Tom: «Yes, I am. I’m in Class 7B.» Maya: «I’m in 7B too. Our next lesson is Science.» Em pares, muda o nome, a turma e a disciplina."
+      ]
+    }
+  ],
+  "supportRu": "Представься, назови класс и задай встречный вопрос. Could you repeat that, please? — Вежливая просьба повторить.",
+  "terms": [
+    "ingles7.introductions-and-school"
+  ],
+  "activities": [
+    {
+      "id": "E1",
+      "prompt": "What class is Tom in?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Class 7A.",
+            "Class 8B.",
+            "Class 7B."
+          ],
+          "answers": [
+            "Class 7B."
+          ],
+          "explanation": "Tom says «I’m in Class 7B»."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Which reply politely asks Maya to say it again?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Choose one answer.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "I’m thirteen.",
+            "Could you repeat that, please?",
+            "See you next week."
+          ],
+          "answers": [
+            "Could you repeat that, please?"
+          ],
+          "explanation": "The speaker asks Maya to repeat what she said."
+        }
+      ]
+    }
+  ]
+}
