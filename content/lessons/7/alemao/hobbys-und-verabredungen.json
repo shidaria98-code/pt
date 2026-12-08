@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.04",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Hobbys und Verabredungen",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Ich lese gern Comics, aber ich spiele nicht gern Fußball.» Para convidar, pergunta «Gehen wir am Samstag ins Kino?» Para aceitar: «Ja, gern!» Para propor outro dia: «Am Samstag kann ich nicht. Wie wäre es am Sonntag?»."
+      ]
+    }
+  ],
+  "supportRu": "Ich lese gern — я люблю читать. Ja, gern! — Да, с удовольствием! Чтобы перенести встречу, предложи другой день.",
+  "terms": [
+    "alemao7.hobbys-und-verabredungen"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Welche Antwort schlägt einen anderen Tag vor?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Ja, gern!",
+            "Ich lese gern Comics.",
+            "Am Samstag kann ich nicht. Wie wäre es am Sonntag?"
+          ],
+          "answers": [
+            "Am Samstag kann ich nicht. Wie wäre es am Sonntag?"
+          ],
+          "explanation": "A resposta recusa sábado e propõe domingo."
+        }
+      ]
+    }
+  ]
+}
