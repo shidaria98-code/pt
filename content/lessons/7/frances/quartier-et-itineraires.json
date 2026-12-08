@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.05",
+  "year": 7,
+  "subject": "frances",
+  "title": "Le quartier : demander et indiquer le chemin",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Excusez-moi, où est la bibliothèque ?» «Allez tout droit, puis tournez à gauche. La bibliothèque est en face du parc.» Il y a apresenta o que existe; est indica onde fica um lugar conhecido. Desenha um percurso esquemático e dá duas indicações."
+      ]
+    }
+  ],
+  "supportRu": "Tout droit — прямо, à gauche — налево, à droite — направо. Il y a сообщает о наличии, est указывает местоположение.",
+  "terms": [
+    "frances7.quartier-et-itineraires"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Où est la bibliothèque ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Dans le parc.",
+            "En face du parc.",
+            "À droite du parc."
+          ],
+          "answers": [
+            "En face du parc."
+          ],
+          "explanation": "A última frase dá a posição da biblioteca."
+        }
+      ]
+    }
+  ]
+}
