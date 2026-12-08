@@ -1,0 +1,78 @@
+{
+  "id": "ET7.REV",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Projeto final: um organizador de cartões",
+  "theory": [
+    {
+      "title": "Do esboço ao teste",
+      "blocks": [
+        "Define o público e os requisitos. Desenha duas soluções cotadas e escolhe uma com base no material disponível. Constrói em cartão, testa com 20 cartões, muda uma característica e repete o teste. Mostra os dois registos e indica como substituir uma peça desgastada."
+      ]
+    }
+  ],
+  "supportRu": "Сделай два эскиза, собери вариант из картона и проверь его с 20 карточками. Измени одну деталь и повтори проверку.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Que dados comprovam que o objeto cabe na prateleira?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A cor de ambos",
+            "O número de esboços",
+            "Medidas do objeto e da prateleira"
+          ],
+          "answers": [
+            "Medidas do objeto e da prateleira"
+          ],
+          "explanation": "Confere as dimensões nas mesmas unidades."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Depois de uma alteração, como verificas se melhorou?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Ignora o resultado anterior.",
+            "Repete o mesmo teste e compara os resultados.",
+            "Muda todos os critérios do teste."
+          ],
+          "answers": [
+            "Repete o mesmo teste e compara os resultados."
+          ],
+          "explanation": "Um teste comparável permite avaliar a alteração."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Que característica facilita a reparação?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Peças que se podem substituir separadamente.",
+            "Peças que não se conseguem separar.",
+            "A ausência de medidas."
+          ],
+          "answers": [
+            "Peças que se podem substituir separadamente."
+          ],
+          "explanation": "Uma peça substituível permite conservar as restantes."
+        }
+      ]
+    }
+  ]
+}
