@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.02",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "La clase y el horario",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«El martes tengo Matemáticas a las nueve y Lengua a las diez. El jueves no tengo clase por la tarde». Usa a la una e a las dos. Se não entendeste uma instrução, pergunta «¿Puede repetir, por favor?»."
+      ]
+    }
+  ],
+  "supportRu": "A la una — в час, a las dos — в два. Сначала найди день, затем предмет и время.",
+  "terms": [
+    "espanhol7.clase-y-horario"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "¿A qué hora tiene Lengua el martes?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Por la tarde.",
+            "A las diez.",
+            "A las nueve."
+          ],
+          "answers": [
+            "A las diez."
+          ],
+          "explanation": "A hora vem logo após «Lengua»."
+        }
+      ]
+    }
+  ]
+}
