@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.05",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "El barrio y las indicaciones",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Perdona, ¿dónde está la biblioteca?» «Sigue recto y gira a la derecha. Está enfrente del parque». Usa hay para dizer que algo existe («Hay una biblioteca») e está para localizar um lugar identificado («La biblioteca está enfrente del parque»)."
+      ]
+    }
+  ],
+  "supportRu": "Hay сообщает, что где-то что-то есть. Está указывает, где находится конкретный объект.",
+  "terms": [
+    "espanhol7.barrio-y-direcciones"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "¿Dónde está la biblioteca?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "A la izquierda del parque.",
+            "Enfrente del parque.",
+            "Dentro del parque."
+          ],
+          "answers": [
+            "Enfrente del parque."
+          ],
+          "explanation": "A última frase indica a posição exata."
+        }
+      ]
+    }
+  ]
+}
