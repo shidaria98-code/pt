@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.05",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Ciclo de vida, reparação e consumo",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Segue o percurso de uma mochila: obtenção dos materiais, fabrico, transporte, uso, reparação e destino final. Se o fecho se estragar e o tecido estiver em bom estado, avalia se é possível reparar ou trocar apenas o fecho."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Compara duas soluções pela duração, custo e possibilidade de reparação. Para o organizador da biblioteca, decide que peças podem ser substituídas e como separar os materiais quando o objeto deixar de ser útil."
+      ]
+    }
+  ],
+  "supportRu": "Оценивай весь срок службы. Если повреждена одна деталь, проверь, можно ли заменить её и сохранить изделие.",
+  "terms": [
+    "tecnologica7.ciclo-de-vida-e-reparacao"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Que decisão tende a prolongar a vida útil de uma mochila com tecido intacto?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Comprar outra sempre que o fecho prender.",
+            "Reparar ou substituir o fecho, se for viável.",
+            "Deitar a mochila fora imediatamente."
+          ],
+          "answers": [
+            "Reparar ou substituir o fecho, se for viável."
+          ],
+          "explanation": "A reparação resolve a falha e preserva as partes em bom estado."
+        }
+      ]
+    }
+  ]
+}
