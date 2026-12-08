@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.02",
+  "year": 7,
+  "subject": "frances",
+  "title": "L’école : emploi du temps et consignes",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Le mardi, j’ai maths à neuf heures et français à dix heures et demie.» Une heure et demie = 1 h 30. Para pedir que repitam uma indicação, podes dizer «Vous pouvez répéter, s’il vous plaît ?». Em pares, um lê o horário e o outro anota disciplinas e horas."
+      ]
+    }
+  ],
+  "supportRu": "Et demie означает половину следующего часа: dix heures et demie — 10:30. Vous pouvez répéter ? — Можете повторить?",
+  "terms": [
+    "frances7.emploi-du-temps-et-consignes"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "À quelle heure est le cours de français ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "À dix heures.",
+            "À dix heures et demie.",
+            "À neuf heures."
+          ],
+          "answers": [
+            "À dix heures et demie."
+          ],
+          "explanation": "O horário indica francês às dez e meia."
+        }
+      ]
+    }
+  ]
+}
