@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.01",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Direitos humanos e acesso à escola",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "A turma prepara uma exposição num piso acessível apenas por escadas. Antes de escolher uma solução, verifica que barreiras existem e ouve quem poderá ficar de fora. Compara três opções: mudar de espaço, criar um percurso acessível ou rever o formato. Justifica qual permite participar na mesma atividade."
+      ]
+    }
+  ],
+  "supportRu": "Сначала выясни, что мешает участию. Сравни решения по тому, смогут ли все посетить одну и ту же выставку.",
+  "terms": [
+    "cidadania7.direitos-e-acessibilidade"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Qual mudança remove diretamente a barreira descrita?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Avisar que há escadas e manter o espaço.",
+            "Publicar só o título da exposição.",
+            "Realizar a exposição num espaço acessível a todos."
+          ],
+          "answers": [
+            "Realizar a exposição num espaço acessível a todos."
+          ],
+          "explanation": "Mudar o local remove a barreira física para a participação."
+        }
+      ]
+    }
+  ]
+}
