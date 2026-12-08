@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.06",
+  "year": 7,
+  "subject": "tic",
+  "title": "Dados, gráficos e apresentação digital",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Usa dados fictícios de empréstimos na biblioteca: segunda 8, terça 12, quarta 9. Coloca dia e número em colunas separadas e cria um gráfico de barras. Usa um título claro e identifica a unidade. Numa apresentação, acrescenta a conclusão e indica que os dados são de treino."
+      ]
+    }
+  ],
+  "supportRu": "Раздели дни и числа по столбцам. Подпиши диаграмму и укажи, что данные учебные.",
+  "terms": [
+    "tic7.dados-grafico-e-apresentacao"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que conclusão é sustentada por estes dados?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Terça teve mais empréstimos entre os três dias.",
+            "Terça é sempre o dia com mais empréstimos.",
+            "Na quinta não houve empréstimos."
+          ],
+          "answers": [
+            "Terça teve mais empréstimos entre os três dias."
+          ],
+          "explanation": "Os dados só permitem comparar os três dias representados."
+        }
+      ]
+    }
+  ]
+}
