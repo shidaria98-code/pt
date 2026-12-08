@@ -1,0 +1,78 @@
+{
+  "id": "TIC7.REV",
+  "year": 7,
+  "subject": "tic",
+  "title": "Projeto final: guia digital da biblioteca",
+  "theory": [
+    {
+      "title": "Pesquisa, cria e revê",
+      "blocks": [
+        "Cria um guia de uma página para uma biblioteca real ou fictícia. Indica para quem escreves, regista duas fontes e apresenta um horário. Usa dados fictícios caso faças um gráfico de treino. Pede a um colega que encontre o horário e dê uma sugestão; revê o guia e confirma as permissões de acesso."
+      ]
+    }
+  ],
+  "supportRu": "Сделай одностраничный путеводитель по библиотеке. Проверь источники, попроси одноклассника найти расписание и исправь то, что было трудно найти.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "O que permite verificar o horário indicado?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A cor do fundo.",
+            "O número de páginas.",
+            "Uma fonte identificada e datada."
+          ],
+          "answers": [
+            "Uma fonte identificada e datada."
+          ],
+          "explanation": "A fonte e a data permitem confirmar a informação."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Como limitas a edição aos autores?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Retiras o título.",
+            "Partilhas a edição apenas com os autores.",
+            "Ativas edição para qualquer pessoa."
+          ],
+          "answers": [
+            "Partilhas a edição apenas com os autores."
+          ],
+          "explanation": "As permissões devem corresponder ao papel de cada pessoa."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "O leitor não encontrou o horário. Que melhoria testas?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Dar-lhe um subtítulo claro e pedir nova leitura.",
+            "Remover o horário.",
+            "Mudar o ficheiro de nome sem alterar o conteúdo."
+          ],
+          "answers": [
+            "Dar-lhe um subtítulo claro e pedir nova leitura."
+          ],
+          "explanation": "Um subtítulo ajuda a localizar a informação."
+        }
+      ]
+    }
+  ]
+}
