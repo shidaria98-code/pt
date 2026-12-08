@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.06",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Energia e escolhas tecnológicas",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Dois candeeiros fornecem luz semelhante. O primeiro consome 6 W e o segundo 10 W. Para o mesmo tempo de utilização, o de 6 W usa menos energia. Se os tempos forem diferentes, compara potência multiplicada pelo tempo, em Wh quando usas watts e horas."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Uma escolha tecnológica considera utilidade, custo, duração, reparação e energia. Faz uma ficha comparativa antes de escolher. Assinala os dados em falta, como a duração prevista ou o custo de peças de substituição."
+      ]
+    }
+  ],
+  "supportRu": "Мощность измеряется в ваттах. Чтобы сравнить расход энергии, умножь мощность на время работы.",
+  "terms": [
+    "tecnologica7.energia-e-escolhas-tecnologicas"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Qual usa menos energia: 6 W durante 5 h ou 10 W durante 2 h?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "O de 10 W durante 2 h.",
+            "O de 6 W durante 5 h.",
+            "Os dois usam o mesmo."
+          ],
+          "answers": [
+            "O de 10 W durante 2 h."
+          ],
+          "explanation": "Os consumos são 30 Wh e 20 Wh, respetivamente."
+        }
+      ]
+    }
+  ]
+}
