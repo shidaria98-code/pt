@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.04",
+  "year": 7,
+  "subject": "tic",
+  "title": "Escrever e rever um documento em equipa",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Num documento de treino, divide o texto em secções e atribui uma secção a cada colega. Usa comentários para sugerir alterações sem apagar texto. Quando existirem duas versões de um parágrafo, compara-as, escolhe a mais clara e resolve o comentário após revisão."
+      ]
+    }
+  ],
+  "supportRu": "Распредели разделы. Предлагай изменения в комментариях и обращайся к истории версий, если нужно восстановить текст.",
+  "terms": [
+    "tic7.documentos-colaborativos"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Queres sugerir uma mudança mantendo a frase original por agora. O que fazes?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Apagas a frase sem avisar.",
+            "Crias cinco cópias sem nome.",
+            "Deixas um comentário junto da frase."
+          ],
+          "answers": [
+            "Deixas um comentário junto da frase."
+          ],
+          "explanation": "Um comentário permite discutir a alteração antes de a aplicar."
+        }
+      ]
+    }
+  ]
+}
