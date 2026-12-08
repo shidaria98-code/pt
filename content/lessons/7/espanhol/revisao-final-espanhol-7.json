@@ -1,0 +1,78 @@
+{
+  "id": "ES7.REV",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "Repaso final: un día en el barrio",
+  "theory": [
+    {
+      "title": "Prepara um pequeno diálogo",
+      "blocks": [
+        "Apresenta-te, indica uma atividade da tua semana e convida alguém para ir à biblioteca. Indica o dia, a hora e o local. Pede a um colega que confirme o que entendeu."
+      ]
+    }
+  ],
+  "supportRu": "Представься и пригласи собеседника в библиотеку. Укажи день, время и место встречи.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "¿Qué frase dice la edad?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Soy trece años.",
+            "Me llamo trece.",
+            "Tengo trece años."
+          ],
+          "answers": [
+            "Tengo trece años."
+          ],
+          "explanation": "A idade exprime-se com tener."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "«Quedamos el viernes a las cuatro». ¿Cuándo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "El viernes a la una.",
+            "El viernes a las cuatro.",
+            "El jueves a las cuatro."
+          ],
+          "answers": [
+            "El viernes a las cuatro."
+          ],
+          "explanation": "O dia é viernes e a hora é cuatro."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "¿Qué frase pide indicaciones?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "¿Cómo llego a la biblioteca?",
+            "Me gustan los libros.",
+            "Voy a desayunar."
+          ],
+          "answers": [
+            "¿Cómo llego a la biblioteca?"
+          ],
+          "explanation": "A pergunta pede o caminho até à biblioteca."
+        }
+      ]
+    }
+  ]
+}
