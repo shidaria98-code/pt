@@ -1,0 +1,78 @@
+{
+  "id": "FR7.REV",
+  "year": 7,
+  "subject": "frances",
+  "title": "Bilan : un rendez-vous à la médiathèque",
+  "theory": [
+    {
+      "title": "Prepara um diálogo",
+      "blocks": [
+        "Com um colega, apresenta-te, convida-o para ir à mediateca e combina o dia, a hora e o local. Troquem os papéis e alterem um pormenor. No fim, cada pessoa diz o que ficou combinado."
+      ]
+    }
+  ],
+  "supportRu": "Представься и пригласи собеседника в медиатеку. Договоритесь о дне, времени и месте, затем поменяйтесь ролями.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Quelle phrase donne l’âge ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Je suis treize ans.",
+            "J’habite treize ans.",
+            "J’ai treize ans."
+          ],
+          "answers": [
+            "J’ai treize ans."
+          ],
+          "explanation": "Usa-se avoir para indicar a idade."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "«On se retrouve jeudi à quatre heures.» Quand est le rendez-vous ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Jeudi à deux heures.",
+            "Jeudi à quatre heures.",
+            "Vendredi à quatre heures."
+          ],
+          "answers": [
+            "Jeudi à quatre heures."
+          ],
+          "explanation": "Jeudi é quinta-feira e quatre heures indica quatro horas."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Quelle phrase demande le chemin ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Où est la médiathèque, s’il vous plaît ?",
+            "J’aime le dessin.",
+            "Je m’appelle Lina."
+          ],
+          "answers": [
+            "Où est la médiathèque, s’il vous plaît ?"
+          ],
+          "explanation": "A pergunta pede a localização da mediateca."
+        }
+      ]
+    }
+  ]
+}
