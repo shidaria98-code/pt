@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.07",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Media: verificar antes de partilhar",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Uma imagem circula com a legenda «A escola fechou hoje». A fotografia pode ser antiga ou mostrar outro local. Antes de a partilhar, procura data e origem e compara a informação com uma comunicação atual da escola. Explica que parte foi confirmada e qual continua incerta."
+      ]
+    }
+  ],
+  "supportRu": "Проверь, кто опубликовал сообщение, когда и о каком месте идёт речь. Фотография сама по себе не подтверждает подпись.",
+  "terms": [
+    "cidadania7.media-fonte-e-contexto"
+  ],
+  "activities": [
+    {
+      "id": "V7",
+      "prompt": "Qual evidência é mais útil para confirmar o encerramento de hoje?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Uma foto sem origem.",
+            "O número de partilhas da legenda.",
+            "Uma comunicação atual da escola com a data e o local."
+          ],
+          "answers": [
+            "Uma comunicação atual da escola com a data e o local."
+          ],
+          "explanation": "A escola pode informar diretamente sobre a data e o estabelecimento."
+        }
+      ]
+    }
+  ]
+}
