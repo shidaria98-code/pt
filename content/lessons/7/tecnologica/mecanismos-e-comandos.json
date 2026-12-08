@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.04",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Mecanismos e comandos: da alavanca ao sistema",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Uma alavanca tem um apoio, um ponto onde aplicas força e um ponto onde atua a carga. Apoia uma régua leve sobre uma borracha e usa uma segunda borracha como carga. Aproximar o apoio da carga pode reduzir a força necessária no outro lado, mas aumenta o percurso da mão."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Compara um comando manual, como um interruptor acionado pela pessoa, com um comando automático, como um sensor que liga uma luz quando deteta movimento. Desenha um esquema com entrada, transformação e saída. Usa exemplos simples, sem desmontar aparelhos."
+      ]
+    }
+  ],
+  "supportRu": "У рычага есть точка опоры, место приложения силы и груз. В схеме управления отметь вход, обработку и результат.",
+  "terms": [
+    "tecnologica7.mecanismos-e-comandos"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Num sistema de luz com sensor de movimento, qual é a entrada?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "A luz emitida.",
+            "A cor da caixa.",
+            "A deteção de movimento."
+          ],
+          "answers": [
+            "A deteção de movimento."
+          ],
+          "explanation": "O sensor recebe a informação que desencadeia a ação."
+        }
+      ]
+    }
+  ]
+}
