@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.05",
+  "year": 7,
+  "subject": "alemao",
+  "title": "In der Stadt: nach dem Weg fragen",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Entschuldigung, wo ist die Bibliothek?» «Gehen Sie geradeaus und dann nach links. Die Bibliothek ist neben dem Park.» Para indicar a existência: «Hier gibt es eine Bibliothek.» Para localizar um lugar conhecido, usa «Die Bibliothek ist …»."
+      ]
+    }
+  ],
+  "supportRu": "Geradeaus — прямо, nach links — налево, neben dem Park — рядом с парком.",
+  "terms": [
+    "alemao7.stadt-und-weg"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Wo ist die Bibliothek?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Neben der Schule.",
+            "Neben dem Park.",
+            "Im Park."
+          ],
+          "answers": [
+            "Neben dem Park."
+          ],
+          "explanation": "A última frase indica a posição da biblioteca."
+        }
+      ]
+    }
+  ]
+}
