@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.01",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Da necessidade aos requisitos",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "A turma precisa de um organizador de cartões A6 para a biblioteca. Antes de desenhar, pergunta quem o usa, onde fica e quantos cartões deve guardar. Um requisito pode ser «guardar 20 cartões». Um limite é «caber numa prateleira com 18 cm de profundidade». O cartão disponível é um recurso."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Escreve dois requisitos verificáveis. Faz dois esboços e compara as opções numa tabela. Decide antes do teste como vais verificar se a solução cumpre cada requisito."
+      ]
+    }
+  ],
+  "supportRu": "Требование описывает, что изделие должно делать. Ограничение задаёт рамки, а ресурс — то, чем можно воспользоваться.",
+  "terms": [
+    "tecnologica7.necessidade-e-requisitos"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Qual requisito se pode verificar diretamente?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Ser incrível.",
+            "Ser o melhor de sempre.",
+            "Guardar 20 cartões sem os dobrar."
+          ],
+          "answers": [
+            "Guardar 20 cartões sem os dobrar."
+          ],
+          "explanation": "É possível contar os cartões e verificar se permanecem intactos."
+        }
+      ]
+    }
+  ]
+}
