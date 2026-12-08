@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.03",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "Familia y rutinas",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Vivo con mi abuela. Ella desayuna a las siete y yo desayuno a las ocho. Los sábados vamos al mercado». Compara desayuno, desayuna e desayunamos. Usa mi ou mis conforme o número daquilo que é possuído: mi abuela, mis abuelos."
+      ]
+    }
+  ],
+  "supportRu": "Yo desayuno — я завтракаю, ella desayuna — она завтракает. Mi и mis согласуются с существительным.",
+  "terms": [
+    "espanhol7.familia-y-rutinas"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "¿Qué hacen los sábados?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Van al mercado.",
+            "Desayunan a las siete las dos.",
+            "Van a clase por la tarde."
+          ],
+          "answers": [
+            "Van al mercado."
+          ],
+          "explanation": "«Los sábados» indica o hábito de ir ao mercado."
+        }
+      ]
+    }
+  ]
+}
