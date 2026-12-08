@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.08",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Risco e segurança rodoviária: ler o percurso escolar",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Trabalha com um mapa fictício do bairro. Marca travessias assinaladas, locais com visibilidade limitada e pontos de maior circulação. Compara dois percursos considerando tanto a distância como as condições de travessia. Se propuseres uma melhoria, identifica que observação sustenta a proposta."
+      ]
+    }
+  ],
+  "supportRu": "На учебной карте сравни не только длину маршрута, но и условия перехода. Для каждого предложения укажи наблюдение, на котором оно основано.",
+  "terms": [
+    "cidadania7.mapa-de-risco-no-percurso-escolar"
+  ],
+  "activities": [
+    {
+      "id": "V8",
+      "prompt": "Que dado ajuda a comparar dois locais de travessia?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Só o nome das ruas.",
+            "Visibilidade e condições de travessia em cada local.",
+            "A cor dos edifícios."
+          ],
+          "answers": [
+            "Visibilidade e condições de travessia em cada local."
+          ],
+          "explanation": "Essas observações são relevantes para avaliar as condições locais."
+        }
+      ]
+    }
+  ]
+}
