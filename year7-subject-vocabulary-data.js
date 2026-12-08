@@ -2431,3 +2431,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "FR7.01.01",
+    "year": "7",
+    "subject": "frances",
+    "slug": "saluer-et-se-presenter",
+    "title": "Saluer et se présenter",
+    "topic": "Premiers contacts",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Saluer et se présenter"
+    }
+  },
+  {
+    "id": "FR7.01.02",
+    "year": "7",
+    "subject": "frances",
+    "slug": "emploi-du-temps-et-consignes",
+    "title": "L’école : emploi du temps et consignes",
+    "topic": "Premiers contacts",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "L’école : emploi du temps et consignes"
+    }
+  },
+  {
+    "id": "FR7.01.03",
+    "year": "7",
+    "subject": "frances",
+    "slug": "famille-et-routines",
+    "title": "Famille, habitudes et journée",
+    "topic": "Vie quotidienne",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Famille, habitudes et journée"
+    }
+  },
+  {
+    "id": "FR7.01.04",
+    "year": "7",
+    "subject": "frances",
+    "slug": "gouts-et-invitations",
+    "title": "Goûts, loisirs et invitations",
+    "topic": "Vie quotidienne",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Goûts, loisirs et invitations"
+    }
+  },
+  {
+    "id": "FR7.01.05",
+    "year": "7",
+    "subject": "frances",
+    "slug": "quartier-et-itineraires",
+    "title": "Le quartier : demander et indiquer le chemin",
+    "topic": "S’orienter et communiquer",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Le quartier : demander et indiquer le chemin"
+    }
+  },
+  {
+    "id": "FR7.01.06",
+    "year": "7",
+    "subject": "frances",
+    "slug": "annonces-et-mediation",
+    "title": "Annonces et messages courts",
+    "topic": "S’orienter et communiquer",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Annonces et messages courts"
+    }
+  },
+  {
+    "id": "FR7.REV",
+    "year": "7",
+    "subject": "frances",
+    "slug": "revisao-final-frances-7",
+    "title": "Bilan : un rendez-vous à la médiathèque",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_frances.pdf",
+      "target": "Bilan : un rendez-vous à la médiathèque"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "frances7.saluer-et-se-presenter": {
+    "pt": "je m’appelle",
+    "ru": "меня зовут",
+    "explanation_pt": "Expressão usada para dizer o nome.",
+    "explanation_ru": "Фраза для представления по имени."
+  },
+  "frances7.emploi-du-temps-et-consignes": {
+    "pt": "emploi du temps",
+    "ru": "расписание",
+    "explanation_pt": "Organização das aulas por dia e hora.",
+    "explanation_ru": "Список занятий по дням и времени."
+  },
+  "frances7.famille-et-routines": {
+    "pt": "se lever",
+    "ru": "вставать",
+    "explanation_pt": "Sair da cama ou pôr-se de pé.",
+    "explanation_ru": "Подниматься с кровати или вставать на ноги."
+  },
+  "frances7.gouts-et-invitations": {
+    "pt": "ça te dit ?",
+    "ru": "как тебе такая идея?",
+    "explanation_pt": "Pergunta informal para convidar ou propor uma atividade.",
+    "explanation_ru": "Неформальный вопрос, которым предлагают что-то сделать."
+  },
+  "frances7.quartier-et-itineraires": {
+    "pt": "en face de",
+    "ru": "напротив",
+    "explanation_pt": "Do outro lado, em frente a um local.",
+    "explanation_ru": "С другой стороны, прямо напротив места."
+  },
+  "frances7.annonces-et-mediation": {
+    "pt": "fermé",
+    "ru": "закрытый",
+    "explanation_pt": "Que não está aberto ao público.",
+    "explanation_ru": "Место закрыто для посещения."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "FR7.01.01": {
+    "title": "Saluer et se présenter",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/saluer-et-se-presenter",
+    "terms": [
+      "frances7.saluer-et-se-presenter"
+    ]
+  },
+  "FR7.01.02": {
+    "title": "L’école : emploi du temps et consignes",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/emploi-du-temps-et-consignes",
+    "terms": [
+      "frances7.emploi-du-temps-et-consignes"
+    ]
+  },
+  "FR7.01.03": {
+    "title": "Famille, habitudes et journée",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/famille-et-routines",
+    "terms": [
+      "frances7.famille-et-routines"
+    ]
+  },
+  "FR7.01.04": {
+    "title": "Goûts, loisirs et invitations",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/gouts-et-invitations",
+    "terms": [
+      "frances7.gouts-et-invitations"
+    ]
+  },
+  "FR7.01.05": {
+    "title": "Le quartier : demander et indiquer le chemin",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/quartier-et-itineraires",
+    "terms": [
+      "frances7.quartier-et-itineraires"
+    ]
+  },
+  "FR7.01.06": {
+    "title": "Annonces et messages courts",
+    "year": "7",
+    "subject": "frances",
+    "url": "#aula/7/frances/annonces-et-mediation",
+    "terms": [
+      "frances7.annonces-et-mediation"
+    ]
+  }
+});
