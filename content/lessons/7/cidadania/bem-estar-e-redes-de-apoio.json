@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.06",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Saúde e bem-estar: redes de apoio",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Numa situação fictícia, uma aluna sente-se sobrecarregada com as tarefas e deixa de participar no grupo. Em vez de fazer suposições, um colega pode escutar, perguntar de que apoio precisa e ajudá-la a identificar um adulto de confiança na escola. A turma pode rever a distribuição das tarefas sem divulgar informações pessoais."
+      ]
+    }
+  ],
+  "supportRu": "Выслушай человека и уточни, какая помощь нужна. Перераспределить задания можно без обсуждения личных подробностей.",
+  "terms": [
+    "cidadania7.bem-estar-e-redes-de-apoio"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Qual resposta oferece apoio e respeita a privacidade?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Ouvir em privado e perguntar se quer ajuda de um adulto de confiança.",
+            "Publicar a situação no grupo da turma.",
+            "Tirar conclusões sem falar com a aluna."
+          ],
+          "answers": [
+            "Ouvir em privado e perguntar se quer ajuda de um adulto de confiança."
+          ],
+          "explanation": "Ouvir e oferecer apoio preserva a autonomia e a privacidade."
+        }
+      ]
+    }
+  ]
+}
