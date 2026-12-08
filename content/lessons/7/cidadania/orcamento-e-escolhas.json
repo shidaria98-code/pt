@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.05",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Literacia financeira: orçamento de um projeto",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Numa simulação, a turma dispõe de 30 euros para uma feira de livros. As placas custam 8 euros, a impressão 12 euros e a decoração 7 euros. Soma os custos antes de decidir. Compara uma solução que reutiliza materiais com outra que compra tudo novo."
+      ]
+    }
+  ],
+  "supportRu": "Сложи запланированные расходы и вычти сумму из доступных средств. В этом примере после покупок останется 3 евро.",
+  "terms": [
+    "cidadania7.orcamento-e-escolhas"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Se a turma precisar de mais 5 euros para impressão, quanto ultrapassa o orçamento inicial?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "8 euros.",
+            "2 euros.",
+            "5 euros."
+          ],
+          "answers": [
+            "2 euros."
+          ],
+          "explanation": "O total passa de 27 para 32 euros, dois acima do limite."
+        }
+      ]
+    }
+  ]
+}
