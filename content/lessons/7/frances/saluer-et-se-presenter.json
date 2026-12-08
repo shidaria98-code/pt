@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.01",
+  "year": 7,
+  "subject": "frances",
+  "title": "Saluer et se présenter",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Bonjour, je m’appelle Lina. J’ai douze ans et j’habite à Porto.» Usa je m’appelle para o nome, j’ai para a idade e j’habite à para a cidade. Entre colegas, diz «Salut ! Comment tu t’appelles ?»; num primeiro contacto formal, podes dizer «Bonjour»."
+      ]
+    }
+  ],
+  "supportRu": "Je m’appelle — меня зовут, j’ai douze ans — мне двенадцать лет, j’habite à Porto — я живу в Порту.",
+  "terms": [
+    "frances7.saluer-et-se-presenter"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Comment s’appelle la personne qui parle ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Porto.",
+            "Douze.",
+            "Lina."
+          ],
+          "answers": [
+            "Lina."
+          ],
+          "explanation": "«Je m’appelle» introduz o nome."
+        }
+      ]
+    }
+  ]
+}
