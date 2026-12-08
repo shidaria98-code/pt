@@ -1,0 +1,78 @@
+{
+  "id": "DE7.REV",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Wiederholung: ein Treffen in der Bibliothek",
+  "theory": [
+    {
+      "title": "Prepara um diálogo",
+      "blocks": [
+        "Apresenta-te a um colega, convida-o para ir à biblioteca e combina um dia e uma hora. O colega deve pedir que repitas um pormenor. Troquem os papéis e no fim confirmem o que ficou combinado."
+      ]
+    }
+  ],
+  "supportRu": "Представься, пригласи собеседника в библиотеку и договорись о времени. Попроси повторить одну деталь, затем поменяйтесь ролями.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Welche Antwort gibt das Alter an?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Ich heiße dreizehn.",
+            "Ich wohne in Porto.",
+            "Ich bin dreizehn Jahre alt."
+          ],
+          "answers": [
+            "Ich bin dreizehn Jahre alt."
+          ],
+          "explanation": "A idade é expressa aqui com sein."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "«Wir treffen uns am Freitag um vier Uhr.» Wann?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Am Freitag um zehn Uhr.",
+            "Am Freitag um vier Uhr.",
+            "Am Donnerstag um vier Uhr."
+          ],
+          "answers": [
+            "Am Freitag um vier Uhr."
+          ],
+          "explanation": "Freitag indica sexta-feira e vier Uhr indica quatro horas."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Welche Frage bittet um eine Wegbeschreibung?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Wie komme ich zur Bibliothek?",
+            "Wie heißt du?",
+            "Was liest du gern?"
+          ],
+          "answers": [
+            "Wie komme ich zur Bibliothek?"
+          ],
+          "explanation": "A pergunta pede o caminho para a biblioteca."
+        }
+      ]
+    }
+  ]
+}
