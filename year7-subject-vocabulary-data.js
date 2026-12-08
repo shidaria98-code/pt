@@ -1653,3 +1653,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "ET7.01.01",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "necessidade-e-requisitos",
+    "title": "Da necessidade aos requisitos",
+    "topic": "Processos tecnológicos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=14",
+      "target": "Da necessidade aos requisitos"
+    }
+  },
+  {
+    "id": "ET7.01.02",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "desenho-cotado-e-prototipo",
+    "title": "Desenho cotado, protótipo e teste",
+    "topic": "Processos tecnológicos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=14",
+      "target": "Desenho cotado, protótipo e teste"
+    }
+  },
+  {
+    "id": "ET7.01.03",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "materiais-propriedades-e-unioes",
+    "title": "Materiais, propriedades e uniões",
+    "topic": "Recursos e utilizações tecnológicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=15",
+      "target": "Materiais, propriedades e uniões"
+    }
+  },
+  {
+    "id": "ET7.01.04",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "mecanismos-e-comandos",
+    "title": "Mecanismos e comandos: da alavanca ao sistema",
+    "topic": "Recursos e utilizações tecnológicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=16",
+      "target": "Mecanismos e comandos: da alavanca ao sistema"
+    }
+  },
+  {
+    "id": "ET7.01.05",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "ciclo-de-vida-e-reparacao",
+    "title": "Ciclo de vida, reparação e consumo",
+    "topic": "Tecnologia e sociedade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=16",
+      "target": "Ciclo de vida, reparação e consumo"
+    }
+  },
+  {
+    "id": "ET7.01.06",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "energia-e-escolhas-tecnologicas",
+    "title": "Energia e escolhas tecnológicas",
+    "topic": "Tecnologia e sociedade",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=16",
+      "target": "Energia e escolhas tecnológicas"
+    }
+  },
+  {
+    "id": "ET7.REV",
+    "year": "7",
+    "subject": "tecnologica",
+    "slug": "projeto-final-educacao-tecnologica-7",
+    "title": "Projeto final: um organizador de cartões",
+    "topic": "Projeto final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_8_9_educacao_tecnologica.pdf#page=14",
+      "target": "Projeto final: um organizador de cartões"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "tecnologica7.necessidade-e-requisitos": {
+    "pt": "Requisito",
+    "ru": "требование",
+    "explanation_pt": "Condição que uma solução tem de cumprir.",
+    "explanation_ru": "Условие, которому должно отвечать решение."
+  },
+  "tecnologica7.desenho-cotado-e-prototipo": {
+    "pt": "Cota",
+    "ru": "размер на чертеже",
+    "explanation_pt": "Indicação numérica de uma dimensão num desenho.",
+    "explanation_ru": "Число на чертеже, показывающее размер."
+  },
+  "tecnologica7.materiais-propriedades-e-unioes": {
+    "pt": "Rigidez",
+    "ru": "жёсткость",
+    "explanation_pt": "Resistência à deformação sob uma força.",
+    "explanation_ru": "Сопротивление изменению формы под действием силы."
+  },
+  "tecnologica7.mecanismos-e-comandos": {
+    "pt": "Fulcro",
+    "ru": "точка опоры",
+    "explanation_pt": "Ponto em torno do qual roda uma alavanca.",
+    "explanation_ru": "Точка, вокруг которой поворачивается рычаг."
+  },
+  "tecnologica7.ciclo-de-vida-e-reparacao": {
+    "pt": "Ciclo de vida",
+    "ru": "жизненный цикл",
+    "explanation_pt": "Etapas desde a obtenção dos materiais até ao fim de uso de um produto.",
+    "explanation_ru": "Этапы от получения материалов до завершения использования изделия."
+  },
+  "tecnologica7.energia-e-escolhas-tecnologicas": {
+    "pt": "Consumo energético",
+    "ru": "энергопотребление",
+    "explanation_pt": "Quantidade de energia utilizada durante um período.",
+    "explanation_ru": "Количество энергии, использованной за определённое время."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "ET7.01.01": {
+    "title": "Da necessidade aos requisitos",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/necessidade-e-requisitos",
+    "terms": [
+      "tecnologica7.necessidade-e-requisitos"
+    ]
+  },
+  "ET7.01.02": {
+    "title": "Desenho cotado, protótipo e teste",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/desenho-cotado-e-prototipo",
+    "terms": [
+      "tecnologica7.desenho-cotado-e-prototipo"
+    ]
+  },
+  "ET7.01.03": {
+    "title": "Materiais, propriedades e uniões",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/materiais-propriedades-e-unioes",
+    "terms": [
+      "tecnologica7.materiais-propriedades-e-unioes"
+    ]
+  },
+  "ET7.01.04": {
+    "title": "Mecanismos e comandos: da alavanca ao sistema",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/mecanismos-e-comandos",
+    "terms": [
+      "tecnologica7.mecanismos-e-comandos"
+    ]
+  },
+  "ET7.01.05": {
+    "title": "Ciclo de vida, reparação e consumo",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/ciclo-de-vida-e-reparacao",
+    "terms": [
+      "tecnologica7.ciclo-de-vida-e-reparacao"
+    ]
+  },
+  "ET7.01.06": {
+    "title": "Energia e escolhas tecnológicas",
+    "year": "7",
+    "subject": "tecnologica",
+    "url": "#aula/7/tecnologica/energia-e-escolhas-tecnologicas",
+    "terms": [
+      "tecnologica7.energia-e-escolhas-tecnologicas"
+    ]
+  }
+});
