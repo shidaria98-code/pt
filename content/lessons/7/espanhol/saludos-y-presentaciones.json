@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.01",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "Saludos y presentaciones",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Hola, me llamo Ana. Tengo doce años y soy de Lisboa. ¿Y tú?» Usa me llamo para dizer o nome, tengo para a idade e soy de para a origem. Numa conversa informal, pergunta «¿Cómo te llamas?»."
+      ]
+    }
+  ],
+  "supportRu": "Me llamo — меня зовут, tengo doce años — мне двенадцать лет, soy de Lisboa — я из Лиссабона.",
+  "terms": [
+    "espanhol7.saludos-y-presentaciones"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "¿Qué respuesta encaja con «¿Cómo te llamas?»?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Tengo doce años.",
+            "Soy de Faro.",
+            "Me llamo Diego."
+          ],
+          "answers": [
+            "Me llamo Diego."
+          ],
+          "explanation": "A pergunta pede o nome."
+        }
+      ]
+    }
+  ]
+}
