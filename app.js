@@ -9,6 +9,7 @@ const SUBJECTS = [
   ["fisico-quimica", "Físico-Química", 7],
   ["ingles", "Inglês"],
   ["espanhol", "Espanhol", 7],
+  ["frances", "Francês", 7],
   ["visual", "Educação Visual"],
   ["tecnologica", "Educação Tecnológica"],
   ["musical", "Educação Musical"],
@@ -1032,7 +1033,7 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
       return response.json();
     };
     const isHgp = entry.subject === "hgp";
-    const structured = isHgp || ["ciencias", "portugues", "historia", "geografia", "fisico-quimica", "ingles", "visual", "tecnologica", "tic", "cidadania", "espanhol"].includes(entry.subject);
+    const structured = isHgp || ["ciencias", "portugues", "historia", "geografia", "fisico-quimica", "ingles", "visual", "tecnologica", "tic", "cidadania", "espanhol", "frances"].includes(entry.subject);
     const [lesson, dictionary] = await Promise.all([
       getJson(entry.slug),
       isHgp ? getJson("dictionary") : structured ? HGP_WORDS : null
