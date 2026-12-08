@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.03",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Materiais, propriedades e uniões",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Compara uma tira de papel e outra de cartão, com o mesmo comprimento e largura. Apoia-as nas extremidades e coloca a mesma borracha ao centro. Observa qual se dobra menos. O resultado descreve as amostras testadas, incluindo a sua espessura."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Para unir peças de cartão, compara encaixes e fita de papel. Uma união desmontável ajuda a reparar ou substituir peças. Mantém a superfície de trabalho organizada e utiliza tesoura escolar adequada ao material."
+      ]
+    }
+  ],
+  "supportRu": "При одинаковой нагрузке сравни, насколько прогибаются полоски. Разъёмное соединение позволяет заменить повреждённую деталь.",
+  "terms": [
+    "tecnologica7.materiais-propriedades-e-unioes"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Que alteração melhora a comparação entre papel e cartão?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Usar a mesma carga e a mesma distância entre apoios.",
+            "Aumentar a carga apenas no papel.",
+            "Mudar a largura e a distância entre apoios de uma só amostra."
+          ],
+          "answers": [
+            "Usar a mesma carga e a mesma distância entre apoios."
+          ],
+          "explanation": "As condições iguais ajudam a comparar as amostras."
+        }
+      ]
+    }
+  ]
+}
