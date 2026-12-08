@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.02",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Schule und Stundenplan",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Am Montag habe ich um neun Uhr Mathe und um zehn Uhr Deutsch.» Am indica o dia e um introduz a hora. Se não perceberes, pede «Kannst du das bitte wiederholen?». Em pares, um lê o horário e o outro anota as duas disciplinas."
+      ]
+    }
+  ],
+  "supportRu": "Am Montag — в понедельник, um zehn Uhr — в десять. В расписании найди день, время и предмет.",
+  "terms": [
+    "alemao7.schule-und-stundenplan"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Wann hat die Person Deutsch?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Am Dienstag um zehn Uhr.",
+            "Am Montag um zehn Uhr.",
+            "Am Montag um neun Uhr."
+          ],
+          "answers": [
+            "Am Montag um zehn Uhr."
+          ],
+          "explanation": "A segunda disciplina é Deutsch, às dez."
+        }
+      ]
+    }
+  ]
+}
