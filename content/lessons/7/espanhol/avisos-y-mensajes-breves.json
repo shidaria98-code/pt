@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.06",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "Avisos y mensajes breves",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Aviso de treino: «La biblioteca está cerrada el lunes. El martes abre a las diez». Pede a alguém que leia o aviso enquanto tomas notas sem olhar para o texto. Depois, transmite a informação essencial a um colega em português ou escreve uma mensagem curta em espanhol."
+      ]
+    }
+  ],
+  "supportRu": "Запиши, когда библиотека закрыта и когда открывается. При пересказе сохрани оба факта.",
+  "terms": [
+    "espanhol7.avisos-y-mensajes-breves"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que mensagem em português mantém a informação do aviso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "A biblioteca fecha na segunda e abre na terça às dez.",
+            "A biblioteca abre na segunda às dez.",
+            "A biblioteca fecha na terça à tarde."
+          ],
+          "answers": [
+            "A biblioteca fecha na segunda e abre na terça às dez."
+          ],
+          "explanation": "A mensagem mantém os dois dias e a hora de abertura."
+        }
+      ]
+    }
+  ]
+}
