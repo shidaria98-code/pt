@@ -2250,3 +2250,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "ES7.01.01",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "saludos-y-presentaciones",
+    "title": "Saludos y presentaciones",
+    "topic": "Primeros contactos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "Saludos y presentaciones"
+    }
+  },
+  {
+    "id": "ES7.01.02",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "clase-y-horario",
+    "title": "La clase y el horario",
+    "topic": "Primeros contactos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "La clase y el horario"
+    }
+  },
+  {
+    "id": "ES7.01.03",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "familia-y-rutinas",
+    "title": "Familia y rutinas",
+    "topic": "La vida cotidiana",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "Familia y rutinas"
+    }
+  },
+  {
+    "id": "ES7.01.04",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "gustos-y-planes",
+    "title": "Gustos, tiempo libre y planes",
+    "topic": "La vida cotidiana",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "Gustos, tiempo libre y planes"
+    }
+  },
+  {
+    "id": "ES7.01.05",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "barrio-y-direcciones",
+    "title": "El barrio y las indicaciones",
+    "topic": "Moverse y comunicarse",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "El barrio y las indicaciones"
+    }
+  },
+  {
+    "id": "ES7.01.06",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "avisos-y-mensajes-breves",
+    "title": "Avisos y mensajes breves",
+    "topic": "Moverse y comunicarse",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "Avisos y mensajes breves"
+    }
+  },
+  {
+    "id": "ES7.REV",
+    "year": "7",
+    "subject": "espanhol",
+    "slug": "revisao-final-espanhol-7",
+    "title": "Repaso final: un día en el barrio",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_espanhol.pdf",
+      "target": "Repaso final: un día en el barrio"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "espanhol7.saludos-y-presentaciones": {
+    "pt": "hasta luego",
+    "ru": "до встречи",
+    "explanation_pt": "Despedida usada quando esperas voltar a ver a pessoa.",
+    "explanation_ru": "По-русски: до встречи."
+  },
+  "espanhol7.clase-y-horario": {
+    "pt": "asignatura",
+    "ru": "учебный предмет",
+    "explanation_pt": "Disciplina estudada na escola.",
+    "explanation_ru": "По-русски: учебный предмет."
+  },
+  "espanhol7.familia-y-rutinas": {
+    "pt": "desayunar",
+    "ru": "завтракать",
+    "explanation_pt": "Tomar o pequeno-almoço.",
+    "explanation_ru": "По-русски: завтракать."
+  },
+  "espanhol7.gustos-y-planes": {
+    "pt": "me apetece",
+    "ru": "мне хочется",
+    "explanation_pt": "Forma de dizer que tens vontade de fazer ou consumir algo.",
+    "explanation_ru": "По-русски: мне хочется."
+  },
+  "espanhol7.barrio-y-direcciones": {
+    "pt": "enfrente de",
+    "ru": "напротив",
+    "explanation_pt": "Do outro lado, em frente a um lugar.",
+    "explanation_ru": "По-русски: напротив."
+  },
+  "espanhol7.avisos-y-mensajes-breves": {
+    "pt": "cerrado",
+    "ru": "закрыто",
+    "explanation_pt": "Que não está aberto ao público.",
+    "explanation_ru": "По-русски: закрыто."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "ES7.01.01": {
+    "title": "Saludos y presentaciones",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/saludos-y-presentaciones",
+    "terms": [
+      "espanhol7.saludos-y-presentaciones"
+    ]
+  },
+  "ES7.01.02": {
+    "title": "La clase y el horario",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/clase-y-horario",
+    "terms": [
+      "espanhol7.clase-y-horario"
+    ]
+  },
+  "ES7.01.03": {
+    "title": "Familia y rutinas",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/familia-y-rutinas",
+    "terms": [
+      "espanhol7.familia-y-rutinas"
+    ]
+  },
+  "ES7.01.04": {
+    "title": "Gustos, tiempo libre y planes",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/gustos-y-planes",
+    "terms": [
+      "espanhol7.gustos-y-planes"
+    ]
+  },
+  "ES7.01.05": {
+    "title": "El barrio y las indicaciones",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/barrio-y-direcciones",
+    "terms": [
+      "espanhol7.barrio-y-direcciones"
+    ]
+  },
+  "ES7.01.06": {
+    "title": "Avisos y mensajes breves",
+    "year": "7",
+    "subject": "espanhol",
+    "url": "#aula/7/espanhol/avisos-y-mensajes-breves",
+    "terms": [
+      "espanhol7.avisos-y-mensajes-breves"
+    ]
+  }
+});
