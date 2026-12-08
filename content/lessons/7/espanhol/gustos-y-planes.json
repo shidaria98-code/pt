@@ -1,0 +1,40 @@
+{
+  "id": "ES7.01.04",
+  "year": 7,
+  "subject": "espanhol",
+  "title": "Gustos, tiempo libre y planes",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Diz «Me gusta la música» ou «Me gustan los cómics». O verbo concorda com aquilo de que gostas. Para um plano, usa ir a + infinitivo: «Voy a leer un cómic». Para propor uma atividade, pergunta «¿Vamos al parque?»."
+      ]
+    }
+  ],
+  "supportRu": "Me gusta — с единственным числом или инфинитивом. Me gustan — с существительным во множественном числе.",
+  "terms": [
+    "espanhol7.gustos-y-planes"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "¿Qué frase está bien construida?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Me gusta los cómics.",
+            "Me gustan la música.",
+            "Me gustan los cómics."
+          ],
+          "answers": [
+            "Me gustan los cómics."
+          ],
+          "explanation": "«Los cómics» é plural, por isso usamos gustan."
+        }
+      ]
+    }
+  ]
+}
