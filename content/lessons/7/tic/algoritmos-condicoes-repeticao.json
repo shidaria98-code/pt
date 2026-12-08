@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.05",
+  "year": 7,
+  "subject": "tic",
+  "title": "Algoritmos, condições e repetição",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Desenha um jogo de perguntas em blocos ou no papel. Começa com pontuação zero. Repete três vezes: mostra uma pergunta e, se a resposta estiver correta, soma um ponto. Mostra o total no fim. Testa com a sequência certa, errada, certa e confirma que aparecem dois pontos."
+      ]
+    }
+  ],
+  "supportRu": "Начни с нуля. Повтори вопрос трижды, прибавляя балл только за верный ответ. Проверь результат на известном наборе ответов.",
+  "terms": [
+    "tic7.algoritmos-condicoes-repeticao"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "O jogo mostra três pontos para certa, errada, certa. Que passo deves verificar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Se o ecrã está maior.",
+            "Se o ponto é somado apenas dentro da condição de acerto.",
+            "A cor das letras."
+          ],
+          "answers": [
+            "Se o ponto é somado apenas dentro da condição de acerto."
+          ],
+          "explanation": "A resposta errada não deve incrementar a pontuação."
+        }
+      ]
+    }
+  ]
+}
