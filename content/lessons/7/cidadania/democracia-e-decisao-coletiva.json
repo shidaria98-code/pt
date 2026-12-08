@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.02",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Democracia e decisão coletiva",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "A turma vai decidir como usar um espaço comum. Recolhe propostas, combina critérios, dá tempo para perguntas e só depois vota. Regista o resultado e as preocupações levantadas. A votação escolhe uma opção, mas a turma pode ajustar a proposta para respeitar necessidades de quem ficou em minoria."
+      ]
+    }
+  ],
+  "supportRu": "Соберите предложения, договоритесь о критериях, выслушайте разные мнения, затем голосуйте. После решения проверьте, кого оно затрагивает.",
+  "terms": [
+    "cidadania7.democracia-e-decisao-coletiva"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Que procedimento permite uma decisão mais informada?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Ouvir apenas quem apresentou a primeira ideia.",
+            "Comparar propostas pelos mesmos critérios antes de votar.",
+            "Votar antes de conhecer as propostas."
+          ],
+          "answers": [
+            "Comparar propostas pelos mesmos critérios antes de votar."
+          ],
+          "explanation": "Informação e debate ajudam a comparar os efeitos de cada opção."
+        }
+      ]
+    }
+  ]
+}
