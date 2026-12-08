@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.03",
+  "year": 7,
+  "subject": "tic",
+  "title": "Pesquisar e verificar fontes",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Para saber o horário da biblioteca, pesquisa o nome do serviço e o concelho. Compara um aviso oficial datado com um comentário antigo. Anota quem publicou, a data, o que a fonte sustenta e o que ainda falta confirmar."
+      ]
+    }
+  ],
+  "supportRu": "Сравни автора, дату и содержание источников. Для расписания полезнее актуальное сообщение самой библиотеки.",
+  "terms": [
+    "tic7.pesquisar-e-verificar-fontes"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Que fonte é mais adequada para confirmar o horário de amanhã?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Aviso recente da biblioteca com a data de amanhã.",
+            "Comentário anónimo de há dois anos.",
+            "Uma imagem sem data nem origem."
+          ],
+          "answers": [
+            "Aviso recente da biblioteca com a data de amanhã."
+          ],
+          "explanation": "A fonte é responsável pelo serviço e indica a data relevante."
+        }
+      ]
+    }
+  ]
+}
