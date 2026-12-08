@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.06",
+  "year": 7,
+  "subject": "frances",
+  "title": "Annonces et messages courts",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Aviso fictício: «La médiathèque est fermée lundi. Elle ouvre mardi à dix heures.» Pede a alguém que leia o aviso sem o mostrar. Na primeira escuta, identifica o local. Na segunda, anota dias e hora. Em português, transmite a informação a alguém que queira planear uma visita."
+      ]
+    }
+  ],
+  "supportRu": "При первом прослушивании определи место. При втором запиши, в какой день оно закрыто и когда снова откроется.",
+  "terms": [
+    "frances7.annonces-et-mediation"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que mensagem transmite o essencial?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "A mediateca está fechada na segunda e abre na terça às dez.",
+            "A mediateca abre segunda às dez.",
+            "A mediateca fecha terça à tarde."
+          ],
+          "answers": [
+            "A mediateca está fechada na segunda e abre na terça às dez."
+          ],
+          "explanation": "A mensagem preserva os dias e a hora do aviso."
+        }
+      ]
+    }
+  ]
+}
