@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.01",
+  "year": 7,
+  "subject": "tic",
+  "title": "Privacidade e permissões de partilha",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Para um trabalho de turma, partilha o ficheiro só com as pessoas que precisam dele. Dá permissão de edição a quem escreve e de leitura a quem apenas consulta. Num documento de treino, usa nomes fictícios e verifica o que aparece a um leitor."
+      ]
+    }
+  ],
+  "supportRu": "Открывай доступ только тем, кому он нужен. Участникам проекта можно дать право редактирования, читателям достаточно просмотра.",
+  "terms": [
+    "tic7.privacidade-e-partilha"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "A professora só precisa de ler a versão final. Que acesso escolhes?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Edição pública.",
+            "Propriedade do ficheiro para qualquer pessoa.",
+            "Leitura para a professora."
+          ],
+          "answers": [
+            "Leitura para a professora."
+          ],
+          "explanation": "A leitura permite consultar sem alterar o original."
+        }
+      ]
+    }
+  ]
+}
