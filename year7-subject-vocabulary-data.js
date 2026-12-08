@@ -1834,3 +1834,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "TIC7.01.01",
+    "year": "7",
+    "subject": "tic",
+    "slug": "privacidade-e-partilha",
+    "title": "Privacidade e permissões de partilha",
+    "topic": "Segurança e cidadania digital",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Privacidade e permissões de partilha"
+    }
+  },
+  {
+    "id": "TIC7.01.02",
+    "year": "7",
+    "subject": "tic",
+    "slug": "imagens-autoria-e-licenca",
+    "title": "Imagens, autoria e licenças",
+    "topic": "Segurança e cidadania digital",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Imagens, autoria e licenças"
+    }
+  },
+  {
+    "id": "TIC7.01.03",
+    "year": "7",
+    "subject": "tic",
+    "slug": "pesquisar-e-verificar-fontes",
+    "title": "Pesquisar e verificar fontes",
+    "topic": "Investigar e pesquisar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Pesquisar e verificar fontes"
+    }
+  },
+  {
+    "id": "TIC7.01.04",
+    "year": "7",
+    "subject": "tic",
+    "slug": "documentos-colaborativos",
+    "title": "Escrever e rever um documento em equipa",
+    "topic": "Comunicar e colaborar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Escrever e rever um documento em equipa"
+    }
+  },
+  {
+    "id": "TIC7.01.05",
+    "year": "7",
+    "subject": "tic",
+    "slug": "algoritmos-condicoes-repeticao",
+    "title": "Algoritmos, condições e repetição",
+    "topic": "Criar e inovar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Algoritmos, condições e repetição"
+    }
+  },
+  {
+    "id": "TIC7.01.06",
+    "year": "7",
+    "subject": "tic",
+    "slug": "dados-grafico-e-apresentacao",
+    "title": "Dados, gráficos e apresentação digital",
+    "topic": "Criar e inovar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Dados, gráficos e apresentação digital"
+    }
+  },
+  {
+    "id": "TIC7.REV",
+    "year": "7",
+    "subject": "tic",
+    "slug": "projeto-final-tic-7",
+    "title": "Projeto final: guia digital da biblioteca",
+    "topic": "Projeto final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+      "target": "Projeto final: guia digital da biblioteca"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "tic7.privacidade-e-partilha": {
+    "pt": "Permissão de acesso",
+    "ru": "разрешение на доступ",
+    "explanation_pt": "Regra que indica quem pode ver ou alterar um ficheiro.",
+    "explanation_ru": "Правило, определяющее, кто может просматривать или редактировать файл."
+  },
+  "tic7.imagens-autoria-e-licenca": {
+    "pt": "Licença",
+    "ru": "лицензия",
+    "explanation_pt": "Condições estabelecidas para usar uma obra.",
+    "explanation_ru": "Условия, на которых разрешено использовать произведение."
+  },
+  "tic7.pesquisar-e-verificar-fontes": {
+    "pt": "Fonte primária",
+    "ru": "первичный источник",
+    "explanation_pt": "Registo produzido diretamente no contexto que se investiga.",
+    "explanation_ru": "Материал, созданный непосредственно в изучаемой ситуации."
+  },
+  "tic7.documentos-colaborativos": {
+    "pt": "Histórico de versões",
+    "ru": "история версий",
+    "explanation_pt": "Registo das alterações de um documento ao longo do tempo.",
+    "explanation_ru": "Запись изменений документа во времени."
+  },
+  "tic7.algoritmos-condicoes-repeticao": {
+    "pt": "Algoritmo",
+    "ru": "алгоритм",
+    "explanation_pt": "Sequência de instruções para realizar uma tarefa.",
+    "explanation_ru": "Последовательность инструкций для выполнения задачи."
+  },
+  "tic7.dados-grafico-e-apresentacao": {
+    "pt": "Legenda",
+    "ru": "легенда диаграммы",
+    "explanation_pt": "Explicação do que significam cores ou símbolos num gráfico.",
+    "explanation_ru": "Пояснение значений цветов и символов на диаграмме."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "TIC7.01.01": {
+    "title": "Privacidade e permissões de partilha",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/privacidade-e-partilha",
+    "terms": [
+      "tic7.privacidade-e-partilha"
+    ]
+  },
+  "TIC7.01.02": {
+    "title": "Imagens, autoria e licenças",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/imagens-autoria-e-licenca",
+    "terms": [
+      "tic7.imagens-autoria-e-licenca"
+    ]
+  },
+  "TIC7.01.03": {
+    "title": "Pesquisar e verificar fontes",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/pesquisar-e-verificar-fontes",
+    "terms": [
+      "tic7.pesquisar-e-verificar-fontes"
+    ]
+  },
+  "TIC7.01.04": {
+    "title": "Escrever e rever um documento em equipa",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/documentos-colaborativos",
+    "terms": [
+      "tic7.documentos-colaborativos"
+    ]
+  },
+  "TIC7.01.05": {
+    "title": "Algoritmos, condições e repetição",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/algoritmos-condicoes-repeticao",
+    "terms": [
+      "tic7.algoritmos-condicoes-repeticao"
+    ]
+  },
+  "TIC7.01.06": {
+    "title": "Dados, gráficos e apresentação digital",
+    "year": "7",
+    "subject": "tic",
+    "url": "#aula/7/tic/dados-grafico-e-apresentacao",
+    "terms": [
+      "tic7.dados-grafico-e-apresentacao"
+    ]
+  }
+});
