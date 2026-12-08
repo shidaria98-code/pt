@@ -1,0 +1,46 @@
+{
+  "id": "ET7.01.02",
+  "year": 7,
+  "subject": "tecnologica",
+  "title": "Desenho cotado, protótipo e teste",
+  "theory": [
+    {
+      "title": "Compreende",
+      "blocks": [
+        "Desenha a frente e a vista de cima do organizador. Indica largura, altura e profundidade em milímetros. Uma medida escrita permite construir a peça mesmo quando a imagem é mostrada num tamanho diferente."
+      ]
+    },
+    {
+      "title": "Experimenta",
+      "blocks": [
+        "Faz uma maquete de cartão e testa-a com 20 cartões. Se for difícil retirá-los, experimenta um recorte pouco profundo na frente e repete o mesmo teste. Regista o que mudou e o resultado."
+      ]
+    }
+  ],
+  "supportRu": "Размеры на чертеже важнее размера изображения на экране. После изменения прототипа повтори исходную проверку.",
+  "terms": [
+    "tecnologica7.desenho-cotado-e-prototipo"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "O que permite avaliar se o recorte melhorou o protótipo?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Pintar o protótipo e parar.",
+            "Repetir o teste com os mesmos cartões e comparar a facilidade de os retirar.",
+            "Testar com outros cartões e mudar também a largura."
+          ],
+          "answers": [
+            "Repetir o teste com os mesmos cartões e comparar a facilidade de os retirar."
+          ],
+          "explanation": "Manter as condições ajuda a perceber o efeito da alteração."
+        }
+      ]
+    }
+  ]
+}
