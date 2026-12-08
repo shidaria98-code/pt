@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.03",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Diversidade cultural e diálogo",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Para uma exposição de línguas, pede a cada pessoa que decida como quer apresentar a própria experiência. Distingue «na minha família fazemos assim» de «todas as pessoas desse país fazem assim». Dentro de um mesmo grupo existem histórias diferentes."
+      ]
+    }
+  ],
+  "supportRu": "Личный пример помогает познакомиться с человеком. Он не даёт оснований делать вывод обо всех людях из той же страны.",
+  "terms": [
+    "cidadania7.diversidade-e-dialogo-intercultural"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Que pergunta evita transformar uma experiência pessoal numa generalização?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Como é que a tua família costuma celebrar esta data?",
+            "Porque fazem todos exatamente o mesmo no teu país?",
+            "Qual é a única tradição verdadeira do teu grupo?"
+          ],
+          "answers": [
+            "Como é que a tua família costuma celebrar esta data?"
+          ],
+          "explanation": "A pergunta dá espaço a uma experiência individual."
+        }
+      ]
+    }
+  ]
+}
