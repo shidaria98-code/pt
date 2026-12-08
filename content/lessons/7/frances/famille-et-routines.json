@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.03",
+  "year": 7,
+  "subject": "frances",
+  "title": "Famille, habitudes et journée",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Je me lève à sept heures. Ma sœur se lève à huit heures. Le samedi, nous prenons le petit déjeuner ensemble.» Compara je me lève e elle se lève. Mon frère e ma sœur identificam a relação familiar; mes parents apresenta uma forma no plural."
+      ]
+    }
+  ],
+  "supportRu": "Je me lève — я встаю, elle se lève — она встаёт. Mon, ma и mes зависят от существительного, которое следует за ними.",
+  "terms": [
+    "frances7.famille-et-routines"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Quand prennent-ils le petit déjeuner ensemble ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Le samedi.",
+            "Le mardi.",
+            "Tous les matins."
+          ],
+          "answers": [
+            "Le samedi."
+          ],
+          "explanation": "«Le samedi» indica o dia desta rotina."
+        }
+      ]
+    }
+  ]
+}
