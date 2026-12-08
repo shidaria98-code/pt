@@ -1,0 +1,40 @@
+{
+  "id": "TIC7.01.02",
+  "year": 7,
+  "subject": "tic",
+  "title": "Imagens, autoria e licenças",
+  "theory": [
+    {
+      "title": "Como fazer",
+      "blocks": [
+        "Encontrar uma fotografia num motor de pesquisa não revela as suas condições de uso. Abre a página de origem, procura o autor e a licença e verifica se permitem o uso pretendido. Para uma imagem CC BY, regista autor, fonte e licença, e indica se a alteraste."
+      ]
+    }
+  ],
+  "supportRu": "Найди исходную страницу: автор, источник и лицензия могут быть указаны там. Проверь разрешённые способы использования.",
+  "terms": [
+    "tic7.imagens-autoria-e-licenca"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Que registo ajuda a reutilizar uma imagem CC BY?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один ответ.",
+          "options": [
+            "Só o nome que deste ao ficheiro.",
+            "Autor, origem, licença e alterações realizadas.",
+            "Só o nome do motor de pesquisa."
+          ],
+          "answers": [
+            "Autor, origem, licença e alterações realizadas."
+          ],
+          "explanation": "Esses elementos permitem atribuir a autoria e indicar como foi usada."
+        }
+      ]
+    }
+  ]
+}
