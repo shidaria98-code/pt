@@ -1,0 +1,40 @@
+{
+  "id": "CID7.01.04",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Desenvolvimento sustentável: desperdício na escola",
+  "theory": [
+    {
+      "title": "Analisa a situação",
+      "blocks": [
+        "Imagina que a cantina quer reduzir as sobras. Compara a quantidade de comida que sobra por refeição servida em dias semelhantes. Distingue o que poderia ter sido consumido das partes normalmente não comestíveis. Depois de uma alteração, volta a medir nas mesmas condições."
+      ]
+    }
+  ],
+  "supportRu": "Если число обедов меняется, сравнивай остатки на одну порцию. Так можно оценить изменение при разной посещаемости.",
+  "terms": [
+    "cidadania7.desperdicio-e-desenvolvimento-sustentavel"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "A escola serviu mais refeições na segunda semana. Que medida facilita a comparação?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Só a massa total de sobras.",
+            "Número de mesas da cantina.",
+            "Gramas de sobras por refeição servida."
+          ],
+          "answers": [
+            "Gramas de sobras por refeição servida."
+          ],
+          "explanation": "Dividir pelo número de refeições torna os dados mais comparáveis."
+        }
+      ]
+    }
+  ]
+}
