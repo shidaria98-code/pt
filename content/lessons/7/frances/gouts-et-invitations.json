@@ -1,0 +1,40 @@
+{
+  "id": "FR7.01.04",
+  "year": 7,
+  "subject": "frances",
+  "title": "Goûts, loisirs et invitations",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«J’aime le dessin, mais je n’aime pas courir.» Para propor uma atividade: «On va au musée samedi ? Ça te dit ?» Para aceitar: «Oui, avec plaisir !» Para recusar e propor uma alternativa: «Désolé, je ne peux pas samedi. Et dimanche ?»."
+      ]
+    }
+  ],
+  "supportRu": "J’aime — мне нравится, je n’aime pas — мне не нравится. Et dimanche ? — А в воскресенье?",
+  "terms": [
+    "frances7.gouts-et-invitations"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Quelle réponse propose un autre jour ?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Oui, avec plaisir !",
+            "J’aime le dessin.",
+            "Désolé, je ne peux pas samedi. Et dimanche ?"
+          ],
+          "answers": [
+            "Désolé, je ne peux pas samedi. Et dimanche ?"
+          ],
+          "explanation": "A resposta recusa sábado e sugere domingo."
+        }
+      ]
+    }
+  ]
+}
