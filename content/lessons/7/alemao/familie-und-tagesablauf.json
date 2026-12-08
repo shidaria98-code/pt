@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.03",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Familie und Tagesablauf",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Ich stehe um sieben Uhr auf. Meine Schwester steht um acht Uhr auf. Am Samstag frühstücken wir zusammen.» Na frase simples, auf pode separar-se de stehen e aparecer no fim: «Ich stehe früh auf.» Compara mein Bruder e meine Schwester."
+      ]
+    }
+  ],
+  "supportRu": "Aufstehen — вставать. В Ich stehe früh auf отделяемая приставка auf стоит в конце предложения.",
+  "terms": [
+    "alemao7.familie-und-tagesablauf"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Wann frühstücken sie zusammen?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Am Samstag.",
+            "Am Montag.",
+            "Jeden Morgen."
+          ],
+          "answers": [
+            "Am Samstag."
+          ],
+          "explanation": "«Am Samstag» indica quando tomam o pequeno-almoço em conjunto."
+        }
+      ]
+    }
+  ]
+}
