@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.01",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Hallo! Sich vorstellen",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "«Hallo! Ich heiße Nora. Ich bin zwölf Jahre alt und wohne in Porto.» Usa ich heiße para o nome, ich bin … Jahre alt para a idade e ich wohne in para a cidade. Para perguntar o nome de um colega, diz «Wie heißt du?»."
+      ]
+    }
+  ],
+  "supportRu": "Ich heiße — меня зовут. Для возраста используй bin: Ich bin zwölf Jahre alt — мне двенадцать лет.",
+  "terms": [
+    "alemao7.sich-vorstellen"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Wie heißt die Person?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Porto.",
+            "Zwölf.",
+            "Nora."
+          ],
+          "answers": [
+            "Nora."
+          ],
+          "explanation": "«Ich heiße» introduz o nome."
+        }
+      ]
+    }
+  ]
+}
