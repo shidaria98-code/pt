@@ -1,0 +1,58 @@
+{
+  "id": "CID7.REV",
+  "year": 7,
+  "subject": "cidadania",
+  "title": "Projeto final: melhorar um espaço da escola",
+  "theory": [
+    {
+      "title": "Da observação à proposta",
+      "blocks": [
+        "Escolhe um problema de participação, acessibilidade ou desperdício na escola. Recolhe duas observações sem dados pessoais, ouve perspetivas diferentes e apresenta duas soluções. Escolhe uma pela inclusão, viabilidade e impacto. Define como verificarás se funcionou."
+      ]
+    }
+  ],
+  "supportRu": "Выбери школьную проблему, запиши два наблюдения без персональных данных, сравни решения и предложи способ проверить результат.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Que ação ajuda a perceber quem é afetado?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Perguntar sempre à mesma pessoa.",
+            "Escolher antes de observar.",
+            "Ouvir pessoas com experiências diferentes."
+          ],
+          "answers": [
+            "Ouvir pessoas com experiências diferentes."
+          ],
+          "explanation": "Perspetivas diferentes revelam necessidades que podem passar despercebidas."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Que plano permite avaliar o resultado?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Avaliar só o aspeto do cartaz.",
+            "Usar o mesmo indicador antes e depois da mudança.",
+            "Mudar de indicador sem justificação."
+          ],
+          "answers": [
+            "Usar o mesmo indicador antes e depois da mudança."
+          ],
+          "explanation": "Um indicador comparável mostra a evolução."
+        }
+      ]
+    }
+  ]
+}
