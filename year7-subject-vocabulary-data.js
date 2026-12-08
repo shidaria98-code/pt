@@ -2612,3 +2612,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "DE7.01.01",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "sich-vorstellen",
+    "title": "Hallo! Sich vorstellen",
+    "topic": "Erste Kontakte",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Hallo! Sich vorstellen"
+    }
+  },
+  {
+    "id": "DE7.01.02",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "schule-und-stundenplan",
+    "title": "Schule und Stundenplan",
+    "topic": "Erste Kontakte",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Schule und Stundenplan"
+    }
+  },
+  {
+    "id": "DE7.01.03",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "familie-und-tagesablauf",
+    "title": "Familie und Tagesablauf",
+    "topic": "Mein Alltag",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Familie und Tagesablauf"
+    }
+  },
+  {
+    "id": "DE7.01.04",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "hobbys-und-verabredungen",
+    "title": "Hobbys und Verabredungen",
+    "topic": "Mein Alltag",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Hobbys und Verabredungen"
+    }
+  },
+  {
+    "id": "DE7.01.05",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "stadt-und-weg",
+    "title": "In der Stadt: nach dem Weg fragen",
+    "topic": "Unterwegs und im Gespräch",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "In der Stadt: nach dem Weg fragen"
+    }
+  },
+  {
+    "id": "DE7.01.06",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "hinweise-und-kurze-nachrichten",
+    "title": "Hinweise und kurze Nachrichten",
+    "topic": "Unterwegs und im Gespräch",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Hinweise und kurze Nachrichten"
+    }
+  },
+  {
+    "id": "DE7.REV",
+    "year": "7",
+    "subject": "alemao",
+    "slug": "revisao-final-alemao-7",
+    "title": "Wiederholung: ein Treffen in der Bibliothek",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_alemao.pdf",
+      "target": "Wiederholung: ein Treffen in der Bibliothek"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "alemao7.sich-vorstellen": {
+    "pt": "Ich heiße …",
+    "ru": "Меня зовут …",
+    "explanation_pt": "Expressão para dizer o nome.",
+    "explanation_ru": "Фраза, с которой можно назвать своё имя."
+  },
+  "alemao7.schule-und-stundenplan": {
+    "pt": "der Stundenplan",
+    "ru": "расписание уроков",
+    "explanation_pt": "Organização das aulas por dia e hora.",
+    "explanation_ru": "Таблица уроков по дням и времени."
+  },
+  "alemao7.familie-und-tagesablauf": {
+    "pt": "aufstehen",
+    "ru": "вставать",
+    "explanation_pt": "Levantar-se da cama ou pôr-se de pé.",
+    "explanation_ru": "Подниматься с кровати или вставать на ноги."
+  },
+  "alemao7.hobbys-und-verabredungen": {
+    "pt": "gern",
+    "ru": "охотно, с удовольствием",
+    "explanation_pt": "Advérbio que indica que se gosta de fazer algo.",
+    "explanation_ru": "Наречие, которое показывает, что действие нравится."
+  },
+  "alemao7.stadt-und-weg": {
+    "pt": "geradeaus",
+    "ru": "прямо",
+    "explanation_pt": "Em frente, sem virar.",
+    "explanation_ru": "Вперёд без поворота."
+  },
+  "alemao7.hinweise-und-kurze-nachrichten": {
+    "pt": "geschlossen",
+    "ru": "закрыто",
+    "explanation_pt": "Que não está aberto ao público.",
+    "explanation_ru": "Закрыто для посещения."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "DE7.01.01": {
+    "title": "Hallo! Sich vorstellen",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/sich-vorstellen",
+    "terms": [
+      "alemao7.sich-vorstellen"
+    ]
+  },
+  "DE7.01.02": {
+    "title": "Schule und Stundenplan",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/schule-und-stundenplan",
+    "terms": [
+      "alemao7.schule-und-stundenplan"
+    ]
+  },
+  "DE7.01.03": {
+    "title": "Familie und Tagesablauf",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/familie-und-tagesablauf",
+    "terms": [
+      "alemao7.familie-und-tagesablauf"
+    ]
+  },
+  "DE7.01.04": {
+    "title": "Hobbys und Verabredungen",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/hobbys-und-verabredungen",
+    "terms": [
+      "alemao7.hobbys-und-verabredungen"
+    ]
+  },
+  "DE7.01.05": {
+    "title": "In der Stadt: nach dem Weg fragen",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/stadt-und-weg",
+    "terms": [
+      "alemao7.stadt-und-weg"
+    ]
+  },
+  "DE7.01.06": {
+    "title": "Hinweise und kurze Nachrichten",
+    "year": "7",
+    "subject": "alemao",
+    "url": "#aula/7/alemao/hinweise-und-kurze-nachrichten",
+    "terms": [
+      "alemao7.hinweise-und-kurze-nachrichten"
+    ]
+  }
+});
