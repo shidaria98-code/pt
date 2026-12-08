@@ -1,0 +1,40 @@
+{
+  "id": "DE7.01.06",
+  "year": 7,
+  "subject": "alemao",
+  "title": "Hinweise und kurze Nachrichten",
+  "theory": [
+    {
+      "title": "Exemplo e prática",
+      "blocks": [
+        "Aviso de treino: «Die Bibliothek ist am Montag geschlossen. Am Dienstag öffnet sie um zehn Uhr.» Pede a alguém que leia o aviso em voz alta sem o mostrar. Na primeira escuta, identifica o local; na segunda, regista o dia de fecho e a hora de abertura. Transmite a informação essencial em português."
+      ]
+    }
+  ],
+  "supportRu": "При первом прослушивании определи место, при втором — день, когда оно закрыто, и время открытия.",
+  "terms": [
+    "alemao7.hinweise-und-kurze-nachrichten"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que mensagem mantém a informação do aviso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "A biblioteca está fechada na segunda e abre na terça às dez.",
+            "A biblioteca abre na segunda às dez.",
+            "A biblioteca fecha na terça às dez."
+          ],
+          "answers": [
+            "A biblioteca está fechada na segunda e abre na terça às dez."
+          ],
+          "explanation": "A primeira frase indica o fecho; a segunda dá o dia e a hora de abertura."
+        }
+      ]
+    }
+  ]
+}
