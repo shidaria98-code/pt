@@ -2015,3 +2015,238 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "CID7.01.01",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "direitos-e-acessibilidade",
+    "title": "Direitos humanos e acesso à escola",
+    "topic": "Direitos e participação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Direitos humanos e acesso à escola"
+    }
+  },
+  {
+    "id": "CID7.01.02",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "democracia-e-decisao-coletiva",
+    "title": "Democracia e decisão coletiva",
+    "topic": "Direitos e participação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Democracia e decisão coletiva"
+    }
+  },
+  {
+    "id": "CID7.01.03",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "diversidade-e-dialogo-intercultural",
+    "title": "Diversidade cultural e diálogo",
+    "topic": "Direitos e participação",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Diversidade cultural e diálogo"
+    }
+  },
+  {
+    "id": "CID7.01.04",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "desperdicio-e-desenvolvimento-sustentavel",
+    "title": "Desenvolvimento sustentável: desperdício na escola",
+    "topic": "Escolhas e bem-estar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Desenvolvimento sustentável: desperdício na escola"
+    }
+  },
+  {
+    "id": "CID7.01.05",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "orcamento-e-escolhas",
+    "title": "Literacia financeira: orçamento de um projeto",
+    "topic": "Escolhas e bem-estar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Literacia financeira: orçamento de um projeto"
+    }
+  },
+  {
+    "id": "CID7.01.06",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "bem-estar-e-redes-de-apoio",
+    "title": "Saúde e bem-estar: redes de apoio",
+    "topic": "Escolhas e bem-estar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Saúde e bem-estar: redes de apoio"
+    }
+  },
+  {
+    "id": "CID7.01.07",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "media-fonte-e-contexto",
+    "title": "Media: verificar antes de partilhar",
+    "topic": "Informação e segurança",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Media: verificar antes de partilhar"
+    }
+  },
+  {
+    "id": "CID7.01.08",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "mapa-de-risco-no-percurso-escolar",
+    "title": "Risco e segurança rodoviária: ler o percurso escolar",
+    "topic": "Informação e segurança",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Risco e segurança rodoviária: ler o percurso escolar"
+    }
+  },
+  {
+    "id": "CID7.REV",
+    "year": "7",
+    "subject": "cidadania",
+    "slug": "projeto-final-cidadania-7",
+    "title": "Projeto final: melhorar um espaço da escola",
+    "topic": "Projeto final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf#page=6",
+      "target": "Projeto final: melhorar um espaço da escola"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "cidadania7.direitos-e-acessibilidade": {
+    "pt": "Acessibilidade",
+    "ru": "доступность",
+    "explanation_pt": "Condições que permitem a participação de pessoas com necessidades diversas.",
+    "explanation_ru": "Условия, позволяющие людям с разными потребностями участвовать наравне с другими."
+  },
+  "cidadania7.democracia-e-decisao-coletiva": {
+    "pt": "Participação",
+    "ru": "участие",
+    "explanation_pt": "Envolvimento no debate e na tomada de decisões coletivas.",
+    "explanation_ru": "Участие в обсуждении и принятии общих решений."
+  },
+  "cidadania7.diversidade-e-dialogo-intercultural": {
+    "pt": "Estereótipo",
+    "ru": "стереотип",
+    "explanation_pt": "Ideia simplificada atribuída a todas as pessoas de um grupo.",
+    "explanation_ru": "Упрощённое представление, которое приписывают всем членам группы."
+  },
+  "cidadania7.desperdicio-e-desenvolvimento-sustentavel": {
+    "pt": "Indicador",
+    "ru": "показатель",
+    "explanation_pt": "Medida que ajuda a acompanhar uma situação ao longo do tempo.",
+    "explanation_ru": "Величина, по которой можно отследить изменения."
+  },
+  "cidadania7.orcamento-e-escolhas": {
+    "pt": "Orçamento",
+    "ru": "бюджет",
+    "explanation_pt": "Plano que relaciona os recursos disponíveis com a despesa prevista.",
+    "explanation_ru": "План, сопоставляющий доступные средства с расходами."
+  },
+  "cidadania7.bem-estar-e-redes-de-apoio": {
+    "pt": "Rede de apoio",
+    "ru": "круг поддержки",
+    "explanation_pt": "Pessoas ou serviços a que se pode recorrer para pedir ajuda.",
+    "explanation_ru": "Люди и службы, к которым можно обратиться за поддержкой."
+  },
+  "cidadania7.media-fonte-e-contexto": {
+    "pt": "Contexto",
+    "ru": "контекст",
+    "explanation_pt": "Circunstâncias que ajudam a interpretar uma mensagem ou imagem.",
+    "explanation_ru": "Обстоятельства, помогающие понять сообщение или изображение."
+  },
+  "cidadania7.mapa-de-risco-no-percurso-escolar": {
+    "pt": "Visibilidade",
+    "ru": "видимость",
+    "explanation_pt": "Possibilidade de ver e de ser visto num local.",
+    "explanation_ru": "Возможность видеть других и быть замеченным."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "CID7.01.01": {
+    "title": "Direitos humanos e acesso à escola",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/direitos-e-acessibilidade",
+    "terms": [
+      "cidadania7.direitos-e-acessibilidade"
+    ]
+  },
+  "CID7.01.02": {
+    "title": "Democracia e decisão coletiva",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/democracia-e-decisao-coletiva",
+    "terms": [
+      "cidadania7.democracia-e-decisao-coletiva"
+    ]
+  },
+  "CID7.01.03": {
+    "title": "Diversidade cultural e diálogo",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/diversidade-e-dialogo-intercultural",
+    "terms": [
+      "cidadania7.diversidade-e-dialogo-intercultural"
+    ]
+  },
+  "CID7.01.04": {
+    "title": "Desenvolvimento sustentável: desperdício na escola",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/desperdicio-e-desenvolvimento-sustentavel",
+    "terms": [
+      "cidadania7.desperdicio-e-desenvolvimento-sustentavel"
+    ]
+  },
+  "CID7.01.05": {
+    "title": "Literacia financeira: orçamento de um projeto",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/orcamento-e-escolhas",
+    "terms": [
+      "cidadania7.orcamento-e-escolhas"
+    ]
+  },
+  "CID7.01.06": {
+    "title": "Saúde e bem-estar: redes de apoio",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/bem-estar-e-redes-de-apoio",
+    "terms": [
+      "cidadania7.bem-estar-e-redes-de-apoio"
+    ]
+  },
+  "CID7.01.07": {
+    "title": "Media: verificar antes de partilhar",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/media-fonte-e-contexto",
+    "terms": [
+      "cidadania7.media-fonte-e-contexto"
+    ]
+  },
+  "CID7.01.08": {
+    "title": "Risco e segurança rodoviária: ler o percurso escolar",
+    "year": "7",
+    "subject": "cidadania",
+    "url": "#aula/7/cidadania/mapa-de-risco-no-percurso-escolar",
+    "terms": [
+      "cidadania7.mapa-de-risco-no-percurso-escolar"
+    ]
+  }
+});
