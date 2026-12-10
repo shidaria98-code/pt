@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.01",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Jogos coletivos: criar espaço e cooperar",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Numa situação de três contra três, observa quem tem a bola, quem dá apoio e onde há espaço livre. Quem não tem a bola pode afastar-se do defensor e criar uma linha de passe. Depois de passar, procura uma nova posição de apoio. No diagrama em papel, marca jogadores com círculos e deslocamentos com setas."
+      ]
+    }
+  ],
+  "supportRu": "После передачи найди новую позицию. Откройся так, чтобы между тобой и партнёром был свободный путь для мяча.",
+  "terms": [
+    "fisica7.jogos-coletivos-e-cooperacao"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Qual movimento oferece uma linha de passe?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Ficar atrás de um defensor.",
+            "Ir para junto de todos os colegas.",
+            "Deslocar-se para um espaço livre visível para quem tem a bola."
+          ],
+          "answers": [
+            "Deslocar-se para um espaço livre visível para quem tem a bola."
+          ],
+          "explanation": "Uma posição livre facilita o passe e dá opções à equipa."
+        }
+      ]
+    }
+  ]
+}
