@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.06",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Regras, preparação e autoavaliação",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Antes de uma atividade na aula, revê as regras, verifica o espaço com o professor e segue a preparação indicada. No fim, regista uma ação observável: «Depois de passar, procurei espaço livre em duas jogadas.» Escolhe uma melhoria para a próxima aula e decide como a vais observar."
+      ]
+    }
+  ],
+  "supportRu": "В самооценке запиши конкретное действие, которое можно наблюдать. Затем выбери, что попробовать иначе на следующем уроке.",
+  "terms": [
+    "fisica7.regras-seguranca-e-autoavaliacao"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que objetivo é mais fácil de observar?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Depois de passar, procurar uma posição livre em três jogadas.",
+            "Ser sempre o melhor jogador.",
+            "Nunca cometer erros."
+          ],
+          "answers": [
+            "Depois de passar, procurar uma posição livre em três jogadas."
+          ],
+          "explanation": "O objetivo identifica uma ação e um critério concreto."
+        }
+      ]
+    }
+  ]
+}
