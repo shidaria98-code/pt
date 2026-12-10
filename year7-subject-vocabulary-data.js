@@ -2793,3 +2793,184 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "EF7.01.01",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "jogos-coletivos-e-cooperacao",
+    "title": "Jogos coletivos: criar espaço e cooperar",
+    "topic": "Atividades físicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Jogos coletivos: criar espaço e cooperar"
+    }
+  },
+  {
+    "id": "EF7.01.02",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "atletismo-estafetas-e-ritmo",
+    "title": "Atletismo: estafetas e ritmo de corrida",
+    "topic": "Atividades físicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Atletismo: estafetas e ritmo de corrida"
+    }
+  },
+  {
+    "id": "EF7.01.03",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "ginastica-e-sequencias",
+    "title": "Ginástica: ler e preparar uma sequência",
+    "topic": "Atividades físicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Ginástica: ler e preparar uma sequência"
+    }
+  },
+  {
+    "id": "EF7.01.04",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "raquetes-ritmo-e-orientacao",
+    "title": "Raquetes, ritmo e orientação",
+    "topic": "Atividades físicas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Raquetes, ritmo e orientação"
+    }
+  },
+  {
+    "id": "EF7.01.05",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "aptidao-fisica-e-progresso",
+    "title": "Aptidão física: interpretar resultados e observar progresso",
+    "topic": "Aptidão física",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Aptidão física: interpretar resultados e observar progresso"
+    }
+  },
+  {
+    "id": "EF7.01.06",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "regras-seguranca-e-autoavaliacao",
+    "title": "Regras, preparação e autoavaliação",
+    "topic": "Conhecimentos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Regras, preparação e autoavaliação"
+    }
+  },
+  {
+    "id": "EF7.REV",
+    "year": "7",
+    "subject": "fisica",
+    "slug": "revisao-final-educacao-fisica-7",
+    "title": "Revisão final: o que aprendi na aula",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/7_educacao_fisica.pdf",
+      "target": "Revisão final: o que aprendi na aula"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "fisica7.jogos-coletivos-e-cooperacao": {
+    "pt": "Desmarcação",
+    "ru": "выход на свободную позицию",
+    "explanation_pt": "Movimento para ficar disponível para receber a bola.",
+    "explanation_ru": "Движение, чтобы открыться для передачи."
+  },
+  "fisica7.atletismo-estafetas-e-ritmo": {
+    "pt": "Estafeta",
+    "ru": "эстафета",
+    "explanation_pt": "Prova em que cada elemento da equipa realiza um troço.",
+    "explanation_ru": "Соревнование, в котором каждый участник команды проходит свой отрезок."
+  },
+  "fisica7.ginastica-e-sequencias": {
+    "pt": "Equilíbrio",
+    "ru": "равновесие",
+    "explanation_pt": "Capacidade de controlar a posição do corpo.",
+    "explanation_ru": "Способность удерживать и контролировать положение тела."
+  },
+  "fisica7.raquetes-ritmo-e-orientacao": {
+    "pt": "Referência",
+    "ru": "ориентир",
+    "explanation_pt": "Elemento que ajuda a identificar uma posição ou um percurso.",
+    "explanation_ru": "Объект, по которому можно определить место или маршрут."
+  },
+  "fisica7.aptidao-fisica-e-progresso": {
+    "pt": "Resistência",
+    "ru": "выносливость",
+    "explanation_pt": "Capacidade de manter um esforço ao longo do tempo.",
+    "explanation_ru": "Способность поддерживать нагрузку в течение времени."
+  },
+  "fisica7.regras-seguranca-e-autoavaliacao": {
+    "pt": "Autoavaliação",
+    "ru": "самооценка",
+    "explanation_pt": "Análise do próprio desempenho para decidir o que melhorar.",
+    "explanation_ru": "Анализ своей работы, чтобы выбрать, что улучшить."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "EF7.01.01": {
+    "title": "Jogos coletivos: criar espaço e cooperar",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/jogos-coletivos-e-cooperacao",
+    "terms": [
+      "fisica7.jogos-coletivos-e-cooperacao"
+    ]
+  },
+  "EF7.01.02": {
+    "title": "Atletismo: estafetas e ritmo de corrida",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/atletismo-estafetas-e-ritmo",
+    "terms": [
+      "fisica7.atletismo-estafetas-e-ritmo"
+    ]
+  },
+  "EF7.01.03": {
+    "title": "Ginástica: ler e preparar uma sequência",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/ginastica-e-sequencias",
+    "terms": [
+      "fisica7.ginastica-e-sequencias"
+    ]
+  },
+  "EF7.01.04": {
+    "title": "Raquetes, ritmo e orientação",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/raquetes-ritmo-e-orientacao",
+    "terms": [
+      "fisica7.raquetes-ritmo-e-orientacao"
+    ]
+  },
+  "EF7.01.05": {
+    "title": "Aptidão física: interpretar resultados e observar progresso",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/aptidao-fisica-e-progresso",
+    "terms": [
+      "fisica7.aptidao-fisica-e-progresso"
+    ]
+  },
+  "EF7.01.06": {
+    "title": "Regras, preparação e autoavaliação",
+    "year": "7",
+    "subject": "fisica",
+    "url": "#aula/7/fisica/regras-seguranca-e-autoavaliacao",
+    "terms": [
+      "fisica7.regras-seguranca-e-autoavaliacao"
+    ]
+  }
+});
