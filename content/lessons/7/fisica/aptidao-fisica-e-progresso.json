@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.05",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Aptidão física: interpretar resultados e observar progresso",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Distingue resistência, força e flexibilidade. Cada capacidade pode ser observada por tarefas diferentes, orientadas pelo professor. Para acompanhar o progresso, compara resultados da mesma tarefa em condições semelhantes e anota o contexto. Analisa dados fictícios: em duas sessões, uma aluna percorreu a mesma distância em 6 min e em 5 min 40 s."
+      ]
+    }
+  ],
+  "supportRu": "Сравнивай одну и ту же задачу при похожих условиях. Отмечай собственный прогресс и обстоятельства измерения.",
+  "terms": [
+    "fisica7.aptidao-fisica-e-progresso"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Quanto tempo a menos demorou a segunda tentativa?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "1 minuto.",
+            "20 segundos.",
+            "40 segundos."
+          ],
+          "answers": [
+            "20 segundos."
+          ],
+          "explanation": "6 min são 360 s e 5 min 40 s são 340 s."
+        }
+      ]
+    }
+  ]
+}
