@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.05",
+  "year": 7,
+  "subject": "emr",
+  "title": "Amizade, afetos e limites",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Uma amizade pode envolver confiança, cuidado e reciprocidade. Um colega pede para publicar uma fotografia de grupo. Antes de partilhar, pergunta às pessoas que aparecem e respeita uma recusa. Podes propor tirar outra fotografia ou publicar uma imagem sem quem não quer aparecer."
+      ]
+    }
+  ],
+  "supportRu": "Дружба предполагает внимание к границам другого. Спроси согласие перед публикацией общей фотографии.",
+  "terms": [
+    "emrc7.amizade-e-limites"
+  ],
+  "activities": [
+    {
+      "id": "V5",
+      "prompt": "Uma pessoa não quer aparecer na foto pública. Qual é a resposta mais respeitosa?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Insistir até a pessoa ceder.",
+            "Respeitar a decisão e escolher outra imagem.",
+            "Publicar e avisar depois."
+          ],
+          "answers": [
+            "Respeitar a decisão e escolher outra imagem."
+          ],
+          "explanation": "A decisão pode ser respeitada sem afastar a pessoa do grupo."
+        }
+      ]
+    }
+  ]
+}
