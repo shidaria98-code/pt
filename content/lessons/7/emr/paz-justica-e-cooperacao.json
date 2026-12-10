@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.08",
+  "year": 7,
+  "subject": "emr",
+  "title": "Paz, justiça e cooperação",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Na perspetiva cristã, a paz liga-se à justiça e à reconciliação. Na escola, um acordo pode terminar uma discussão e ainda deixar alguém excluído. Revê quem pode participar, que barreiras permanecem e como saberás se uma nova medida altera a situação."
+      ]
+    }
+  ],
+  "supportRu": "Окончание спора — только часть решения. Проверь, могут ли люди после договорённости участвовать на равных.",
+  "terms": [
+    "emrc7.paz-justica-e-cooperacao"
+  ],
+  "activities": [
+    {
+      "id": "V8",
+      "prompt": "Que pergunta ajuda a avaliar se um acordo promove justiça?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Qual dos grupos escreveu mais páginas?",
+            "Quem consegue participar agora e que barreiras ainda existem?",
+            "Quem falou mais alto?"
+          ],
+          "answers": [
+            "Quem consegue participar agora e que barreiras ainda existem?"
+          ],
+          "explanation": "A participação e as barreiras mostram efeitos concretos do acordo."
+        }
+      ]
+    }
+  ]
+}
