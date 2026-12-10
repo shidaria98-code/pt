@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.06",
+  "year": 7,
+  "subject": "emr",
+  "title": "Escuta, empatia e apoio",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Um colega parece triste depois de uma discussão. É possível oferecer escuta sem adivinhar o que aconteceu: «Queres conversar ou preferes ficar um pouco sozinho?» A tradição cristã valoriza o cuidado com o próximo. Em aula, compara formas de apoiar alguém sem tomar decisões em seu lugar."
+      ]
+    }
+  ],
+  "supportRu": "Поддержка начинается с вопроса. Можно предложить помощь и оставить человеку возможность решить, нужна ли она.",
+  "terms": [
+    "emrc7.escuta-e-apoio"
+  ],
+  "activities": [
+    {
+      "id": "V6",
+      "prompt": "Que frase oferece apoio e deixa espaço para escolher?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Queres falar agora ou preferes outra altura?",
+            "Eu sei melhor do que tu o que sentes.",
+            "Vou contar ao grupo o que imagino ter acontecido."
+          ],
+          "answers": [
+            "Queres falar agora ou preferes outra altura?"
+          ],
+          "explanation": "A pergunta oferece atenção e respeita a escolha do colega."
+        }
+      ]
+    }
+  ]
+}
