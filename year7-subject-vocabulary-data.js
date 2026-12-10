@@ -2974,3 +2974,238 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+YEAR7_SUBJECT_LESSONS.push(...[
+  {
+    "id": "EMRC7.01.01",
+    "year": "7",
+    "subject": "emr",
+    "slug": "universo-e-origens",
+    "title": "Origens do universo: ciência e perguntas de sentido",
+    "topic": "Origens",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Origens do universo: ciência e perguntas de sentido"
+    }
+  },
+  {
+    "id": "EMRC7.01.02",
+    "year": "7",
+    "subject": "emr",
+    "slug": "criacao-e-responsabilidade",
+    "title": "Criação e responsabilidade pelo mundo",
+    "topic": "Origens",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Criação e responsabilidade pelo mundo"
+    }
+  },
+  {
+    "id": "EMRC7.01.03",
+    "year": "7",
+    "subject": "emr",
+    "slug": "tradicoes-e-praticas",
+    "title": "Tradições religiosas: comparar com cuidado",
+    "topic": "As religiões",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Tradições religiosas: comparar com cuidado"
+    }
+  },
+  {
+    "id": "EMRC7.01.04",
+    "year": "7",
+    "subject": "emr",
+    "slug": "liberdade-de-consciencia-e-dialogo",
+    "title": "Liberdade de consciência e diálogo inter-religioso",
+    "topic": "As religiões",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Liberdade de consciência e diálogo inter-religioso"
+    }
+  },
+  {
+    "id": "EMRC7.01.05",
+    "year": "7",
+    "subject": "emr",
+    "slug": "amizade-e-limites",
+    "title": "Amizade, afetos e limites",
+    "topic": "Riqueza e sentido dos afetos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Amizade, afetos e limites"
+    }
+  },
+  {
+    "id": "EMRC7.01.06",
+    "year": "7",
+    "subject": "emr",
+    "slug": "escuta-e-apoio",
+    "title": "Escuta, empatia e apoio",
+    "topic": "Riqueza e sentido dos afetos",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Escuta, empatia e apoio"
+    }
+  },
+  {
+    "id": "EMRC7.01.07",
+    "year": "7",
+    "subject": "emr",
+    "slug": "conflitos-e-mediacao",
+    "title": "Conflitos: da escuta a um acordo",
+    "topic": "A paz universal",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Conflitos: da escuta a um acordo"
+    }
+  },
+  {
+    "id": "EMRC7.01.08",
+    "year": "7",
+    "subject": "emr",
+    "slug": "paz-justica-e-cooperacao",
+    "title": "Paz, justiça e cooperação",
+    "topic": "A paz universal",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Paz, justiça e cooperação"
+    }
+  },
+  {
+    "id": "EMRC7.REV",
+    "year": "7",
+    "subject": "emr",
+    "slug": "revisao-final-emrc-7",
+    "title": "Revisão final de EMRC",
+    "topic": "Revisão final",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+      "target": "Revisão final de EMRC"
+    }
+  }
+]);
+Object.assign(HGP_WORDS, {
+  "emrc7.universo-e-origens": {
+    "pt": "Modelo científico",
+    "ru": "научная модель",
+    "explanation_pt": "Explicação ou representação que pode ser confrontada com observações.",
+    "explanation_ru": "Объяснение или представление, которое можно сопоставить с наблюдениями."
+  },
+  "emrc7.criacao-e-responsabilidade": {
+    "pt": "Criação",
+    "ru": "творение",
+    "explanation_pt": "Na tradição cristã, relação do mundo e da vida com Deus, entendido como criador.",
+    "explanation_ru": "В христианской традиции — представление о Боге как Творце мира и жизни."
+  },
+  "emrc7.tradicoes-e-praticas": {
+    "pt": "Tradição religiosa",
+    "ru": "религиозная традиция",
+    "explanation_pt": "Conjunto de crenças, narrativas e práticas transmitidas numa comunidade.",
+    "explanation_ru": "Верования, повествования и практики, передаваемые в общине."
+  },
+  "emrc7.liberdade-de-consciencia-e-dialogo": {
+    "pt": "Diálogo inter-religioso",
+    "ru": "межрелигиозный диалог",
+    "explanation_pt": "Conversa respeitosa entre pessoas ou comunidades de tradições religiosas diferentes.",
+    "explanation_ru": "Уважительный разговор между людьми или общинами разных религиозных традиций."
+  },
+  "emrc7.amizade-e-limites": {
+    "pt": "Reciprocidade",
+    "ru": "взаимность",
+    "explanation_pt": "Relação em que as pessoas têm em conta umas as outras.",
+    "explanation_ru": "Отношения, в которых люди учитывают интересы друг друга."
+  },
+  "emrc7.escuta-e-apoio": {
+    "pt": "Empatia",
+    "ru": "эмпатия",
+    "explanation_pt": "Esforço para compreender a experiência de outra pessoa.",
+    "explanation_ru": "Стремление понять, что переживает другой человек."
+  },
+  "emrc7.conflitos-e-mediacao": {
+    "pt": "Mediação",
+    "ru": "медиация",
+    "explanation_pt": "Apoio de uma terceira pessoa para ajudar as partes a dialogar.",
+    "explanation_ru": "Помощь третьей стороны в разговоре и поиске решения."
+  },
+  "emrc7.paz-justica-e-cooperacao": {
+    "pt": "Justiça",
+    "ru": "справедливость",
+    "explanation_pt": "Princípio que orienta decisões atentas aos direitos e às condições das pessoas.",
+    "explanation_ru": "Принцип учёта прав людей и условий, в которых они находятся."
+  }
+});
+Object.assign(HGP_WORD_LESSONS, {
+  "EMRC7.01.01": {
+    "title": "Origens do universo: ciência e perguntas de sentido",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/universo-e-origens",
+    "terms": [
+      "emrc7.universo-e-origens"
+    ]
+  },
+  "EMRC7.01.02": {
+    "title": "Criação e responsabilidade pelo mundo",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/criacao-e-responsabilidade",
+    "terms": [
+      "emrc7.criacao-e-responsabilidade"
+    ]
+  },
+  "EMRC7.01.03": {
+    "title": "Tradições religiosas: comparar com cuidado",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/tradicoes-e-praticas",
+    "terms": [
+      "emrc7.tradicoes-e-praticas"
+    ]
+  },
+  "EMRC7.01.04": {
+    "title": "Liberdade de consciência e diálogo inter-religioso",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/liberdade-de-consciencia-e-dialogo",
+    "terms": [
+      "emrc7.liberdade-de-consciencia-e-dialogo"
+    ]
+  },
+  "EMRC7.01.05": {
+    "title": "Amizade, afetos e limites",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/amizade-e-limites",
+    "terms": [
+      "emrc7.amizade-e-limites"
+    ]
+  },
+  "EMRC7.01.06": {
+    "title": "Escuta, empatia e apoio",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/escuta-e-apoio",
+    "terms": [
+      "emrc7.escuta-e-apoio"
+    ]
+  },
+  "EMRC7.01.07": {
+    "title": "Conflitos: da escuta a um acordo",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/conflitos-e-mediacao",
+    "terms": [
+      "emrc7.conflitos-e-mediacao"
+    ]
+  },
+  "EMRC7.01.08": {
+    "title": "Paz, justiça e cooperação",
+    "year": "7",
+    "subject": "emr",
+    "url": "#aula/7/emr/paz-justica-e-cooperacao",
+    "terms": [
+      "emrc7.paz-justica-e-cooperacao"
+    ]
+  }
+});
