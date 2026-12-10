@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.04",
+  "year": 7,
+  "subject": "emr",
+  "title": "Liberdade de consciência e diálogo inter-religioso",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Numa exposição escolar sobre tradições, ninguém precisa de declarar a própria fé. Cada estudante pode analisar fontes ou apresentar práticas de uma comunidade identificada. Inclui perspetivas religiosas e não religiosas e combina regras para discordar sem ridicularizar pessoas."
+      ]
+    }
+  ],
+  "supportRu": "Никто не обязан рассказывать о своих убеждениях. Можно изучать источники и обсуждать идеи уважительно.",
+  "terms": [
+    "emrc7.liberdade-de-consciencia-e-dialogo"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Qual regra facilita o diálogo na turma?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Obrigar todos a declarar a sua religião.",
+            "Fazer de um colega representante de todas as pessoas da sua tradição.",
+            "Pedir fontes e respeitar quem prefere não revelar as suas crenças."
+          ],
+          "answers": [
+            "Pedir fontes e respeitar quem prefere não revelar as suas crenças."
+          ],
+          "explanation": "A regra protege a liberdade de consciência e favorece a investigação."
+        }
+      ]
+    }
+  ]
+}
