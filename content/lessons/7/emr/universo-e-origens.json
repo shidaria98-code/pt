@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.01",
+  "year": 7,
+  "subject": "emr",
+  "title": "Origens do universo: ciência e perguntas de sentido",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "O modelo do Big Bang descreve a evolução do universo a partir de um estado muito quente e denso. A ciência testa explicações com observações. Perguntas sobre o sentido da existência pertencem também a debates filosóficos e religiosos. Em aula, classifica perguntas pelo tipo de resposta que procuram."
+      ]
+    }
+  ],
+  "supportRu": "Наука проверяет объяснения наблюдениями. Вопрос о смысле существования требует другого типа рассуждения.",
+  "terms": [
+    "emrc7.universo-e-origens"
+  ],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Qual pergunta pode ser investigada diretamente com observações astronómicas?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Que sentido quero dar à minha vida?",
+            "Que dever temos para com os outros?",
+            "Como se altera a distância entre galáxias ao longo do tempo?"
+          ],
+          "answers": [
+            "Como se altera a distância entre galáxias ao longo do tempo?"
+          ],
+          "explanation": "As observações de galáxias permitem investigar a expansão do universo."
+        }
+      ]
+    }
+  ]
+}
