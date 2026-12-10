@@ -1,0 +1,78 @@
+{
+  "id": "EF7.REV",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Revisão final: o que aprendi na aula",
+  "theory": [
+    {
+      "title": "Revê uma situação da aula",
+      "blocks": [
+        "Escolhe uma atividade orientada pelo professor. Regista uma regra, duas observações concretas e uma melhoria que possas testar na próxima aula."
+      ]
+    }
+  ],
+  "supportRu": "Выбери одно занятие. Запиши правило, два конкретных наблюдения и одно действие, которое проверишь на следующем уроке.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Que ação ajuda quem tem a bola?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Esconder-se atrás de um defensor.",
+            "Aproximar todos os colegas do mesmo ponto.",
+            "Criar uma linha de passe."
+          ],
+          "answers": [
+            "Criar uma linha de passe."
+          ],
+          "explanation": "Uma linha de passe livre cria uma opção."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Que resultados são mais úteis para comparar progresso?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "O resultado de outro aluno numa atividade diferente.",
+            "Resultados da mesma tarefa, em condições semelhantes.",
+            "Tempos de tarefas com distâncias diferentes sem contexto."
+          ],
+          "answers": [
+            "Resultados da mesma tarefa, em condições semelhantes."
+          ],
+          "explanation": "As condições comparáveis permitem interpretar a mudança."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Que frase é uma observação concreta?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Em duas jogadas desloquei-me para um espaço livre após o passe.",
+            "Joguei muito bem.",
+            "A minha equipa é a melhor."
+          ],
+          "answers": [
+            "Em duas jogadas desloquei-me para um espaço livre após o passe."
+          ],
+          "explanation": "A frase indica uma ação que se pode observar."
+        }
+      ]
+    }
+  ]
+}
