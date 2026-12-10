@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.04",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Raquetes, ritmo e orientação",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Em jogos de raquete, observa para onde foi enviada a bola ou o volante e como o jogador recupera uma posição de espera. Numa atividade rítmica, alinha uma sequência de gestos com quatro pulsações. Num percurso de orientação em mapa, confirma a ordem dos postos e procura referências visíveis. São exemplos de matérias que podem variar conforme a escola."
+      ]
+    }
+  ],
+  "supportRu": "В игре с ракеткой наблюдай за направлением удара и позицией игрока. В ориентировании сверяй порядок контрольных пунктов с картой.",
+  "terms": [
+    "fisica7.raquetes-ritmo-e-orientacao"
+  ],
+  "activities": [
+    {
+      "id": "V4",
+      "prompt": "Chegaste ao posto 2 e tens de encontrar o 3. Que dado é mais útil?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "A cor da roupa dos participantes.",
+            "Só a hora a que começaste.",
+            "A posição do posto 3 relativamente a uma referência do mapa."
+          ],
+          "answers": [
+            "A posição do posto 3 relativamente a uma referência do mapa."
+          ],
+          "explanation": "A relação com a referência ajuda a confirmar o caminho no mapa."
+        }
+      ]
+    }
+  ]
+}
