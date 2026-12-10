@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.07",
+  "year": 7,
+  "subject": "emr",
+  "title": "Conflitos: da escuta a um acordo",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Duas equipas querem usar o mesmo espaço no mesmo intervalo. Uma pessoa mediadora convida cada grupo a explicar a necessidade, resume sem tomar partido e ajuda a criar alternativas. As equipas podem alternar dias e verificar depois se o acordo funcionou."
+      ]
+    }
+  ],
+  "supportRu": "Посредник выслушивает обе стороны и помогает сравнить варианты. Проверить договорённость можно после пробного периода.",
+  "terms": [
+    "emrc7.conflitos-e-mediacao"
+  ],
+  "activities": [
+    {
+      "id": "V7",
+      "prompt": "Qual ação pertence à mediação?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Decidir antes de ouvir.",
+            "Dizer a um grupo que deixe de participar.",
+            "Ouvir os dois grupos e resumir as necessidades de cada um."
+          ],
+          "answers": [
+            "Ouvir os dois grupos e resumir as necessidades de cada um."
+          ],
+          "explanation": "Só depois de compreender as necessidades faz sentido propor alternativas."
+        }
+      ]
+    }
+  ]
+}
