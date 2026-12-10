@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.02",
+  "year": 7,
+  "subject": "emr",
+  "title": "Criação e responsabilidade pelo mundo",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Na tradição cristã, uma leitura de Génesis 1 destaca a bondade da criação e a responsabilidade humana pelo mundo. Uma proposta prática é cuidar de um espaço comum. Compara duas medidas para reduzir desperdício na escola e escolhe um indicador para verificar a mudança."
+      ]
+    }
+  ],
+  "supportRu": "В христианском прочтении Быт. 1 мир имеет ценность. Заботу о нём можно обсудить на примере школьных отходов.",
+  "terms": [
+    "emrc7.criacao-e-responsabilidade"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Qual proposta permite verificar uma mudança nos resíduos?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Mudar o indicador todas as semanas.",
+            "Medir o mesmo tipo de resíduos antes e depois da intervenção.",
+            "Contar apenas quantas pessoas gostaram do cartaz."
+          ],
+          "answers": [
+            "Medir o mesmo tipo de resíduos antes e depois da intervenção."
+          ],
+          "explanation": "Um indicador comparável ajuda a observar a mudança."
+        }
+      ]
+    }
+  ]
+}
