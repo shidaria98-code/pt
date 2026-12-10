@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.03",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Ginástica: ler e preparar uma sequência",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Analisa uma sequência proposta pelo professor: posição inicial, deslocamento, equilíbrio e posição final. Desenha quatro quadros a mostrar a ordem dos elementos. Na aula, pratica apenas os elementos indicados pelo professor, com o espaço e o material preparados."
+      ]
+    }
+  ],
+  "supportRu": "Нарисуй последовательность из четырёх кадров. На уроке выполняй элементы, которые предложил учитель.",
+  "terms": [
+    "fisica7.ginastica-e-sequencias"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Que registo permite verificar a ordem da sequência?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Quatro quadros numerados, um para cada elemento.",
+            "Uma lista de materiais sem ordem.",
+            "Só o nome da primeira posição."
+          ],
+          "answers": [
+            "Quatro quadros numerados, um para cada elemento."
+          ],
+          "explanation": "Os quadros numerados mostram a ordem e as transições."
+        }
+      ]
+    }
+  ]
+}
