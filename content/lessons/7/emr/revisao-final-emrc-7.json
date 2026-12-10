@@ -1,0 +1,78 @@
+{
+  "id": "EMRC7.REV",
+  "year": 7,
+  "subject": "emr",
+  "title": "Revisão final de EMRC",
+  "theory": [
+    {
+      "title": "Observa, compara e justifica",
+      "blocks": [
+        "Em cada situação, identifica o que é observado, o que é interpretação e que efeitos uma proposta pode ter para outras pessoas."
+      ]
+    }
+  ],
+  "supportRu": "Отдели наблюдение от интерпретации и проверь, как решение повлияет на других.",
+  "terms": [],
+  "activities": [
+    {
+      "id": "V1",
+      "prompt": "Que prática sustenta uma comparação de tradições?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Pressupor que todos têm as mesmas práticas.",
+            "Basear tudo num comentário anónimo.",
+            "Definir o que se compara e indicar o contexto."
+          ],
+          "answers": [
+            "Definir o que se compara e indicar o contexto."
+          ],
+          "explanation": "Um critério comum e um contexto explícito limitam generalizações."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "prompt": "Que ação respeita os limites de um colega?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Insistir após uma recusa.",
+            "Pedir autorização antes de partilhar a fotografia.",
+            "Publicar sem perguntar."
+          ],
+          "answers": [
+            "Pedir autorização antes de partilhar a fotografia."
+          ],
+          "explanation": "A pessoa pode decidir se quer aparecer publicamente."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "prompt": "Como avaliar um acordo entre grupos?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Verificar, depois de o testar, se ambos conseguem participar.",
+            "Supor que funcionou porque acabou a discussão.",
+            "Mudar o objetivo sem informar os grupos."
+          ],
+          "answers": [
+            "Verificar, depois de o testar, se ambos conseguem participar."
+          ],
+          "explanation": "A observação posterior mostra os efeitos na prática."
+        }
+      ]
+    }
+  ]
+}
