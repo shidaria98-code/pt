@@ -1,0 +1,40 @@
+{
+  "id": "EF7.01.02",
+  "year": 7,
+  "subject": "fisica",
+  "title": "Atletismo: estafetas e ritmo de corrida",
+  "theory": [
+    {
+      "title": "Observa e aplica",
+      "blocks": [
+        "Numa estafeta, cada participante percorre um troço e transmite o testemunho ao colega na zona definida para a troca. Num esquema de pista, assinala ponto de partida, zona de transmissão e chegada. Numa corrida contínua, compara o tempo de duas voltas iguais para perceber se o ritmo se manteve."
+      ]
+    }
+  ],
+  "supportRu": "В эстафете участники передают палочку в обозначенной зоне. Чтобы сравнить темп, сравни время на равных отрезках.",
+  "terms": [
+    "fisica7.atletismo-estafetas-e-ritmo"
+  ],
+  "activities": [
+    {
+      "id": "V2",
+      "prompt": "Uma volta demora 60 s e outra igual demora 75 s. Em qual foi maior a velocidade média?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Foi igual.",
+            "Na primeira.",
+            "Na segunda."
+          ],
+          "answers": [
+            "Na primeira."
+          ],
+          "explanation": "A mesma distância foi percorrida em menos tempo na primeira volta."
+        }
+      ]
+    }
+  ]
+}
