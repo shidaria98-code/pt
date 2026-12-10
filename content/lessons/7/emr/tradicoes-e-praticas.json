@@ -1,0 +1,40 @@
+{
+  "id": "EMRC7.01.03",
+  "year": 7,
+  "subject": "emr",
+  "title": "Tradições religiosas: comparar com cuidado",
+  "theory": [
+    {
+      "title": "Lê e analisa",
+      "blocks": [
+        "Judaísmo, cristianismo e islão são tradições monoteístas com histórias e práticas próprias. A sinagoga, a igreja e a mesquita são exemplos de espaços de reunião ou culto. Hinduísmo e budismo incluem tradições diversas. Ao comparar, define uma dimensão, como lugares ou festas, e indica a comunidade ou o contexto estudado."
+      ]
+    }
+  ],
+  "supportRu": "Сравнивай одну и ту же сторону традиций, например места собраний. Учитывай различия внутри каждой религии.",
+  "terms": [
+    "emrc7.tradicoes-e-praticas"
+  ],
+  "activities": [
+    {
+      "id": "V3",
+      "prompt": "Qual comparação está bem delimitada?",
+      "parts": [
+        {
+          "id": "resposta",
+          "prompt": "Escolhe uma opção.",
+          "prompt_ru": "Выбери один вариант.",
+          "options": [
+            "Que funções têm os espaços de culto nas comunidades estudadas?",
+            "Todas as religiões têm o mesmo calendário.",
+            "Todos os membros de uma religião praticam exatamente da mesma forma."
+          ],
+          "answers": [
+            "Que funções têm os espaços de culto nas comunidades estudadas?"
+          ],
+          "explanation": "A primeira pergunta define o que se compara e limita a conclusão."
+        }
+      ]
+    }
+  ]
+}
