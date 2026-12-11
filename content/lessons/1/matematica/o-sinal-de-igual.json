@@ -1,0 +1,103 @@
+{
+  "id": "MAT1.02.02",
+  "year": 1,
+  "subject": "matematica",
+  "title": "O sinal de igual",
+  "intro": "Em 3 + 2 = 4 + 1, há 5 peças de cada lado. O sinal = diz que os dois lados têm o mesmo valor. O total pode aparecer à esquerda, como em 5 = 3 + 2. Experimenta trocar os grupos de 3 e 2: 3 + 2 e 2 + 3 dão o mesmo total. Se juntares zero peças, o total mantém-se: 5 + 0 = 5.",
+  "intro_ru": "В записи 3 + 2 = 4 + 1 с каждой стороны получается по 5 фишек. Знак = показывает, что значения слева и справа одинаковые. Сумма может стоять и слева, как в 5 = 3 + 2. Поменяй местами группы из 3 и 2 фишек. Сумма останется прежней. Если добавить ноль фишек, количество тоже не изменится: 5 + 0 = 5.",
+  "vocabulary": [],
+  "practice": {
+    "title": "Põe o mesmo dos dois lados",
+    "title_ru": "Сделай поровну с двух сторон",
+    "steps": [
+      {
+        "pt": "Desenha o sinal = no papel. À esquerda, põe 4 peças e mais 2 num segundo grupo. Quantas peças estão à esquerda?",
+        "ru": "Нарисуй знак =. Слева выложи группу из 4 фишек и ещё одну из 2. Сколько всего фишек слева?"
+      },
+      {
+        "pt": "À direita, põe 5 peças. Quantas tens de juntar para ficar com o mesmo total? Escreve 4 + 2 = 5 + □.",
+        "ru": "Справа положи 5 фишек. Сколько нужно добавить, чтобы стало поровну? Запиши 4 + 2 = 5 + □."
+      },
+      {
+        "pt": "Troca a ordem dos dois grupos da esquerda. Explica se o total mudou.",
+        "ru": "Поменяй местами две группы слева. Объясни, изменилось ли общее количество."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Total à esquerda",
+        "label_ru": "Всего слева",
+        "value": 6
+      },
+      {
+        "label": "Peças a juntar à direita",
+        "label_ru": "Сколько добавить справа",
+        "value": 1
+      }
+    ],
+    "answer": "4 + 2 = 6 e 5 + 1 = 6. Ao trocar os grupos, 2 + 4 continua a dar 6.",
+    "answer_ru": "4 + 2 = 6 и 5 + 1 = 6. После перестановки групп 2 + 4 по-прежнему равно 6."
+  },
+  "questions": [
+    {
+      "prompt": "Qual é a igualdade verdadeira?",
+      "prompt_ru": "Какое равенство верное?",
+      "options": [
+        "4 + 1 = 2 + 2",
+        "4 + 1 = 3 + 2",
+        "4 + 1 = 4 + 2"
+      ],
+      "answer": 1,
+      "explanation": "Os dois lados de 4 + 1 = 3 + 2 valem 5.",
+      "explanation_ru": "В равенстве 4 + 1 = 3 + 2 обе стороны равны 5."
+    },
+    {
+      "prompt": "Que número falta em 6 = 4 + □?",
+      "prompt_ru": "Какого числа не хватает в записи 6 = 4 + □?",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "A 4 faltam 2 para chegar a 6. O total também pode aparecer à esquerda.",
+      "explanation_ru": "К 4 нужно прибавить 2, чтобы получить 6. Сумма может стоять и слева."
+    },
+    {
+      "prompt": "Completa 3 + 5 = 5 + □.",
+      "prompt_ru": "Дополни равенство 3 + 5 = 5 + □.",
+      "options": [
+        "5",
+        "8",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Trocar a ordem das parcelas mantém o total: são 8 de cada lado.",
+      "explanation_ru": "От перестановки слагаемых сумма не меняется: с каждой стороны по 8."
+    },
+    {
+      "prompt": "Qual é o número que mantém a igualdade 7 + □ = 7?",
+      "prompt_ru": "Какое число нужно подставить, чтобы равенство 7 + □ = 7 было верным?",
+      "options": [
+        "0",
+        "1",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Somar zero é não acrescentar peças. Continuas com 7.",
+      "explanation_ru": "Прибавить ноль — значит не добавить ни одной фишки. Остаётся 7."
+    },
+    {
+      "prompt": "Completa 2 + 5 = □ + 4.",
+      "prompt_ru": "Дополни равенство 2 + 5 = □ + 4.",
+      "options": [
+        "7",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "À esquerda tens 7. À direita, 3 + 4 também dá 7.",
+      "explanation_ru": "Слева получается 7. Справа 3 + 4 тоже даёт 7."
+    }
+  ]
+}
