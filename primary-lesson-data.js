@@ -132,3 +132,28 @@ const PRIMARY_LESSONS = [
     }
   }
 ];
+
+PRIMARY_LESSONS.push(...[
+  {
+    "id": "EN3.01.01",
+    "year": "3",
+    "subject": "ingles",
+    "slug": "cumprimentos-e-apresentacoes",
+    "title": "Hello! What’s your name?",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/3_ingles.pdf",
+      "target": "Cumprimentar, despedir-se e apresentar-se"
+    }
+  },
+  {
+    "id": "EN4.01.01",
+    "year": "4",
+    "subject": "ingles",
+    "slug": "rotinas-da-escola-e-horas",
+    "title": "My school day",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/4_ingles.pdf",
+      "target": "Falar de rotinas escolares e perguntar e dizer as horas"
+    }
+  }
+]);
