@@ -1,0 +1,105 @@
+{
+  "id": "MAT1.01.03",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Números até 20",
+  "intro": "Conta 14 tampas. Agrupa 10 tampas e deixa 4 soltas. Tens 1 dezena e 4 unidades: 14 = 10 + 4. Na reta numérica, 14 fica entre 13 e 15. Para avançar de 14 para 15, dá um salto para a direita. Ao comparar, 14 é menor do que 15. Escreve 14 < 15.",
+  "intro_ru": "Отсчитай 14 крышечек. Собери 10 в одну группу и оставь 4 отдельно. Получится 1 десяток и 4 единицы: 14 = 10 + 4. На числовой прямой 14 находится между 13 и 15. Чтобы перейти от 14 к 15, сделай один шаг вправо. Число 14 меньше 15. Запиши 14 < 15.",
+  "vocabulary": [],
+  "practice": {
+    "title": "Conta, agrupa, localiza e compara",
+    "title_ru": "Посчитай, собери десяток, найди число и сравни",
+    "steps": [
+      {
+        "pt": "Conta 16 tampas ou desenha 16 pontos. Escreve quantos juntaste.",
+        "ru": "Отсчитай 16 крышечек или нарисуй 16 точек. Запиши, сколько получилось."
+      },
+      {
+        "pt": "Faz um grupo de 10. Quantas tampas ficam soltas?",
+        "ru": "Собери группу из 10. Сколько крышечек осталось отдельно?"
+      },
+      {
+        "pt": "Desenha uma reta de 10 a 20 com marcas igualmente espaçadas. Marca 16. Que número vem logo a seguir?",
+        "ru": "Нарисуй числовую прямую от 10 до 20 с равными промежутками. Отметь 16. Какое число идёт сразу после него?"
+      },
+      {
+        "pt": "Marca também 19. Qual dos dois números é maior? Explica como viste isso na reta.",
+        "ru": "Отметь также 19. Какое из двух чисел больше? Объясни, как это видно на прямой."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Total",
+        "label_ru": "Всего",
+        "value": 16
+      },
+      {
+        "label": "Unidades soltas",
+        "label_ru": "Отдельные единицы",
+        "value": 6
+      },
+      {
+        "label": "Número a seguir a 16",
+        "label_ru": "Число после 16",
+        "value": 17
+      },
+      {
+        "label": "Maior número",
+        "label_ru": "Большее число",
+        "value": 19
+      }
+    ],
+    "answer": "16 = 10 + 6. Depois de 16 vem 17. Como 19 fica à direita de 16, 19 é maior.",
+    "answer_ru": "16 = 10 + 6. После 16 идёт 17. Число 19 правее 16, поэтому оно больше."
+  },
+  "questions": [
+    {
+      "prompt": "Que número tem 1 dezena e 8 unidades?",
+      "prompt_ru": "Какое число состоит из 1 десятка и 8 единиц?",
+      "options": [
+        "8",
+        "18",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "Uma dezena vale 10. 10 + 8 = 18.",
+      "explanation_ru": "Один десяток — это 10. 10 + 8 = 18."
+    },
+    {
+      "prompt": "Conta para trás: 18, 17, 16, …",
+      "prompt_ru": "Посчитай в обратном порядке: 18, 17, 16, …",
+      "options": [
+        "15",
+        "17",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Um passo para trás a partir de 16 leva-te a 15.",
+      "explanation_ru": "Один шаг назад от 16 приводит к 15."
+    },
+    {
+      "prompt": "Que comparação está certa?",
+      "prompt_ru": "Какое сравнение верно?",
+      "options": [
+        "12 > 17",
+        "17 = 12",
+        "12 < 17"
+      ],
+      "answer": 2,
+      "explanation": "12 fica à esquerda de 17 na reta numérica.",
+      "explanation_ru": "На числовой прямой 12 находится левее 17."
+    },
+    {
+      "prompt": "Tens 1 grupo de 10 e 9 tampas soltas. Juntas mais 1. Quantas dezenas consegues formar?",
+      "prompt_ru": "У тебя 1 группа из 10 крышечек и 9 отдельных крышечек. Добавь ещё одну. Сколько десятков получится?",
+      "options": [
+        "1",
+        "2",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "As 10 tampas soltas formam outra dezena. Duas dezenas são 20.",
+      "explanation_ru": "Из 10 отдельных крышечек получается ещё один десяток. Два десятка — это 20."
+    }
+  ]
+}
