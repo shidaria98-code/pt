@@ -1,0 +1,45 @@
+{
+  "id": "EM4.01.01",
+  "year": 4,
+  "subject": "estudo-do-meio",
+  "title": "A água muda de estado",
+  "intro": "Um cubo de gelo ao ar livre pode derreter e transformar-se em água líquida. Esta mudança chama-se fusão. Numa poça, parte da água líquida passa a vapor e mistura-se com o ar. A mudança chama-se evaporação e pode acontecer sem a água ferver.",
+  "intro_ru": "Кубик льда на воздухе может растаять и превратиться в жидкую воду. Это плавление. Часть воды в луже превращается в пар и смешивается с воздухом. Это испарение, и для него воде не обязательно кипеть.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Como se chama a mudança de gelo para água líquida?",
+      "prompt_ru": "Как называется переход льда в жидкую воду?",
+      "options": [
+        "Evaporação",
+        "Solidificação",
+        "Fusão"
+      ],
+      "answer": 2,
+      "explanation": "Na fusão, a água passa do estado sólido ao líquido.",
+      "explanation_ru": "При плавлении вода переходит из твёрдого состояния в жидкое.",
+      "options_ru": [
+        "Испарение",
+        "Замерзание",
+        "Плавление"
+      ]
+    },
+    {
+      "prompt": "Uma poça ficou menor ao sol. Que processo explica parte dessa mudança?",
+      "prompt_ru": "Лужа на солнце стала меньше. Какой процесс объясняет часть этого изменения?",
+      "options": [
+        "Evaporação",
+        "Fusão",
+        "Solidificação"
+      ],
+      "answer": 0,
+      "explanation": "Parte da água líquida passou a vapor.",
+      "explanation_ru": "Часть жидкой воды превратилась в пар.",
+      "options_ru": [
+        "Испарение",
+        "Плавление",
+        "Замерзание"
+      ]
+    }
+  ]
+}
