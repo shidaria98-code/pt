@@ -1,0 +1,35 @@
+{
+  "id": "PT1.01.01",
+  "year": 1,
+  "subject": "portugues",
+  "title": "Palavras e sílabas",
+  "intro": "Bate uma palma por cada sílaba. Em ca-sa, bates duas palmas. Em sa-pa-to, bates três. Diz cada palavra devagar e conta as palmas.",
+  "intro_ru": "Хлопни один раз на каждый слог. В ca-sa два слога, в sa-pa-to три. Произнеси каждое слово медленно и посчитай хлопки.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Quantas sílabas tem «bola»?",
+      "prompt_ru": "Сколько слогов в bola?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Diz bo-la: duas palmas.",
+      "explanation_ru": "Произнеси bo-la: два хлопка."
+    },
+    {
+      "prompt": "Qual tem três sílabas?",
+      "prompt_ru": "В каком слове три слога?",
+      "options": [
+        "sol",
+        "mesa",
+        "banana"
+      ],
+      "answer": 2,
+      "explanation": "Diz ba-na-na.",
+      "explanation_ru": "Произнеси ba-na-na."
+    }
+  ]
+}
