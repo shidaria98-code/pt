@@ -3,8 +3,8 @@
   "year": 1,
   "subject": "matematica",
   "title": "Juntar e tirar",
-  "intro": "Põe 4 tampas na mesa. Junta 3: agora tens 7. Escreve 4 + 3 = 7. Tira 2 das 7: ficam 5. Escreve 7 − 2 = 5. Depois faz os mesmos movimentos com pontos num papel.",
-  "intro_ru": "Положи на стол 4 крышечки. Добавь 3: теперь их 7. Запиши 4 + 3 = 7. Убери 2 из 7: останется 5. Запиши 7 − 2 = 5. Затем повтори те же действия с точками на бумаге.",
+  "intro": "Põe 4 tampas na mesa. Junta 3: agora tens 7. Escreve 4 + 3 = 7. Tira 2 das 7: ficam 5. Escreve 7 − 2 = 5. Depois faz os mesmos movimentos com pontos num papel. Se tens 4 tampas e queres chegar a 7, escreve 4 + □ = 7. Conta de 4 até 7: 5, 6, 7. Deste três passos, por isso juntaste 3. Se tiraste 2 e ficaram 5, podes voltar a pôr essas 2 para descobrir quantas tinhas ao início: 5 + 2 = 7.",
+  "intro_ru": "Положи на стол 4 крышечки. Добавь 3: теперь их 7. Запиши 4 + 3 = 7. Убери 2 из 7: останется 5. Запиши 7 − 2 = 5. Затем повтори те же действия с точками на бумаге. Если у тебя 4 крышечки и нужно получить 7, запиши 4 + □ = 7. Считай от четырёх: пять, шесть, семь. Ты сделал три шага, значит, добавил 3. Если убрали 2 крышечки и осталось 5, верни эти две: 5 + 2 = 7. Так узнаешь, сколько было сначала.",
   "vocabulary": [],
   "questions": [
     {
@@ -30,6 +30,30 @@
       "answer": 2,
       "explanation": "Começas com 8 e retiras 3.",
       "explanation_ru": "Начинаешь с 8 и убираешь 3."
+    },
+    {
+      "prompt": "Tinhas 6 tampas. Juntaste algumas e ficaste com 9. Quantas juntaste?",
+      "prompt_ru": "Было 6 крышечек. Ты добавил несколько, и стало 9. Сколько ты добавил?",
+      "options": [
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "De 6 até 9 faltavam 3. Confirma: 6 + 3 = 9.",
+      "explanation_ru": "От 6 до 9 не хватало 3. Проверка: 6 + 3 = 9."
+    },
+    {
+      "prompt": "Tiraste 3 tampas e ficaste com 5. Quantas tinhas ao início?",
+      "prompt_ru": "Ты убрал 3 крышечки, и осталось 5. Сколько было сначала?",
+      "options": [
+        "2",
+        "5",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Volta a pôr as 3 tampas junto das 5: 5 + 3 = 8.",
+      "explanation_ru": "Верни 3 крышечки к оставшимся пяти: 5 + 3 = 8."
     }
   ]
 }
