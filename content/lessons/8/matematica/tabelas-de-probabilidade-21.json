@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Tabelas de probabilidade",
-  "intro": "Num dado equilibrado de quatro faces, cada resultado tem probabilidade 1/4. A soma das probabilidades é 1 e P(par) = 1/4 + 1/4 = 1/2. Numa caixa com cinco papéis indistinguíveis ao tato, dois marcam 1, um marca 2 e dois marcam 3. Os papéis individuais são equiprováveis; os números têm probabilidades 2/5, 1/5 e 2/5. Conta primeiro resultados realmente equiprováveis; se a tabela já atribui probabilidades aos números, soma as dos resultados favoráveis.",
-  "intro_ru": "На правильном четырёхгранном кубике у каждого исхода вероятность 1/4. Сумма вероятностей равна 1, а P(чётное) = 1/4 + 1/4 = 1/2. В коробке пять одинаковых на ощупь бумажек: две с 1, одна с 2 и две с 3. Бумажки равновозможны, но вероятности чисел равны 2/5, 1/5 и 2/5. Сначала определи, какие исходы действительно равновозможны. Если вероятности уже даны в таблице, сложи вероятности благоприятных исходов.",
+  "intro": "Num dado equilibrado de quatro faces, cada resultado tem probabilidade 1/4. A soma das probabilidades é 1 e P(par) = 1/4 + 1/4 = 1/2. Numa caixa com cinco papéis indistinguíveis ao tato, dois marcam 1, um marca 2 e dois marcam 3. Os papéis individuais são equiprováveis; os números têm probabilidades 2/5, 1/5 e 2/5. Conta primeiro resultados realmente equiprováveis; se a tabela já atribui probabilidades aos números, soma as dos resultados favoráveis. Se quiseres saber P(sair pelo menos 2), considera os números 2 e 3. Soma 1/5 + 2/5 = 3/5, ou seja, 60%.",
+  "intro_ru": "На правильном четырёхгранном кубике у каждого исхода вероятность 1/4. Сумма вероятностей равна 1, а P(чётное) = 1/4 + 1/4 = 1/2. В коробке пять одинаковых на ощупь бумажек: две с 1, одна с 2 и две с 3. Бумажки равновозможны, но вероятности чисел равны 2/5, 1/5 и 2/5. Сначала определи, какие исходы действительно равновозможны. Если вероятности уже даны в таблице, сложи вероятности благоприятных исходов. Чтобы найти вероятность вытянуть число не меньше 2, возьми числа 2 и 3. Сложи 1/5 + 2/5 = 3/5, то есть 60%.",
   "vocabulary": [
     {
       "id": "mat8-tabelas-de-probabilidade-21-termo",
@@ -50,6 +50,30 @@
       "answer": 1,
       "explanation": "P(1 ou 3) = 2/5 + 2/5 = 4/5.",
       "explanation_ru": "P(1 или 3) = 2/5 + 2/5 = 4/5."
+    },
+    {
+      "prompt": "Na caixa descrita, qual é P(sair um número menor que 3)?",
+      "prompt_ru": "Какова вероятность вытянуть из описанной коробки число меньше 3?",
+      "options": [
+        "2/5",
+        "3/5",
+        "1/3"
+      ],
+      "answer": 1,
+      "explanation": "Os números 1 e 2 estão em três dos cinco papéis.",
+      "explanation_ru": "Числа 1 и 2 написаны на трёх из пяти бумажек."
+    },
+    {
+      "prompt": "Uma caixa tem três papéis azuis e um amarelo, todos iguais ao tato. Qual é a probabilidade de tirar um azul?",
+      "prompt_ru": "В коробке три синие бумажки и одна жёлтая, одинаковые на ощупь. Какова вероятность вытянуть синюю?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "Cada papel tem a mesma probabilidade. Há três papéis azuis em quatro.",
+      "explanation_ru": "Все бумажки равновероятны. Из четырёх бумажек три синие."
     }
   ],
   "practice": {
