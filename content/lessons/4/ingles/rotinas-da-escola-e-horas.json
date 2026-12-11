@@ -1,0 +1,47 @@
+{
+  "id": "EN4.01.01",
+  "year": 4,
+  "subject": "ingles",
+  "title": "My school day",
+  "intro": "«I get up at seven o’clock. I go to school at eight o’clock. I have lunch at half past twelve.» Em inglês, «at» introduz a hora e «half past twelve» quer dizer 12:30. Pergunta «What time do you go to school?» e responde com a tua hora. Depois troca de papel.",
+  "intro_ru": "«Я встаю в семь. Я иду в школу в восемь. Я обедаю в половине первого». По-английски перед временем ставим at, а half past twelve означает 12:30. Спроси What time do you go to school? («Во сколько ты идёшь в школу?») и ответь, подставив своё время. Затем поменяйся ролями.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "A que horas é o almoço no exemplo?",
+      "prompt_ru": "Во сколько обед в примере?",
+      "options": [
+        "12:00",
+        "12:30",
+        "13:30"
+      ],
+      "answer": 1,
+      "explanation": "«Half past twelve» significa 30 minutos depois das doze.",
+      "explanation_ru": "Half past twelve — это 30 минут после двенадцати."
+    },
+    {
+      "prompt": "Que pergunta fazes para saber a hora a que alguém vai para a escola?",
+      "prompt_ru": "Как спросить, во сколько кто-то идёт в школу?",
+      "options": [
+        "What’s your name?",
+        "I go to school at eight o’clock.",
+        "What time do you go to school?"
+      ],
+      "answer": 2,
+      "explanation": "«What time» introduz uma pergunta sobre as horas.",
+      "explanation_ru": "What time используют, когда спрашивают «во сколько?»."
+    },
+    {
+      "prompt": "São 8:30 quando vais para a escola. Que frase podes dizer?",
+      "prompt_ru": "Ты идёшь в школу в 8:30. Как это сказать?",
+      "options": [
+        "I go to school at half past eight.",
+        "I go to school at eight o’clock.",
+        "I have lunch at half past eight."
+      ],
+      "answer": 0,
+      "explanation": "«Half past eight» é 8:30; «go to school» é ir para a escola.",
+      "explanation_ru": "Half past eight — 8:30, а go to school — «идти в школу»."
+    }
+  ]
+}
