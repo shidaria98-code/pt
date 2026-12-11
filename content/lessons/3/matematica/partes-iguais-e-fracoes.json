@@ -1,0 +1,35 @@
+{
+  "id": "MAT3.01.01",
+  "year": 3,
+  "subject": "matematica",
+  "title": "Frações e partes iguais",
+  "intro": "Uma sandes foi cortada em quatro partes iguais. Uma dessas partes é 1/4 da sandes. Duas partes são 2/4. O 4 indica em quantas partes iguais se dividiu o todo. O 2 indica quantas partes se escolheram.",
+  "intro_ru": "Бутерброд разрезали на четыре равные части. Одна часть — 1/4 бутерброда, две — 2/4. Число 4 показывает, на сколько равных частей разделили целое. Число 2 показывает, сколько частей взяли.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Escolhes 3 de 4 partes iguais. Que fração escolhes?",
+      "prompt_ru": "Ты берёшь 3 из 4 равных частей. Какая это дробь?",
+      "options": [
+        "4/3",
+        "1/4",
+        "3/4"
+      ],
+      "answer": 2,
+      "explanation": "Escolhes três das quatro partes iguais.",
+      "explanation_ru": "Взяли три из четырёх равных частей."
+    },
+    {
+      "prompt": "Em 2/5, em quantas partes iguais foi dividido o todo?",
+      "prompt_ru": "На сколько равных частей разделили целое в дроби 2/5?",
+      "options": [
+        "2",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "O denominador 5 indica o número de partes iguais do todo.",
+      "explanation_ru": "Знаменатель 5 показывает количество равных частей целого."
+    }
+  ]
+}
