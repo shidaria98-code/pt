@@ -277,3 +277,15 @@ PRIMARY_LESSONS.push({
     "target": "Resolver problemas de comparação com a adição e a subtração"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.02.01",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "padroes-que-se-repetem",
+  "title": "Padrões que se repetem",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=43",
+    "target": "Reconhecer, continuar e criar sequências de repetição"
+  }
+});
