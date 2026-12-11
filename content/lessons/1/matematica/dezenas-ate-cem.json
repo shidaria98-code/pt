@@ -1,0 +1,108 @@
+{
+  "id": "MAT1.01.04",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Dezenas e unidades até 100",
+  "intro": "Faz grupos de 10 palitos. Com 3 grupos e 4 palitos soltos, tens 34 = 30 + 4. Em 43, os algarismos são os mesmos, mas tens 4 dezenas e 3 unidades. Como 4 dezenas são mais do que 3, 43 > 34. Na reta numérica, 34 fica entre 30 e 40. Se juntares dez grupos de 10, tens 100.",
+  "intro_ru": "Собери палочки в группы по 10. Три группы и 4 отдельные палочки дают 34 = 30 + 4. В числе 43 те же цифры, но теперь 4 десятка и 3 единицы. Четыре десятка больше трёх, поэтому 43 > 34. На числовой прямой 34 находится между 30 и 40. Десять групп по 10 дают 100.",
+  "vocabulary": [],
+  "practice": {
+    "title": "Constrói, marca e compara",
+    "title_ru": "Собери, отметь и сравни",
+    "steps": [
+      {
+        "pt": "Faz cinco grupos de dez palitos. Junta oito palitos soltos. Escreve o total.",
+        "ru": "Собери пять групп по десять палочек и добавь восемь отдельных. Запиши общее число."
+      },
+      {
+        "pt": "Junta mais dois palitos soltos. Troca dez palitos soltos por um grupo de dez. Quantas dezenas tens agora?",
+        "ru": "Добавь ещё две отдельные палочки. Собери из десяти отдельных палочек новую группу. Сколько десятков стало?"
+      },
+      {
+        "pt": "Numa reta, marca 50 e 60. Divide esse intervalo em dez partes iguais. Marca 54 e 58. Qual fica mais à direita? Explica como sabes.",
+        "ru": "Отметь на числовой прямой 50 и 60. Раздели промежуток на десять равных частей. Отметь 54 и 58. Какое число правее? Объясни, как ты это понял."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Total antes de juntar dois",
+        "label_ru": "Всего до добавления двух палочек",
+        "value": 58
+      },
+      {
+        "label": "Dezenas depois da troca",
+        "label_ru": "Десятков после обмена",
+        "value": 6
+      },
+      {
+        "label": "Número mais à direita",
+        "label_ru": "Число правее",
+        "value": 58
+      }
+    ],
+    "answer": "5 dezenas e 8 unidades são 58. Ao juntar duas, tens 6 dezenas, ou 60. Entre 54 e 58, o 58 fica mais à direita.",
+    "answer_ru": "5 десятков и 8 единиц дают 58. После добавления двух палочек получается 6 десятков, или 60. Из чисел 54 и 58 правее стоит 58."
+  },
+  "questions": [
+    {
+      "prompt": "Que número tem 4 dezenas e 6 unidades?",
+      "prompt_ru": "Какое число состоит из 4 десятков и 6 единиц?",
+      "options": [
+        "64",
+        "46",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Quatro dezenas valem 40. Com mais 6 unidades, tens 46.",
+      "explanation_ru": "Четыре десятка — это 40. Ещё 6 единиц дают 46."
+    },
+    {
+      "prompt": "Na reta, que número fica entre 60 e 70?",
+      "prompt_ru": "Какое число находится на числовой прямой между 60 и 70?",
+      "options": [
+        "59",
+        "70",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "64 fica à direita de 60 e à esquerda de 70.",
+      "explanation_ru": "64 правее 60 и левее 70."
+    },
+    {
+      "prompt": "Qual é o maior número?",
+      "prompt_ru": "Какое число больше?",
+      "options": [
+        "51",
+        "49",
+        "45"
+      ],
+      "answer": 0,
+      "explanation": "51 tem 5 dezenas. Os outros dois números têm 4 dezenas.",
+      "explanation_ru": "В числе 51 пять десятков. В двух других числах — по четыре десятка."
+    },
+    {
+      "prompt": "Tens 9 dezenas e 9 unidades. Juntas uma unidade. Que número obténs?",
+      "prompt_ru": "У тебя 9 десятков и 9 единиц. Добавь одну единицу. Какое число получится?",
+      "options": [
+        "90",
+        "100",
+        "109"
+      ],
+      "answer": 1,
+      "explanation": "As 10 unidades formam outra dezena. Dez dezenas valem 100.",
+      "explanation_ru": "Из 10 единиц получается ещё один десяток. Десять десятков — это 100."
+    },
+    {
+      "prompt": "Que número falta? 100, 90, 80, □, 60.",
+      "prompt_ru": "Какого числа не хватает? 100, 90, 80, □, 60.",
+      "options": [
+        "70",
+        "79",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "Estás a contar para trás de dez em dez. Depois de 80 vem 70.",
+      "explanation_ru": "Ты считаешь назад десятками. После 80 идёт 70."
+    }
+  ]
+}
