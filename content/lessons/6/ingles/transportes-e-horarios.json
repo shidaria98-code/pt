@@ -1,0 +1,47 @@
+{
+  "id": "EN6.01.01",
+  "year": 6,
+  "subject": "ingles",
+  "title": "At the bus station",
+  "intro": "Na estação, a Maya pergunta: «Excuse me, what time does the bus to Faro leave?» O funcionário responde: «It leaves at ten twenty, from platform four.» A Maya confirma: «Platform four?» e ouve «Yes, that’s right.» No quadro há outro autocarro para Faro às 11:35, na plataforma 2. Faz de conta que vais apanhar esse autocarro. Pergunta a hora e a plataforma, e troca de papel.",
+  "intro_ru": "На автовокзале Майя спрашивает: «Извините, во сколько отправляется автобус в Фару?» Сотрудник отвечает: «В 10:20, с четвёртой платформы». Майя уточняет: «С четвёртой платформы?» и слышит: «Да, верно». На табло есть другой автобус в Фару: в 11:35, со второй платформы. Представь, что едешь на нём. Спроси время и номер платформы, затем поменяйся ролями.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "A que horas parte o autocarro referido pelo funcionário?",
+      "prompt_ru": "Во сколько отправляется автобус, о котором говорит сотрудник?",
+      "options": [
+        "10:20",
+        "10:40",
+        "11:35"
+      ],
+      "answer": 0,
+      "explanation": "«Ten twenty» corresponde a 10:20.",
+      "explanation_ru": "Ten twenty — это 10:20."
+    },
+    {
+      "prompt": "Como perguntas de que plataforma parte o autocarro?",
+      "prompt_ru": "Как спросить, с какой платформы отправляется автобус?",
+      "options": [
+        "How much is the ticket?",
+        "Which platform does it leave from?",
+        "Where do you live?"
+      ],
+      "answer": 1,
+      "explanation": "«Which platform» pede o número da plataforma.",
+      "explanation_ru": "Which platform означает «с какой платформы?» в этом вопросе."
+    },
+    {
+      "prompt": "Que resposta descreve o outro autocarro para Faro?",
+      "prompt_ru": "Какой ответ описывает второй автобус в Фару?",
+      "options": [
+        "It leaves at ten twenty from platform two.",
+        "It leaves at eleven thirty-five from platform four.",
+        "It leaves at eleven thirty-five from platform two."
+      ],
+      "answer": 2,
+      "explanation": "O quadro indica 11:35 e plataforma 2.",
+      "explanation_ru": "На табло указаны 11:35 и вторая платформа."
+    }
+  ]
+}
