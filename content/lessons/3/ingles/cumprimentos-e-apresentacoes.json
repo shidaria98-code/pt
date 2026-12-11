@@ -1,0 +1,47 @@
+{
+  "id": "EN3.01.01",
+  "year": 3,
+  "subject": "ingles",
+  "title": "Hello! What’s your name?",
+  "intro": "Na escola, a Mia diz «Hello! I’m Mia. What’s your name?» e o Tom responde «Hi! I’m Tom.» À saída, dizem «Goodbye!». Lê o diálogo em voz alta duas vezes e troca os nomes pelo teu nome e pelo de um amigo.",
+  "intro_ru": "В школе Миа говорит: «Привет! Я Миа. Как тебя зовут?» Том отвечает: «Привет! Я Том». На прощание они говорят «Goodbye!». Прочитай диалог вслух дважды, затем подставь своё имя и имя друга.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Como perguntas o nome de alguém?",
+      "prompt_ru": "Как спросить, как кого-то зовут?",
+      "options": [
+        "What’s your name?",
+        "I’m Mia.",
+        "Goodbye!"
+      ],
+      "answer": 0,
+      "explanation": "«What’s your name?» é a pergunta; «I’m Mia» é uma resposta possível.",
+      "explanation_ru": "What’s your name? — вопрос, а I’m Mia — один из возможных ответов."
+    },
+    {
+      "prompt": "Como pode o Tom responder a «What’s your name?»?",
+      "prompt_ru": "Как Том может ответить на What’s your name?",
+      "options": [
+        "I’m Mia.",
+        "I’m Tom.",
+        "Goodbye!"
+      ],
+      "answer": 1,
+      "explanation": "«I’m Tom» significa «Sou o Tom».",
+      "explanation_ru": "I’m Tom означает «Я Том»."
+    },
+    {
+      "prompt": "Que dizes quando te vais embora?",
+      "prompt_ru": "Что сказать, когда уходишь?",
+      "options": [
+        "Hello!",
+        "What’s your name?",
+        "Goodbye!"
+      ],
+      "answer": 2,
+      "explanation": "Usa «Goodbye!» para te despedires.",
+      "explanation_ru": "Goodbye! говорят на прощание."
+    }
+  ]
+}
