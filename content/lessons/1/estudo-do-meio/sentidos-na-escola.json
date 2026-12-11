@@ -1,0 +1,45 @@
+{
+  "id": "EM1.01.01",
+  "year": 1,
+  "subject": "estudo-do-meio",
+  "title": "Os sentidos na escola",
+  "intro": "Quando toca a campainha, ouves o som. Quando olhas para o quadro, vês as letras. Quando pegas num lápis, podes sentir a sua forma. Experimenta ouvir os sons à tua volta durante alguns segundos.",
+  "intro_ru": "Когда звонит звонок, ты слышишь звук. Когда смотришь на доску, видишь буквы. Когда берёшь карандаш, можешь ощутить его форму. Прислушайся к звукам вокруг.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Que sentido usas para ouvir a campainha?",
+      "prompt_ru": "Какое чувство помогает услышать звонок?",
+      "options": [
+        "Audição",
+        "Visão",
+        "Olfato"
+      ],
+      "answer": 0,
+      "explanation": "A audição permite ouvir sons.",
+      "explanation_ru": "Слух помогает слышать звуки.",
+      "options_ru": [
+        "Слух",
+        "Зрение",
+        "Обоняние"
+      ]
+    },
+    {
+      "prompt": "Como podes sentir a forma do lápis com os olhos fechados?",
+      "prompt_ru": "Как можно определить форму карандаша с закрытыми глазами?",
+      "options": [
+        "Pelo olfato",
+        "Pelo tato",
+        "Pela audição"
+      ],
+      "answer": 1,
+      "explanation": "Pelo tato, sentes a forma com a mão.",
+      "explanation_ru": "Осязание позволяет ощутить форму рукой.",
+      "options_ru": [
+        "Обонянием",
+        "Осязанием",
+        "Слухом"
+      ]
+    }
+  ]
+}
