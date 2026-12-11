@@ -265,3 +265,15 @@ PRIMARY_LESSONS.push({
     "target": "Compor e decompor 5 e 10 e relacionar a adição com a subtração"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.01.06",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "comparar-quantidades",
+  "title": "Quantos a mais? Quantos a menos?",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=42",
+    "target": "Resolver problemas de comparação com a adição e a subtração"
+  }
+});
