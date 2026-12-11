@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Funções afins: tabela, expressão e gráfico",
-  "intro": "Em f(x) = ax + b, a é o declive e b é a ordenada na origem, f(0). Com a > 0 a função cresce; com a < 0 decresce. Se a = 0, é constante. A proporcionalidade direta é o caso em que b = 0 e a é o coeficiente de proporcionalidade. Um aluguer com taxa de 3 € e 2 € por hora dá f(x) = 2x + 3. Marca (0; 3) e (2; 7) para construir a reta, mas interpreta apenas x ≥ 0 no problema.",
-  "intro_ru": "В f(x) = ax + b коэффициент a задаёт наклон, а b — значение f(0). При a > 0 функция возрастает, при a < 0 убывает, при a = 0 постоянна. Прямая пропорциональность соответствует b = 0. Если прокат стоит 3 € плюс 2 € за час, то f(x) = 2x + 3. Для построения прямой отметь (0; 3) и (2; 7), а по смыслу задачи используй x ≥ 0.",
+  "intro": "Em f(x) = ax + b, a é o declive e b é a ordenada na origem, f(0). Com a > 0 a função cresce; com a < 0 decresce. Se a = 0, é constante. A proporcionalidade direta é o caso em que b = 0 e a é o coeficiente de proporcionalidade. Um aluguer com taxa de 3 € e 2 € por hora dá f(x) = 2x + 3. Marca (0; 3) e (2; 7) para construir a reta, mas interpreta apenas x ≥ 0 no problema. Compara dois alugueres: A(x) = 3 + 2x e B(x) = 7 + x, em euros, para x horas. A começa mais barata, mas aumenta mais depressa. Igualando as expressões obténs x = 4 e custo de 11 €. Antes de 4 horas, A é mais barata; depois de 4 horas, B é mais barata. No gráfico, o ponto (4; 11) pertence às duas retas.",
+  "intro_ru": "В f(x) = ax + b коэффициент a задаёт наклон, а b — значение f(0). При a > 0 функция возрастает, при a < 0 убывает, при a = 0 постоянна. Прямая пропорциональность соответствует b = 0. Если прокат стоит 3 € плюс 2 € за час, то f(x) = 2x + 3. Для построения прямой отметь (0; 3) и (2; 7), а по смыслу задачи используй x ≥ 0. Пример: тариф A стоит 3 € плюс 2 € за час, B — 7 € плюс 1 € за час. При 4 часах оба стоят 11 €. При меньшем времени дешевле A, при большем — B.",
   "vocabulary": [
     {
       "id": "mat8-funcoes-afins-13-termo",
@@ -50,6 +50,54 @@
       "answer": 0,
       "explanation": "O termo constante é zero e a reta passa pela origem.",
       "explanation_ru": "Свободный член равен нулю, прямая проходит через начало координат."
+    },
+    {
+      "prompt": "Em A(x) = 3 + 2x, o que representa o 2?",
+      "prompt_ru": "Что означает число 2 в тарифе A(x) = 3 + 2x?",
+      "options": [
+        "A duração mínima",
+        "A taxa inicial",
+        "O aumento do custo por cada hora"
+      ],
+      "answer": 2,
+      "explanation": "Se x aumenta uma hora, A(x) aumenta 2 €.",
+      "explanation_ru": "Каждый дополнительный час увеличивает стоимость на 2 €."
+    },
+    {
+      "prompt": "Para A(x) = 3 + 2x e B(x) = 7 + x, qual o aluguer mais barato durante 5 horas?",
+      "prompt_ru": "Какой тариф дешевле за 5 часов: A(x) = 3 + 2x или B(x) = 7 + x?",
+      "options": [
+        "B, por 12 €",
+        "A, por 13 €",
+        "Custam ambos 11 €"
+      ],
+      "answer": 0,
+      "explanation": "A(5) = 13 € e B(5) = 12 €. O ponto de igualdade é para 4 horas.",
+      "explanation_ru": "За 5 часов A стоит 13 €, а B — 12 €. Цены совпадают при 4 часах."
+    },
+    {
+      "prompt": "Uma reta passa por (1; 5) e (3; 9). Que expressão a representa?",
+      "prompt_ru": "Какая формула задаёт прямую через (1; 5) и (3; 9)?",
+      "options": [
+        "f(x) = 4x + 1",
+        "f(x) = 2x + 3",
+        "f(x) = 2x + 5"
+      ],
+      "answer": 1,
+      "explanation": "O declive é (9 − 5)/(3 − 1) = 2. Substitui (1; 5): 5 = 2 + b, logo b = 3.",
+      "explanation_ru": "Угловой коэффициент равен 2. Из 5 = 2 · 1 + b получаем b = 3."
+    },
+    {
+      "prompt": "Um gráfico representa o custo de um aluguer, em função de horas de utilização. Por que não interpretas x = −2?",
+      "prompt_ru": "Почему в задаче о стоимости аренды значение x = −2 не имеет смысла?",
+      "options": [
+        "Porque uma reta nunca contém abcissas negativas.",
+        "Porque o preço inicial é sempre zero.",
+        "Porque a duração da utilização não pode ser negativa."
+      ],
+      "answer": 2,
+      "explanation": "A reta pode prolongar-se no gráfico, mas o modelo aplicado a esta situação só admite tempos não negativos.",
+      "explanation_ru": "Прямую можно продолжить, но время аренды не может быть отрицательным."
     }
   ],
   "figure": {
