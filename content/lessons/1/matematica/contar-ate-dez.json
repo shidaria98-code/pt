@@ -1,0 +1,35 @@
+{
+  "id": "MAT1.01.01",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Contar até dez",
+  "intro": "Aponta para cada objeto uma só vez enquanto contas. Se tens ● ● ● ●, o último número que dizes é quatro. Se juntares mais um, tens cinco.",
+  "intro_ru": "Покажи на каждый предмет один раз, пока считаешь. Если у тебя ● ● ● ●, последнее число — четыре. Добавь ещё один, и станет пять.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Quantos pontos vês? ● ● ● ● ● ●",
+      "prompt_ru": "Сколько точек ты видишь? ● ● ● ● ● ●",
+      "options": [
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Conta todos os pontos até seis.",
+      "explanation_ru": "Посчитай все точки до шести."
+    },
+    {
+      "prompt": "Tens 7 lápis e juntas mais um. Quantos tens agora?",
+      "prompt_ru": "У тебя 7 карандашей. Ты добавляешь один. Сколько стало?",
+      "options": [
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Depois de 7 vem 8.",
+      "explanation_ru": "После 7 идёт 8."
+    }
+  ]
+}
