@@ -1,0 +1,45 @@
+{
+  "id": "EM2.01.01",
+  "year": 2,
+  "subject": "estudo-do-meio",
+  "title": "Ontem, hoje e amanhã",
+  "intro": "Imagina que hoje é quarta-feira. Ontem foi terça-feira e amanhã será quinta-feira. «Ontem» é o dia imediatamente anterior a hoje. «Amanhã» é o dia imediatamente seguinte.",
+  "intro_ru": "Представь, что сегодня среда. Вчера был вторник, а завтра будет четверг. Ontem — день перед сегодняшним, amanhã — день после сегодняшнего.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Hoje é terça-feira. Que dia foi ontem?",
+      "prompt_ru": "Сегодня вторник. Какой день был вчера?",
+      "options": [
+        "Segunda-feira",
+        "Quarta-feira",
+        "Sexta-feira"
+      ],
+      "answer": 0,
+      "explanation": "Segunda-feira vem antes de terça-feira.",
+      "explanation_ru": "Понедельник идёт перед вторником.",
+      "options_ru": [
+        "Понедельник",
+        "Среда",
+        "Пятница"
+      ]
+    },
+    {
+      "prompt": "Hoje é quinta-feira. A visita é na sexta-feira. Quando é a visita?",
+      "prompt_ru": "Сегодня четверг. Экскурсия в пятницу. Когда она будет?",
+      "options": [
+        "Ontem",
+        "Hoje",
+        "Amanhã"
+      ],
+      "answer": 2,
+      "explanation": "Sexta-feira é o dia seguinte a quinta-feira.",
+      "explanation_ru": "Пятница — следующий день после четверга.",
+      "options_ru": [
+        "Вчера",
+        "Сегодня",
+        "Завтра"
+      ]
+    }
+  ]
+}
