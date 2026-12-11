@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Comparar distribuições e comunicar resultados",
-  "intro": "Nos dois grupos, a mediana foi 3 páginas. A teve média 3,5 e B, 3. O valor 9 aumenta a média de A, mas uma conclusão não deve assentar apenas nesse máximo. Para mostrar a dispersão central, compara as caixas numa escala comum. Para responder sobre a frequência de cada valor, escolhe a lista ou uma tabela não agrupada. No relatório, indica as condições e o número de observações e limita a conclusão aos grupos observados.",
-  "intro_ru": "В каждой группе медиана равна 3 страницам. Среднее у A — 3,5, у B — 3. Значение 9 повышает среднее A, но вывод нельзя строить только по максимуму. Для сравнения разброса центральной части используй диаграммы на общей шкале. Если нужна частота каждого значения, возьми исходный список или несгруппированную таблицу. В отчёте укажи условия и число наблюдений и ограничь вывод изученными группами.",
+  "intro": "Nos dois grupos, a mediana foi 3 páginas. A teve média 3,5 e B, 3. O valor 9 aumenta a média de A, mas uma conclusão não deve assentar apenas nesse máximo. Para mostrar a dispersão central, compara as caixas numa escala comum. Para responder sobre a frequência de cada valor, escolhe a lista ou uma tabela não agrupada. No relatório, indica as condições e o número de observações e limita a conclusão aos grupos observados. Um modelo de conclusão é «Nas duas turmas, a mediana foi de 3 páginas em 15 minutos. A turma A teve a maior amplitude total (8 contra 4 páginas), mas a turma B teve a maior amplitude interquartil (3 contra 2 páginas)». Dá os valores para que outra pessoa possa conferir a comparação.",
+  "intro_ru": "В каждой группе медиана равна 3 страницам. Среднее у A — 3,5, у B — 3. Значение 9 повышает среднее A, но вывод нельзя строить только по максимуму. Для сравнения разброса центральной части используй диаграммы на общей шкале. Если нужна частота каждого значения, возьми исходный список или несгруппированную таблицу. В отчёте укажи условия и число наблюдений и ограничь вывод изученными группами. Пример вывода. «Медиана в обоих классах составила 3 страницы за 15 минут. У класса A больше размах (8 против 4 страниц), а у класса B больше межквартильный размах (3 против 2 страниц)». Указывай числа, чтобы читатель мог проверить сравнение.",
   "vocabulary": [
     {
       "id": "mat8-comparar-dados-e-comunicar-18-termo",
@@ -64,6 +64,40 @@
         "Какого цвета заголовки?",
         "Какая группа всегда лучше?",
         "Сохранится ли результат на другом тексте похожей сложности?"
+      ]
+    },
+    {
+      "prompt": "Que valores sustentam a afirmação de que a turma B tem maior dispersão central?",
+      "prompt_ru": "Какие числа подтверждают, что у класса B больше разброс в центральной части ряда?",
+      "options": [
+        "3 e 3",
+        "2 e 3",
+        "8 e 4"
+      ],
+      "answer": 1,
+      "explanation": "Compara as amplitudes interquartis: A tem 2 e B tem 3 páginas.",
+      "explanation_ru": "Сравни межквартильные размахи. У A — 2, у B — 3 страницы.",
+      "options_ru": [
+        "3 и 3",
+        "2 и 3",
+        "8 и 4"
+      ]
+    },
+    {
+      "prompt": "A turma A leu durante 15 minutos e outra turma durante 10. Que alteração torna a comparação direta das contagens mais justa?",
+      "prompt_ru": "Класс A читал 15 минут, другой класс — 10. Как сделать прямое сравнение числа страниц корректнее?",
+      "options": [
+        "Usar apenas os máximos",
+        "Retirar os resultados mais baixos",
+        "Dar o mesmo tempo às duas turmas"
+      ],
+      "answer": 2,
+      "explanation": "Com a mesma duração, o número de páginas refere-se ao mesmo intervalo de tempo.",
+      "explanation_ru": "При одинаковой продолжительности число страниц относится к одному и тому же отрезку времени.",
+      "options_ru": [
+        "Взять только максимумы",
+        "Убрать самые низкие результаты",
+        "Дать обоим классам одинаковое время"
       ]
     }
   ],
