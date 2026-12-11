@@ -157,3 +157,28 @@ PRIMARY_LESSONS.push(...[
     }
   }
 ]);
+
+PRIMARY_LESSONS.push(...[
+  {
+    "id": "EN5.01.01",
+    "year": "5",
+    "subject": "ingles",
+    "slug": "gostos-e-passatempos",
+    "title": "What do you like doing?",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/5_ingles.pdf",
+      "target": "Perguntar e responder sobre gostos pessoais"
+    }
+  },
+  {
+    "id": "EN6.01.01",
+    "year": "6",
+    "subject": "ingles",
+    "slug": "transportes-e-horarios",
+    "title": "At the bus station",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/6_ingles.pdf",
+      "target": "Pedir e confirmar informações sobre horários e transportes"
+    }
+  }
+]);
