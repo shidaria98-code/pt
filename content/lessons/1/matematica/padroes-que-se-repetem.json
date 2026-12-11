@@ -1,0 +1,103 @@
+{
+  "id": "MAT1.02.01",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Padrões que se repetem",
+  "intro": "Observa ● ▲ ▲ | ● ▲ ▲ | ● ▲ ▲. Em cada grupo há um círculo seguido de dois triângulos. As barras ajudam-te a ver a parte que se repete. Para continuar, começa outro grupo com ●. Para descobrir um erro, aponta para cada figura do grupo e compara-a com a figura que está na mesma posição no grupo anterior.",
+  "intro_ru": "Посмотри: ● ▲ ▲ | ● ▲ ▲ | ● ▲ ▲. В каждой группе после круга идут два треугольника. Черты помогают увидеть повторяющуюся часть. Чтобы продолжить узор, начни новую группу с круга. Чтобы найти ошибку, сравни каждую фигуру с фигурой на том же месте в предыдущей группе.",
+  "vocabulary": [],
+  "practice": {
+    "title": "Monta o teu padrão",
+    "title_ru": "Собери свой узор",
+    "steps": [
+      {
+        "pt": "Desenha ■ ● ● duas vezes, sem barras. Traça uma barra depois de cada grupo. Quantas figuras tem um grupo?",
+        "ru": "Нарисуй ■ ● ● два раза подряд без черт. Проведи черту после каждой группы. Сколько фигур в одной группе?"
+      },
+      {
+        "pt": "Acrescenta mais um grupo igual. Quantas figuras tens nas três repetições?",
+        "ru": "Добавь ещё одну такую же группу. Сколько фигур получилось в трёх повторениях?"
+      },
+      {
+        "pt": "Inventa um grupo com duas ou três figuras e repete-o três vezes. Mostra onde cada repetição começa e explica a tua regra.",
+        "ru": "Придумай группу из двух или трёх фигур и повтори её три раза. Покажи, где начинается каждое повторение, и объясни своё правило."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Figuras num grupo",
+        "label_ru": "Фигур в одной группе",
+        "value": 3
+      },
+      {
+        "label": "Figuras em três grupos",
+        "label_ru": "Фигур в трёх группах",
+        "value": 9
+      }
+    ],
+    "answer": "O grupo ■ ● ● tem 3 figuras. Em três grupos iguais há 3 + 3 + 3 = 9. No teu padrão, confirma que as figuras de cada grupo aparecem pela mesma ordem.",
+    "answer_ru": "В группе ■ ● ● три фигуры. В трёх одинаковых группах их 3 + 3 + 3 = 9. В своём узоре проверь, что фигуры в каждой группе расположены в одном порядке."
+  },
+  "questions": [
+    {
+      "prompt": "Na sequência ● ▲ ▲ | ● ▲ ▲ | ● ▲ ▲, que parte se repete?",
+      "prompt_ru": "Какая часть повторяется в последовательности ● ▲ ▲ | ● ▲ ▲ | ● ▲ ▲?",
+      "options": [
+        "● ▲",
+        "● ▲ ▲",
+        "▲ ▲ ▲"
+      ],
+      "answer": 1,
+      "explanation": "Cada grupo começa com um círculo e tem dois triângulos a seguir.",
+      "explanation_ru": "Каждая группа начинается с круга, за которым идут два треугольника."
+    },
+    {
+      "prompt": "Que figura vem a seguir? ■ ● ■ ● ■ …",
+      "prompt_ru": "Какая фигура будет следующей? ■ ● ■ ● ■ …",
+      "options": [
+        "■",
+        "▲",
+        "●"
+      ],
+      "answer": 2,
+      "explanation": "Repete-se ■ ●. Depois do quadrado vem o círculo.",
+      "explanation_ru": "Повторяется ■ ●. После квадрата идёт круг."
+    },
+    {
+      "prompt": "Qual das sequências segue a regra «um círculo e dois triângulos»?",
+      "prompt_ru": "В какой последовательности соблюдается правило «один круг и два треугольника»?",
+      "options": [
+        "● ▲ ▲ ● ▲ ▲",
+        "● ▲ ● ▲ ● ▲",
+        "● ▲ ▲ ● ● ▲"
+      ],
+      "answer": 0,
+      "explanation": "Na primeira sequência, os dois grupos são iguais: ● ▲ ▲.",
+      "explanation_ru": "В первой последовательности две одинаковые группы: ● ▲ ▲."
+    },
+    {
+      "prompt": "A regra é repetir ▲ ■ ●. Uma figura está errada: ▲ ■ ● | ▲ ● ●. Qual é a posição da figura errada?",
+      "prompt_ru": "Правило — повторять ▲ ■ ●. Одна фигура стоит неправильно: ▲ ■ ● | ▲ ● ●. Какая она по счёту?",
+      "options": [
+        "4.ª",
+        "5.ª",
+        "6.ª"
+      ],
+      "answer": 1,
+      "explanation": "A quinta figura devia ser ■, a segunda figura do grupo.",
+      "explanation_ru": "Пятая фигура должна быть квадратом, вторым элементом группы."
+    },
+    {
+      "prompt": "Qual pode ser o próximo grupo completo em ◆ ● | ◆ ● | …?",
+      "prompt_ru": "Какая целая группа должна стоять следующей? ◆ ● | ◆ ● | …",
+      "options": [
+        "● ◆",
+        "◆ ◆",
+        "◆ ●"
+      ],
+      "answer": 2,
+      "explanation": "O mesmo grupo tem de voltar na mesma ordem.",
+      "explanation_ru": "Та же группа должна повториться в том же порядке."
+    }
+  ]
+}
