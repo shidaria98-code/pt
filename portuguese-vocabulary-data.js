@@ -408,3 +408,15 @@ Object.assign(HGP_WORD_LESSONS, {
     ]
   }
 });
+
+PORTUGUESE_LESSONS.push({
+  "id": "PT5.01.01",
+  "year": "5",
+  "subject": "portugues",
+  "slug": "do-texto-informativo-ao-resumo",
+  "title": "Do texto informativo ao resumo",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/5_portugues.pdf#page=18",
+    "target": "Identificar ideias principais, fazer inferências e resumir um texto informativo"
+  }
+});
