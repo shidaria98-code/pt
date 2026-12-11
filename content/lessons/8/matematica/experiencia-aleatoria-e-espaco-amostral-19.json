@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Experiência aleatória e espaço amostral",
-  "intro": "Antes de lançar um dado, não sabemos a face que sairá, mas conhecemos os resultados possíveis. Se o dado equilibrado tiver quatro faces numeradas de 1 a 4, o espaço amostral é Ω = {1, 2, 3, 4}. Se registarmos apenas a paridade, passamos a usar {par, ímpar}. A escolha do espaço amostral depende do que registamos. Ao lançar uma moeda e esse dado, podemos listar oito pares: quatro com cara e quatro com coroa.",
-  "intro_ru": "До броска кубика результат неизвестен, но можно перечислить возможные исходы. Для правильного четырёхгранного кубика Ω = {1, 2, 3, 4}. Если записывать только чётность, пространство исходов будет {чётное, нечётное}. Оно зависит от того, что мы фиксируем. При броске монеты и этого кубика есть восемь пар: четыре с орлом и четыре с решкой.",
+  "intro": "Antes de lançar um dado, não sabemos a face que sairá, mas conhecemos os resultados possíveis. Se o dado equilibrado tiver quatro faces numeradas de 1 a 4, o espaço amostral é Ω = {1, 2, 3, 4}. Se registarmos apenas a paridade, passamos a usar {par, ímpar}. A escolha do espaço amostral depende do que registamos. Ao lançar uma moeda e esse dado, podemos listar oito pares: quatro com cara e quatro com coroa. Com uma moeda e um dado, (cara, 2) e (coroa, 2) são resultados diferentes quando registas os dois objetos. Se registares apenas o número, os dois passam a ser registados como 2.",
+  "intro_ru": "До броска кубика результат неизвестен, но можно перечислить возможные исходы. Для правильного четырёхгранного кубика Ω = {1, 2, 3, 4}. Если записывать только чётность, пространство исходов будет {чётное, нечётное}. Оно зависит от того, что мы фиксируем. При броске монеты и этого кубика есть восемь пар: четыре с орлом и четыре с решкой. При записи результатов монеты и кубика (орёл, 2) и (решка, 2) — разные исходы. Если записывать только число на кубике, оба дадут запись «2».",
   "vocabulary": [
     {
       "id": "mat12-probabilidade-espaco-amostral-01-termo",
@@ -55,6 +55,30 @@
       "answer": 1,
       "explanation": "Cada uma das duas faces da moeda pode aparecer com qualquer um dos quatro números.",
       "explanation_ru": "С каждой из двух сторон монеты может выпасть любое из четырёх чисел."
+    },
+    {
+      "prompt": "Lanças a moeda e o dado de quatro faces, mas registas só a face da moeda. Quantos resultados distintos podes registar?",
+      "prompt_ru": "Ты бросаешь монету и четырёхгранный кубик, но записываешь только сторону монеты. Сколько разных записей возможно?",
+      "options": [
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Só podes registar cara ou coroa.",
+      "explanation_ru": "Можно записать только орла или решку."
+    },
+    {
+      "prompt": "Se registares os dois resultados, quantos pares têm coroa e um número par?",
+      "prompt_ru": "Если записывать оба результата, сколько пар содержат решку и чётное число?",
+      "options": [
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "São (coroa, 2) e (coroa, 4).",
+      "explanation_ru": "Это (решка, 2) и (решка, 4)."
     }
   ]
 }
