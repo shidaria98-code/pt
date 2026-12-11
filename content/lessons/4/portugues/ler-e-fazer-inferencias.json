@@ -1,0 +1,45 @@
+{
+  "id": "PT4.01.01",
+  "year": 4,
+  "subject": "portugues",
+  "title": "Ler e fazer inferências",
+  "intro": "Lê: «O Rui entrou na sala. Tinha o casaco molhado e deixou o guarda-chuva aberto junto à porta.» O texto diz que o casaco estava molhado. É provável que estivesse a chover. Esta última ideia é uma inferência: uma conclusão que tiras a partir das pistas do texto.",
+  "intro_ru": "Прочитай: «Руй вошёл в класс. Его куртка была мокрой, и он оставил раскрытый зонт у двери». В тексте прямо сказано, что куртка мокрая. Вероятно, шёл дождь. Это вывод, который мы делаем по подсказкам в тексте.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "O que diz o texto diretamente?",
+      "prompt_ru": "Что прямо сказано в тексте?",
+      "options": [
+        "Que chovia",
+        "Que o casaco estava molhado",
+        "Que o Rui perdeu o guarda-chuva"
+      ],
+      "answer": 1,
+      "explanation": "O estado do casaco é referido no texto.",
+      "explanation_ru": "В тексте прямо сказано о состоянии куртки.",
+      "options_ru": [
+        "Что шёл дождь",
+        "Что куртка была мокрой",
+        "Что Руй потерял зонт"
+      ]
+    },
+    {
+      "prompt": "Que conclusão é apoiada pelas pistas?",
+      "prompt_ru": "Какой вывод подтверждают подсказки?",
+      "options": [
+        "É provável que tenha chovido",
+        "É provável que fosse noite",
+        "É provável que fosse domingo"
+      ],
+      "answer": 0,
+      "explanation": "O casaco molhado e o guarda-chuva apoiam essa hipótese.",
+      "explanation_ru": "Мокрая куртка и зонт подтверждают эту догадку.",
+      "options_ru": [
+        "Вероятно, шёл дождь",
+        "Вероятно, была ночь",
+        "Вероятно, было воскресенье"
+      ]
+    }
+  ]
+}
