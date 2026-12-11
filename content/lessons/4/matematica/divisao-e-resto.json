@@ -1,0 +1,35 @@
+{
+  "id": "MAT4.01.02",
+  "year": 4,
+  "subject": "matematica",
+  "title": "Dividir e interpretar o resto",
+  "intro": "Há 29 livros para pôr em caixas que levam 6 livros cada. Faz grupos de 6: 4 caixas cheias guardam 24 livros e ficam 5 livros de fora. Escreve 29 = 4 × 6 + 5. São 4 caixas cheias, mas precisas de 5 caixas para guardar todos os livros.",
+  "intro_ru": "Нужно разложить 29 книг по коробкам вместимостью 6 книг. Четыре полные коробки вмещают 24 книги, ещё 5 остаются. Запишем 29 = 4 × 6 + 5. Полных коробок четыре, а чтобы убрать все книги, понадобится пять коробок.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Há 34 livros e cada caixa leva 8. Quantas caixas ficam cheias?",
+      "prompt_ru": "Есть 34 книги, в каждую коробку помещается 8. Сколько коробок будут полными?",
+      "options": [
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Quatro caixas levam 32 livros e sobram 2.",
+      "explanation_ru": "Четыре коробки вмещают 32 книги, остаются 2."
+    },
+    {
+      "prompt": "Quantas caixas são necessárias para guardar todos os 34 livros?",
+      "prompt_ru": "Сколько коробок нужно, чтобы упаковать все 34 книги?",
+      "options": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Além das quatro caixas cheias, precisas de uma para os dois livros restantes.",
+      "explanation_ru": "Кроме четырёх полных коробок, нужна ещё одна для двух оставшихся книг."
+    }
+  ]
+}
