@@ -3,8 +3,8 @@
   "year": 3,
   "subject": "estudo-do-meio",
   "title": "Ler uma planta simples",
-  "intro": "Uma planta mostra um lugar visto de cima. Numa pequena planta da escola, o pátio está entre a sala e a biblioteca. A legenda diz que B significa biblioteca. Para ir da sala até B, passas pelo pátio.",
-  "intro_ru": "План показывает место сверху. На плане школы двор находится между классом и библиотекой. Условные обозначения поясняют, что B — библиотека. Чтобы дойти от класса до B, нужно пройти через двор.",
+  "intro": "Uma planta mostra um lugar visto de cima. Numa pequena planta da escola, o pátio está entre a sala e a biblioteca. A legenda diz que B significa biblioteca. Para ir da sala até B, passas pelo pátio. Desenha três quadrados em linha, vistos de cima. Da esquerda para a direita, escreve S, P e B. Acrescenta a legenda: S = sala, P = pátio, B = biblioteca. Traça o caminho da biblioteca para a sala e explica-o a alguém.",
+  "intro_ru": "План показывает место сверху. На плане школы двор находится между классом и библиотекой. Условные обозначения поясняют, что B — библиотека. Чтобы дойти от класса до B, нужно пройти через двор. Нарисуй три квадрата в ряд, как на плане сверху. Слева направо подпиши S, P и B. Добавь условные обозначения: S — класс, P — двор, B — библиотека. Проведи маршрут от библиотеки до класса и объясни его кому-нибудь.",
   "vocabulary": [],
   "questions": [
     {
@@ -39,6 +39,35 @@
         "Чтобы объяснить символы",
         "Чтобы показать время",
         "Чтобы назвать учеников"
+      ]
+    },
+    {
+      "prompt": "Que sequência mostra o caminho da biblioteca para a sala?",
+      "prompt_ru": "Какая последовательность показывает путь от библиотеки до класса?",
+      "options": [
+        "S → P → B",
+        "B → P → S",
+        "B → S → P"
+      ],
+      "answer": 1,
+      "explanation": "Começas em B, passas por P e terminas em S.",
+      "explanation_ru": "Начинаешь в B, проходишь через P и заканчиваешь в S."
+    },
+    {
+      "prompt": "Outra pessoa vê a letra P na tua planta. Onde confirma o seu significado?",
+      "prompt_ru": "Другой человек видит букву P на твоём плане. Где он может узнать, что она означает?",
+      "options": [
+        "No título",
+        "Na seta do caminho",
+        "Na legenda"
+      ],
+      "answer": 2,
+      "explanation": "A legenda indica que P significa pátio.",
+      "explanation_ru": "В условных обозначениях сказано, что P — это двор.",
+      "options_ru": [
+        "В заголовке",
+        "На стрелке маршрута",
+        "В условных обозначениях"
       ]
     }
   ]
