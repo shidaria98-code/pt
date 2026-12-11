@@ -253,3 +253,15 @@ PRIMARY_LESSONS.push({
     "target": "Ler, representar, comparar e decompor números naturais até 100"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.01.05",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "compor-o-cinco-e-o-dez",
+  "title": "Compor o 5 e o 10",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=39",
+    "target": "Compor e decompor 5 e 10 e relacionar a adição com a subtração"
+  }
+});
