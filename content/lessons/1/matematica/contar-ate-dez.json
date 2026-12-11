@@ -30,6 +30,37 @@
       "answer": 2,
       "explanation": "Depois de 7 vem 8.",
       "explanation_ru": "После 7 идёт 8."
+    },
+    {
+      "prompt": "Mudaste 5 lápis de lugar sem tirar nenhum. Quantos há agora?",
+      "prompt_ru": "Ты переложил 5 карандашей, не убрав ни одного. Сколько их теперь?",
+      "options": [
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Continuas a ter os mesmos cinco lápis.",
+      "explanation_ru": "Все пять карандашей остались."
     }
-  ]
+  ],
+  "practice": {
+    "title": "Experimenta e verifica",
+    "title_ru": "Попробуй и проверь",
+    "steps": [
+      {
+        "pt": "Põe 5 lápis na mesa. Afasta dois sem tirar nenhum da mesa. Conta de novo. Depois guarda um. Quantos ficam?",
+        "ru": "Положи на стол 5 карандашей. Отодвинь два, оставив их на столе. Снова посчитай. Затем убери один. Сколько осталось?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "A tua resposta",
+        "label_ru": "Твой ответ",
+        "value": 4
+      }
+    ],
+    "answer": "A posição muda, mas a quantidade só muda quando juntas ou retiras um lápis.",
+    "answer_ru": "Расположение меняется, а количество меняется, когда ты добавляешь или убираешь карандаш."
+  }
 }
