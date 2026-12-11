@@ -30,6 +30,42 @@
       "answer": 1,
       "explanation": "O denominador 5 indica o número de partes iguais do todo.",
       "explanation_ru": "Знаменатель 5 показывает количество равных частей целого."
+    },
+    {
+      "prompt": "Uma tira tem três pedaços: dois pequenos e um grande. Pinta-se o grande. Podemos concluir que foi pintado 1/3 da tira?",
+      "prompt_ru": "Полоску разделили на три куска: два маленьких и один большой. Большой закрасили. Можно ли сказать, что закрасили 1/3 полоски?",
+      "options": [
+        "Sim, porque se pintou um pedaço",
+        "Não, porque os pedaços têm tamanhos diferentes",
+        "Sim, porque sobraram dois pedaços"
+      ],
+      "answer": 1,
+      "explanation": "Para contar terços, as três partes têm de ter o mesmo tamanho.",
+      "explanation_ru": "Чтобы получить трети, нужно разделить целое на три равные части.",
+      "options_ru": [
+        "Да, закрасили один кусок",
+        "Нет, куски разного размера",
+        "Да, осталось два куска"
+      ]
     }
-  ]
+  ],
+  "practice": {
+    "title": "Experimenta e verifica",
+    "title_ru": "Попробуй и проверь",
+    "steps": [
+      {
+        "pt": "Desenha uma tira de papel e divide-a em 6 partes iguais. Pinta 4. Escreve o numerador da fração que mostra a parte pintada.",
+        "ru": "Нарисуй полоску бумаги и раздели её на 6 равных частей. Закрась 4. Запиши числитель дроби, обозначающей закрашенную часть."
+      }
+    ],
+    "fields": [
+      {
+        "label": "A tua resposta",
+        "label_ru": "Твой ответ",
+        "value": 4
+      }
+    ],
+    "answer": "A parte pintada é 4/6. O 4 conta as partes pintadas e o 6 conta todas as partes iguais.",
+    "answer_ru": "Закрашено 4/6 полоски. Число 4 показывает, сколько частей закрашено, а 6 — сколько всего равных частей."
+  }
 }
