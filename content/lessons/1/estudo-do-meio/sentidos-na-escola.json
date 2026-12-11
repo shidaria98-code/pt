@@ -3,8 +3,8 @@
   "year": 1,
   "subject": "estudo-do-meio",
   "title": "Os sentidos na escola",
-  "intro": "Quando toca a campainha, ouves o som. Quando olhas para o quadro, vês as letras. Quando pegas num lápis, podes sentir a sua forma. Experimenta ouvir os sons à tua volta durante alguns segundos.",
-  "intro_ru": "Когда звонит звонок, ты слышишь звук. Когда смотришь на доску, видишь буквы. Когда берёшь карандаш, можешь ощутить его форму. Прислушайся к звукам вокруг.",
+  "intro": "Quando toca a campainha, ouves o som. Quando olhas para o quadro, vês as letras. Quando pegas num lápis, podes sentir a sua forma. Experimenta ouvir os sons à tua volta durante alguns segundos. Põe um lápis e uma borracha na mesa. Fecha os olhos, toca num dos objetos e tenta reconhecê-lo. Depois abre os olhos e confirma pela forma e pela cor.",
+  "intro_ru": "Когда звонит звонок, ты слышишь звук. Когда смотришь на доску, видишь буквы. Когда берёшь карандаш, можешь ощутить его форму. Прислушайся к звукам вокруг. Положи на стол карандаш и ластик. Закрой глаза, потрогай один предмет и попробуй его узнать. Потом открой глаза и проверь по форме и цвету.",
   "vocabulary": [],
   "questions": [
     {
@@ -39,6 +39,40 @@
         "Обонянием",
         "Осязанием",
         "Слухом"
+      ]
+    },
+    {
+      "prompt": "Que pista podes usar com os olhos fechados?",
+      "prompt_ru": "Какая подсказка доступна с закрытыми глазами?",
+      "options": [
+        "A cor do lápis",
+        "A forma do objeto",
+        "O que está escrito no lápis"
+      ],
+      "answer": 1,
+      "explanation": "Podes sentir a forma com as mãos.",
+      "explanation_ru": "Форму можно ощутить руками.",
+      "options_ru": [
+        "Цвет карандаша",
+        "Форма предмета",
+        "Надпись на карандаше"
+      ]
+    },
+    {
+      "prompt": "Que sentido usas para ver a cor da borracha?",
+      "prompt_ru": "Какое чувство помогает увидеть цвет ластика?",
+      "options": [
+        "Visão",
+        "Tato",
+        "Audição"
+      ],
+      "answer": 0,
+      "explanation": "A visão permite distinguir cores.",
+      "explanation_ru": "Зрение помогает различать цвета.",
+      "options_ru": [
+        "Зрение",
+        "Осязание",
+        "Слух"
       ]
     }
   ]
