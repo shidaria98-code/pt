@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Amplitude e amplitude interquartil",
-  "intro": "Na turma A, a amplitude total é 9 − 1 = 8 páginas e a amplitude interquartil é 4 − 2 = 2. Na turma B, os dados são 1, 1, 2, 3, 3, 4, 5, 5. A mediana também é 3, mas a amplitude total é 4 e a interquartil é 4,5 − 1,5 = 3. A turma A tem maior distância entre extremos, enquanto a B tem maior dispersão central. Se só substituíres 9 por 19 na turma A, os quartis mantêm-se neste exemplo, mas a amplitude total sobe.",
-  "intro_ru": "У класса A полный размах равен 9 − 1 = 8 страниц, межквартильный — 4 − 2 = 2. У класса B данные: 1, 1, 2, 3, 3, 4, 5, 5. Медиана тоже 3, но полный размах равен 4, а межквартильный — 4,5 − 1,5 = 3. У A шире диапазон между крайними значениями, у B — центральная часть. Если в A заменить только 9 на 19, здесь квартили сохранятся, а полный размах вырастет.",
+  "intro": "Na turma A, a amplitude total é 9 − 1 = 8 páginas e a amplitude interquartil é 4 − 2 = 2. Na turma B, os dados são 1, 1, 2, 3, 3, 4, 5, 5. A mediana também é 3, mas a amplitude total é 4 e a interquartil é 4,5 − 1,5 = 3. A turma A tem maior distância entre extremos, enquanto a B tem maior dispersão central. Se só substituíres 9 por 19 na turma A, os quartis mantêm-se neste exemplo, mas a amplitude total sobe. Para comparar a regularidade dos tempos num jogo, usa a mesma unidade e a mesma medida para os dois grupos. Se Q₁ = 6 s e Q₃ = 10 s, a amplitude interquartil é 4 s.",
+  "intro_ru": "У класса A полный размах равен 9 − 1 = 8 страниц, межквартильный — 4 − 2 = 2. У класса B данные: 1, 1, 2, 3, 3, 4, 5, 5. Медиана тоже 3, но полный размах равен 4, а межквартильный — 4,5 − 1,5 = 3. У A шире диапазон между крайними значениями, у B — центральная часть. Если в A заменить только 9 на 19, здесь квартили сохранятся, а полный размах вырастет. Чтобы сравнить разброс времени в двух группах, используй одну меру и одни единицы. Если Q₁ = 6 с, а Q₃ = 10 с, межквартильный размах равен 4 с.",
   "vocabulary": [
     {
       "id": "mat8-amplitude-e-amplitude-interquartil-16-termo",
@@ -55,6 +55,30 @@
       "answer": 1,
       "explanation": "O mínimo continua 1, logo 19 − 1 = 18.",
       "explanation_ru": "Минимум по-прежнему равен 1, значит 19 − 1 = 18."
+    },
+    {
+      "prompt": "Os tempos vão de 2 a 15 s, com Q₁ = 6 s e Q₃ = 10 s. Qual é o par (amplitude total; amplitude interquartil)?",
+      "prompt_ru": "Время от 2 до 15 с, Q₁ = 6 с и Q₃ = 10 с. Какова пара (размах; межквартильный размах)?",
+      "options": [
+        "(13 s; 4 s)",
+        "(15 s; 10 s)",
+        "(4 s; 13 s)"
+      ],
+      "answer": 0,
+      "explanation": "Subtrai os extremos (15 − 2) e depois os quartis (10 − 6).",
+      "explanation_ru": "Вычти крайние значения (15 − 2), затем квартили (10 − 6)."
+    },
+    {
+      "prompt": "A caixa de outro grupo vai de 7 s a 9 s. Qual é a sua amplitude interquartil?",
+      "prompt_ru": "Границы прямоугольника другой группы — 7 и 9 с. Каков её межквартильный размах?",
+      "options": [
+        "16 s",
+        "2 s",
+        "8 s"
+      ],
+      "answer": 1,
+      "explanation": "A medida é Q₃ − Q₁ = 9 − 7 = 2 s.",
+      "explanation_ru": "Разность Q₃ − Q₁ равна 9 − 7 = 2 с."
     }
   ]
 }
