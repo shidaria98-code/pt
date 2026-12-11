@@ -1032,7 +1032,9 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
           "frequencia-relativa-e-simulacao-22"].includes(name);
       const primaryMathUpdated = entry.subject === "matematica" && ["1", "2", "3", "4"].includes(entry.year);
       const primaryPortugueseUpdated = entry.subject === "portugues" && ["1", "2", "3", "4"].includes(entry.year);
-      const revision = entry.subject === "estudo-do-meio" ? "?v=primeiro-ciclo-em-1" : primaryPortugueseUpdated ? "?v=primeiro-ciclo-pt-1" : primaryMathUpdated ? "?v=primeiro-ciclo-mat-1" : probabilityUpdated ? "?v=mat8-prob-1" : statisticsUpdated ? "?v=mat8-dados-2" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
+      const revision = primaryMathUpdated && entry.year === "1" && name === "juntar-e-tirar"
+        ? "?v=mat1-numeros-1"
+        : entry.subject === "estudo-do-meio" ? "?v=primeiro-ciclo-em-1" : primaryPortugueseUpdated ? "?v=primeiro-ciclo-pt-1" : primaryMathUpdated ? "?v=primeiro-ciclo-mat-1" : probabilityUpdated ? "?v=mat8-prob-1" : statisticsUpdated ? "?v=mat8-dados-2" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
         ? "?v=mat8-algebra-1"
         : revised.has(name) ? "?v=aulas-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
         ? "?v=mat7-completo-2"
