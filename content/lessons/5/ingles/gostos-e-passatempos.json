@@ -1,0 +1,47 @@
+{
+  "id": "EN5.01.01",
+  "year": 5,
+  "subject": "ingles",
+  "title": "What do you like doing?",
+  "intro": "No clube da escola, a Eva pergunta: «What do you like doing after school?» O Leo responde: «I like drawing, but I don’t like dancing. What about you?» A Eva diz: «I like dancing and playing football.» Para falar de uma atividade de que gostas, experimenta «I like» + uma forma em -ing. Escreve duas frases sobre ti: «I like…» e «I don’t like…». Depois faz a pergunta a outra pessoa.",
+  "intro_ru": "В школьном клубе Ева спрашивает: «Чем ты любишь заниматься после школы?» Лео отвечает: «Я люблю рисовать, но не люблю танцевать. А ты?» Ева говорит: «Я люблю танцевать и играть в футбол». Чтобы рассказать об увлечении, попробуй конструкцию I like + глагол с -ing. Напиши о себе две фразы: I like… и I don’t like…. Затем задай вопрос другому человеку.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "De que atividade gosta o Leo?",
+      "prompt_ru": "Чем любит заниматься Лео?",
+      "options": [
+        "Dancing",
+        "Drawing",
+        "Playing football"
+      ],
+      "answer": 1,
+      "explanation": "Leo diz «I like drawing».",
+      "explanation_ru": "Лео говорит I like drawing — «Я люблю рисовать»."
+    },
+    {
+      "prompt": "Que frase diz que não gostas de desenhar?",
+      "prompt_ru": "Как сказать, что ты не любишь рисовать?",
+      "options": [
+        "I like drawing.",
+        "I don’t like dancing.",
+        "I don’t like drawing."
+      ],
+      "answer": 2,
+      "explanation": "«Don’t like» indica que não gostas; «drawing» é desenhar.",
+      "explanation_ru": "Don’t like означает «не люблю», drawing — «рисовать»."
+    },
+    {
+      "prompt": "Como devolves a pergunta à outra pessoa?",
+      "prompt_ru": "Как задать собеседнику встречный вопрос «А ты?»",
+      "options": [
+        "What about you?",
+        "I like dancing.",
+        "See you tomorrow!"
+      ],
+      "answer": 0,
+      "explanation": "«What about you?» convida a outra pessoa a falar dos seus gostos.",
+      "explanation_ru": "What about you? предлагает собеседнику рассказать о своих предпочтениях."
+    }
+  ]
+}
