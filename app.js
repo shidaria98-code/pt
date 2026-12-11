@@ -1022,8 +1022,9 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
       const revisedMath7Lessons = ["poliedros-regulares-e-planificacoes-26", "revisao-final-matematica-27"];
       const revised = new Set(["fracoes-introducao", "fracoes-equivalentes-02", "comparar-e-ordenar-fracoes-03", "fracoes-na-reta-numerica-04", "sociedades-recoletoras", "neolitico-e-sociedades-produtoras", "inteiros-na-reta-numerica-01", "geodiversidade-e-minerais-01", "tema-e-ideia-principal-01", "ler-mapas-e-escalas", "terra-sistema-solar-e-via-lactea", "hgp5-02-05"]);
       const statisticsUpdated = entry.year === "8" && entry.subject === "matematica" &&
-        ["recolha-e-classes-de-dados-14", "mediana-e-quartis-15"].includes(name);
-      const revision = statisticsUpdated ? "?v=mat8-dados-1" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
+        ["recolha-e-classes-de-dados-14", "mediana-e-quartis-15",
+          "amplitude-e-amplitude-interquartil-16", "diagramas-de-extremos-e-quartis-17", "comparar-dados-e-comunicar-18"].includes(name);
+      const revision = statisticsUpdated ? "?v=mat8-dados-2" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
         ? "?v=mat8-algebra-1"
         : revised.has(name) ? "?v=aulas-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
         ? "?v=mat7-completo-2"
