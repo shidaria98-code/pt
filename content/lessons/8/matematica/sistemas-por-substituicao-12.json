@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Sistemas de equações: substituição e gráficos",
-  "intro": "Para resolver y = 7 − x e 2x + y = 10, substitui y na segunda equação: 2x + 7 − x = 10. Assim x = 3 e y = 4. Confirma o par nas duas igualdades. Graficamente, a solução está na interseção das duas retas. Retas paralelas distintas não dão solução, e duas equações que descrevem a mesma reta dão infinitas soluções. Num problema, verifica se o par também faz sentido no contexto.",
-  "intro_ru": "Чтобы решить систему y = 7 − x и 2x + y = 10, подставь выражение для y во второе уравнение: 2x + 7 − x = 10. Получаем x = 3, y = 4. Проверь пару в обоих уравнениях. На графике решение — точка пересечения прямых. Разные параллельные прямые не дают решений, а совпадающие дают бесконечно много. В задаче проверь, подходит ли найденная пара по смыслу.",
+  "intro": "Para resolver y = 7 − x e 2x + y = 10, substitui y na segunda equação: 2x + 7 − x = 10. Assim x = 3 e y = 4. Confirma o par nas duas igualdades. Graficamente, a solução está na interseção das duas retas. Retas paralelas distintas não dão solução, e duas equações que descrevem a mesma reta dão infinitas soluções. Num problema, verifica se o par também faz sentido no contexto. Num teatro venderam-se 18 bilhetes: os de estudante custavam 4 € e os restantes 7 €. A receita foi 96 €. Se x é o número de bilhetes de estudante e y o dos restantes, x + y = 18 e 4x + 7y = 96. Substitui x = 18 − y: 72 − 4y + 7y = 96. Logo y = 8 e x = 10. Confirma: 10 + 8 = 18 e 40 + 56 = 96. Aqui as soluções têm de ser números inteiros não negativos.",
+  "intro_ru": "Чтобы решить систему y = 7 − x и 2x + y = 10, подставь выражение для y во второе уравнение: 2x + 7 − x = 10. Получаем x = 3, y = 4. Проверь пару в обоих уравнениях. На графике решение — точка пересечения прямых. Разные параллельные прямые не дают решений, а совпадающие дают бесконечно много. В задаче проверь, подходит ли найденная пара по смыслу. Пример: продали 18 билетов по 4 € и 7 €, выручка 96 €. Первое уравнение считает билеты, второе — деньги. Получается 10 билетов по 4 € и 8 по 7 €. Проверь оба условия.",
   "vocabulary": [
     {
       "id": "mat8-sistemas-por-substituicao-12-termo",
@@ -55,6 +55,54 @@
       "answer": 2,
       "explanation": "Se y é o número de bilhetes de 4 €, 2(8 − y) + 4y = 22, logo y = 3.",
       "explanation_ru": "Если y — число билетов по 4 €, то 2(8 − y) + 4y = 22, откуда y = 3."
+    },
+    {
+      "prompt": "Uma turma comprou 14 bilhetes, uns a 3 € e outros a 5 €, por 54 €. Que sistema traduz o problema, com x para os bilhetes a 3 €?",
+      "prompt_ru": "Класс купил 14 билетов по 3 € и 5 € на общую сумму 54 €. Какая система верна, если x — число билетов по 3 €?",
+      "options": [
+        "x + y = 54 e 3x + 5y = 14",
+        "x + y = 14 e 3x + 5y = 54",
+        "x + y = 14 e 5x + 3y = 54"
+      ],
+      "answer": 1,
+      "explanation": "Uma equação conta os bilhetes. A outra multiplica cada quantidade pelo preço respetivo.",
+      "explanation_ru": "Первое уравнение считает билеты, второе — их стоимость."
+    },
+    {
+      "prompt": "Quantos bilhetes de cada preço foram comprados nesse problema de 14 bilhetes e 54 €?",
+      "prompt_ru": "Сколько купили билетов каждого вида в задаче про 14 билетов и 54 €?",
+      "options": [
+        "6 a 3 € e 8 a 5 €",
+        "7 a 3 € e 7 a 5 €",
+        "8 a 3 € e 6 a 5 €"
+      ],
+      "answer": 2,
+      "explanation": "Substitui x = 14 − y: 3(14 − y) + 5y = 54. Assim y = 6 e x = 8.",
+      "explanation_ru": "Из 3(14 − y) + 5y = 54 получаем y = 6 и x = 8."
+    },
+    {
+      "prompt": "Quantas soluções tem o sistema y = 2x + 3 e 2y = 4x + 6?",
+      "prompt_ru": "Сколько решений у системы y = 2x + 3 и 2y = 4x + 6?",
+      "options": [
+        "Uma",
+        "Infinitas",
+        "Nenhuma"
+      ],
+      "answer": 1,
+      "explanation": "Ao dividir a segunda equação por 2, obténs a primeira. As duas equações representam a mesma reta.",
+      "explanation_ru": "Раздели второе уравнение на 2. Уравнения задают одну и ту же прямую."
+    },
+    {
+      "prompt": "E o sistema y = 2x + 3 e y = 2x + 1?",
+      "prompt_ru": "А сколько решений у системы y = 2x + 3 и y = 2x + 1?",
+      "options": [
+        "Nenhuma",
+        "Uma",
+        "Infinitas"
+      ],
+      "answer": 0,
+      "explanation": "As retas têm o mesmo declive e ordenadas na origem diferentes. São paralelas distintas.",
+      "explanation_ru": "Прямые параллельны и не совпадают, так как их угловые коэффициенты равны, а свободные члены разные."
     }
   ],
   "figure": {
