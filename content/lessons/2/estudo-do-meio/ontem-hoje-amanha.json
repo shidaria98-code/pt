@@ -3,8 +3,8 @@
   "year": 2,
   "subject": "estudo-do-meio",
   "title": "Ontem, hoje e amanhã",
-  "intro": "Imagina que hoje é quarta-feira. Ontem foi terça-feira e amanhã será quinta-feira. «Ontem» é o dia imediatamente anterior a hoje. «Amanhã» é o dia imediatamente seguinte.",
-  "intro_ru": "Представь, что сегодня среда. Вчера был вторник, а завтра будет четверг. Ontem — день перед сегодняшним, amanhã — день после сегодняшнего.",
+  "intro": "Imagina que hoje é quarta-feira. Ontem foi terça-feira e amanhã será quinta-feira. «Ontem» é o dia imediatamente anterior a hoje. «Amanhã» é o dia imediatamente seguinte. Faz três cartões: «ontem», «hoje» e «amanhã». Põe «hoje» no meio. Olha para um calendário e escreve o dia da semana em cada cartão. Testa também a passagem de domingo para segunda-feira.",
+  "intro_ru": "Представь, что сегодня среда. Вчера был вторник, а завтра будет четверг. Ontem — день перед сегодняшним, amanhã — день после сегодняшнего. Сделай три карточки: «вчера», «сегодня» и «завтра». Положи «сегодня» посередине. Посмотри на календарь и напиши день недели на каждой карточке. Проверь и переход с воскресенья на понедельник.",
   "vocabulary": [],
   "questions": [
     {
@@ -39,6 +39,40 @@
         "Вчера",
         "Сегодня",
         "Завтра"
+      ]
+    },
+    {
+      "prompt": "Hoje é segunda-feira. Que dia foi ontem?",
+      "prompt_ru": "Сегодня понедельник. Какой день был вчера?",
+      "options": [
+        "Terça-feira",
+        "Domingo",
+        "Sábado"
+      ],
+      "answer": 1,
+      "explanation": "Domingo vem antes de segunda-feira.",
+      "explanation_ru": "Перед понедельником идёт воскресенье.",
+      "options_ru": [
+        "Вторник",
+        "Воскресенье",
+        "Суббота"
+      ]
+    },
+    {
+      "prompt": "Hoje é domingo. A atividade é amanhã. Em que dia é?",
+      "prompt_ru": "Сегодня воскресенье. Занятие завтра. В какой день оно будет?",
+      "options": [
+        "Sábado",
+        "Domingo",
+        "Segunda-feira"
+      ],
+      "answer": 2,
+      "explanation": "A seguir a domingo vem segunda-feira.",
+      "explanation_ru": "После воскресенья идёт понедельник.",
+      "options_ru": [
+        "Суббота",
+        "Воскресенье",
+        "Понедельник"
       ]
     }
   ]
