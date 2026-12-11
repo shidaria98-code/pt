@@ -182,3 +182,50 @@ PRIMARY_LESSONS.push(...[
     }
   }
 ]);
+
+PRIMARY_LESSONS.push(...[
+  {
+    "id": "MAT1.01.02",
+    "year": "1",
+    "subject": "matematica",
+    "slug": "juntar-e-tirar",
+    "title": "Juntar e tirar",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf",
+      "target": "Representar situações de adição e subtração"
+    }
+  },
+  {
+    "id": "MAT2.01.02",
+    "year": "2",
+    "subject": "matematica",
+    "slug": "somar-trocando-dez-unidades",
+    "title": "Somar e trocar dez unidades",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/2_matematica.pdf",
+      "target": "Usar o valor posicional na adição"
+    }
+  },
+  {
+    "id": "MAT3.01.02",
+    "year": "3",
+    "subject": "matematica",
+    "slug": "multiplicacao-em-filas",
+    "title": "Multiplicar com filas e colunas",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/3_matematica.pdf",
+      "target": "Representar produtos com disposições retangulares"
+    }
+  },
+  {
+    "id": "MAT4.01.02",
+    "year": "4",
+    "subject": "matematica",
+    "slug": "divisao-e-resto",
+    "title": "Dividir e interpretar o resto",
+    "curriculum": {
+      "url": "https://www.dge.mec.pt/sites/default/files/4_matematica.pdf",
+      "target": "Interpretar quociente e resto num problema"
+    }
+  }
+]);
