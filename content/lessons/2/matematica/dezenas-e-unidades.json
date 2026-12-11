@@ -30,6 +30,37 @@
       "answer": 2,
       "explanation": "Dez unidades formam outra dezena. Ficas com três dezenas.",
       "explanation_ru": "Десять единиц образуют ещё один десяток. Получается три десятка."
+    },
+    {
+      "prompt": "Qual é o número formado por 5 dezenas e nenhuma unidade solta?",
+      "prompt_ru": "Какое число состоит из 5 десятков и ни одной отдельной единицы?",
+      "options": [
+        "5",
+        "15",
+        "50"
+      ],
+      "answer": 2,
+      "explanation": "Cada dezena vale 10. Cinco dezenas valem 50.",
+      "explanation_ru": "Один десяток равен 10. Пять десятков — 50."
     }
-  ]
+  ],
+  "practice": {
+    "title": "Experimenta e verifica",
+    "title_ru": "Попробуй и проверь",
+    "steps": [
+      {
+        "pt": "Desenha 2 grupos de 10 pontos e mais 6 pontos soltos. Junta 4 pontos soltos. Agrupa dez pontos sempre que for possível. Quantas dezenas tens agora?",
+        "ru": "Нарисуй две группы по 10 точек и ещё 6 отдельных точек. Добавь 4 отдельные точки. Объедини каждые десять точек в группу. Сколько теперь десятков?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "A tua resposta",
+        "label_ru": "Твой ответ",
+        "value": 3
+      }
+    ],
+    "answer": "Os seis pontos soltos e os quatro novos formam um terceiro grupo de dez.",
+    "answer_ru": "Шесть отдельных точек и четыре новые образуют третью группу из десяти."
+  }
 }
