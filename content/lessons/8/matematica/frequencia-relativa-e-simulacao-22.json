@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Frequência relativa e simulação",
-  "intro": "Retira um papel da caixa, regista o número e volta a colocá-lo antes de repetir. Se 12 de 20 extrações derem 1, a frequência observada é 60%. O modelo de cinco papéis dá P(1) = 40%, mas em séries curtas pode haver diferenças grandes. Ao repetir muitas vezes nas mesmas condições, a frequência relativa tende a estabilizar perto da probabilidade. Em folha de cálculo, sorteia inteiros de 1 a 5, contando 1 e 2 como papéis marcados com o número 1.",
-  "intro_ru": "Вытащи бумажку, запиши число и верни её перед новым вытягиванием. Если число 1 появилось 12 раз из 20, наблюдаемая частота равна 60%. По модели пяти бумажек P(1) = 40%, но в короткой серии отклонение может быть большим. При большом числе повторений в одинаковых условиях относительная частота обычно стабилизируется вблизи вероятности. В электронной таблице генерируй целые числа от 1 до 5; номера 1 и 2 считай бумажками с цифрой 1.",
+  "intro": "Retira um papel da caixa, regista o número e volta a colocá-lo antes de repetir. Se 12 de 20 extrações derem 1, a frequência observada é 60%. O modelo de cinco papéis dá P(1) = 40%, mas em séries curtas pode haver diferenças grandes. Ao repetir muitas vezes nas mesmas condições, a frequência relativa tende a estabilizar perto da probabilidade. Em folha de cálculo, sorteia inteiros de 1 a 5, contando 1 e 2 como papéis marcados com o número 1. Para juntar duas séries, soma primeiro os casos observados e o número de ensaios. Se obtiveste 12 vezes o número 1 em 20 ensaios e 30 em mais 80, no total tens 42 em 100, ou 42%.",
+  "intro_ru": "Вытащи бумажку, запиши число и верни её перед новым вытягиванием. Если число 1 появилось 12 раз из 20, наблюдаемая частота равна 60%. По модели пяти бумажек P(1) = 40%, но в короткой серии отклонение может быть большим. При большом числе повторений в одинаковых условиях относительная частота обычно стабилизируется вблизи вероятности. В электронной таблице генерируй целые числа от 1 до 5; номера 1 и 2 считай бумажками с цифрой 1. Чтобы объединить две серии, сначала сложи числа нужных исходов и числа испытаний. Если единица выпала 12 раз за 20 попыток и 30 раз за следующие 80, всего получаем 42 из 100, то есть 42%.",
   "vocabulary": [
     {
       "id": "mat8-frequencia-relativa-e-simulacao-22-termo",
@@ -60,6 +60,30 @@
         "Следующий исход обязательно 1.",
         "Истинная вероятность всегда равна частоте первой серии."
       ]
+    },
+    {
+      "prompt": "Numa série saiu 1 em 6 de 10 ensaios. Noutra, em 34 de 90. Qual foi a frequência relativa de 1 no conjunto das duas séries?",
+      "prompt_ru": "В первой серии единица выпала 6 раз из 10, во второй — 34 раза из 90. Какова её относительная частота в двух сериях вместе?",
+      "options": [
+        "40%",
+        "60%",
+        "34%"
+      ],
+      "answer": 0,
+      "explanation": "Somando as séries, obténs 40 ocorrências em 100 ensaios.",
+      "explanation_ru": "Сложив результаты серий, получаем 40 появлений единицы за 100 испытаний."
+    },
+    {
+      "prompt": "No modelo em folha de cálculo, o sorteio devolve 2. Que número registas como resultado da extração?",
+      "prompt_ru": "В модели в электронной таблице генератор выдал 2. Какое число надо записать как результат вытягивания?",
+      "options": [
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Os códigos 1 e 2 representam os dois papéis marcados com o número 1.",
+      "explanation_ru": "Коды 1 и 2 соответствуют двум бумажкам, на которых написано число 1."
     }
   ],
   "practice": {
