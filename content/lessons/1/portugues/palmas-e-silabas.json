@@ -3,8 +3,8 @@
   "year": 1,
   "subject": "portugues",
   "title": "Palavras e sílabas",
-  "intro": "Bate uma palma por cada sílaba. Em ca-sa, bates duas palmas. Em sa-pa-to, bates três. Diz cada palavra devagar e conta as palmas.",
-  "intro_ru": "Хлопни один раз на каждый слог. В ca-sa два слога, в sa-pa-to три. Произнеси каждое слово медленно и посчитай хлопки.",
+  "intro": "Bate uma palma por cada sílaba. Em ca-sa, bates duas palmas. Em sa-pa-to, bates três. Diz cada palavra devagar e conta as palmas. Experimenta com «lua»: diz lu-a e bate uma palma por cada sílaba. São duas sílabas e três letras.",
+  "intro_ru": "Хлопни один раз на каждый слог. В ca-sa два слога, в sa-pa-to три. Произнеси каждое слово медленно и посчитай хлопки. Произнеси lu-a («луна») и хлопни на каждый слог. Здесь два слога и три буквы.",
   "vocabulary": [],
   "questions": [
     {
@@ -30,6 +30,30 @@
       "answer": 2,
       "explanation": "Diz ba-na-na.",
       "explanation_ru": "Произнеси ba-na-na."
+    },
+    {
+      "prompt": "Diz «pato» em voz alta. Onde separas as sílabas?",
+      "prompt_ru": "Произнеси pato («утка») вслух. Где граница между слогами?",
+      "options": [
+        "pa-to",
+        "pat-o",
+        "p-ato"
+      ],
+      "answer": 0,
+      "explanation": "Diz pa e depois to.",
+      "explanation_ru": "Произнеси сначала pa, потом to."
+    },
+    {
+      "prompt": "Que palavra tem tantas sílabas como «lua»?",
+      "prompt_ru": "В каком слове столько же слогов, сколько в lua?",
+      "options": [
+        "sol",
+        "banana",
+        "mesa"
+      ],
+      "answer": 2,
+      "explanation": "Lu-a e me-sa têm duas sílabas cada.",
+      "explanation_ru": "В lu-a и me-sa по два слога."
     }
   ]
 }
