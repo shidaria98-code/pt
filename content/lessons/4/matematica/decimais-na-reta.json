@@ -1,0 +1,35 @@
+{
+  "id": "MAT4.01.01",
+  "year": 4,
+  "subject": "matematica",
+  "title": "Decimais na reta numérica",
+  "intro": "Entre 0 e 1, divide a reta em dez intervalos iguais. A primeira marca depois de 0 é 0,1. A quarta é 0,4. Para comparar 0,4 e 0,35, escreve 0,4 como 0,40. Quarenta centésimas são mais do que trinta e cinco centésimas.",
+  "intro_ru": "Раздели отрезок от 0 до 1 на десять равных интервалов. Первая отметка после 0 — 0,1, четвёртая — 0,4. Чтобы сравнить 0,4 и 0,35, запиши 0,4 как 0,40. Сорок сотых больше тридцати пяти сотых.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Qual é o maior número?",
+      "prompt_ru": "Какое число больше?",
+      "options": [
+        "0,35",
+        "0,4",
+        "0,3"
+      ],
+      "answer": 1,
+      "explanation": "0,40 é maior do que 0,35 e 0,30.",
+      "explanation_ru": "0,40 больше 0,35 и 0,30."
+    },
+    {
+      "prompt": "Que marca fica a meio entre 0 e 1?",
+      "prompt_ru": "Какая отметка находится посередине между 0 и 1?",
+      "options": [
+        "0,05",
+        "0,1",
+        "0,5"
+      ],
+      "answer": 2,
+      "explanation": "Cinco dos dez intervalos levam-te a 0,5.",
+      "explanation_ru": "Пять из десяти интервалов приводят к отметке 0,5."
+    }
+  ]
+}
