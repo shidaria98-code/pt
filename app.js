@@ -1024,7 +1024,12 @@ async function openLesson(entry, currentRender, area = $("#lesson"), inTopic = f
       const statisticsUpdated = entry.year === "8" && entry.subject === "matematica" &&
         ["recolha-e-classes-de-dados-14", "mediana-e-quartis-15",
           "amplitude-e-amplitude-interquartil-16", "diagramas-de-extremos-e-quartis-17", "comparar-dados-e-comunicar-18"].includes(name);
-      const revision = statisticsUpdated ? "?v=mat8-dados-2" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
+      const probabilityUpdated = String(entry.year) === "8" && entry.subject === "matematica" &&
+        ["experiencia-aleatoria-e-espaco-amostral-19",
+          "acontecimentos-e-resultados-favoraveis-20",
+          "tabelas-de-probabilidade-21",
+          "frequencia-relativa-e-simulacao-22"].includes(name);
+      const revision = probabilityUpdated ? "?v=mat8-prob-1" : statisticsUpdated ? "?v=mat8-dados-2" : ["sistemas-por-substituicao-12", "funcoes-afins-13"].includes(name) && entry.year === "8" && entry.subject === "matematica"
         ? "?v=mat8-algebra-1"
         : revised.has(name) ? "?v=aulas-1" : entry.year === "7" && entry.subject === "matematica" && revisedMath7Lessons.includes(name)
         ? "?v=mat7-completo-2"
