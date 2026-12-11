@@ -2,6 +2,7 @@ const SUBJECTS = [
   ["portugues", "Português"],
   ["matematica", "Matemática"],
   ["matematica-a", "Matemática A"],
+  ["estudo-do-meio", "Estudo do Meio"],
   ["ciencias", "Ciências Naturais"],
   ["hgp", "História e Geografia de Portugal"],
   ["historia", "História", 7],
@@ -19,8 +20,8 @@ const SUBJECTS = [
   ["tic", "TIC"],
   ["emr", "Educação Moral e Religiosa Católica (opcional)"]
 ];
-const LESSONS = [...MATH_LESSONS, ...HGP5_CATALOG, ...HGP5_GROUPS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
-const YEARS = ["5", "6", "7", "8", "9", "10", "11", "12"];
+const LESSONS = [...(typeof PRIMARY_LESSONS === "undefined" ? [] : PRIMARY_LESSONS), ...MATH_LESSONS, ...HGP5_CATALOG, ...HGP5_GROUPS, ...HGP6_LESSONS, ...SCIENCE_LESSONS, ...PORTUGUESE_LESSONS, ...YEAR7_SUBJECT_LESSONS];
+const YEARS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"];
 const MODE_LABELS = { pt: "Português", ru: "Português + russo" };
 const sessionStorageFallback = new Map();
 const $ = selector => document.querySelector(selector);
