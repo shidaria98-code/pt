@@ -1,0 +1,99 @@
+{
+  "id": "MAT1.01.06",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Quantos a mais? Quantos a menos?",
+  "intro": "A Ana tem 8 tampas e o Leo tem 5. Põe as tampas em duas filas, a começar no mesmo sítio. Faz pares, uma tampa de cada fila. A Ana tem mais tampas: na fila dela sobram 3 sem par. A Ana tem mais 3 tampas do que o Leo, e o Leo tem menos 3 do que a Ana. Podes escrever 8 − 5 = 3 ou pensar: «Quanto falta de 5 até 8?»",
+  "intro_ru": "У Аны 8 крышечек, у Лео 5. Выложи их в два ряда, начиная с одного места. Составь пары: одна крышечка из каждого ряда. У Аны больше крышечек: в её ряду 3 остались без пары. У Аны на 3 крышечки больше, чем у Лео, а у Лео на 3 меньше, чем у Аны. Можно записать 8 − 5 = 3 или спросить: «Сколько не хватает от 5 до 8?»",
+  "vocabulary": [],
+  "practice": {
+    "title": "Faz pares e compara",
+    "title_ru": "Составь пары и сравни",
+    "steps": [
+      {
+        "pt": "Põe 12 peças numa fila e 8 noutra. Faz pares. Quantas peças da fila maior não têm par?",
+        "ru": "Выложи 12 фишек в один ряд и 8 в другой. Составь пары. Сколько фишек в длинном ряду останется без пары?"
+      },
+      {
+        "pt": "Junta 2 peças à fila mais curta. Refaz os pares. Quantas peças ficam agora sem par na fila maior?",
+        "ru": "Добавь 2 фишки в короткий ряд. Снова составь пары. Сколько фишек теперь останется без пары в длинном ряду?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Diferença antes",
+        "label_ru": "Разница сначала",
+        "value": 4
+      },
+      {
+        "label": "Diferença depois",
+        "label_ru": "Разница после добавления",
+        "value": 2
+      }
+    ],
+    "answer": "Primeiro, 12 − 8 = 4. Depois, a fila curta fica com 10 peças e 12 − 10 = 2.",
+    "answer_ru": "Сначала 12 − 8 = 4. После добавления в коротком ряду 10 фишек, поэтому 12 − 10 = 2."
+  },
+  "questions": [
+    {
+      "prompt": "A Leonor tem 9 autocolantes e o Rui tem 6. Quantos tem a Leonor a mais?",
+      "prompt_ru": "У Леонор 9 наклеек, у Руя 6. На сколько наклеек у Леонор больше?",
+      "options": [
+        "9",
+        "3",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Emparelha 6 autocolantes de cada pessoa. Sobram 3 da Leonor: 9 − 6 = 3.",
+      "explanation_ru": "Составь шесть пар. У Леонор останутся 3 наклейки без пары: 9 − 6 = 3."
+    },
+    {
+      "prompt": "O Rui tem 6 autocolantes e a Leonor tem 9. Quantos tem o Rui a menos?",
+      "prompt_ru": "У Руя 6 наклеек, у Леонор 9. На сколько наклеек у Руя меньше?",
+      "options": [
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Ao comparar os mesmos grupos, a diferença continua a ser 3.",
+      "explanation_ru": "Сравниваем те же два количества, поэтому разница по-прежнему равна 3."
+    },
+    {
+      "prompt": "A Inês tem 5 berlindes. O Tomás tem mais 2 do que ela. Quantos tem o Tomás?",
+      "prompt_ru": "У Инеш 5 шариков. У Томаша на 2 больше. Сколько шариков у Томаша?",
+      "options": [
+        "2",
+        "3",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Desenha 5 berlindes iguais em cada fila. Junta 2 à fila do Tomás: 5 + 2 = 7.",
+      "explanation_ru": "Нарисуй по 5 шариков в каждом ряду. Добавь 2 в ряд Томаша: 5 + 2 = 7."
+    },
+    {
+      "prompt": "O Luís tem 8 lápis. A Eva tem menos 3 do que ele. Quantos tem a Eva?",
+      "prompt_ru": "У Луиша 8 карандашей. У Евы на 3 меньше. Сколько карандашей у Евы?",
+      "options": [
+        "5",
+        "3",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "Parte de 8 e tira 3 para obter a quantidade da Eva: 8 − 3 = 5.",
+      "explanation_ru": "Возьми 8 и убери 3, чтобы узнать количество у Евы: 8 − 3 = 5."
+    },
+    {
+      "prompt": "Há 7 tampas em cada fila. Quantas tampas a mais tem uma fila?",
+      "prompt_ru": "В каждом ряду по 7 крышечек. На сколько крышечек в одном ряду больше?",
+      "options": [
+        "7",
+        "0",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Todas as tampas têm par. A diferença é zero.",
+      "explanation_ru": "У каждой крышечки есть пара. Разница равна нулю."
+    }
+  ]
+}
