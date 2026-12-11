@@ -3,8 +3,8 @@
   "year": 4,
   "subject": "portugues",
   "title": "Ler e fazer inferências",
-  "intro": "Lê: «O Rui entrou na sala. Tinha o casaco molhado e deixou o guarda-chuva aberto junto à porta.» O texto diz que o casaco estava molhado. É provável que estivesse a chover. Esta última ideia é uma inferência: uma conclusão que tiras a partir das pistas do texto.",
-  "intro_ru": "Прочитай: «Руй вошёл в класс. Его куртка была мокрой, и он оставил раскрытый зонт у двери». В тексте прямо сказано, что куртка мокрая. Вероятно, шёл дождь. Это вывод, который мы делаем по подсказкам в тексте.",
+  "intro": "Lê: «O Rui entrou na sala. Tinha o casaco molhado e deixou o guarda-chuva aberto junto à porta.» O texto diz que o casaco estava molhado. É provável que estivesse a chover. Esta última ideia é uma inferência: uma conclusão que tiras a partir das pistas do texto. Experimenta: «Na festa, a Marta soprou nove velas num bolo. Os amigos cantaram os parabéns.» Diz o que está escrito e depois formula uma hipótese com «provavelmente». Aponta a pista que sustenta a tua hipótese.",
+  "intro_ru": "Прочитай: «Руй вошёл в класс. Его куртка была мокрой, и он оставил раскрытый зонт у двери». В тексте прямо сказано, что куртка мокрая. Вероятно, шёл дождь. Это вывод, который мы делаем по подсказкам в тексте. Попробуй: «На празднике Марта задула девять свечей на торте. Друзья спели поздравительную песню». Скажи, что написано прямо, а затем предложи догадку со словом provavelmente («вероятно»). Найди в тексте подсказку для неё.",
   "vocabulary": [],
   "questions": [
     {
@@ -39,6 +39,40 @@
         "Вероятно, шёл дождь",
         "Вероятно, была ночь",
         "Вероятно, было воскресенье"
+      ]
+    },
+    {
+      "prompt": "Qual é a inferência mais bem apoiada pelo texto?",
+      "prompt_ru": "Какой вывод лучше всего подтверждает текст?",
+      "options": [
+        "Era provavelmente uma festa de aniversário.",
+        "Era certamente uma festa de fim de aulas.",
+        "Era provavelmente uma competição."
+      ],
+      "answer": 0,
+      "explanation": "As velas no bolo e a canção de parabéns são pistas de aniversário.",
+      "explanation_ru": "Свечи на торте и поздравительная песня указывают на день рождения.",
+      "options_ru": [
+        "Вероятно, это был день рождения.",
+        "Это точно был праздник конца учёбы.",
+        "Вероятно, это было соревнование."
+      ]
+    },
+    {
+      "prompt": "Que informação está escrita diretamente no texto?",
+      "prompt_ru": "Какая информация прямо дана в тексте?",
+      "options": [
+        "A festa foi no sábado.",
+        "A Marta soprou nove velas.",
+        "O bolo era de chocolate."
+      ],
+      "answer": 1,
+      "explanation": "A primeira frase diz quantas velas a Marta soprou.",
+      "explanation_ru": "В первом предложении сказано, сколько свечей задула Марта.",
+      "options_ru": [
+        "Праздник был в субботу.",
+        "Марта задула девять свечей.",
+        "Торт был шоколадным."
       ]
     }
   ]
