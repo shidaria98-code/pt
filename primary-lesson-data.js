@@ -229,3 +229,15 @@ PRIMARY_LESSONS.push(...[
     }
   }
 ]);
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.01.03",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "numeros-ate-vinte",
+  "title": "Números até 20",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=37",
+    "target": "Ler, representar e comparar números naturais"
+  }
+});
