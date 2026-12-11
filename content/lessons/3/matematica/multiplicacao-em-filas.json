@@ -1,0 +1,35 @@
+{
+  "id": "MAT3.01.02",
+  "year": 3,
+  "subject": "matematica",
+  "title": "Multiplicar com filas e colunas",
+  "intro": "Desenha 3 filas, cada uma com 4 pontos. São 4 + 4 + 4 = 12 pontos, ou 3 × 4 = 12. Agora conta por colunas: tens 4 colunas com 3 pontos cada. Mudaste a forma de contar e obtiveste o mesmo total.",
+  "intro_ru": "Нарисуй 3 ряда по 4 точки. Получится 4 + 4 + 4 = 12 точек, или 3 × 4 = 12. Теперь посчитай по столбцам: у тебя 4 столбца по 3 точки. Способ подсчёта поменялся, а общее число осталось тем же.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Quantos pontos há em 5 filas de 4?",
+      "prompt_ru": "Сколько точек в 5 рядах по 4?",
+      "options": [
+        "9",
+        "16",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Conta cinco grupos de quatro: 4, 8, 12, 16, 20.",
+      "explanation_ru": "Посчитай пять групп по четыре: 4, 8, 12, 16, 20."
+    },
+    {
+      "prompt": "Se há 5 filas de 4 pontos, quantos pontos tem cada coluna?",
+      "prompt_ru": "Если есть 5 рядов по 4 точки, сколько точек в каждом столбце?",
+      "options": [
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Cada coluna tem um ponto de cada fila.",
+      "explanation_ru": "В каждом столбце по одной точке из каждого ряда."
+    }
+  ]
+}
