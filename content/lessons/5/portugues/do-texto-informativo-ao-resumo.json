@@ -1,0 +1,96 @@
+{
+  "id": "PT5.01.01",
+  "year": 5,
+  "subject": "portugues",
+  "title": "Do texto informativo ao resumo",
+  "intro": "Lê: «A escola instalou um depósito para recolher água da chuva. A água recolhida serve para regar a horta. À sexta-feira, uma equipa de alunos regista a quantidade recolhida nessa semana.» Primeiro, identifica o assunto: a recolha de água da chuva na escola. Depois, sublinha o essencial: para que se recolhe a água e como se acompanha a recolha. No caderno, escreve um resumo numa ou duas frases, por palavras tuas. Relê e confirma se mantiveste as ideias principais, se ligaste bem as frases e se a pontuação está correta.",
+  "intro_ru": "Прочитай: «Школа установила резервуар для сбора дождевой воды. Собранную воду используют для полива огорода. По пятницам команда учеников записывает, сколько воды собрали за неделю». Сначала определи тему: сбор дождевой воды в школе. Затем выдели главное: для чего собирают воду и как отслеживают её количество. Перескажи главное своими словами в одном или двух предложениях. Перечитай и проверь, сохранил ли ты главные мысли, связаны ли предложения и правильно ли расставлены знаки препинания.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Qual é o tema do texto?",
+      "prompt_ru": "Какова тема текста?",
+      "options": [
+        "A recolha de água da chuva na escola",
+        "O horário das aulas",
+        "As espécies da horta"
+      ],
+      "answer": 0,
+      "explanation": "O texto fala da recolha e utilização da água da chuva na horta escolar.",
+      "explanation_ru": "В тексте говорится о сборе и использовании дождевой воды на школьном огороде.",
+      "options_ru": [
+        "Сбор дождевой воды в школе",
+        "Расписание уроков",
+        "Виды растений на огороде"
+      ]
+    },
+    {
+      "prompt": "Que informação está escrita diretamente?",
+      "prompt_ru": "Что прямо сказано в тексте?",
+      "options": [
+        "A escola instalou dois depósitos.",
+        "A água recolhida serve para regar a horta.",
+        "A turma vai aumentar a horta."
+      ],
+      "answer": 1,
+      "explanation": "A segunda frase diz para que serve a água recolhida.",
+      "explanation_ru": "Во втором предложении сказано, для чего используют собранную воду.",
+      "options_ru": [
+        "В школе установили два резервуара.",
+        "Собранную воду используют для полива огорода.",
+        "Класс собирается расширить огород."
+      ]
+    },
+    {
+      "prompt": "Que conclusão é apoiada pela leitura?",
+      "prompt_ru": "Какой вывод подтверждается текстом?",
+      "options": [
+        "A equipa sabe que o depósito enche todas as semanas.",
+        "A equipa deixou de regar a horta.",
+        "A equipa pode comparar a recolha de água de uma semana para outra."
+      ],
+      "answer": 2,
+      "explanation": "Ao registar a quantidade semanalmente, a equipa pode comparar os registos.",
+      "explanation_ru": "Если записывать количество каждую неделю, записи можно сравнить.",
+      "options_ru": [
+        "Команда знает, что резервуар заполняется каждую неделю.",
+        "Команда перестала поливать огород.",
+        "Команда может сравнивать, сколько воды собрано в разные недели."
+      ]
+    },
+    {
+      "prompt": "Qual é o melhor resumo?",
+      "prompt_ru": "Какой вариант лучше всего передаёт главное?",
+      "options": [
+        "A escola recolhe água da chuva para regar a horta e regista semanalmente quanto recolhe.",
+        "A equipa recolhe água apenas à sexta-feira.",
+        "Uma equipa regista números à sexta-feira, mas o texto não indica para que servem."
+      ],
+      "answer": 0,
+      "explanation": "O resumo mantém as duas ideias centrais sem acrescentar dados.",
+      "explanation_ru": "В этом варианте сохранены две главные мысли. Новых сведений в нём нет.",
+      "options_ru": [
+        "Школа собирает дождевую воду для полива, а команда каждую неделю записывает, сколько воды собрали.",
+        "Команда собирает воду только по пятницам.",
+        "Команда записывает числа по пятницам, но в тексте не сказано зачем."
+      ]
+    },
+    {
+      "prompt": "Um rascunho diz «O depósito enche todas as semanas». Que revisão respeita o texto?",
+      "prompt_ru": "В черновике написано: «Резервуар заполняется каждую неделю». Какая правка соответствует тексту?",
+      "options": [
+        "O depósito enche obrigatoriamente às sextas-feiras.",
+        "Às sextas-feiras, a equipa regista a quantidade recolhida nessa semana.",
+        "O depósito tem capacidade para cem litros."
+      ],
+      "answer": 1,
+      "explanation": "O texto indica quando se regista a quantidade. Não diz se o depósito fica cheio nem qual é a sua capacidade.",
+      "explanation_ru": "В тексте сказано, когда записывают количество воды. Объём резервуара и то, заполняется ли он целиком, неизвестны.",
+      "options_ru": [
+        "Резервуар обязательно заполняется по пятницам.",
+        "По пятницам команда записывает, сколько воды собрали за неделю.",
+        "Резервуар вмещает сто литров."
+      ]
+    }
+  ]
+}
