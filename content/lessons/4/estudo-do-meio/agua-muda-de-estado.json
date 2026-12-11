@@ -3,8 +3,8 @@
   "year": 4,
   "subject": "estudo-do-meio",
   "title": "A água muda de estado",
-  "intro": "Um cubo de gelo ao ar livre pode derreter e transformar-se em água líquida. Esta mudança chama-se fusão. Numa poça, parte da água líquida passa a vapor e mistura-se com o ar. A mudança chama-se evaporação e pode acontecer sem a água ferver.",
-  "intro_ru": "Кубик льда на воздухе может растаять и превратиться в жидкую воду. Это плавление. Часть воды в луже превращается в пар и смешивается с воздухом. Это испарение, и для него воде не обязательно кипеть.",
+  "intro": "Um cubo de gelo ao ar livre pode derreter e transformar-se em água líquida. Esta mudança chama-se fusão. Numa poça, parte da água líquida passa a vapor e mistura-se com o ar. A mudança chama-se evaporação e pode acontecer sem a água ferver. Põe uma colher de água em cada um de dois pratos iguais. Deixa um num local com sol e o outro à sombra, no mesmo espaço. Observa-os ao fim do mesmo tempo. A água líquida pode evaporar nos dois pratos. Regista em qual ficou menos água.",
+  "intro_ru": "Кубик льда на воздухе может растаять и превратиться в жидкую воду. Это плавление. Часть воды в луже превращается в пар и смешивается с воздухом. Это испарение, и для него воде не обязательно кипеть. Налей по одной ложке воды в две одинаковые тарелки. Поставь одну на солнце, вторую в тень в том же месте. Посмотри на обе через одинаковое время. Вода может испаряться из обеих тарелок. Запиши, в какой осталось меньше воды.",
   "vocabulary": [],
   "questions": [
     {
@@ -38,6 +38,40 @@
       "options_ru": [
         "Испарение",
         "Плавление",
+        "Замерзание"
+      ]
+    },
+    {
+      "prompt": "Para comparar os pratos, o que deve ser igual no início?",
+      "prompt_ru": "Что должно быть одинаковым в начале, чтобы сравнить тарелки?",
+      "options": [
+        "A quantidade de água",
+        "O local onde ficam",
+        "A quantidade de luz que recebem"
+      ],
+      "answer": 0,
+      "explanation": "Começa com a mesma quantidade de água nos dois pratos.",
+      "explanation_ru": "Налей в обе тарелки одинаковое количество воды.",
+      "options_ru": [
+        "Количество воды",
+        "Место, где они стоят",
+        "Количество света"
+      ]
+    },
+    {
+      "prompt": "O nível de água baixou sem a água ferver. Que processo observaste?",
+      "prompt_ru": "Уровень воды понизился, хотя вода не кипела. Какой процесс ты наблюдал?",
+      "options": [
+        "Fusão",
+        "Evaporação",
+        "Solidificação"
+      ],
+      "answer": 1,
+      "explanation": "Parte da água líquida passou para o ar sob a forma de vapor.",
+      "explanation_ru": "Часть жидкой воды перешла в воздух в виде пара.",
+      "options_ru": [
+        "Плавление",
+        "Испарение",
         "Замерзание"
       ]
     }
