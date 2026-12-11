@@ -1,0 +1,45 @@
+{
+  "id": "PT3.01.01",
+  "year": 3,
+  "subject": "portugues",
+  "title": "Tema e ideia principal",
+  "intro": "Lê: «Na horta da escola, a turma recolhe água da chuva. Depois usa essa água para regar as plantas.» O tema diz de que assunto fala o texto: a água da chuva na horta. A ideia principal diz o mais importante sobre esse assunto: a turma aproveita a água da chuva para regar.",
+  "intro_ru": "Прочитай: «На школьном огороде класс собирает дождевую воду. Затем этой водой поливают растения». Тема отвечает на вопрос «о чём текст?» — о дождевой воде на огороде. Главная мысль говорит самое важное: класс использует дождевую воду для полива.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Para que usa a turma a água da chuva?",
+      "prompt_ru": "Для чего класс использует дождевую воду?",
+      "options": [
+        "Para lavar as mãos",
+        "Para regar as plantas",
+        "Para encher uma piscina"
+      ],
+      "answer": 1,
+      "explanation": "A segunda frase diz que a turma a usa para regar.",
+      "explanation_ru": "Во втором предложении сказано, что воду используют для полива.",
+      "options_ru": [
+        "Чтобы помыть руки",
+        "Чтобы полить растения",
+        "Чтобы наполнить бассейн"
+      ]
+    },
+    {
+      "prompt": "Qual é o melhor título?",
+      "prompt_ru": "Какой заголовок подходит лучше всего?",
+      "options": [
+        "A água da chuva na horta",
+        "Os jogos da turma",
+        "Os livros da escola"
+      ],
+      "answer": 0,
+      "explanation": "Esse título indica o assunto do texto.",
+      "explanation_ru": "Этот заголовок передаёт тему текста.",
+      "options_ru": [
+        "Дождевая вода на огороде",
+        "Игры класса",
+        "Школьные книги"
+      ]
+    }
+  ]
+}
