@@ -30,6 +30,37 @@
       "answer": 2,
       "explanation": "Cinco dos dez intervalos levam-te a 0,5.",
       "explanation_ru": "Пять из десяти интервалов приводят к отметке 0,5."
+    },
+    {
+      "prompt": "Qual dos números fica entre 0,6 e 0,7?",
+      "prompt_ru": "Какое из чисел находится между 0,6 и 0,7?",
+      "options": [
+        "0,57",
+        "0,65",
+        "0,75"
+      ],
+      "answer": 1,
+      "explanation": "0,60 < 0,65 < 0,70.",
+      "explanation_ru": "0,60 < 0,65 < 0,70."
     }
-  ]
+  ],
+  "practice": {
+    "title": "Experimenta e verifica",
+    "title_ru": "Попробуй и проверь",
+    "steps": [
+      {
+        "pt": "Desenha uma reta de 0 a 1 com 10 intervalos iguais. Marca 0,6. Divide o intervalo seguinte em 10 partes iguais. Que número fica na terceira marca depois de 0,6?",
+        "ru": "Нарисуй отрезок от 0 до 1 с десятью равными интервалами. Отметь 0,6. Раздели следующий интервал на 10 равных частей. Какое число стоит на третьей отметке после 0,6?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "A tua resposta",
+        "label_ru": "Твой ответ",
+        "value": 0.63
+      }
+    ],
+    "answer": "Partes de 0,60 e avanças três centésimas, até 0,63.",
+    "answer_ru": "Начинаем с 0,60 и прибавляем три сотых. Получаем 0,63."
+  }
 }
