@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Diagramas de extremos e quartis",
-  "intro": "Marca mínimo, Q₁, mediana, Q₃ e máximo na mesma escala. A caixa vai de Q₁ a Q₃; o traço dentro da caixa é a mediana. Os segmentos exteriores vão aos extremos. No esquema, A tem uma caixa mais curta e um segmento maior até ao máximo; B tem uma caixa mais larga. O comprimento da caixa mede distância entre valores, não o número de alunos. Os diagramas não permitem recuperar todos os valores da lista.",
-  "intro_ru": "Отметь минимум, Q₁, медиану, Q₃ и максимум на общей шкале. Прямоугольник идёт от Q₁ до Q₃, линия внутри него — медиана. Наружные отрезки идут к минимуму и максимуму. На схеме у A прямоугольник уже, а отрезок до максимума длиннее. У B центральная часть шире. Ширина прямоугольника показывает расстояние между значениями, и по диаграмме нельзя восстановить весь исходный список.",
+  "intro": "Marca mínimo, Q₁, mediana, Q₃ e máximo na mesma escala. A caixa vai de Q₁ a Q₃; o traço dentro da caixa é a mediana. Os segmentos exteriores vão aos extremos. No esquema, A tem uma caixa mais curta e um segmento maior até ao máximo; B tem uma caixa mais larga. O comprimento da caixa mede distância entre valores, não o número de alunos. Os diagramas não permitem recuperar todos os valores da lista. Num exemplo com mínimo 2, Q₁ = 6, mediana 8, Q₃ = 10 e máximo 15, desenha a caixa de 6 a 10 e marca 8 dentro dela. Liga as bordas da caixa aos extremos 2 e 15.",
+  "intro_ru": "Отметь минимум, Q₁, медиану, Q₃ и максимум на общей шкале. Прямоугольник идёт от Q₁ до Q₃, линия внутри него — медиана. Наружные отрезки идут к минимуму и максимуму. На схеме у A прямоугольник уже, а отрезок до максимума длиннее. У B центральная часть шире. Ширина прямоугольника показывает расстояние между значениями, и по диаграмме нельзя восстановить весь исходный список. Если минимум равен 2, Q₁ = 6, медиана равна 8, Q₃ = 10 и максимум равен 15, начерти прямоугольник от 6 до 10 и отметь внутри 8. Соедини его края с минимумом 2 и максимумом 15.",
   "figure": {
     "image": "assets/math/mat8-extremos-e-quartis.svg",
     "alt": "A: mínimo 1, Q₁ 2, mediana 3, Q₃ 4, máximo 9. B: mínimo 1, Q₁ 1,5, mediana 3, Q₃ 4,5, máximo 5.",
@@ -65,6 +65,35 @@
       "answer": 2,
       "explanation": "O extremo direito do segmento de A é 9.",
       "explanation_ru": "Правый конец отрезка для A соответствует 9."
+    },
+    {
+      "prompt": "Nesse exemplo, quanto mede o segmento à direita da caixa?",
+      "prompt_ru": "Какова длина отрезка справа от прямоугольника в этом примере?",
+      "options": [
+        "7",
+        "9",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Vai de Q₃ ao máximo, pelo que mede 15 − 10 = 5.",
+      "explanation_ru": "Отрезок идёт от Q₃ до максимума. Его длина 15 − 10 = 5."
+    },
+    {
+      "prompt": "Que valores delimitam a caixa nesse exemplo?",
+      "prompt_ru": "Какие значения задают границы прямоугольника в этом примере?",
+      "options": [
+        "6 e 10",
+        "2 e 15",
+        "8 e 15"
+      ],
+      "answer": 0,
+      "explanation": "As duas bordas da caixa marcam Q₁ e Q₃.",
+      "explanation_ru": "Края прямоугольника соответствуют Q₁ и Q₃.",
+      "options_ru": [
+        "6 и 10",
+        "2 и 15",
+        "8 и 15"
+      ]
     }
   ],
   "practice": {
