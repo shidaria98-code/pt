@@ -289,3 +289,15 @@ PRIMARY_LESSONS.push({
     "target": "Reconhecer, continuar e criar sequências de repetição"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.02.02",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "o-sinal-de-igual",
+  "title": "O sinal de igual",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=45",
+    "target": "Interpretar igualdades e explorar propriedades da adição"
+  }
+});
