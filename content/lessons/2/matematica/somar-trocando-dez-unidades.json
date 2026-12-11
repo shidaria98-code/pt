@@ -1,0 +1,35 @@
+{
+  "id": "MAT2.01.02",
+  "year": 2,
+  "subject": "matematica",
+  "title": "Somar e trocar dez unidades",
+  "intro": "Para somar 28 + 15, desenha 2 dezenas e 8 unidades, depois 1 dezena e 5 unidades. Tens 3 dezenas e 13 unidades. Troca 10 unidades por 1 dezena: ficam 4 dezenas e 3 unidades, ou seja, 43.",
+  "intro_ru": "Чтобы сложить 28 + 15, нарисуй 2 десятка и 8 единиц, затем 1 десяток и 5 единиц. Получишь 3 десятка и 13 единиц. Замени 10 единиц одним десятком: останется 4 десятка и 3 единицы, то есть 43.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Em 36 + 17, quantas unidades soltas há antes da troca?",
+      "prompt_ru": "При сложении 36 + 17 сколько отдельных единиц получается до обмена?",
+      "options": [
+        "3",
+        "7",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "Junta 6 unidades a 7 unidades.",
+      "explanation_ru": "Сложи 6 единиц и 7 единиц."
+    },
+    {
+      "prompt": "Qual é o resultado de 36 + 17?",
+      "prompt_ru": "Чему равно 36 + 17?",
+      "options": [
+        "53",
+        "43",
+        "513"
+      ],
+      "answer": 0,
+      "explanation": "Quatro dezenas e 13 unidades passam a cinco dezenas e 3 unidades.",
+      "explanation_ru": "Четыре десятка и 13 единиц превращаются в пять десятков и 3 единицы."
+    }
+  ]
+}
