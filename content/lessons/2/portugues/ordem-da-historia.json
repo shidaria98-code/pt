@@ -1,0 +1,40 @@
+{
+  "id": "PT2.01.01",
+  "year": 2,
+  "subject": "portugues",
+  "title": "A ordem de uma história",
+  "intro": "A Leonor deitou terra num vaso. Depois pôs uma semente na terra. Por fim regou. As palavras «depois» e «por fim» ajudam a perceber a ordem dos acontecimentos.",
+  "intro_ru": "Леонор насыпала землю в горшок. Потом положила семечко в землю. В конце полила. Слова depois («потом») и por fim («в конце») помогают понять порядок событий.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "O que fez a Leonor primeiro?",
+      "prompt_ru": "Что Леонор сделала сначала?",
+      "options": [
+        "Regou",
+        "Deitou terra no vaso",
+        "Pôs a semente na terra"
+      ],
+      "answer": 1,
+      "explanation": "A primeira frase conta que deitou terra no vaso.",
+      "explanation_ru": "В первом предложении говорится, что она насыпала землю.",
+      "options_ru": [
+        "Полила",
+        "Насыпала землю в горшок",
+        "Положила семечко в землю"
+      ]
+    },
+    {
+      "prompt": "Que expressão indica o último passo?",
+      "prompt_ru": "Какое выражение указывает на последний шаг?",
+      "options": [
+        "Depois",
+        "Por fim",
+        "No início"
+      ],
+      "answer": 1,
+      "explanation": "«Por fim» introduz a última ação.",
+      "explanation_ru": "Por fim означает «в конце»."
+    }
+  ]
+}
