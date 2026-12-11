@@ -1,0 +1,134 @@
+const PRIMARY_LESSONS = [
+  {
+    "id": "PT1.01.01",
+    "year": "1",
+    "subject": "portugues",
+    "slug": "palmas-e-silabas",
+    "title": "Palavras e sílabas",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Separar palavras em sílabas"
+    }
+  },
+  {
+    "id": "MAT1.01.01",
+    "year": "1",
+    "subject": "matematica",
+    "slug": "contar-ate-dez",
+    "title": "Contar até dez",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Contar objetos e determinar quantidades"
+    }
+  },
+  {
+    "id": "EM1.01.01",
+    "year": "1",
+    "subject": "estudo-do-meio",
+    "slug": "sentidos-na-escola",
+    "title": "Os sentidos na escola",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Relacionar os sentidos com situações do quotidiano"
+    }
+  },
+  {
+    "id": "PT2.01.01",
+    "year": "2",
+    "subject": "portugues",
+    "slug": "ordem-da-historia",
+    "title": "A ordem de uma história",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Ordenar acontecimentos numa narrativa curta"
+    }
+  },
+  {
+    "id": "MAT2.01.01",
+    "year": "2",
+    "subject": "matematica",
+    "slug": "dezenas-e-unidades",
+    "title": "Dezenas e unidades",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Compor e decompor números em dezenas e unidades"
+    }
+  },
+  {
+    "id": "EM2.01.01",
+    "year": "2",
+    "subject": "estudo-do-meio",
+    "slug": "ontem-hoje-amanha",
+    "title": "Ontem, hoje e amanhã",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Ordenar acontecimentos e usar referências temporais"
+    }
+  },
+  {
+    "id": "PT3.01.01",
+    "year": "3",
+    "subject": "portugues",
+    "slug": "tema-e-ideia-principal",
+    "title": "Tema e ideia principal",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Identificar informação relevante num texto curto"
+    }
+  },
+  {
+    "id": "MAT3.01.01",
+    "year": "3",
+    "subject": "matematica",
+    "slug": "partes-iguais-e-fracoes",
+    "title": "Frações e partes iguais",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Representar partes de um todo por frações"
+    }
+  },
+  {
+    "id": "EM3.01.01",
+    "year": "3",
+    "subject": "estudo-do-meio",
+    "slug": "ler-uma-planta-simples",
+    "title": "Ler uma planta simples",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Ler representações simples de espaços familiares"
+    }
+  },
+  {
+    "id": "PT4.01.01",
+    "year": "4",
+    "subject": "portugues",
+    "slug": "ler-e-fazer-inferencias",
+    "title": "Ler e fazer inferências",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Distinguir informação explícita de inferências simples"
+    }
+  },
+  {
+    "id": "MAT4.01.01",
+    "year": "4",
+    "subject": "matematica",
+    "slug": "decimais-na-reta",
+    "title": "Decimais na reta numérica",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Representar e comparar números decimais"
+    }
+  },
+  {
+    "id": "EM4.01.01",
+    "year": "4",
+    "subject": "estudo-do-meio",
+    "slug": "agua-muda-de-estado",
+    "title": "A água muda de estado",
+    "curriculum": {
+      "url": "https://dge.mec.pt/aprendizagens-essenciais-ensino-basico",
+      "target": "Identificar mudanças de estado físico da água"
+    }
+  }
+];
