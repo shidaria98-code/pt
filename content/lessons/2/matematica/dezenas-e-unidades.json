@@ -1,0 +1,35 @@
+{
+  "id": "MAT2.01.01",
+  "year": 2,
+  "subject": "matematica",
+  "title": "Dezenas e unidades",
+  "intro": "Faz um grupo de dez palitos. Esse grupo é uma dezena. Três grupos e quatro palitos soltos são 30 + 4 = 34. Se juntares seis palitos aos quatro soltos, podes fazer mais um grupo de dez.",
+  "intro_ru": "Собери десять палочек в пучок. Это один десяток. Три пучка и четыре отдельные палочки — это 30 + 4 = 34. Если добавить шесть палочек к четырём отдельным, получится ещё один десяток.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Que número tem 4 dezenas e 7 unidades?",
+      "prompt_ru": "В каком числе 4 десятка и 7 единиц?",
+      "options": [
+        "74",
+        "47",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "Quatro dezenas valem 40. Junta 7 para obter 47.",
+      "explanation_ru": "Четыре десятка — 40. Добавь 7, получится 47."
+    },
+    {
+      "prompt": "Tens 2 dezenas e 9 unidades. Juntas 1 unidade. Que número obténs?",
+      "prompt_ru": "У тебя 2 десятка и 9 единиц. Ты добавляешь 1 единицу. Какое число получается?",
+      "options": [
+        "20",
+        "29",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "Dez unidades formam outra dezena. Ficas com três dezenas.",
+      "explanation_ru": "Десять единиц образуют ещё один десяток. Получается три десятка."
+    }
+  ]
+}
