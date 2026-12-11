@@ -1,0 +1,108 @@
+{
+  "id": "MAT1.01.05",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Compor o 5 e o 10",
+  "intro": "Desenha uma fila com 5 quadrados. Pinta 3 e deixa 2 por pintar: 3 + 2 = 5. Se tapares os 3 pintados, vês 2: 5 − 3 = 2. Agora desenha uma moldura com duas filas de 5 quadrados. Pinta 6. Os 4 lugares vazios mostram quanto falta para 10: 6 + 4 = 10. Podes usar o 10 para calcular 8 + 5: divide o 5 em 2 e 3, completa 10 com 2 e depois junta 3. Dá 13.",
+  "intro_ru": "Нарисуй ряд из 5 клеток. Закрась 3 и оставь 2 пустыми: 3 + 2 = 5. Прикрой три закрашенные клетки. Останутся видны две: 5 − 3 = 2. Теперь нарисуй рамку из двух рядов по 5 клеток. Закрась 6. Четыре пустые клетки показывают, сколько не хватает до 10: 6 + 4 = 10. Десятка помогает вычислить 8 + 5. Разложи 5 на 2 и 3, добавь к 8 сначала 2, чтобы получить 10, а затем ещё 3. Получится 13.",
+  "vocabulary": [],
+  "practice": {
+    "title": "Completa as molduras",
+    "title_ru": "Дополни рамки",
+    "steps": [
+      {
+        "pt": "Desenha 5 quadrados e ocupa 4 com tampas. Quantos ficam livres? Procura outra maneira de separar as 5 tampas em dois grupos.",
+        "ru": "Нарисуй 5 клеток и положи крышечки в 4 из них. Сколько клеток свободно? Найди другой способ разделить 5 крышечек на две группы."
+      },
+      {
+        "pt": "Desenha duas filas de 5. Ocupa 7 lugares. Conta os lugares livres para descobrir quanto falta para 10.",
+        "ru": "Нарисуй два ряда по 5 клеток. Займи 7 клеток. Посчитай свободные клетки, чтобы узнать, сколько не хватает до 10."
+      },
+      {
+        "pt": "Ocupa todos os 10 lugares e retira 7 tampas. Confirma se sobrou o mesmo número que faltava antes. Explica porquê.",
+        "ru": "Заполни все 10 клеток и убери 7 крышечек. Проверь, столько ли осталось, сколько не хватало до этого. Объясни почему."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Lugares livres na moldura de 5",
+        "label_ru": "Свободных клеток в рамке из 5",
+        "value": 1
+      },
+      {
+        "label": "Quanto falta para 10",
+        "label_ru": "Сколько не хватает до 10",
+        "value": 3
+      },
+      {
+        "label": "Tampas que sobraram",
+        "label_ru": "Сколько крышечек осталось",
+        "value": 3
+      }
+    ],
+    "answer": "Fica 1 lugar livre na primeira moldura. Na segunda, 7 + 3 = 10 e 10 − 7 = 3. É o mesmo grupo de 3, visto de duas maneiras.",
+    "answer_ru": "В первой рамке остаётся 1 свободная клетка. Во второй 7 + 3 = 10 и 10 − 7 = 3. В обоих примерах речь об одной и той же группе из трёх."
+  },
+  "questions": [
+    {
+      "prompt": "Tens 2 peças numa caixa com lugar para 5. Quantas faltam?",
+      "prompt_ru": "В коробке на 5 мест лежат 2 фишки. Сколько фишек не хватает?",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "2 + 3 = 5.",
+      "explanation_ru": "2 + 3 = 5."
+    },
+    {
+      "prompt": "Numa moldura de 10, ocupaste 7 lugares. Quantos ficam livres?",
+      "prompt_ru": "На рамке из 10 клеток заняты 7. Сколько клеток осталось свободными?",
+      "options": [
+        "3",
+        "4",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "7 + 3 = 10. Podes contar os três lugares livres.",
+      "explanation_ru": "7 + 3 = 10. Можно просто посчитать три свободные клетки."
+    },
+    {
+      "prompt": "Sabes que 6 + 4 = 10. Qual é o resultado de 10 − 6?",
+      "prompt_ru": "Ты знаешь, что 6 + 4 = 10. Чему равно 10 − 6?",
+      "options": [
+        "6",
+        "10",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Se retirares o grupo de 6, sobra o grupo de 4.",
+      "explanation_ru": "Если убрать группу из 6, останется группа из 4."
+    },
+    {
+      "prompt": "Qual é outra maneira de formar 10, diferente de 6 + 4 e de 4 + 6?",
+      "prompt_ru": "Каким ещё способом можно получить 10, кроме 6 + 4 и 4 + 6?",
+      "options": [
+        "7 + 2",
+        "8 + 2",
+        "5 + 4"
+      ],
+      "answer": 1,
+      "explanation": "8 + 2 também dá 10. As outras duas somas dão 9.",
+      "explanation_ru": "8 + 2 тоже даёт 10. Две другие суммы равны 9."
+    },
+    {
+      "prompt": "Queres calcular 8 + 5. Usas 2 dos 5 para chegar a 10. Quanto ainda tens de juntar?",
+      "prompt_ru": "Ты считаешь 8 + 5. Из пяти берёшь две, чтобы получить 10. Сколько ещё нужно прибавить?",
+      "options": [
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "5 = 2 + 3. Depois de completar 10, juntas 3 e obténs 13.",
+      "explanation_ru": "5 = 2 + 3. После того как получишь 10, добавь 3. Будет 13."
+    }
+  ]
+}
