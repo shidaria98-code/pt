@@ -241,3 +241,15 @@ PRIMARY_LESSONS.push({
     "target": "Ler, representar e comparar números naturais"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.01.04",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "dezenas-ate-cem",
+  "title": "Dezenas e unidades até 100",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=37",
+    "target": "Ler, representar, comparar e decompor números naturais até 100"
+  }
+});
