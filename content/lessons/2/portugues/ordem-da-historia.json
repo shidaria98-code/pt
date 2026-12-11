@@ -3,8 +3,8 @@
   "year": 2,
   "subject": "portugues",
   "title": "A ordem de uma história",
-  "intro": "A Leonor deitou terra num vaso. Depois pôs uma semente na terra. Por fim regou. As palavras «depois» e «por fim» ajudam a perceber a ordem dos acontecimentos.",
-  "intro_ru": "Леонор насыпала землю в горшок. Потом положила семечко в землю. В конце полила. Слова depois («потом») и por fim («в конце») помогают понять порядок событий.",
+  "intro": "A Leonor deitou terra num vaso. Depois pôs uma semente na terra. Por fim regou. As palavras «depois» e «por fim» ajudam a perceber a ordem dos acontecimentos. Agora lê outra cena: «A Inês calçou as botas. Depois saiu de casa. Por fim chegou à escola.» Representa cada ação com um gesto e repete a sequência.",
+  "intro_ru": "Леонор насыпала землю в горшок. Потом положила семечко в землю. В конце полила. Слова depois («потом») и por fim («в конце») помогают понять порядок событий. Прочитай ещё одну сценку: «Инеш надела сапоги. Потом вышла из дома. Наконец пришла в школу». Покажи каждое действие жестом и повтори их по порядку.",
   "vocabulary": [],
   "questions": [
     {
@@ -35,6 +35,40 @@
       "answer": 1,
       "explanation": "«Por fim» introduz a última ação.",
       "explanation_ru": "Por fim означает «в конце»."
+    },
+    {
+      "prompt": "O que fez a Inês logo depois de calçar as botas?",
+      "prompt_ru": "Что Инеш сделала сразу после того, как надела сапоги?",
+      "options": [
+        "Saiu de casa",
+        "Chegou à escola",
+        "Tirou as botas"
+      ],
+      "answer": 0,
+      "explanation": "A segunda frase diz que saiu de casa.",
+      "explanation_ru": "Во втором предложении сказано, что она вышла из дома.",
+      "options_ru": [
+        "Вышла из дома",
+        "Пришла в школу",
+        "Сняла сапоги"
+      ]
+    },
+    {
+      "prompt": "Qual é a ordem certa?",
+      "prompt_ru": "Какой порядок верный?",
+      "options": [
+        "Sair → chegar → calçar",
+        "Calçar → sair → chegar",
+        "Chegar → calçar → sair"
+      ],
+      "answer": 1,
+      "explanation": "Primeiro calçou as botas, depois saiu e por fim chegou.",
+      "explanation_ru": "Сначала надела сапоги, потом вышла и наконец пришла в школу.",
+      "options_ru": [
+        "Выйти → прийти → надеть",
+        "Надеть → выйти → прийти",
+        "Прийти → надеть → выйти"
+      ]
     }
   ]
 }
