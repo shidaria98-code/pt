@@ -3,8 +3,8 @@
   "year": 3,
   "subject": "portugues",
   "title": "Tema e ideia principal",
-  "intro": "Lê: «Na horta da escola, a turma recolhe água da chuva. Depois usa essa água para regar as plantas.» O tema diz de que assunto fala o texto: a água da chuva na horta. A ideia principal diz o mais importante sobre esse assunto: a turma aproveita a água da chuva para regar.",
-  "intro_ru": "Прочитай: «На школьном огороде класс собирает дождевую воду. Затем этой водой поливают растения». Тема отвечает на вопрос «о чём текст?» — о дождевой воде на огороде. Главная мысль говорит самое важное: класс использует дождевую воду для полива.",
+  "intro": "Lê: «Na horta da escola, a turma recolhe água da chuva. Depois usa essa água para regar as plantas.» O tema diz de que assunto fala o texto: a água da chuva na horta. A ideia principal diz o mais importante sobre esse assunto: a turma aproveita a água da chuva para regar. Lê outro texto: «A biblioteca da escola abriu uma caixa de troca de livros. Cada aluno pode deixar um livro e levar outro para ler. A caixa fica junto à porta.» Diz numa frase o que os alunos podem fazer. O lugar da caixa é um pormenor.",
+  "intro_ru": "Прочитай: «На школьном огороде класс собирает дождевую воду. Затем этой водой поливают растения». Тема отвечает на вопрос «о чём текст?» — о дождевой воде на огороде. Главная мысль говорит самое важное: класс использует дождевую воду для полива. Прочитай ещё один текст: «Школьная библиотека поставила коробку для обмена книгами. Каждый ученик может оставить одну книгу и взять другую почитать. Коробка стоит у двери». Скажи одним предложением, что могут делать ученики. Место, где стоит коробка, — деталь.",
   "vocabulary": [],
   "questions": [
     {
@@ -39,6 +39,40 @@
         "Дождевая вода на огороде",
         "Игры класса",
         "Школьные книги"
+      ]
+    },
+    {
+      "prompt": "Qual é o tema do segundo texto?",
+      "prompt_ru": "Какова тема второго текста?",
+      "options": [
+        "A troca de livros na escola",
+        "Os horários da biblioteca",
+        "As portas da escola"
+      ],
+      "answer": 0,
+      "explanation": "O texto explica uma forma de trocar livros na escola.",
+      "explanation_ru": "В тексте рассказывается об обмене книгами в школе.",
+      "options_ru": [
+        "Обмен книгами в школе",
+        "Расписание библиотеки",
+        "Школьные двери"
+      ]
+    },
+    {
+      "prompt": "Que frase exprime a ideia principal?",
+      "prompt_ru": "Какое предложение выражает главную мысль?",
+      "options": [
+        "A caixa fica junto à porta.",
+        "Os alunos podem deixar um livro e levar outro.",
+        "Os alunos só podem ler na biblioteca."
+      ],
+      "answer": 1,
+      "explanation": "A frase explica para que serve a caixa.",
+      "explanation_ru": "Это предложение объясняет, для чего нужна коробка.",
+      "options_ru": [
+        "Коробка стоит у двери.",
+        "Ученики могут оставить одну книгу и взять другую.",
+        "Ученики могут читать только в библиотеке."
       ]
     }
   ]
