@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Recolha e agrupamento de dados discretos",
-  "intro": "Quantas páginas lê cada aluno num intervalo de 15 minutos? Regista um valor por aluno nas mesmas condições e sem nomes. Num exemplo simulado, a turma A deu 1, 2, 2, 3, 3, 4, 4, 9. Estes dados são discretos: contam-se páginas completas. Para resumir, usa [0, 3[, [3, 6[, [6, 9[ e [9, 12[, com frequências 3, 4, 0 e 1. Cada classe inclui o limite esquerdo e exclui o direito. Conserva a lista original para calcular medidas exatas.",
-  "intro_ru": "Сколько страниц каждый ученик читает за 15 минут? Запиши по одному числу на ученика в одинаковых условиях, без имён. В учебном примере у класса A результаты такие: 1, 2, 2, 3, 3, 4, 4, 9. Это дискретные данные: считаем целые страницы. Для сводки используем интервалы [0, 3[, [3, 6[, [6, 9[ и [9, 12[ с частотами 3, 4, 0 и 1. Левая граница входит, правая нет. Сохрани исходный список для точных вычислений.",
+  "intro": "Quantas páginas lê cada aluno num intervalo de 15 minutos? Regista um valor por aluno nas mesmas condições e sem nomes. Num exemplo simulado, a turma A deu 1, 2, 2, 3, 3, 4, 4, 9. Estes dados são discretos: contam-se páginas completas. Para resumir, usa [0, 3[, [3, 6[, [6, 9[ e [9, 12[, com frequências 3, 4, 0 e 1. Cada classe inclui o limite esquerdo e exclui o direito. Conserva a lista original para calcular medidas exatas. Para ler a tabela, distingue frequência absoluta (quantos alunos) de frequência relativa (que parte da turma). Por exemplo, em [0, 3[ há 3 alunos em 8: 3 ÷ 8 = 37,5%. A classe [6, 9[ fica vazia: o 9 já pertence à classe seguinte.",
+  "intro_ru": "Сколько страниц каждый ученик читает за 15 минут? Запиши по одному числу на ученика в одинаковых условиях, без имён. В учебном примере у класса A результаты такие: 1, 2, 2, 3, 3, 4, 4, 9. Это дискретные данные: считаем целые страницы. Для сводки используем интервалы [0, 3[, [3, 6[, [6, 9[ и [9, 12[ с частотами 3, 4, 0 и 1. Левая граница входит, правая нет. Сохрани исходный список для точных вычислений. Абсолютная частота показывает, сколько учеников попало в интервал, а относительная — какую часть класса они составляют. Например, в [0, 3[ попали 3 ученика из 8: 3 ÷ 8 = 37,5%. Интервал [6, 9[ пуст: число 9 относится к следующему.",
   "vocabulary": [
     {
       "id": "mat8-recolha-e-classes-de-dados-14-termo",
@@ -54,6 +54,52 @@
         "2 полные страницы",
         "−1 полная страница",
         "0 полных страниц"
+      ]
+    },
+    {
+      "prompt": "Dois alunos leram 3 páginas. Como registas esses resultados na tabela?",
+      "prompt_ru": "Двое учеников прочитали по 3 страницы. Как учесть эти результаты в таблице?",
+      "options": [
+        "Acrescento 2 à frequência de [3, 6[",
+        "Acrescento 2 à frequência de [0, 3[",
+        "Acrescento 1 à frequência de [3, 6["
+      ],
+      "answer": 0,
+      "explanation": "O 3 é o limite esquerdo de [3, 6[ e cada aluno conta uma vez.",
+      "explanation_ru": "Число 3 — левая граница [3, 6[, и каждый ученик учитывается отдельно.",
+      "options_ru": [
+        "Прибавляю 2 к частоте [3, 6[",
+        "Прибавляю 2 к частоте [0, 3[",
+        "Прибавляю 1 к частоте [3, 6["
+      ]
+    },
+    {
+      "prompt": "Na turma A, quantos alunos leram pelo menos 3 e menos de 9 páginas?",
+      "prompt_ru": "Сколько учеников класса A прочитали не меньше 3 и меньше 9 страниц?",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Soma as frequências de [3, 6[ e [6, 9[: 4 + 0 = 4.",
+      "explanation_ru": "Сложи частоты интервалов [3, 6[ и [6, 9[: 4 + 0 = 4."
+    },
+    {
+      "prompt": "A tabela diz que há 3 alunos em [0, 3[. Sabes quantos leram exatamente 2 páginas?",
+      "prompt_ru": "По таблице в [0, 3[ попали 3 ученика. Сколько из них прочитали ровно 2 страницы?",
+      "options": [
+        "Exatamente 3",
+        "Exatamente 1",
+        "A tabela não permite saber"
+      ],
+      "answer": 2,
+      "explanation": "A frequência da classe reúne as contagens 0, 1 e 2. Para separar esses valores, consulta a lista original.",
+      "explanation_ru": "В этот интервал входят значения 0, 1 и 2. Чтобы узнать частоту числа 2, нужен исходный список.",
+      "options_ru": [
+        "Ровно 3",
+        "Ровно 1",
+        "По таблице определить нельзя"
       ]
     }
   ],
