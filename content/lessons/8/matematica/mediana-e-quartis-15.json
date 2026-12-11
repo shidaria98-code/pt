@@ -3,8 +3,8 @@
   "year": 8,
   "subject": "matematica",
   "title": "Mediana e quartis",
-  "intro": "Ordena os dados. Se houver dois valores centrais, a mediana é a sua média. Neste curso, Q₁ é a mediana da metade inferior e Q₃ a mediana da metade superior. Quando o total é ímpar, incluímos a mediana nas duas metades. Há programas que adotam convenções diferentes. Na turma A (1, 2, 2, 3, 3, 4, 4, 9), Q₁ = 2, Q₂ = 3 e Q₃ = 4.",
-  "intro_ru": "Упорядочь данные. Если центральных значений два, медиана равна их среднему. В этом курсе Q₁ — медиана нижней половины, Q₃ — медиана верхней. При нечётном количестве значений включаем общую медиану в обе половины. В программах могут использоваться другие правила. Для класса A (1, 2, 2, 3, 3, 4, 4, 9) получаем Q₁ = 2, Q₂ = 3 и Q₃ = 4.",
+  "intro": "Ordena os dados. Se houver dois valores centrais, a mediana é a sua média. Neste curso, Q₁ é a mediana da metade inferior e Q₃ a mediana da metade superior. Quando o total é ímpar, incluímos a mediana nas duas metades. Há programas que adotam convenções diferentes. Na turma A (1, 2, 2, 3, 3, 4, 4, 9), Q₁ = 2, Q₂ = 3 e Q₃ = 4. Repara no que acontece se o maior valor passar de 9 para 15: Q₂ continua a ser 3, porque os dois lugares centrais continuam ocupados por 3. A mediana depende da posição dos valores depois de os ordenares.",
+  "intro_ru": "Упорядочь данные. Если центральных значений два, медиана равна их среднему. В этом курсе Q₁ — медиана нижней половины, Q₃ — медиана верхней. При нечётном количестве значений включаем общую медиану в обе половины. В программах могут использоваться другие правила. Для класса A (1, 2, 2, 3, 3, 4, 4, 9) получаем Q₁ = 2, Q₂ = 3 и Q₃ = 4. Если заменить наибольшее значение 9 на 15, Q₂ останется равным 3: на двух центральных местах по-прежнему стоят тройки. Медиана зависит от того, какие значения стоят в середине упорядоченного ряда.",
   "vocabulary": [
     {
       "id": "mat8-mediana-e-quartis-15-termo",
@@ -50,6 +50,73 @@
       "answer": 2,
       "explanation": "A mediana é (2 + 4) ÷ 2.",
       "explanation_ru": "Медиана равна (2 + 4) ÷ 2."
+    },
+    {
+      "prompt": "Qual é a mediana de 12, 4, 7, 3 e 5?",
+      "prompt_ru": "Чему равна медиана ряда 12, 4, 7, 3, 5?",
+      "options": [
+        "7",
+        "5",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Primeiro ordena: 3, 4, 5, 7, 12. O terceiro valor é 5.",
+      "explanation_ru": "Сначала упорядочь: 3, 4, 5, 7, 12. Третье значение — 5."
+    },
+    {
+      "prompt": "Em 2, 4, 6, 8, 10, 12, 14, 16, quanto vale Q₁?",
+      "prompt_ru": "Чему равен Q₁ для 2, 4, 6, 8, 10, 12, 14, 16?",
+      "options": [
+        "4",
+        "9",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Na metade inferior (2, 4, 6, 8), os valores centrais são 4 e 6. A média é 5.",
+      "explanation_ru": "В нижней половине (2, 4, 6, 8) центральные значения — 4 и 6. Их среднее равно 5."
+    },
+    {
+      "prompt": "Os tempos de espera foram 2, 3, 4, 4 e 9 minutos. Se 9 passar a 20, qual será a mediana?",
+      "prompt_ru": "Время ожидания составило 2, 3, 4, 4 и 9 минут. Какой станет медиана, если заменить 9 на 20?",
+      "options": [
+        "4 minutos",
+        "9 minutos",
+        "20 minutos"
+      ],
+      "answer": 0,
+      "explanation": "O terceiro valor continua a ser 4 depois de ordenares os tempos.",
+      "explanation_ru": "В упорядоченном ряду на третьем месте по-прежнему стоит 4.",
+      "options_ru": [
+        "4 минуты",
+        "9 минут",
+        "20 минут"
+      ]
     }
-  ]
+  ],
+  "practice": {
+    "title": "As duas metades de uma lista",
+    "title_ru": "Две половины ряда",
+    "steps": [
+      {
+        "pt": "Ordena os resultados 8, 3, 6, 2, 4, 11, 9 e 5. Localiza os dois valores centrais. Depois, calcula a mediana de cada metade.",
+        "ru": "Упорядочь результаты 8, 3, 6, 2, 4, 11, 9 и 5. Найди два центральных значения, а затем вычисли медиану каждой половины."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Q₁",
+        "value": 3.5
+      },
+      {
+        "label": "Q₂",
+        "value": 5.5
+      },
+      {
+        "label": "Q₃",
+        "value": 8.5
+      }
+    ],
+    "answer": "A lista ordenada é 2, 3, 4, 5, 6, 8, 9, 11. Q₁ = (3 + 4) ÷ 2 = 3,5, Q₂ = (5 + 6) ÷ 2 = 5,5 e Q₃ = (8 + 9) ÷ 2 = 8,5.",
+    "answer_ru": "Упорядоченный ряд: 2, 3, 4, 5, 6, 8, 9, 11. Q₁ = (3 + 4) ÷ 2 = 3,5, Q₂ = (5 + 6) ÷ 2 = 5,5 и Q₃ = (8 + 9) ÷ 2 = 8,5."
+  }
 }
