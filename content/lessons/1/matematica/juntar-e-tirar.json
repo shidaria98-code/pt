@@ -1,0 +1,35 @@
+{
+  "id": "MAT1.01.02",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Juntar e tirar",
+  "intro": "Põe 4 tampas na mesa. Junta 3: agora tens 7. Escreve 4 + 3 = 7. Tira 2 das 7: ficam 5. Escreve 7 − 2 = 5. Depois faz os mesmos movimentos com pontos num papel.",
+  "intro_ru": "Положи на стол 4 крышечки. Добавь 3: теперь их 7. Запиши 4 + 3 = 7. Убери 2 из 7: останется 5. Запиши 7 − 2 = 5. Затем повтори те же действия с точками на бумаге.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Tens 5 tampas e juntas 2. Quantas tens?",
+      "prompt_ru": "У тебя 5 крышечек, и ты добавляешь 2. Сколько стало?",
+      "options": [
+        "3",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Conta mais duas a partir de cinco: seis, sete.",
+      "explanation_ru": "После пяти отсчитай ещё две: шесть, семь."
+    },
+    {
+      "prompt": "Tens 8 tampas e tiras 3. Que conta mostra a ação?",
+      "prompt_ru": "У тебя 8 крышечек, и ты убираешь 3. Какая запись это показывает?",
+      "options": [
+        "8 + 3 = 11",
+        "8 − 5 = 3",
+        "8 − 3 = 5"
+      ],
+      "answer": 2,
+      "explanation": "Começas com 8 e retiras 3.",
+      "explanation_ru": "Начинаешь с 8 и убираешь 3."
+    }
+  ]
+}
