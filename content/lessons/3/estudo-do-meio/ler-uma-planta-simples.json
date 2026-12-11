@@ -1,0 +1,45 @@
+{
+  "id": "EM3.01.01",
+  "year": 3,
+  "subject": "estudo-do-meio",
+  "title": "Ler uma planta simples",
+  "intro": "Uma planta mostra um lugar visto de cima. Numa pequena planta da escola, o pátio está entre a sala e a biblioteca. A legenda diz que B significa biblioteca. Para ir da sala até B, passas pelo pátio.",
+  "intro_ru": "План показывает место сверху. На плане школы двор находится между классом и библиотекой. Условные обозначения поясняют, что B — библиотека. Чтобы дойти от класса до B, нужно пройти через двор.",
+  "vocabulary": [],
+  "questions": [
+    {
+      "prompt": "Por onde passas para ir da sala à biblioteca?",
+      "prompt_ru": "Через какое место нужно пройти от класса до библиотеки?",
+      "options": [
+        "Pela biblioteca",
+        "Pela sala",
+        "Pelo pátio"
+      ],
+      "answer": 2,
+      "explanation": "O pátio fica entre a sala e a biblioteca.",
+      "explanation_ru": "Двор находится между классом и библиотекой.",
+      "options_ru": [
+        "Через библиотеку",
+        "Через класс",
+        "Через двор"
+      ]
+    },
+    {
+      "prompt": "Para que serve a legenda?",
+      "prompt_ru": "Для чего нужны условные обозначения на плане?",
+      "options": [
+        "Para explicar os símbolos",
+        "Para mostrar as horas",
+        "Para dar nomes aos alunos"
+      ],
+      "answer": 0,
+      "explanation": "A legenda explica o significado de marcas como B.",
+      "explanation_ru": "Условные обозначения объясняют значение символов, например B.",
+      "options_ru": [
+        "Чтобы объяснить символы",
+        "Чтобы показать время",
+        "Чтобы назвать учеников"
+      ]
+    }
+  ]
+}
