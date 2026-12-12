@@ -1,0 +1,87 @@
+{
+  "id": "MAT1.03.02",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Dados num gráfico de pontos",
+  "intro": "Quantos livros leste na última semana? Num exemplo, seis alunos deram estas respostas: 0, 1, 2, 2, 1, 2. Escreve 0, 1, 2 e 3 numa linha, com espaços iguais. Coloca um ponto por cima do número que cada aluno disse. Empilha os pontos quando há respostas iguais. Fica 1 ponto por cima do 0, 2 por cima do 1, 3 por cima do 2 e nenhum por cima do 3. Escreve o título «Livros lidos na última semana», a legenda «● = 1 aluno» e a fonte «Exemplo com seis alunos».",
+  "intro_ru": "Сколько книг ты прочитал за последнюю неделю? В нашем примере шесть учеников ответили: 0, 1, 2, 2, 1, 2. Запиши в ряд числа 0, 1, 2 и 3 на одинаковом расстоянии друг от друга. За каждый ответ поставь точку над названным числом. Одинаковые ответы отмечай точками друг над другом. Над 0 будет 1 точка, над 1 — 2, над 2 — 3, а над 3 точек не будет. Подпиши заголовок «Книги за последнюю неделю», обозначение «● = 1 ученик» и источник «Пример с шестью учениками».",
+  "vocabulary": [],
+  "practice": {
+    "title": "Desenha e lê o teu gráfico",
+    "title_ru": "Построй и прочитай диаграмму",
+    "steps": [
+      {
+        "pt": "Faz um novo gráfico com as respostas 1, 3, 1, 2, 3. Indica o título, a legenda e a fonte dos dados.",
+        "ru": "Построй новую диаграмму по ответам 1, 3, 1, 2, 3. Подпиши заголовок, обозначение и источник данных."
+      },
+      {
+        "pt": "Conta os pontos. Que duas respostas aparecem o mesmo número de vezes? Explica como o gráfico mostra isso.",
+        "ru": "Посчитай точки. Какие два ответа встречаются одинаково часто? Объясни, как это видно на диаграмме."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Pontos por cima do 3",
+        "label_ru": "Точек над числом 3",
+        "value": 2
+      },
+      {
+        "label": "Pontos no total",
+        "label_ru": "Всего точек",
+        "value": 5
+      }
+    ],
+    "answer": "Há 2 pontos por cima do 1, 1 por cima do 2 e 2 por cima do 3. Há 5 pontos no total. As respostas 1 e 3 aparecem duas vezes cada.",
+    "answer_ru": "Над 1 и 3 по две точки, над 2 — одна. Всего пять точек. Ответы 1 и 3 встречаются по два раза."
+  },
+  "questions": [
+    {
+      "prompt": "No exemplo, quantos alunos leram dois livros?",
+      "prompt_ru": "Сколько учеников в примере прочитали по две книги?",
+      "options": [
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Há três pontos por cima do 2, um por aluno.",
+      "explanation_ru": "Над числом 2 три точки, по одной на ученика."
+    },
+    {
+      "prompt": "Quantos alunos responderam ao todo?",
+      "prompt_ru": "Сколько всего учеников ответили?",
+      "options": [
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Soma os pontos: 1 + 2 + 3 = 6.",
+      "explanation_ru": "Сложи число точек: 1 + 2 + 3 = 6."
+    },
+    {
+      "prompt": "Se mais um aluno responder «3 livros», onde pões o ponto?",
+      "prompt_ru": "Если ещё один ученик ответит «3 книги», где поставить точку?",
+      "options": [
+        "0",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Coloca-o por cima do 3. A posição indica a resposta.",
+      "explanation_ru": "Поставь её над числом 3. Положение точки показывает ответ."
+    },
+    {
+      "prompt": "No exemplo, quantos alunos a mais leram dois livros do que um livro?",
+      "prompt_ru": "На сколько больше учеников прочитали по две книги, чем по одной?",
+      "options": [
+        "1",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Compara 3 pontos com 2: 3 − 2 = 1.",
+      "explanation_ru": "Сравни 3 точки с 2: 3 − 2 = 1."
+    }
+  ]
+}
