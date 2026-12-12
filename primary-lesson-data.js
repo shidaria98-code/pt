@@ -313,3 +313,15 @@ PRIMARY_LESSONS.push({
     "target": "Recolher e organizar dados e construir e interpretar pictogramas"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.03.02",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "dados-num-grafico-de-pontos",
+  "title": "Dados num gráfico de pontos",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=51",
+    "target": "Construir e interpretar gráficos de pontos"
+  }
+});
