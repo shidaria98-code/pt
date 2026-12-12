@@ -301,3 +301,15 @@ PRIMARY_LESSONS.push({
     "target": "Interpretar igualdades e explorar propriedades da adição"
   }
 });
+
+PRIMARY_LESSONS.push({
+  "id": "MAT1.03.01",
+  "year": "1",
+  "subject": "matematica",
+  "slug": "da-pergunta-ao-pictograma",
+  "title": "Da pergunta ao pictograma",
+  "curriculum": {
+    "url": "https://www.dge.mec.pt/sites/default/files/1_matematica.pdf#page=51",
+    "target": "Recolher e organizar dados e construir e interpretar pictogramas"
+  }
+});
