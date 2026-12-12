@@ -1,0 +1,102 @@
+{
+  "id": "MAT1.03.01",
+  "year": 1,
+  "subject": "matematica",
+  "title": "Da pergunta ao pictograma",
+  "intro": "Pergunta a seis colegas: «Que fruta escolhes para o lanche: maçã, pera ou banana?» Cada pessoa escolhe uma. Num exemplo, as respostas foram maçã, pera, maçã, banana, maçã e pera. Regista os totais: maçã 3, pera 2, banana 1. No pictograma, desenha uma estrela por resposta: maçã ★★★, pera ★★, banana ★. Escreve o título «Fruta para o lanche», a legenda «★ = 1 resposta» e a fonte «Exemplo com seis respostas». Que fruta foi escolhida mais vezes neste grupo?",
+  "intro_ru": "Спроси шестерых одноклассников: «Какой фрукт ты выберешь на перекус: яблоко, грушу или банан?» Каждый выбирает один. Вот пример ответов: яблоко, груша, яблоко, банан, яблоко и груша. Запиши итоги: яблоко — 3, груша — 2, банан — 1. На пиктограмме нарисуй по звезде за каждый ответ: яблоко ★★★, груша ★★, банан ★. Подпиши заголовок «Фрукт на перекус», условное обозначение «★ = 1 ответ» и источник «Пример с шестью ответами». Какой фрукт в этой группе выбрали чаще всего?",
+  "vocabulary": [],
+  "practice": {
+    "title": "Da lista ao desenho",
+    "title_ru": "От списка к рисунку",
+    "steps": [
+      {
+        "pt": "Num novo exemplo, as respostas são pera, banana, pera, maçã, maçã. Conta as respostas de cada tipo e faz uma tabela.",
+        "ru": "В новом примере ответы такие: груша, банан, груша, яблоко, яблоко. Посчитай ответы каждого вида и составь таблицу."
+      },
+      {
+        "pt": "Desenha o pictograma usando ★ = 1 resposta. Escreve um título, a legenda e a fonte. Confirma se o total de estrelas é igual ao número de respostas.",
+        "ru": "Нарисуй пиктограмму по правилу ★ = 1 ответ. Добавь заголовок, условное обозначение и источник. Проверь, совпадает ли число звёзд с числом ответов."
+      }
+    ],
+    "fields": [
+      {
+        "label": "Respostas «pera»",
+        "label_ru": "Ответов «груша»",
+        "value": 2
+      },
+      {
+        "label": "Respostas «banana»",
+        "label_ru": "Ответов «банан»",
+        "value": 1
+      },
+      {
+        "label": "Estrelas no total",
+        "label_ru": "Всего звёзд",
+        "value": 5
+      }
+    ],
+    "answer": "Pera ★★, banana ★ e maçã ★★. Há cinco estrelas. Pera e maçã foram escolhidas o mesmo número de vezes.",
+    "answer_ru": "Груша ★★, банан ★, яблоко ★★. Всего пять звёзд. Грушу и яблоко выбрали одинаковое число раз."
+  },
+  "questions": [
+    {
+      "prompt": "No primeiro exemplo, qual foi a fruta mais escolhida?",
+      "prompt_ru": "Какой фрукт выбрали чаще всего в первом примере?",
+      "options": [
+        "Pera",
+        "Maçã",
+        "Banana"
+      ],
+      "answer": 1,
+      "explanation": "A maçã tem três estrelas, mais do que as outras frutas.",
+      "explanation_ru": "У яблока три звезды, больше, чем у остальных фруктов.",
+      "options_ru": [
+        "Груша",
+        "Яблоко",
+        "Банан"
+      ]
+    },
+    {
+      "prompt": "No primeiro exemplo, quantas respostas teve a pera?",
+      "prompt_ru": "Сколько раз в первом примере выбрали грушу?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Há duas estrelas junto de «pera». Cada estrela vale uma resposta.",
+      "explanation_ru": "Рядом с грушей две звезды. Каждая обозначает один ответ."
+    },
+    {
+      "prompt": "Se aparecer mais uma resposta «banana», quantas estrelas terá a banana no primeiro pictograma?",
+      "prompt_ru": "Если в первом примере банан выберут ещё раз, сколько звёзд у него будет?",
+      "options": [
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Já havia uma estrela. Acrescenta mais uma.",
+      "explanation_ru": "У банана уже была одна звезда. Добавь ещё одну."
+    },
+    {
+      "prompt": "Que frutas tiveram o mesmo número de respostas no segundo exemplo?",
+      "prompt_ru": "Какие фрукты во втором примере выбрали одинаковое число раз?",
+      "options": [
+        "Pera e maçã",
+        "Pera e banana",
+        "Maçã e banana"
+      ],
+      "answer": 0,
+      "explanation": "A pera e a maçã têm duas estrelas cada.",
+      "explanation_ru": "У груши и яблока по две звезды.",
+      "options_ru": [
+        "Груша и яблоко",
+        "Груша и банан",
+        "Яблоко и банан"
+      ]
+    }
+  ]
+}
